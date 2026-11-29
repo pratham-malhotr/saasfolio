@@ -120,9 +120,10 @@ async function logoFor(tool) {
       const image = ico?.raw ? sharp(ico.input, { raw: ico.raw }) : sharp(ico?.input || raw, { density: 300 });
       const meta = await image.metadata();
       if (!meta.width || meta.width < MIN_SOURCE || !meta.height || meta.height < MIN_SOURCE) continue;
-      const png = await image.resize(SIZE, SIZE, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png({ palette: true, quality: 90, compressionLevel: 9, effort: 10 }).toBuffer();
-      await fs.writeFile(path.join(outDir, `${tool.slug}.png`), png);
-      return { src: `/brand-logos/${tool.slug}.png`, source: candidate.url, sourceWidth: meta.width, fetchedAt: new Date().toISOString().slice(0, 10) };
+      // Lossless WebP: smaller than an optimised palette PNG for every current logo, with no quality loss.
+      const webp = await image.resize(SIZE, SIZE, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).webp({ lossless: true, effort: 6 }).toBuffer();
+      await fs.writeFile(path.join(outDir, `${tool.slug}.webp`), webp);
+      return { src: `/brand-logos/${tool.slug}.webp`, source: candidate.url, sourceWidth: meta.width, fetchedAt: new Date().toISOString().slice(0, 10) };
     } catch { /* try the next candidate */ }
   }
   throw new Error("No icon of at least 48px");

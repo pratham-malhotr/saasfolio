@@ -15,7 +15,7 @@ export function BrandAvatar({ name, slug, letters, category, className = "" }: {
     return (
       <span aria-hidden="true" data-category={category} className={`brand-avatar brand-avatar-logo ${className}`}>
         {/* eslint-disable-next-line @next/next/no-img-element -- 128px local icon; next/image adds no benefit here */}
-        <img src={`/brand-logos/${slug}.png`} alt="" width={128} height={128} loading="lazy" decoding="async" />
+        <img src={`/brand-logos/${slug}.webp`} alt="" width={128} height={128} loading="lazy" decoding="async" />
       </span>
     );
   }

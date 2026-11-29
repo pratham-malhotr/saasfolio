@@ -22,7 +22,7 @@ score. Each of the following checks contributes five points:
 1. Successful public HTTP response.
 2. Exactly one canonical matching the article's public URL.
 3. No blocking robots, Googlebot or HTTP indexing directive.
-4. One descriptive branded title, 20–90 characters.
+4. One descriptive title, 20–90 characters, branded when the " | SaaSFolio" suffix fits within 65 characters.
 5. Unique title across the article catalog.
 6. One useful meta description, 70–160 characters.
 7. Unique description across the article catalog.

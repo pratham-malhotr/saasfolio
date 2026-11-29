@@ -1,3 +1,4 @@
+import { StaticPageSchema } from "@/components/seo/StaticPageSchema";
 import { pageMetadata } from "@/lib/seo";
 import React from "react";
 import Link from "next/link";
@@ -13,6 +14,7 @@ export const metadata = pageMetadata({
 export default function PrivacyPolicyPage() {
   return (
     <div className="min-h-screen bg-[#050505] text-white pt-28 pb-24">
+      <StaticPageSchema name="Privacy policy" description={metadata.description as string} path="/privacy" />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}

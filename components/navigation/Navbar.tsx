@@ -3,20 +3,14 @@
 import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import type { CSSProperties } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
 import { usePathname, useRouter } from "next/navigation";
-import type { PublicSearchCatalog } from "@/lib/search-catalog-types";
 import { Search, Menu, X, ArrowUpRight, ArrowRight, Tag, Layers, FileText, User, LogOut, ShieldCheck, Scale, Server, ChevronDown, Rocket, GraduationCap, HeartHandshake, Ticket, Clock, Infinity as InfinityIcon } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
-import { SearchLoading } from "@/components/modals/SearchLoading";
+import { SearchPalette } from "@/components/modals/SearchPalette";
 import { useMediaQuery } from "@/lib/use-media-query";
 import { cn } from "@/lib/utils";
 import { apiRequest } from "@/lib/api-client";
-import type { DiscountSearchEntry } from "@/lib/discount-search";
 
-const CommandPalette = dynamic(() => import("@/components/modals/CommandPalette").then(module => module.CommandPalette), {
-  loading: () => <SearchLoading />,
-});
 
 const subscribeToHydration = () => () => undefined;
 const clientHydrationSnapshot = () => true;
@@ -33,7 +27,7 @@ const savingsLinks = [
   { href: "/nonprofit-discounts", label: "Nonprofit discounts", description: "Plans for qualifying orgs", icon: HeartHandshake },
 ];
 
-export function Navbar({ discountBrands, searchCatalog, accountsAvailable, categories = [] }: { discountBrands: DiscountSearchEntry[]; searchCatalog: PublicSearchCatalog; accountsAvailable: boolean; categories?: NavCategory[] }) {
+export function Navbar({ accountsAvailable, categories = [] }: { accountsAvailable: boolean; categories?: NavCategory[] }) {
   const pathname = usePathname();
   // A route can change while this shared layout is still hydrating. Keep the
   // initial link markup stable, then decorate the current route after hydration.
@@ -404,7 +398,7 @@ export function Navbar({ discountBrands, searchCatalog, accountsAvailable, categ
         <p className="flex-1">{signOutError}</p>
         <button type="button" onClick={() => setSignOutError("")} aria-label="Dismiss sign-out error" className="p-1"><X className="h-4 w-4" /></button>
       </div>}
-      {searchOpen && <CommandPalette isOpen onClose={() => setSearchOpen(false)} discountBrands={discountBrands} searchCatalog={searchCatalog} />}
+      {searchOpen && <SearchPalette onClose={() => setSearchOpen(false)} />}
     </>
   );
 }

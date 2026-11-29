@@ -68,7 +68,7 @@ test("browser search receives only public projections rather than the generated 
   assert.ok(catalog.tools.length && Array.isArray(catalog.offers) && catalog.articles.length);
   assert.ok(catalog.tools.every(tool => published.hasPublishedToolProfile(tool.slug) && !Object.hasOwn(tool, "longDescription") && !Object.hasOwn(tool, "reviews")));
   assert.ok(catalog.articles.every(article => !Object.hasOwn(article, "sections") && !Object.hasOwn(article, "sources")));
-  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 300000, "Search projection remains compact enough for the public layout");
+  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 300000, "Search projection remains compact enough for the lazily loaded search index");
 });
 
 test("only comparisons with their own decision analysis enter the sitemap", () => {

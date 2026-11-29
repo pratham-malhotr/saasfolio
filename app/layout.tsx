@@ -10,8 +10,6 @@ import "./shell.css";
 import { SmoothScroll } from "@/components/animations/SmoothScroll";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/navigation/Footer";
-import { getDiscountSearchEntries } from "@/lib/brand-discounts";
-import { getPublicSearchCatalog } from "@/lib/published-catalog";
 import { ConsentAnalytics } from "@/components/privacy/ConsentAnalytics";
 import { authConfigured } from "@/lib/server/supabase";
 import { getCatalogCategories } from "@/lib/categories";
@@ -78,7 +76,7 @@ export default function RootLayout({
         <SmoothScroll>
           <div className="flex flex-col min-h-screen">
             <Suspense fallback={null}>
-              <Navbar discountBrands={getDiscountSearchEntries()} searchCatalog={getPublicSearchCatalog()} accountsAvailable={authConfigured()}
+              <Navbar accountsAvailable={authConfigured()}
                 categories={getCatalogCategories().map(({ slug, name, dealCount }) => ({ slug, name, dealCount }))} />
             </Suspense>
             <main id="main-content" tabIndex={-1} className="flex-1">
