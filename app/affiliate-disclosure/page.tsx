@@ -1,3 +1,4 @@
+import { StaticPageSchema } from "@/components/seo/StaticPageSchema";
 import { pageMetadata } from "@/lib/seo";
 import React from "react";
 import Link from "next/link";
@@ -12,6 +13,7 @@ export const metadata = pageMetadata({
 export default function AffiliateDisclosurePage() {
   return (
     <div className="min-h-screen bg-[#050505] pt-32 pb-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+      <StaticPageSchema name="Affiliate disclosure" description={metadata.description as string} path="/affiliate-disclosure" />
       <Link
         href="/"
         className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-[#C6FF3D] mb-6 transition-colors"

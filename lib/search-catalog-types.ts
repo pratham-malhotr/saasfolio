@@ -6,3 +6,8 @@ export interface PublicSearchCatalog {
   offers: SaaSDeal[];
   articles: ArticlePreview[];
 }
+
+export interface SearchIndex {
+  discountBrands: import("@/lib/discount-search").DiscountSearchEntry[];
+  catalog: PublicSearchCatalog;
+}

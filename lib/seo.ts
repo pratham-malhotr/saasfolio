@@ -38,9 +38,14 @@ interface PageMetadataOptions {
   image?: string;
 }
 
+export const MAX_TITLE_LENGTH = 65;
+
 export function pageMetadata({ title, description, path, noIndex = false, article, image = "/opengraph-image" }: PageMetadataOptions): Metadata {
   const url = absoluteUrl(path);
-  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  // Search results cut titles off around 60 characters. Add the brand suffix only
+  // when it still fits; the site name is already shown from the WebSite schema.
+  const branded = `${title} | ${SITE_NAME}`;
+  const fullTitle = title.includes(SITE_NAME) || branded.length > MAX_TITLE_LENGTH ? title : branded;
   const summary = summarize(description);
   const images = [{ url: absoluteUrl(image), width: 1200, height: 630, alt: title }];
   return {

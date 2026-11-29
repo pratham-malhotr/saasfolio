@@ -1,3 +1,4 @@
+import { StaticPageSchema } from "@/components/seo/StaticPageSchema";
 import ContactClient from "@/components/contact/ContactClient";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/seo";
@@ -23,5 +24,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
   const offerSubmission = !initialReport && query.topic === "offer"
     ? { department: "partners", subject: "Offer or code submission", message: "Brand:\nOffer or coupon code:\nOfficial source URL (where the offer is published):\nWho is eligible and any expiry date:\nYour relationship to the brand:\n" }
     : undefined;
-  return <ContactClient key={path || (offerSubmission ? "offer" : "general")} initialReport={initialReport || offerSubmission} />;
+  return <>
+    <StaticPageSchema name="Contact" description={metadata.description as string} path="/contact" type="ContactPage" />
+    <ContactClient key={path || (offerSubmission ? "offer" : "general")} initialReport={initialReport || offerSubmission} />
+  </>;
 }

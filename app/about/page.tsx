@@ -1,3 +1,4 @@
+import { StaticPageSchema } from "@/components/seo/StaticPageSchema";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { getPublishedTools, getPublishedOffers } from "@/lib/published-catalog";
@@ -20,6 +21,7 @@ export default function AboutPage() {
   const tools = getPublishedTools();
   const offers = getPublishedOffers();
   return <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-24 space-y-12">
+      <StaticPageSchema name="About SaaSFolio" description={metadata.description as string} path="/about" />
     <header className="max-w-3xl space-y-5">
       <p className="font-mono text-xs uppercase tracking-widest text-[#C6FF3D]">About SaaSFolio</p>
       <h1 className="font-display font-bold text-4xl sm:text-6xl text-white">SaaS discounts with sources you can check.</h1>
