@@ -55,7 +55,9 @@ async function auditPage(url) {
   const metas = metaTags(head);
   const value = (key) => metas.find((tag) => tag.name === key || tag.property === key)?.content;
   const title = decode(head.match(/<title>([\s\S]*?)<\/title>/)?.[1] || "");
-  assert.ok(title && title.includes("SaaSFolio"), `${path}: server-rendered branded title`);
+  // The brand suffix is dropped when it would push the title past ~65 characters.
+  assert.ok(title && (title.includes("SaaSFolio") || `${title} | SaaSFolio`.length > 65), `${path}: server-rendered title, branded when it fits`);
+  assert.ok(title.length <= 90, `${path}: title of ${title.length} characters is cut off in search results`);
   assert.ok(!/SaaSFolio.*SaaSFolio/.test(title), `${path}: no duplicated brand in title`);
   assert.ok(!titles.has(title), `${path}: title duplicates ${titles.get(title)}`);
   titles.set(title, path);
