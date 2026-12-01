@@ -359,6 +359,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent remote storage integrations"
     ]
   },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "website": "https://elevenlabs.io",
+    "pricingUrl": "https://elevenlabs.io/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.",
+    "description": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.",
+    "longDescription": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.\n\nCompare text to speech, voice cloning, dubbing, voice agents, api access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text to speech",
+      "Voice cloning",
+      "Dubbing",
+      "Voice agents",
+      "API access"
+    ]
+  },
   "elicit": {
     "name": "Elicit",
     "website": "https://elicit.com",
@@ -542,6 +559,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Codespaces cloud dev environments",
       "GitHub Copilot AI assistant",
       "Packages and Pages"
+    ]
+  },
+  "gitlab": {
+    "name": "GitLab",
+    "website": "https://about.gitlab.com",
+    "pricingUrl": "https://about.gitlab.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.",
+    "description": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.",
+    "longDescription": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.\n\nCompare git repositories, ci/cd pipelines, security scanning, issue and planning tools, saas or self-managed against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Git repositories",
+      "CI/CD pipelines",
+      "Security scanning",
+      "Issue and planning tools",
+      "SaaS or self-managed"
     ]
   },
   "google-workspace": {
@@ -799,6 +833,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent reporting"
     ]
   },
+  "make": {
+    "name": "Make",
+    "website": "https://www.make.com",
+    "pricingUrl": "https://www.make.com/en/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.",
+    "description": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.",
+    "longDescription": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.\n\nCompare visual scenario builder, app integrations, data stores, scheduling and webhooks, credit-based usage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual scenario builder",
+      "App integrations",
+      "Data stores",
+      "Scheduling and webhooks",
+      "Credit-based usage"
+    ]
+  },
   "microsoft-365": {
     "name": "Microsoft 365",
     "website": "https://www.microsoft.com",
@@ -1035,6 +1086,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Caching-plugin compatibility"
     ]
   },
+  "pipedrive": {
+    "name": "Pipedrive",
+    "website": "https://www.pipedrive.com",
+    "pricingUrl": "https://www.pipedrive.com/en/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.",
+    "description": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.",
+    "longDescription": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.\n\nCompare visual sales pipeline, deal and activity tracking, email integration, sales automation, reporting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual sales pipeline",
+      "Deal and activity tracking",
+      "Email integration",
+      "Sales automation",
+      "Reporting"
+    ]
+  },
   "plutio": {
     "name": "Plutio",
     "website": "https://www.plutio.com",
@@ -1050,6 +1118,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Invoices",
       "Time tracking",
       "Client portals"
+    ]
+  },
+  "postman": {
+    "name": "Postman",
+    "website": "https://www.postman.com",
+    "pricingUrl": "https://www.postman.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.",
+    "description": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.",
+    "longDescription": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.\n\nCompare api client and collections, automated api tests, api documentation, monitoring, team workspaces against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "API client and collections",
+      "Automated API tests",
+      "API documentation",
+      "Monitoring",
+      "Team workspaces"
     ]
   },
   "ranktracker": {
@@ -1404,6 +1489,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI notes and summaries",
       "Searchable meeting conversations",
       "CRM and collaboration workflows"
+    ]
+  },
+  "todoist": {
+    "name": "Todoist",
+    "website": "https://todoist.com",
+    "pricingUrl": "https://todoist.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.",
+    "description": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.",
+    "longDescription": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.\n\nCompare tasks and projects, filters and labels, reminders, team workspaces, calendar integration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Tasks and projects",
+      "Filters and labels",
+      "Reminders",
+      "Team workspaces",
+      "Calendar integration"
     ]
   },
   "tradingview": {

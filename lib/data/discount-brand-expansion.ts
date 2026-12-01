@@ -14,6 +14,7 @@ import { RESEARCH_SOCIAL_DISCOUNT_ENTRIES } from "@/lib/data/research-social-dis
 import { PARTNER_DISCOUNT_ENTRIES } from "@/lib/data/partner-discount-guides";
 import { PROGRAM_DISCOUNT_ENTRIES } from "@/lib/data/program-discount-guides";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES } from "@/lib/data/verified-december-discount-guides";
+import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_2 } from "@/lib/data/verified-december-discount-guides-2";
 
 export const DISCOUNT_EXPANSION_ENTRIES = [
   ...MEETING_DISCOUNT_ENTRIES,
@@ -30,6 +31,7 @@ export const DISCOUNT_EXPANSION_ENTRIES = [
   ...PARTNER_DISCOUNT_ENTRIES,
   ...PROGRAM_DISCOUNT_ENTRIES,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES,
+  ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_2,
 ];
 
 export const NEW_DISCOUNT_BRAND_SLUGS = DISCOUNT_EXPANSION_ENTRIES.filter(entry => entry.profile.isNew).map(entry => entry.slug);

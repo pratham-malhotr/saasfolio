@@ -500,6 +500,21 @@
       "https://duplicator.com/duplicator-coupon/"
     ]
   },
+  "elevenlabs": {
+    "verifiedAt": "2026-12-01T15:24:45.971Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "12month",
+      "2month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://elevenlabs.io/pricing",
+      "https://elevenlabs.io/startup-grants"
+    ]
+  },
   "elicit": {
     "verifiedAt": "2026-11-28T00:07:50.270Z",
     "status": "verified",
@@ -681,6 +696,25 @@
     "sources": [
       "https://www.framer.com/pricing",
       "https://www.framer.com/education/students/"
+    ]
+  },
+  "gitlab": {
+    "verifiedAt": "2026-12-01T15:24:45.971Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "$20",
+      "$5",
+      "25%",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://about.gitlab.com/pricing/",
+      "https://about.gitlab.com/solutions/startups/",
+      "https://about.gitlab.com/solutions/education/join/",
+      "https://about.gitlab.com/solutions/open-source/join/"
     ]
   },
   "google-workspace": {
@@ -961,6 +995,27 @@
       "https://www.mailerlite.com/help/nonprofit-discount"
     ]
   },
+  "make": {
+    "status": "error",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "$5",
+      "3month",
+      "50%",
+      "6month"
+    ],
+    "missing": [
+      "$5",
+      "3month",
+      "50%",
+      "6month"
+    ],
+    "errors": [
+      "https://www.make.com/en/pricing: HTTP 403",
+      "https://www.make.com/en/startup-program: HTTP 403"
+    ]
+  },
   "meetgeek": {
     "verifiedAt": "2026-11-28T00:07:29.556Z",
     "status": "verified",
@@ -1233,6 +1288,22 @@
       "https://www.photoroom.com/pricing"
     ]
   },
+  "pipedrive": {
+    "verifiedAt": "2026-12-01T15:24:45.971Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "14day",
+      "42%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.pipedrive.com/en/pricing",
+      "https://support.pipedrive.com/en/article/what-is-the-difference-between-annual-and-monthly-billing-in-pipedrive",
+      "https://support.pipedrive.com/en/article/how-can-i-cancel-my-trial"
+    ]
+  },
   "pixelcut": {
     "verifiedAt": "2026-11-28T00:07:34.289Z",
     "status": "verified",
@@ -1257,6 +1328,21 @@
     "missing": [],
     "sources": [
       "https://www.plutio.com/pricing"
+    ]
+  },
+  "postman": {
+    "verifiedAt": "2026-12-01T15:24:45.971Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "$19",
+      "$9",
+      "25%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.postman.com/pricing/"
     ]
   },
   "predis-ai": {
@@ -1681,6 +1767,29 @@
       "https://intercom.help/tldv/en/articles/7262297-are-you-offering-discounts-for-non-profits-and-ngos",
       "https://tldv.io/terms/",
       "https://intercom.help/tldv/de/articles/6082483-wie-sieht-die-preisgestaltung-von-tl-dv-aus"
+    ]
+  },
+  "todoist": {
+    "verifiedAt": "2026-12-01T15:24:45.971Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "tokens": [
+      "$10",
+      "$5",
+      "$60",
+      "$7",
+      "$8",
+      "$96",
+      "14day",
+      "30%",
+      "7day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://todoist.com/pricing",
+      "https://todoist.com/help/todoist/billing/apply-a-discount-or-promo-code-in-todoist-0zvCJlvl0",
+      "https://todoist.com/help/articles/todoist-plans-pricing-and-billing-faq-Vq2z0HWL6"
     ]
   },
   "tradingview": {
