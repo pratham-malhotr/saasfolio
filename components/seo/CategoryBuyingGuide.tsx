@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import { getArticleBySlug } from "@/lib/data/articles-data";
 import { SavingsCollectionLinks } from "@/components/seo/SavingsCollectionLinks";
@@ -22,6 +23,6 @@ export function CategoryBuyingGuide({ slug }: { slug: string }) {
     <section className="space-y-4"><h2 className="font-display text-2xl font-bold text-white">Questions about these software offers</h2>{content.faqs.map(faq => <details key={faq.question} className="rounded-2xl border border-white/10 bg-[#09090C] p-5"><summary className="cursor-pointer font-semibold text-white">{faq.question}</summary><p className="pt-4 text-sm leading-relaxed text-zinc-400">{faq.answer}</p></details>)}</section>
     {articles.length > 0 && <nav aria-label="Read the buying guidance" className="space-y-3"><h2 className="font-display text-xl font-semibold text-white">Read the buying guidance</h2><ul className="space-y-3 text-sm text-[#C6FF3D]">{articles.map(article => <li key={article.slug}><Link prefetch={false} href={`/articles/${article.slug}`} className="underline">{article.title}</Link></li>)}</ul></nav>}
     <SavingsCollectionLinks slugs={content.collections} heading="Find an eligible savings route" />
-    <p className="text-xs leading-relaxed text-zinc-500">Buying guidance by <Link href="/about#standards" className="underline">SaaSFolio editorial</Link>, updated <time dateTime={isoDate(content.updatedAt)}>{content.updatedAt}</time>. Offer source checks and published expiry dates are recorded separately.</p>
+    <p className="text-xs leading-relaxed text-zinc-500">Buying guidance by <Link href={EDITOR_PATH} rel="author" className="underline">{EDITOR.name}</Link>, updated <time dateTime={isoDate(content.updatedAt)}>{content.updatedAt}</time>. Offer source checks and published expiry dates are recorded separately.</p>
   </div>;
 }

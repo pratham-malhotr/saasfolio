@@ -24,7 +24,7 @@ export function CouponRevealModal({ deal, isOpen, onClose }: { deal: SaaSDeal | 
       {deal.code ? <CouponCode key={`${deal.slug}:${deal.code}`} code={deal.code} /> : <p className="text-sm text-zinc-300">{deal.dealType === "pricing" ? "This is a pricing link. No coupon or paid-plan discount is recorded." : "No coupon code is recorded for this option. Review the provider’s signup and eligibility terms."}</p>}
       <p className="text-sm leading-relaxed text-zinc-300">{deal.terms}</p>
       <OfferEvidenceDetails deal={deal} />
-      <Link href={`/deals/${deal.slug}`} onClick={onClose} className="inline-block text-sm text-[#C6FF3D] underline underline-offset-4">Full offer details & redemption steps →</Link>
+      <Link href={deal.detailHref ?? `/deals/${deal.slug}`} onClick={onClose} className="inline-block text-sm text-[#C6FF3D] underline underline-offset-4">Full offer details & redemption steps →</Link>
       <a href={getOfferHref(deal)} target="_blank" rel="sponsored nofollow noopener noreferrer" className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#C6FF3D] px-5 py-3 font-bold text-black">
         {offerActionLabel(deal)}<ExternalLink className="h-4 w-4" />
       </a>

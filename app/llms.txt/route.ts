@@ -5,6 +5,7 @@ import { SAVINGS_COLLECTIONS } from "@/lib/data/savings-collections";
 import { POPULAR_COMPARISONS } from "@/lib/data/comparisons-data";
 import { getCatalogCategories } from "@/lib/categories";
 import { absoluteUrl, SITE_DESCRIPTION } from "@/lib/seo";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 
 // A plain-text guide to the site for AI assistants and answer engines
 // (https://llmstxt.org). Generated from the same data as the pages and sitemap.
@@ -22,6 +23,8 @@ export function GET() {
     `> ${SITE_DESCRIPTION}`,
     "",
     "SaaSFolio lists software discounts, coupon codes, free trials and startup, student and nonprofit programs. Every offer names its source (the provider's own page or a coupon publisher) and the date the source was last checked. Offers older than 14 days, or past a published expiry, are removed automatically. Offers are source-checked, not tested at checkout: always confirm the final price with the provider.",
+    "",
+    `Guides are written and edited by ${EDITOR.name}, ${EDITOR.role} (${absoluteUrl(EDITOR_PATH)}). Editorial policy: ${absoluteUrl("/editorial-policy")}. Corrections: ${absoluteUrl("/contact")}.`,
     "",
     "## Brand discount guides",
     "",

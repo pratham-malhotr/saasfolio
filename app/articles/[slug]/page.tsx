@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { absoluteUrl, pageMetadata, isoDate } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbSchema, faqSchema, organizationId, softwareSchema, webPageSchema } from "@/lib/structured-data";
+import { breadcrumbSchema, faqSchema, organizationId, softwareSchema, webPageSchema, editorId } from "@/lib/structured-data";
 import { DETAILED_ARTICLES } from "@/lib/data/articles-data";
 import { ArticleDetailClient } from "@/components/articles/ArticleDetailClient";
 import { authConfigured } from "@/lib/server/supabase";
@@ -68,7 +68,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
         description: article.summary,
         datePublished: isoDate(article.publishedAt),
         dateModified: isoDate(article.updatedAt),
-        author: { "@id": organizationId },
+        author: { "@id": editorId },
         citation: article.sources?.map(source => source.url),
         publisher: { "@id": organizationId },
         mainEntityOfPage: { "@id": absoluteUrl(`${path}#webpage`) },

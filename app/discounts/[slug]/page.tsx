@@ -9,8 +9,11 @@ import { getPublishedTool } from "@/lib/published-catalog";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getAffiliateProgram, isPartnerBrand } from "@/lib/data/affiliate-links";
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
-import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, organizationId } from "@/lib/structured-data";
+import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, organizationId, editorId } from "@/lib/structured-data";
 import { offerLabel } from "@/lib/offer-links";
+import { offerAnchorId } from "@/lib/canonical-pages";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
+import { getComparisonHref, getToolHref } from "@/lib/catalog-links";
 import { BrandBuyingGuides } from "@/components/articles/BrandBuyingGuides";
 import { BrandSourcePanel } from "@/components/seo/BrandSourcePanel";
 import { SavingsCalculator } from "@/components/deals/SavingsCalculator";
@@ -75,6 +78,13 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   const pricingHref = partner ? `/go/${tool.slug}` : pricingUrl;
   const pricingRel = partner ? "sponsored nofollow noopener noreferrer" : "nofollow noopener noreferrer";
   const latestCheck = offers.flatMap(offer => offer.checkedAt || []).sort().at(-1);
+  // The guide is the brand's only page, so it carries the alternatives the old profile listed.
+  const alternatives = (getPublishedTool(tool.slug)?.alternatives || []).flatMap(alternative => {
+    const other = getToolBySlug(alternative.slug);
+    if (!other) return [];
+    const comparison = getComparisonHref(tool.slug, other.slug);
+    return [{ slug: other.slug, name: other.name, category: other.category, href: getToolHref(other.slug), comparison: comparison === "/compare" ? undefined : comparison }];
+  }).slice(0, 6);
 
   return (
     <article className="market-page">
@@ -90,7 +100,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
             mainEntity: guide ? { "@id": absoluteUrl(`${path}#guide`) } : {
               "@type": "ItemList", numberOfItems: offers.length,
               itemListElement: offers.map((offer, index) => ({
-                "@type": "ListItem", position: index + 1, name: offer.title, url: absoluteUrl(`/deals/${offer.slug}`),
+                "@type": "ListItem", position: index + 1, name: offer.title, url: absoluteUrl(`${path}#${offerAnchorId(offer.slug)}`),
               })),
             },
           },
@@ -98,7 +108,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
             "@type": "Article", "@id": absoluteUrl(`${path}#guide`),
             headline: title, description: brandDiscountDescription(tool, offers),
             mainEntityOfPage: { "@id": absoluteUrl(`${path}#webpage`) },
-            author: { "@id": organizationId }, publisher: { "@id": organizationId },
+            author: { "@id": editorId }, publisher: { "@id": organizationId },
             about: { "@id": softwareSchema(tool)["@id"] },
             datePublished: `${guide.reviewedAt}T00:00:00.000Z`, dateModified: modifiedAt, inLanguage: "en",
             image: absoluteUrl(`${path}/opengraph-image`),
@@ -109,7 +119,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
             "@type": "ItemList", "@id": absoluteUrl(`${path}#current-offers`),
             name: `Current ${tool.name} offers`, numberOfItems: offers.length,
             itemListElement: offers.map((offer, index) => ({
-              "@type": "ListItem", position: index + 1, name: offer.title, url: absoluteUrl(`/deals/${offer.slug}`),
+              "@type": "ListItem", position: index + 1, name: offer.title, url: absoluteUrl(`${path}#${offerAnchorId(offer.slug)}`),
             })),
           }] : []),
           // Mirrors the questions and answers rendered in the page's FAQ section.
@@ -135,7 +145,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               </div>
               <h1>{title}</h1>
               <p>{guide?.intro || `Review ${tool.name} offer terms, eligible plans, and renewal costs before choosing an offer.`}</p>
-              <p className="discount-guide-byline">By <Link href="/about" className="underline underline-offset-4">SaaSFolio editorial</Link>
+              <p className="discount-guide-byline">By <Link href={EDITOR_PATH} rel="author" className="underline underline-offset-4">{EDITOR.name}</Link>, founder & editor
                 {guide && <> · Reviewed <time dateTime={guide.reviewedAt}>{readableDate(guide.reviewedAt)}</time></>}
                 {sourceVerifiedAt && <> · Official sources re-checked <time dateTime={sourceVerifiedAt}>{readableDate(sourceVerifiedAt)}</time></>}
               </p>
@@ -163,7 +173,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
                 <div><dt>Free plans and trials</dt><dd>{freeOptions.length}</dd></div>
                 {latestCheck && <div><dt>Latest source check</dt><dd><time dateTime={latestCheck}>{latestCheck.slice(0, 10)}</time></dd></div>}
               </dl>
-              <Link href={`/tools/${tool.slug}`} className="market-button market-button-secondary">Features & alternatives <ArrowUpRight size={16} aria-hidden="true" /></Link>
+              {alternatives.length > 0 && <a href="#alternatives" className="market-button market-button-secondary">Compare alternatives <ArrowRight size={16} aria-hidden="true" /></a>}
             </section>
           </header>
         </div>
@@ -219,9 +229,9 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           {group.id === "other-offers" && <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">These listings do not require a recorded coupon code. A free plan or trial has its own limits and any conversion to paid billing should be checked separately.</p>}
           <div className="grid gap-4 md:grid-cols-2">
           {group.offers.map(offer => (
-            <div key={offer.id} className="p-6 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] space-y-4">
+            <div key={offer.id} id={offerAnchorId(offer.slug)} className="p-6 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] space-y-4 scroll-mt-28">
               <span className="inline-block rounded-md bg-[#C6FF3D]/10 px-3 py-1 text-[#C6FF3D] text-xs font-mono">{offerLabel(offer)}</span>
-              <h4 className="font-display text-xl font-bold text-white"><Link href={`/deals/${offer.slug}`} className="hover:text-[#C6FF3D]">{offer.title}</Link></h4>
+              <h4 className="font-display text-xl font-bold text-white">{offer.title}</h4>
               {offer.code && <div className="space-y-3 rounded-xl border border-white/10 bg-black/30 p-4">
                 <p className="text-xs font-mono text-zinc-400">Reported coupon code</p>
                 <CouponCode key={`${offer.slug}:${offer.code}`} code={offer.code} />
@@ -229,7 +239,6 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               <p className="text-sm text-zinc-300 leading-relaxed">{offer.terms}</p>
               <OfferEvidenceDetails deal={offer} />
               <div className="flex flex-wrap gap-4 text-sm">
-                <Link href={`/deals/${offer.slug}`} className="text-[#C6FF3D] underline">Offer details & redemption</Link>
                 <a href={`/go/${offer.slug}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-white underline">{offer.code ? "Use code at provider" : offer.dealType === "free_trial" ? "View provider trial" : offer.dealType === "free_plan" ? "View free plan" : "View provider offer"} ↗</a>
               </div>
               <OfferReportLink offerSlug={offer.slug} />
@@ -305,6 +314,16 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           <p className="text-sm text-zinc-400 leading-relaxed">{check.action}</p>
         </div>)}</div>
         <p className="text-sm text-zinc-400">If a listed offer is inaccurate, <Link href="/contact" className="text-[#C6FF3D] underline">report the {tool.name} offer to SaaSFolio</Link> with the listing and the provider’s response.</p>
+      </section>}
+
+      {alternatives.length > 0 && <section id="alternatives" className="space-y-4 scroll-mt-28">
+        <h2 className="font-display text-2xl font-bold text-white">{tool.name} alternatives to compare</h2>
+        <p className="max-w-3xl text-zinc-400">Price the same seats, usage and billing term with each option, including renewal, before deciding a discount makes {tool.name} the cheaper choice.</p>
+        <ul className="grid gap-3 sm:grid-cols-2">{alternatives.map(alternative => <li key={alternative.slug} className="rounded-xl border border-white/10 px-4 py-4 space-y-2">
+          <Link prefetch={false} href={alternative.href} className="block text-sm font-semibold text-[#C6FF3D] hover:underline">{alternative.name} →</Link>
+          <span className="block text-xs text-zinc-500">{alternative.category}</span>
+          {alternative.comparison && <Link prefetch={false} href={alternative.comparison} className="block text-xs text-zinc-300 underline">{tool.name} vs {alternative.name}</Link>}
+        </li>)}</ul>
       </section>}
 
       <BrandBuyingGuides slug={tool.slug} />

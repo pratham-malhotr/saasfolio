@@ -155,6 +155,10 @@ function loadDealPage(catalog, getToolBySlug, guide) {
     "@/components/seo/JsonLd": {},
     "@/lib/structured-data": {},
     "@/lib/catalog-links": {},
+    "@/lib/canonical-pages": {
+      brandGuideHref: () => guide.exists && guide.indexable ? "/discounts/example" : undefined,
+      offerHref: deal => guide.exists && guide.indexable ? `/discounts/example#offer-${deal.slug}` : `/deals/${deal.slug}`,
+    },
     "@/lib/brand-discounts": {
       hasBrandDiscountPage: () => guide.exists,
       getBrandDiscountData: () => ({ indexable: guide.indexable, offers: [] }),
@@ -183,12 +187,20 @@ test("metadata supplies canonical destinations while only the page emits one ret
         await assert.rejects(render({ params: Promise.resolve({ slug }) }), error => error.status === 404);
       }
     }
+    // An active offer keeps its own page only when its brand has no published guide;
+    // otherwise it is consolidated into its section on the guide.
+    const consolidated = guide.exists && guide.indexable;
+    const canonical = consolidated ? "/discounts/example" : "/deals/example-free-plan";
+    const target = consolidated ? "/discounts/example#offer-example-free-plan" : "/deals/example-free-plan";
     const before = page.redirects.length;
-    assert.equal((await page.generateMetadata({ params: Promise.resolve({ slug: "deal-example-free-plan" }) })).path, "/deals/example-free-plan");
+    assert.equal((await page.generateMetadata({ params: Promise.resolve({ slug: "deal-example-free-plan" }) })).path, canonical);
     assert.equal(page.redirects.length, before);
-    await assert.rejects(page.default({ params: Promise.resolve({ slug: "deal-example-free-plan" }) }), error => error.status === 308 && error.destination === "/deals/example-free-plan");
-    assert.deepEqual(page.redirects.slice(before), ["/deals/example-free-plan"]);
-    assert.equal((await page.generateMetadata({ params: Promise.resolve({ slug: "example-free-plan" }) })).path, "/deals/example-free-plan");
+    await assert.rejects(page.default({ params: Promise.resolve({ slug: "deal-example-free-plan" }) }), error => error.status === 308 && error.destination === target);
+    assert.deepEqual(page.redirects.slice(before), [target]);
+    assert.equal((await page.generateMetadata({ params: Promise.resolve({ slug: "example-free-plan" }) })).path, canonical);
+    if (consolidated) {
+      await assert.rejects(page.default({ params: Promise.resolve({ slug: "example-free-plan" }) }), error => error.status === 308 && error.destination === target);
+    }
   }
 });
 

@@ -8,6 +8,7 @@ import type { PublicSearchCatalog } from "@/lib/search-catalog-types";
 import { editorialGuideIssues } from "@/lib/editorial-quality.mjs";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import { MANAGED_BRANDS } from "@/lib/data/managed-content";
+import { brandGuideHref, offerHref } from "@/lib/canonical-pages";
 
 // Publication is an editorial decision, independent of word count, commissions
 // and the existence of a generated record or an automatically fetched offer.
@@ -28,6 +29,7 @@ export function getPublishedTool(slug: string): DetailedTool | undefined {
     : {};
   return {
     ...tool,
+    profileHref: brandGuideHref(tool.slug) || `/tools/${tool.slug}`,
     ...editorialCopy,
     ...(notes ? { description: notes.summary, longDescription: notes.summary, tagline: notes.summary, keyFeatures: notes.features, sourceUrl: notes.sourceUrl, pricingVerified: false, pricingPlans: [], verified: false, reviews: [], reviewCount: 0, rating: 0 } : {}),
     alternatives: tool.alternatives.filter(alternative => hasPublishedToolProfile(alternative.slug)),
@@ -42,12 +44,13 @@ export function getPublishedTools(): DetailedTool[] {
 }
 
 export function getPublishedOffers(deals: SaaSDeal[] = getAllDeals()): SaaSDeal[] {
-  return deals.filter(deal => deal.dealType !== "pricing" && hasPublishedToolProfile(deal.toolSlug));
+  return deals.filter(deal => deal.dealType !== "pricing" && hasPublishedToolProfile(deal.toolSlug))
+    .map(deal => ({ ...deal, detailHref: offerHref(deal) }));
 }
 
 export function getPublicSearchCatalog(): PublicSearchCatalog {
   return {
-    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter }) => ({ id, slug, name, category, tagline, bestFor, logoLetter })),
+    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref }) => ({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref })),
     offers: getPublishedOffers(),
     articles: DETAILED_ARTICLES.map(({ id, slug, title, summary, category, readTime, author, tags, featured }) => ({ id, slug, title, summary, category, readTime, author, tags, featured })),
   };

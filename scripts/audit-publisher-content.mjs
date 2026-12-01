@@ -60,8 +60,11 @@ const indexing = await auditIndexing(options, {
 const { getAllTools } = loadCatalogModule("lib/data/tools-data.ts");
 const { COMPARISON_SLUGS } = loadCatalogModule("lib/data/comparisons-data.ts");
 const sitemapPaths = new Set(indexing.pages.map(page => new URL(page.url).pathname));
-const approved = new Set(publishedTools.keys());
+const { brandGuideHref } = loadCatalogModule("lib/canonical-pages.ts");
+// A published profile is a standalone page only when its brand has no guide; otherwise it redirects to the guide.
+const approved = new Set([...publishedTools.keys()].filter(slug => !brandGuideHref(slug)));
 for (const tool of getAllTools()) assert.equal(sitemapPaths.has(`/tools/${tool.slug}`), approved.has(tool.slug), `${tool.slug}: sitemap publication boundary`);
+for (const slug of publishedTools.keys()) if (brandGuideHref(slug)) assert.ok(sitemapPaths.has(brandGuideHref(slug)), `${slug}: guide replaces its profile in the sitemap`);
 
 const probes = [];
 for (const path of ["/tools/cogniflow-ai", "/tools/claude-ai", "/tools/metricpulse", "/tools?page=2", "/tools?page=9999", "/tools/publisher-nonexistent", "/editorial-policy"]) {
