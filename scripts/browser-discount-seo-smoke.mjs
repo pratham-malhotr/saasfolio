@@ -194,7 +194,6 @@ try {
     ["/discounts", 'nav[aria-label="Find a brand discount"] a[href="/discounts/taplio"]', "/discounts/taplio"],
     ["/deals/category/marketing", '[data-related-discount-guides] a[href="/discounts/beehiiv"]', "/discounts/beehiiv"],
     ["/compare/obsidian-vs-notion", '[data-related-discount-guides] a[href="/discounts/notion"]', "/discounts/notion"],
-    ["/tools/beehiiv", 'nav[aria-label="Beehiiv discount guide shortcuts"] a[href="/discounts/beehiiv#redemption"]', "/discounts/beehiiv#redemption"],
   ]) {
     await navigate(path);
     assert.ok(await evaluate(`document.querySelector(${JSON.stringify(selector)})?.checkVisibility({ checkVisibilityCSS: true })`), `${path}: discovery link is visible without JavaScript`);

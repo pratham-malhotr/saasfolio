@@ -124,7 +124,8 @@ for (const tool of brands) {
   assert.ok(!metadata(document, "robots")?.includes("noindex"), `${path}: indexable`);
   assert.ok(!metadata(document, "googlebot")?.includes("noindex"), `${path}: Googlebot-specific directive allows indexing`);
   assert.ok(!response.headers.get("x-robots-tag")?.includes("noindex"), `${path}: indexable response header`);
-  assert.ok(links(document).includes(`/tools/${slug}`), `${path}: links to software profile`);
+  // The guide is the brand's only page: it must not link to the profile that redirects back to it.
+  assert.ok(!links(document).includes(`/tools/${slug}`), `${path}: no link to its own redirecting profile`);
   assert.ok(links(document).includes("/affiliate-disclosure"), `${path}: disclosure linked`);
   assertSectionNavigation(document, path);
   const faqs = elements(document, "details");
@@ -180,27 +181,25 @@ for (const tool of brands) {
   assert.ok(schemas.some(node => node["@type"] === "BreadcrumbList"), `${path}: breadcrumb schema`);
   assert.ok(page.citation?.length && page.citation.every(url => links(document).includes(url)), `${path}: structured citations match visible provider links`);
   const article = schemas.find(node => node["@type"] === "Article");
-  assert.ok(article && article.about?.["@id"]?.includes(`/tools/${slug}#software`), `${path}: editorial guide identifies its software subject`);
+  assert.ok(article && article.about?.["@id"] === `${canonicalOrigin}${path}#software`, `${path}: editorial guide identifies its software subject`);
   assert.equal(page.mainEntity["@id"], article["@id"], `${path}: the sourced guide is the page's main entity`);
   assert.ok(article.citation.every(url => links(document).includes(url)), `${path}: article citations are visible`);
-  assert.equal(article.author["@id"], `${canonicalOrigin}/#organization`, `${path}: editorial attribution`);
-  const itemLinks = expected.offers.map(offer => `/deals/${offer.slug}`);
-  assert.ok(itemLinks.every(href => links(document).includes(href)), `${path}: schema describes visible linked offers`);
-  for (const offerPath of itemLinks) {
-    const { document: offer } = await fetchPage(offerPath);
-    assert.ok(links(offer).includes(path), `${offerPath}: links back to brand guide`);
+  assert.equal(article.author["@id"], `${canonicalOrigin}/authors/pratham-malhotra#person`, `${path}: attributed to the named editor`);
+  assert.ok(schemas.some(node => node["@type"] === "Person" && node["@id"] === article.author["@id"]), `${path}: the editor entity is described on the page`);
+  // Each offer is a section of the guide; its former page permanently redirects to that section.
+  const listed = schemas.find(node => node["@type"] === "ItemList" && node["@id"] === `${canonicalOrigin}${path}#current-offers`);
+  for (const offer of expected.offers) {
+    const id = `offer-${offer.slug}`;
+    assert.equal(nodes(document, node => attr(node, "id") === id).length, 1, `${path}: offer ${offer.slug} rendered as its own section`);
+    if (listed) assert.ok(listed.itemListElement.some(item => item.url === `${canonicalOrigin}${path}#${id}`), `${path}: schema describes visible offer ${offer.slug}`);
+    const response = await fetch(`${origin}/deals/${offer.slug}`, { redirect: "manual", signal: AbortSignal.timeout(30000) });
+    assert.equal(response.status, 308, `/deals/${offer.slug}: permanently consolidated into the guide`);
+    const location = new URL(response.headers.get("location"), origin);
+    assert.equal(`${location.pathname}${location.hash}`, `${path}#${id}`, `/deals/${offer.slug}: redirects to its guide section`);
   }
-  const { response: profileResponse, document: profile } = await fetchPage(`/tools/${slug}`);
-  assert.equal(profileResponse.status, 200, `${path}: software profile returns HTTP 200`);
-  assert.ok(!profileResponse.redirected, `${path}: software profile resolves directly`);
-  assert.equal(canonical(profile), `${canonicalOrigin}/tools/${slug}`, `${path}: product and discount intent keep distinct canonicals`);
-  assert.notEqual(contents(elements(profile, "title")[0]), title, `${path}: product and discount intent keep distinct titles`);
-  assert.ok(links(profile).includes(path), `${path}: profile links to savings guide`);
-  assertDiscoveryLink(profile, path, "Software profile", name);
-  for (const href of links(profile).filter(href => href?.startsWith(`${path}#`))) {
-    const id = decodeURIComponent(new URL(href, canonicalOrigin).hash.slice(1));
-    assert.equal(nodes(document, node => attr(node, "id") === id).length, 1, `${path}: profile shortcut ${href} reaches a rendered guide section`);
-  }
+  const profileResponse = await fetch(`${origin}/tools/${slug}`, { redirect: "manual", signal: AbortSignal.timeout(30000) });
+  assert.equal(profileResponse.status, 308, `${path}: duplicate software profile permanently consolidated`);
+  assert.equal(new URL(profileResponse.headers.get("location"), origin).pathname, path, `${path}: profile redirects to the guide`);
   const { document: tracked } = await fetchPage(`${path}?utm_source=brand-audit`);
   assert.equal(canonical(tracked), canonical(document), `${path}: tracking does not duplicate canonical`);
   const { document: browser } = await fetchPage(path, "Mozilla/5.0");

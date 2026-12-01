@@ -4,6 +4,8 @@ import { loadCatalogModule } from "./lib/load-catalog.mjs";
 const { getAllDeals } = loadCatalogModule("lib/data/deals-data.ts");
 const coupon = getAllDeals().find(offer => offer.code);
 assert.ok(coupon, "The privacy fixture needs a current source-reported coupon");
+// A guide brand's coupon is a section of its guide; the old offer URL redirects there.
+const couponPage = loadCatalogModule("lib/canonical-pages.ts").offerHref(coupon).split("#")[0];
 const origin = (process.argv[2] || "http://127.0.0.1:3238").replace(/\/$/, "");
 const browser = await browserSession(); const external = [], errors = [], interceptionErrors = [];
 browser.on("Runtime.exceptionThrown", error => errors.push(error.exceptionDetails.exception?.description || error.exceptionDetails.text));
@@ -56,7 +58,7 @@ try {
   await browser.page("Input.dispatchKeyEvent", { type: "keyUp", key: "Escape", code: "Escape", windowsVirtualKeyCode: 27 });
   await until(() => browser.evaluate("!document.querySelector('[role=dialog]') && document.activeElement?.getAttribute('aria-label')==='Open search'"), "search restores keyboard focus");
   await browser.page("Page.addScriptToEvaluateOnNewDocument", { source: "Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:()=>Promise.reject(new Error('Fixture clipboard denial'))}});" });
-  await navigate(`/deals/${coupon.slug}`); await until(() => browser.evaluate("!!window.__privacyAuditTagLoaded"), "consented coupon page");
+  await navigate(couponPage); await until(() => browser.evaluate("!!window.__privacyAuditTagLoaded"), "consented coupon page");
   await until(() => browser.evaluate("Object.keys(document.querySelector('button[aria-label=\"Copy coupon code\"]')||{}).some(key=>key.startsWith('__reactProps'))"), "hydrated coupon action");
   await browser.evaluate("document.querySelector('button[aria-label=\"Copy coupon code\"]').click()");
   await until(() => browser.evaluate("window.dataLayer?.some(item=>item[0]==='event' && item[1]==='coupon_copy' && item[2].copy_result==='manual')"), "honest clipboard-fallback measurement");

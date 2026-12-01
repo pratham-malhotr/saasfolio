@@ -21,8 +21,9 @@ import { BrandDiscountSummary } from "@/components/seo/BrandDiscountSummary";
 import { brandGuideHref } from "@/lib/canonical-pages";
 
 export async function generateStaticParams() {
-  // Brands with a published guide redirect to it, so only build standalone profiles.
-  const tools = getPublishedTools().filter(tool => !brandGuideHref(tool.slug));
+  // Includes brands whose profile redirects to their guide: a prebuilt redirect is served
+  // from cache with a single Location header (an on-demand first render can emit two).
+  const tools = getPublishedTools();
   return tools.map((tool) => ({
     slug: tool.slug,
   }));

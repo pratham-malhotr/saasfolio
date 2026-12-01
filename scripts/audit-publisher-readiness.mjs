@@ -46,15 +46,16 @@ const { document: privacy } = await get("/privacy");
 const privacyText = content(nodes(privacy, "main")[0]);
 for (const phrase of [/cookies/i, /affiliate funded/i, /does not serve display advertising/i, /referral commission/i]) assert.match(privacyText, phrase);
 const { DETAILED_ARTICLES } = loadCatalogModule("lib/data/articles-data.ts");
+const { EDITOR } = loadCatalogModule("lib/data/authors.ts");
 for (const article of DETAILED_ARTICLES) {
   const { response, document } = await get(`/articles/${article.slug}`);
   assert.equal(response.status, 200);
   const main = nodes(document, "main")[0];
-  assert.ok(content(main).includes("SaaSFolio editorial"));
+  assert.ok(content(main).includes(EDITOR.name), `${article.slug}: named editor credited`);
   for (const source of article.sources) assert.ok(nodes(main, "a").some(node => attr(node, "href") === source.url), `${article.slug}: visible reference`);
   const schemas = nodes(document, "script").filter(node => attr(node, "type") === "application/ld+json").flatMap(node => JSON.parse(content(node))["@graph"] || []);
   const schema = schemas.find(node => node["@type"] === "Article");
-  assert.ok(schema.author["@id"].endsWith("#organization"));
+  assert.ok(schema.author["@id"].endsWith("/authors/pratham-malhotra#person"), `${article.slug}: schema author is the named editor`);
   assert.deepEqual(schema.citation, article.sources.map(source => source.url));
 }
 for (const [alias, canonical] of Object.entries(ARTICLE_ALIASES)) {

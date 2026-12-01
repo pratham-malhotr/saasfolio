@@ -21,8 +21,9 @@ import { hasBrandDiscountPage, getBrandDiscountData, brandDiscountTitle, brandDi
 import { brandGuideHref, offerHref } from "@/lib/canonical-pages";
 
 export async function generateStaticParams() {
-  // Offers of brands with a published guide redirect to their section on it.
-  const deals = getPublishedOffers().filter(deal => !brandGuideHref(deal.toolSlug));
+  // Includes offers that redirect to their guide section: a prebuilt redirect is served
+  // from cache with a single Location header (an on-demand first render can emit two).
+  const deals = getPublishedOffers();
   return deals.map((deal) => ({
     slug: deal.slug,
   }));
