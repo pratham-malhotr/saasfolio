@@ -238,6 +238,24 @@
       "https://cal.com/pricing"
     ]
   },
+  "calendly": {
+    "verifiedAt": "2026-12-01T15:12:57.750Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:12:57.750Z",
+    "tokens": [
+      "$10",
+      "$16",
+      "17%",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://calendly.com/pricing",
+      "https://calendly.com/help/choose-the-right-calendly-plan-for-your-team",
+      "https://calendly.com/help/billing-overview"
+    ]
+  },
   "canva": {
     "status": "error",
     "method": "savings-terms",
@@ -426,6 +444,23 @@
       "https://help.descript.com/billing-payments-plans/nfp-edu",
       "https://help.descript.com/billing-payments-plans/promo",
       "https://help.descript.com/billing-payments-plans/legacy-sunset"
+    ]
+  },
+  "digitalocean": {
+    "verifiedAt": "2026-12-01T15:12:03.974Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:12:03.974Z",
+    "tokens": [
+      "$25",
+      "$5",
+      "90day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.digitalocean.com/pricing",
+      "https://www.digitalocean.com/hatch",
+      "https://www.digitalocean.com/referral-program"
     ]
   },
   "dropbox": {
@@ -891,6 +926,23 @@
     "sources": [
       "https://www.loom.com/pricing",
       "https://support.atlassian.com/loom/docs/loom-education-discount-verification/"
+    ]
+  },
+  "mailchimp": {
+    "verifiedAt": "2026-12-01T15:12:03.974Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:12:03.974Z",
+    "tokens": [
+      "12month",
+      "15%",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://mailchimp.com/pricing/",
+      "https://mailchimp.com/help/about-nonprofit-discount/",
+      "https://mailchimp.com/legal/promotional-offer-terms/"
     ]
   },
   "mailerlite": {
@@ -1406,6 +1458,24 @@
       "https://serpstat.com/page/pricing-plans/",
       "https://serpstat.com/for-courses/",
       "https://serpstat.com/site/help/"
+    ]
+  },
+  "shopify": {
+    "verifiedAt": "2026-12-01T15:12:03.974Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:12:03.974Z",
+    "tokens": [
+      "0.5%",
+      "1%",
+      "3month",
+      "6month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.shopify.com/pricing",
+      "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/free-trial",
+      "https://help.shopify.com/en/manual/your-account/manage-billing/offers"
     ]
   },
   "shortpixel": {

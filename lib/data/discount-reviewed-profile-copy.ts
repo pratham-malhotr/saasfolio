@@ -190,6 +190,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Payments and reminders"
     ]
   },
+  "calendly": {
+    "name": "Calendly",
+    "website": "https://calendly.com",
+    "pricingUrl": "https://calendly.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.",
+    "description": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.",
+    "longDescription": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.\n\nCompare booking pages, event types, calendar connections, team scheduling, plan-dependent integrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Booking pages",
+      "Event types",
+      "Calendar connections",
+      "Team scheduling",
+      "Plan-dependent integrations"
+    ]
+  },
   "checkly": {
     "name": "Checkly",
     "website": "https://www.checklyhq.com",
@@ -289,6 +306,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Recording and podcast workflows",
       "AI audio and video tools",
       "Media-minute and AI-credit plan allowances"
+    ]
+  },
+  "digitalocean": {
+    "name": "DigitalOcean",
+    "website": "https://www.digitalocean.com",
+    "pricingUrl": "https://www.digitalocean.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.",
+    "description": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.",
+    "longDescription": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.\n\nCompare droplets (virtual machines), app platform, managed databases, spaces object storage, gpu droplets against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Droplets (virtual machines)",
+      "App Platform",
+      "Managed databases",
+      "Spaces object storage",
+      "GPU Droplets"
     ]
   },
   "dropbox": {
@@ -746,6 +780,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Rewriting assistance",
       "Typing shortcuts",
       "Supported writing integrations"
+    ]
+  },
+  "mailchimp": {
+    "name": "Mailchimp",
+    "website": "https://mailchimp.com",
+    "pricingUrl": "https://mailchimp.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.",
+    "description": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.",
+    "longDescription": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.\n\nCompare email campaigns, audience management, marketing automations, signup forms, plan-dependent reporting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Email campaigns",
+      "Audience management",
+      "Marketing automations",
+      "Signup forms",
+      "Plan-dependent reporting"
     ]
   },
   "microsoft-365": {
@@ -1218,6 +1269,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Rank tracking",
       "Site Audit",
       "Team and API options"
+    ]
+  },
+  "shopify": {
+    "name": "Shopify",
+    "website": "https://www.shopify.com",
+    "pricingUrl": "https://www.shopify.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.",
+    "description": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.",
+    "longDescription": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.\n\nCompare online store builder, product and order management, shopify payments, point of sale, app ecosystem against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Online store builder",
+      "Product and order management",
+      "Shopify Payments",
+      "Point of sale",
+      "App ecosystem"
     ]
   },
   "shortpixel": {
