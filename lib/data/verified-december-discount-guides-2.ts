@@ -95,7 +95,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Measure the credits your real workload uses on the free plan.",
       "If you are an eligible startup, apply for a Startup Grant with your business email before paying.",
       "Otherwise choose the tier that covers your usage and select annual billing for two months free.",
-      "Check the pricing page for any current promotion and note when its price ends.",
+      "Check the pricing page for any current promotion and note when its price ends; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Startup Grants", "Monetized product, fewer than 25 employees, business email; agencies and consultancies excluded."],
@@ -147,7 +147,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Run your real scenarios on the Free plan and estimate monthly credit use.",
       "If you are a funded startup new to Make, apply to the Startup Program before upgrading.",
       "Nonprofits: contact Make for NGO pricing before purchasing.",
-      "Otherwise choose the plan that covers your credits and compare annual payment with monthly.",
+      "Otherwise choose the plan that covers your credits and compare annual payment with monthly; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Startup Program", "Up to $5 million in funding, company email and website, new to Make, not an automation agency."],
@@ -200,7 +200,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Check whether the Beginner plan's 5 projects and 3 filter views cover your system.",
       "If you have a Todoist promotion link, use it before starting a Pro trial.",
       "Try Pro (7 days) or Business (14 days) on the free trial.",
-      "Choose yearly billing at checkout for around 30% less than monthly on Pro.",
+      "Choose yearly billing at checkout for around 30% less than monthly on Pro; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Yearly billing", "The around-30% Pro saving applies to yearly subscriptions."],
@@ -253,7 +253,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Start the 14-day free trial; no payment details are needed.",
       "Build your actual pipeline and note the features you depend on.",
       "Choose the lowest plan that covers those features.",
-      "Select annual billing for up to 42% off once your seat count is stable, knowing it is non-refundable.",
+      "Select annual billing for up to 42% off once your seat count is stable, knowing it is non-refundable; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Annual billing", "Discount up to 42% versus monthly, varying by plan; prepaid and non-refundable."],
@@ -303,7 +303,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Check whether the Free plan's limits cover your API work.",
       "Count the people who actively build or test APIs.",
       "Choose Solo or Team for that number of users.",
-      "Switch the pricing toggle to annual billing for up to 25% off.",
+      "Switch the pricing toggle to annual billing for up to 25% off; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Annual billing", "Savings of up to 25% apply when paying annually."],

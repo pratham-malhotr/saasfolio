@@ -119,6 +119,21 @@
       "https://readme.anytrack.io/docs/plan-comparison"
     ]
   },
+  "apollo-io": {
+    "verifiedAt": "2026-12-01T15:33:34.711Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:34.711Z",
+    "tokens": [
+      "1year",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.apollo.io/pricing",
+      "https://www.apollo.io/startups"
+    ]
+  },
   "asana": {
     "verifiedAt": "2026-11-28T00:08:03.563Z",
     "status": "verified",
@@ -281,6 +296,19 @@
       "https://www.castmagic.io/pricing"
     ]
   },
+  "chatgpt": {
+    "status": "changed",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:32.072Z",
+    "tokens": [
+      "$20",
+      "$25",
+      "75%"
+    ],
+    "missing": [
+      "75%"
+    ]
+  },
   "checkly": {
     "verifiedAt": "2026-11-28T00:07:57.511Z",
     "status": "verified",
@@ -292,6 +320,25 @@
     "missing": [],
     "sources": [
       "https://www.checklyhq.com/pricing/"
+    ]
+  },
+  "claude-ai": {
+    "verifiedAt": "2026-12-01T15:41:21.356Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:41:21.356Z",
+    "tokens": [
+      "$17",
+      "$20",
+      "$200",
+      "$3",
+      "$8"
+    ],
+    "missing": [],
+    "sources": [
+      "https://claude.com/pricing",
+      "https://claude.com/solutions/nonprofits",
+      "https://claude.com/solutions/education"
     ]
   },
   "clickup": {
@@ -306,6 +353,47 @@
     ],
     "errors": [
       "https://help.clickup.com/hc/en-us/articles/7250693443607-Is-there-a-discount-for-non-profit-or-educational-companies: HTTP 403"
+    ]
+  },
+  "cloudflare": {
+    "verifiedAt": "2026-12-01T15:40:32.071Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:32.071Z",
+    "tokens": [
+      "$10",
+      "$100",
+      "$350",
+      "$350000",
+      "1year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.cloudflare.com/plans/",
+      "https://www.cloudflare.com/forstartups/",
+      "https://www.cloudflare.com/galileo/",
+      "https://developers.cloudflare.com/workers/platform/pricing/"
+    ]
+  },
+  "cloudways": {
+    "status": "error",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:17.627Z",
+    "tokens": [
+      "10%",
+      "12month",
+      "6month"
+    ],
+    "missing": [
+      "10%",
+      "12month",
+      "6month"
+    ],
+    "errors": [
+      "https://www.cloudways.com/en/pricing.php: HTTP 403",
+      "https://www.cloudways.com/en/agency-partner-program.php: HTTP 403",
+      "https://www.cloudways.com/en/startup-program.php: HTTP 403",
+      "https://www.cloudways.com/en/promo-code.php: HTTP 403"
     ]
   },
   "clueso": {
@@ -404,6 +492,23 @@
     ],
     "missing": [
       "30%"
+    ]
+  },
+  "datadog": {
+    "verifiedAt": "2026-12-01T15:33:12.961Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:12.961Z",
+    "tokens": [
+      "$100",
+      "2year",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.datadoghq.com/pricing/",
+      "https://www.datadoghq.com/partner/datadog-for-startups/",
+      "https://studentpack.datadoghq.com/"
     ]
   },
   "deadline-funnel": {
@@ -698,6 +803,38 @@
       "https://www.framer.com/education/students/"
     ]
   },
+  "freshdesk": {
+    "verifiedAt": "2026-12-01T15:33:16.700Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:16.700Z",
+    "tokens": [
+      "$19",
+      "$55",
+      "$89",
+      "14day",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.freshworks.com/freshdesk/pricing/"
+    ]
+  },
+  "ghost": {
+    "verifiedAt": "2026-12-01T15:33:17.894Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:17.894Z",
+    "tokens": [
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://ghost.org/pricing/",
+      "https://ghost.org/help/ghostpro-discounts/",
+      "https://ghost.org/help/manage-your-subscription/"
+    ]
+  },
   "gitlab": {
     "verifiedAt": "2026-12-01T15:24:45.971Z",
     "status": "verified",
@@ -789,6 +926,22 @@
     "missing": [],
     "sources": [
       "https://www.hedra.com/pricing"
+    ]
+  },
+  "heygen": {
+    "verifiedAt": "2026-12-01T15:40:32.072Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:32.072Z",
+    "tokens": [
+      "$24",
+      "$29",
+      "2month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.heygen.com/pricing",
+      "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-subscriptions-explained"
     ]
   },
   "hiver": {
@@ -922,6 +1075,40 @@
       "https://julius.ai/pricing",
       "https://julius.ai/content/billing-update-messages-to-usage-credits",
       "https://julius.ai/docs/billing/credits-overview"
+    ]
+  },
+  "kinsta": {
+    "verifiedAt": "2026-12-01T15:33:12.961Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:12.961Z",
+    "tokens": [
+      "15%",
+      "2month",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://kinsta.com/pricing/",
+      "https://kinsta.com/docs/billing/wordpress-hosting-plans/discounts/",
+      "https://kinsta.com/docs/service-information/money-back-guarantee/"
+    ]
+  },
+  "lemlist": {
+    "verifiedAt": "2026-12-01T15:33:12.961Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:12.961Z",
+    "tokens": [
+      "10%",
+      "14day",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.lemlist.com/pricing",
+      "https://help.lemlist.com/en/articles/4452791-lemlist-plans-and-pricing-overview",
+      "https://help.lemlist.com/en/articles/4941590-lemlist-free-trial-what-s-included-and-how-it-works"
     ]
   },
   "linear": {
@@ -1134,6 +1321,23 @@
       "https://mymind.helpscoutdocs.com/article/87-why-was-i-charged-a-higher-different-price-for-my-membership-on-apple"
     ]
   },
+  "n8n": {
+    "verifiedAt": "2026-12-01T15:40:32.071Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:32.071Z",
+    "tokens": [
+      "17%",
+      "50%",
+      "€5"
+    ],
+    "missing": [],
+    "sources": [
+      "https://n8n.io/pricing/",
+      "https://n8n.io/pricing/startup-plan/",
+      "https://docs.n8n.io/deploy/host-n8n/community-edition-features.md"
+    ]
+  },
   "namecheap": {
     "status": "error",
     "method": "source-available",
@@ -1142,6 +1346,22 @@
     "missing": [],
     "errors": [
       "https://www.namecheap.com/promos/coupons/: HTTP 403"
+    ]
+  },
+  "netlify": {
+    "verifiedAt": "2026-12-01T15:33:12.961Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:12.961Z",
+    "tokens": [
+      "$20",
+      "$9"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.netlify.com/pricing/",
+      "https://www.netlify.com/legal/open-source-policy/",
+      "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/"
     ]
   },
   "nifty": {
@@ -1357,6 +1577,24 @@
     "sources": [
       "https://predis.ai/pricing/",
       "https://help.predis.ai/knowledgebase/en/article/why-was-i-charged-understanding-auto-renewal-on-predis"
+    ]
+  },
+  "railway": {
+    "verifiedAt": "2026-12-01T15:40:36.239Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:36.239Z",
+    "tokens": [
+      "$1",
+      "$20",
+      "$5",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://railway.com/pricing",
+      "https://docs.railway.com/reference/pricing/plans",
+      "https://docs.railway.com/pricing/free-plan"
     ]
   },
   "ranktracker": {
@@ -1575,6 +1813,32 @@
       "2month"
     ]
   },
+  "siteground": {
+    "verifiedAt": "2026-12-01T15:33:12.961Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:33:12.961Z",
+    "tokens": [
+      "$10.69",
+      "$14.99",
+      "$17.99",
+      "$24.99",
+      "$29.99",
+      "$3.99",
+      "$44.99",
+      "$6.69",
+      "12month",
+      "14day",
+      "24month",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.siteground.com/web-hosting.htm",
+      "https://www.siteground.com/kb/current-rates-shared-hosting-plans",
+      "https://www.siteground.com/kb/do_i_get_a_refund"
+    ]
+  },
   "slack": {
     "verifiedAt": "2026-11-28T00:07:36.008Z",
     "status": "verified",
@@ -1691,6 +1955,35 @@
     "missing": [],
     "sources": [
       "https://superwhisper.com/#pricing"
+    ]
+  },
+  "surfer-seo": {
+    "status": "error",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:41:21.357Z",
+    "tokens": [
+      "17%"
+    ],
+    "missing": [
+      "17%"
+    ],
+    "errors": [
+      "https://surfer.ai/pricing/: fetch failed",
+      "https://docs.surferseo.com/en/articles/7545943-pricing-faq: Insufficient visible source content",
+      "https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work: Insufficient visible source content"
+    ]
+  },
+  "synthesia": {
+    "verifiedAt": "2026-12-01T15:33:18.422Z",
+    "status": "verified",
+    "method": "source-available",
+    "checkedAt": "2026-12-01T15:33:18.422Z",
+    "tokens": [],
+    "missing": [],
+    "sources": [
+      "https://www.synthesia.io/pricing",
+      "https://help.synthesia.io/en/articles/15972602-what-is-synthesia-s-refund-and-billing-policy",
+      "https://help.synthesia.io/en/articles/15972027-how-do-i-manage-my-synthesia-plan-and-billing"
     ]
   },
   "systeme-io": {
@@ -1874,6 +2167,23 @@
     "missing": [],
     "errors": [
       "https://www.typingmind.com/: Insufficient visible source content"
+    ]
+  },
+  "vercel": {
+    "verifiedAt": "2026-12-01T15:40:32.071Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-01T15:40:32.071Z",
+    "tokens": [
+      "$20",
+      "$30000"
+    ],
+    "missing": [],
+    "sources": [
+      "https://vercel.com/pricing",
+      "https://vercel.com/startups",
+      "https://vercel.com/startups/credits",
+      "https://vercel.com/docs/plans/pro-plan"
     ]
   },
   "wispr-flow": {
