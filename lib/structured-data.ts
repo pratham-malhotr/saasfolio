@@ -1,16 +1,27 @@
 import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
+import { brandGuideHref } from "@/lib/canonical-pages";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 
 export const organizationId = absoluteUrl("/#organization");
 export const websiteId = absoluteUrl("/#website");
+export const editorId = absoluteUrl(`${EDITOR_PATH}#person`);
+
+export function editorSchema() {
+  return {
+    "@type": "Person", "@id": editorId, name: EDITOR.name, jobTitle: EDITOR.role, description: EDITOR.bio,
+    url: absoluteUrl(EDITOR_PATH), sameAs: [...EDITOR.sameAs], worksFor: { "@id": organizationId },
+  };
+}
 
 export function siteSchema() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", "@id": organizationId, name: SITE_NAME, url: absoluteUrl(), description: SITE_DESCRIPTION,
+      { "@type": "Organization", "@id": organizationId, name: SITE_NAME, url: absoluteUrl(), description: SITE_DESCRIPTION, founder: { "@id": editorId },
         logo: { "@type": "ImageObject", "@id": absoluteUrl("/#logo"), url: absoluteUrl("/brand/icon-512.png"), contentUrl: absoluteUrl("/brand/icon-512.png"), width: 512, height: 512, caption: SITE_NAME },
       },
+      editorSchema(),
       { "@type": "WebSite", "@id": websiteId, name: SITE_NAME, alternateName: "saasfolio.tech", url: absoluteUrl(), description: SITE_DESCRIPTION, inLanguage: "en", about: [{ "@type": "Thing", name: "SaaS tools" }, { "@type": "Thing", name: "Software buying guides" }, { "@type": "Thing", name: "Web hosting comparisons" }], publisher: { "@id": organizationId } },
     ],
   };
@@ -49,10 +60,10 @@ export function collectionSchema(name: string, description: string, path: string
 
 export function softwareSchema(tool: DetailedTool) {
   return {
-    "@type": "SoftwareApplication", "@id": absoluteUrl(`/tools/${tool.slug}#software`),
+    "@type": "SoftwareApplication", "@id": absoluteUrl(`${brandGuideHref(tool.slug) || `/tools/${tool.slug}`}#software`),
     applicationCategory: tool.category, operatingSystem: "See provider for platform availability",
     featureList: tool.keyFeatures, sameAs: tool.website,
-    name: tool.name, description: tool.description, url: absoluteUrl(`/tools/${tool.slug}`),
+    name: tool.name, description: tool.description, url: absoluteUrl(brandGuideHref(tool.slug) || `/tools/${tool.slug}`),
   };
 }
 

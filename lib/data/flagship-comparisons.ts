@@ -513,7 +513,7 @@ const guides: FlagshipGuide[] = [
         id: "choose",
         heading: "Which newsletter platform should you choose?",
         content: `Choose Substack if you want to publish without any fixed cost, especially while you test whether readers will pay. You give up a 10% share of paid revenue and keep less control over branding and data integrations.\n\nChoose beehiiv if you expect meaningful paid revenue or advertising income. Its Lite plan takes no share of paid subscriptions, includes automations and gives two team seats, and its Pro plan scales to 250,000 subscribers.\n\nChoose Kit if email marketing is central to a creator business that sells products as well as a newsletter. Its Free plan carries up to 10,000 subscribers and can sell subscriptions, and Creator adds unlimited automations and sequences.`,
-        links: [{ label: "See beehiiv discounts and pricing", href: "/discounts/beehiiv" }, { label: "See Kit (ConvertKit) pricing", href: "/tools/convertkit" }],
+        links: [{ label: "See beehiiv discounts and pricing", href: "/discounts/beehiiv" }, { label: "See Kit (ConvertKit) discounts and pricing", href: "/discounts/convertkit" }],
       },
       {
         id: "decision-record",

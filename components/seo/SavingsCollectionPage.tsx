@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
+import { offerHref } from "@/lib/canonical-pages";
 import { ArrowUpRight, Tag } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SavingsCollectionLinks } from "@/components/seo/SavingsCollectionLinks";
@@ -19,7 +21,7 @@ export function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug })
   const offers = getCollectionOffers(slug);
   const programs = getCollectionPrograms(slug);
   const articles = collection.articleSlugs.flatMap(articleSlug => { const article = getArticleBySlug(articleSlug); return article ? [article] : []; });
-  const items = [...offers.map(deal => ({ name: deal.title, path: `/deals/${deal.slug}` })), ...programs.map(program => ({ name: program.name, path: program.path }))];
+  const items = [...offers.map(deal => ({ name: deal.title, path: offerHref(deal) })), ...programs.map(program => ({ name: program.name, path: program.path }))];
   const schema = collectionSchema(collection.title, collection.description, `/${slug}`, items);
   return <article data-savings-collection={slug} className="market-page">
     <JsonLd data={{ ...schema, "@graph": schema["@graph"].map((entry, index) => index === 0 ? { ...entry, dateModified: isoDate(collection.updatedAt) } : entry) }} />
@@ -29,7 +31,7 @@ export function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug })
           <p className="market-eyebrow"><Tag size={15} aria-hidden="true" /> Software savings</p>
           <h1>{collection.heading}</h1>
           <p data-collection-answer="">{collection.answer}</p>
-          <p className="mt-3 text-xs text-zinc-400">By <Link href="/about#standards" className="underline">SaaSFolio editorial</Link> · Updated <time dateTime={isoDate(collection.updatedAt)}>{collection.updatedAt}</time></p>
+          <p className="mt-3 text-xs text-zinc-400">By <Link href={EDITOR_PATH} rel="author" className="underline">{EDITOR.name}</Link> · Updated <time dateTime={isoDate(collection.updatedAt)}>{collection.updatedAt}</time></p>
         </div>
         <Link href="/deals" className="market-button market-button-secondary">All software deals <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </div>

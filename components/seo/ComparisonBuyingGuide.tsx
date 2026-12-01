@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import type { ComparisonGuide } from "@/lib/data/comparison-guides";
 
 export function ComparisonBuyingGuide({ guide, relatedArticles }: {
@@ -8,7 +9,7 @@ export function ComparisonBuyingGuide({ guide, relatedArticles }: {
   return (
     <section id="analysis" data-editorial-comparison="true" className="mb-12 space-y-8 rounded-2xl border border-white/10 bg-[#09090C] p-5 sm:p-8">
       <header className="space-y-3">
-        <p className="text-xs text-zinc-400">SaaSFolio editorial · Documentation reviewed <time dateTime={guide.reviewedAt}>{guide.reviewedAt}</time></p>
+        <p className="text-xs text-zinc-400">By <Link href={EDITOR_PATH} rel="author" className="underline">{EDITOR.name}</Link> · Documentation reviewed <time dateTime={guide.reviewedAt}>{guide.reviewedAt}</time></p>
         <h2 className="font-display text-3xl font-bold text-white">Which approach fits your work?</h2>
         <p className="max-w-3xl text-base leading-relaxed text-zinc-200">{guide.decision}</p>
       </header>

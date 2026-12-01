@@ -18,9 +18,11 @@ import {
 } from "@/lib/structured-data";
 import { getComparisonHref } from "@/lib/catalog-links";
 import { BrandDiscountSummary } from "@/components/seo/BrandDiscountSummary";
+import { brandGuideHref } from "@/lib/canonical-pages";
 
 export async function generateStaticParams() {
-  const tools = getPublishedTools();
+  // Brands with a published guide redirect to it, so only build standalone profiles.
+  const tools = getPublishedTools().filter(tool => !brandGuideHref(tool.slug));
   return tools.map((tool) => ({
     slug: tool.slug,
   }));
@@ -36,11 +38,13 @@ export async function generateMetadata({
 
   if (!tool) notFound();
   const published = hasPublishedToolProfile(tool.slug);
+  // The page redirects to the guide; keep metadata pointing at the same canonical.
+  const guide = published ? brandGuideHref(tool.slug) : undefined;
 
   return pageMetadata({
     title: published ? toolSearchTitle(tool) : `${tool.name}: Directory Reference`,
     description: published ? toolMetaDescription(tool) : `An older ${tool.name} directory reference. Explore published software buying guides and current provider terms before choosing a subscription.`,
-    path: `/tools/${tool.slug}`,
+    path: guide || `/tools/${tool.slug}`,
     noIndex: !published,
   });
 }
@@ -58,8 +62,14 @@ export default async function ToolDetailPage({
   if (!tool) {
     notFound();
   }
+  if (tool.providerStatus !== "unavailable" && !hasPublishedToolProfile(tool.slug)) {
+    if (slug !== tool.slug) permanentRedirect(`/tools/${tool.slug}`);
+    return <CatalogReference tool={tool} />;
+  }
+  // One page per brand: the published discount guide replaces the duplicate profile.
+  const guide = brandGuideHref(tool.slug);
+  if (guide) permanentRedirect(guide);
   if (slug !== tool.slug) permanentRedirect(`/tools/${tool.slug}`);
-  if (tool.providerStatus !== "unavailable" && !hasPublishedToolProfile(tool.slug)) return <CatalogReference tool={tool} />;
 
   const deals = getDealsByTool(tool.slug);
 

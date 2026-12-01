@@ -4,6 +4,7 @@ import { SaveItemButton } from "@/components/profile/SaveItemButton";
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import Image from "next/image";
 import {
   Clock,
@@ -236,7 +237,7 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
             </div>
             <div>
               <div className="font-display font-bold text-white text-base">
-                {article.author.name}
+                {article.author.name === EDITOR.name ? <Link href={EDITOR_PATH} rel="author" className="hover:text-[#C6FF3D]">{article.author.name}</Link> : article.author.name}
               </div>
               <div className="font-mono text-xs text-zinc-400">
                 {article.author.role}
@@ -526,7 +527,7 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
               </div>
               <div>
                 <h4 className="font-display font-bold text-lg text-white mb-1">
-                  Published by {article.author.name}
+                  Published by {article.author.name === EDITOR.name ? <Link href={EDITOR_PATH} rel="author" className="underline underline-offset-4">{article.author.name}</Link> : article.author.name}
                 </h4>
                 <Link href="/editorial-policy" className="inline-block text-sm text-[#C6FF3D] underline mb-3">Editorial method, sources and corrections</Link>
                 <p className="text-zinc-400 text-xs sm:text-sm leading-relaxed mb-3">

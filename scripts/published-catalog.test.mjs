@@ -3,6 +3,7 @@ import test from "node:test";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
 
 const published = loadCatalogModule("lib/published-catalog.ts");
+const canonical = loadCatalogModule("lib/canonical-pages.ts");
 const { getAllTools, getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
 const { BRAND_DISCOUNT_GUIDES } = loadCatalogModule("lib/data/brand-discount-guides.ts");
 const { COMPARISON_SLUGS } = loadCatalogModule("lib/data/comparisons-data.ts");
@@ -82,7 +83,12 @@ test("only comparisons with their own decision analysis enter the sitemap", () =
   }
   assert.ok(!COMPARISON_SLUGS.includes("cogniflow-ai-vs-syntaxai"));
   const urls = loadCatalogModule("app/sitemap.ts").default().map(item => item.url);
-  for (const tool of getAllTools()) assert.equal(urls.includes(`https://saasfolio.tech/tools/${tool.slug}`), published.hasPublishedToolProfile(tool.slug), tool.slug);
+  // A published profile is listed only when its brand has no guide; otherwise it redirects to the guide.
+  for (const tool of getAllTools()) {
+    const standalone = published.hasPublishedToolProfile(tool.slug) && !canonical.brandGuideHref(tool.slug);
+    assert.equal(urls.includes(`https://saasfolio.tech/tools/${tool.slug}`), standalone, tool.slug);
+    if (canonical.brandGuideHref(tool.slug)) assert.ok(urls.includes(`https://saasfolio.tech/discounts/${tool.slug}`), `${tool.slug} guide listed`);
+  }
 });
 
 test("article decision exercises have unique anchors and matching navigation", () => {

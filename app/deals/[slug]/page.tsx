@@ -18,9 +18,11 @@ import {
 import { getComparisonHref } from "@/lib/catalog-links";
 import { getPublishedOffers, getPublishedTool, hasPublishedToolProfile } from "@/lib/published-catalog";
 import { hasBrandDiscountPage, getBrandDiscountData, brandDiscountTitle, brandDiscountDescription } from "@/lib/brand-discounts";
+import { brandGuideHref, offerHref } from "@/lib/canonical-pages";
 
 export async function generateStaticParams() {
-  const deals = getPublishedOffers();
+  // Offers of brands with a published guide redirect to their section on it.
+  const deals = getPublishedOffers().filter(deal => !brandGuideHref(deal.toolSlug));
   return deals.map((deal) => ({
     slug: deal.slug,
   }));
@@ -41,6 +43,19 @@ function resolveDeal(slug: string) {
   }
   const deal = getDealBySlug(slug);
   if (!deal) notFound();
+  // One page per brand: the guide shows every offer in full (code, terms,
+  // evidence, provider link), so a separate offer page only duplicated it.
+  const guide = hasPublishedToolProfile(deal.toolSlug) ? brandGuideHref(deal.toolSlug) : undefined;
+  if (guide) {
+    const tool = getToolBySlug(deal.toolSlug)!;
+    return {
+      kind: "consolidated" as const,
+      tool,
+      discountData: getBrandDiscountData(tool),
+      path: guide,
+      target: deal.dealType === "pricing" ? guide : offerHref(deal),
+    };
+  }
   return { kind: "active" as const, deal, path: `/deals/${deal.slug}` };
 }
 
@@ -53,6 +68,13 @@ export async function generateMetadata({
   const target = resolveDeal(slug);
   // Only the page emits redirects. Next.js resolves metadata and the page in
   // parallel; redirecting from both can append duplicate Location headers.
+  if (target.kind === "consolidated") {
+    return pageMetadata({
+      title: brandDiscountTitle(target.tool),
+      description: brandDiscountDescription(target.tool, target.discountData.offers),
+      path: target.path,
+    });
+  }
   if (target.kind === "retired") {
     return pageMetadata({
       title: target.discountData ? brandDiscountTitle(target.tool) : toolSearchTitle(target.tool),
@@ -81,6 +103,7 @@ export default async function DealDetailPage({
 }) {
   const { slug } = await params;
   const target = resolveDeal(slug);
+  if (target.kind === "consolidated") permanentRedirect(target.target);
   if (target.kind === "retired" || slug !== target.deal.slug) permanentRedirect(target.path);
   const { deal } = target;
 

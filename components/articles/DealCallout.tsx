@@ -53,7 +53,7 @@ export function DealCallout({ deal }: DealCalloutProps) {
             {deal.code && <CouponCode code={deal.code} />}
 
             <Link
-              href={`/deals/${deal.slug}`}
+              href={deal.detailHref ?? `/deals/${deal.slug}`}
               className="text-xs font-mono text-zinc-400 hover:text-white transition-colors ml-auto flex items-center gap-1"
             >
               View Full Deal Details <ArrowRight className="w-3 h-3" />

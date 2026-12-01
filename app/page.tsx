@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { offerHref } from "@/lib/canonical-pages";
 import Image from "next/image";
 import {
   ArrowRight, ArrowUpRight, BookOpen, Calculator, CalendarCheck, Code2, FileCheck2,
@@ -88,7 +89,7 @@ export default function HomePage() {
 
   return (
     <ScrollMotion className="market-page directory-home">
-      <JsonLd data={collectionSchema(SITE_TITLE, SITE_DESCRIPTION, "/", featured.map(offer => ({ name: offer.title, path: `/deals/${offer.slug}` })))} />
+      <JsonLd data={collectionSchema(SITE_TITLE, SITE_DESCRIPTION, "/", featured.map(offer => ({ name: offer.title, path: offerHref(offer) })))} />
       <section className="home-opening" data-home-hero="" aria-labelledby="home-title">
         <div className="home-glow" aria-hidden="true" />
         <div className="market-shell home-hero">
@@ -128,7 +129,7 @@ export default function HomePage() {
                 <ul>
                   {featured.slice(0, 3).map(offer => (
                     <li key={offer.slug}>
-                      <Link href={`/deals/${offer.slug}`} prefetch={false} className="home-spotlight-row">
+                      <Link href={offerHref(offer)} prefetch={false} className="home-spotlight-row">
                         <BrandAvatar name={offer.toolName} slug={offer.toolSlug} category={offer.categorySlug} letters={letters.get(offer.toolSlug)} />
                         <span className="home-spotlight-name"><strong>{offer.toolName}</strong><small>{OFFER_TYPES[offer.dealType]}</small></span>
                         <span className="home-spotlight-value">{offerValue(offer)}</span>

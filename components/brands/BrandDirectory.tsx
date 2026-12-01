@@ -10,7 +10,7 @@ import { CATEGORIES } from "@/lib/catalog-categories";
 const alphabet = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 
 function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
-  const profile = `/tools/${brand.slug}`;
+  const profile = brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`;
   const offerStatus = brand.codeCount
     ? `${brand.codeCount} recorded coupon ${brand.codeCount === 1 ? "code" : "codes"} · not checkout tested`
     : brand.hasFreeOption ? "Free plan or trial recorded · check terms"
