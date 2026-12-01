@@ -60,7 +60,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     faqs: [
       ["Does Cloudflare have a startup program?", "Yes. Cloudflare for Startups offers $10k, $100k or $350k in credits for a year depending on funding, for tech startups founded within the last 10 years."],
       ["Is Cloudflare free for nonprofits?", "Organizations working in human rights, civil society, journalism or democracy can get Business-plan protection free through Project Galileo."],
-      ["How much is Cloudflare Pro?", "Pro is $20 a month billed annually or $25 billed monthly."],
+      ["How much is Cloudflare Pro?", "Pro is $20 a month billed annually or $25 billed monthly. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -112,8 +112,8 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does Vercel have a startup program?", "Yes. Vercel for Startups offers up to $30,000 in credits to partner-affiliated startups at Series A or less, applying within 12 months of their latest round."],
-      ["Is Vercel free?", "The Hobby plan is free with usage caps. Pro is $20 a month and includes $20 of usage credit."],
-      ["Can open-source projects get Vercel credits?", "Vercel's open-source program is currently closed to new applications."],
+      ["Is Vercel free?", "The Hobby plan is free with usage caps. Pro is $20 a month and includes $20 of usage credit. Confirm the current price on the official pricing page before you buy, as terms can change."],
+      ["Can open-source projects get Vercel credits?", "Vercel's open-source program is currently closed to new applications. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -168,7 +168,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     faqs: [
       ["Is n8n free?", "Yes, the self-hosted Community edition is free to use indefinitely. n8n Cloud is paid, with a free trial that needs no credit card."],
       ["Does n8n have a startup discount?", "Yes. Startups with fewer than 20 employees and less than €5M in funding can get the Business plan at 50% off, 333€ a month billed annually."],
-      ["How much do you save with n8n annual billing?", "n8n's pricing page shows annual billing saving 17% on cloud plans."],
+      ["How much do you save with n8n annual billing?", "n8n's pricing page shows annual billing saving 17% on cloud plans. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -329,7 +329,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does HeyGen have an annual discount?", "Yes. HeyGen shows two months free on yearly billing; Creator is $24 a month billed annually versus $29 monthly."],
-      ["Is there a free HeyGen plan?", "Yes. The free plan includes a small number of watermarked videos a month, depending on your region."],
+      ["Is there a free HeyGen plan?", "Yes. The free plan includes a small number of watermarked videos a month, depending on your region. Confirm the current price on the official pricing page before you buy, as terms can change."],
       ["Does HeyGen offer student or nonprofit discounts?", "No education or nonprofit discount program was found on HeyGen's pricing or help pages."],
     ],
   },

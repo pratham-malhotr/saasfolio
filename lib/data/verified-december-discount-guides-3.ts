@@ -112,8 +112,8 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does Apollo.io have a startup discount?", "Yes. Apollo for Startups gives 50% off Basic or Professional for 1 year for up to 5 seats, for startups under 20 employees affiliated with an Apollo ecosystem partner."],
-      ["Is Apollo.io cheaper annually?", "Yes. Apollo states annual billing is paid upfront at a discounted rate with a lower monthly cost."],
-      ["Do Apollo credits roll over?", "No. Apollo credits reset at the start of each billing cycle and unused credits do not roll over."],
+      ["Is Apollo.io cheaper annually?", "Yes. Apollo states annual billing is paid upfront at a discounted rate with a lower monthly cost. Confirm the current price on the official pricing page before you buy, as terms can change."],
+      ["Do Apollo credits roll over?", "No. Apollo credits reset at the start of each billing cycle and unused credits do not roll over. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -269,8 +269,8 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Is Netlify free for open source?", "Yes. Netlify's Open Source plan gives qualifying non-commercial projects 10,000 credits a month, free production deploys and unlimited team members."],
-      ["How many credits does Netlify's free plan include?", "The Free plan includes 300 credits a month with a hard limit."],
-      ["Does Netlify have a startup discount?", "No startup or education discount was found on Netlify's pricing or documentation pages."],
+      ["How many credits does Netlify's free plan include?", "The Free plan includes 300 credits a month with a hard limit. Confirm the current price on the official pricing page before you buy, as terms can change."],
+      ["Does Netlify have a startup discount?", "No startup or education discount was found on Netlify's pricing or documentation pages. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -322,7 +322,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     faqs: [
       ["How much do you save with lemlist yearly billing?", "lemlist's pricing page shows yearly billing saving 20% and quarterly billing 10% compared with monthly."],
       ["Does the lemlist free trial need a credit card?", "No. lemlist states no credit card is required to start the 14-day trial and there is no automatic billing."],
-      ["Is there a lemlist coupon code?", "No public coupon or discount program was found; the published saving is a longer billing cycle."],
+      ["Is there a lemlist coupon code?", "No public coupon or discount program was found; the published saving is a longer billing cycle. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -370,7 +370,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["How much do you save with Freshdesk annual billing?", "Freshdesk's pricing page labels annual billing as saving 20% compared with monthly."],
-      ["How long is the Freshdesk free trial?", "14 days, with access to the Enterprise plan."],
+      ["How long is the Freshdesk free trial?", "14 days, with access to the Enterprise plan. Confirm the current price on the official pricing page before you buy, as terms can change."],
       ["Does Freshdesk have a startup or nonprofit discount?", "No startup or nonprofit program was found on the Freshdesk pricing pages reviewed."],
     ],
   },
@@ -423,7 +423,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     faqs: [
       ["Does Cloudways have a free trial?", "Yes. Cloudways offers free trials without a credit card; the length depends on the product, for example 3 days for Autonomous."],
       ["Does Cloudways offer agency discounts?", "Yes. Gold agency partners get 10% off their monthly invoice for 6 months and Platinum partners 10% for 12 months."],
-      ["Is the Cloudways startup program open?", "No. Cloudways has temporarily closed new applications to its Startup Program."],
+      ["Is the Cloudways startup program open?", "No. Cloudways has temporarily closed new applications to its Startup Program. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -474,8 +474,8 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does Ghost offer a nonprofit discount?", "No. Ghost states that, as a non-profit organization, it is not able to offer discounts beyond the lower yearly price."],
-      ["Is Ghost free?", "Ghost's software is free and open source to self-host. Managed Ghost(Pro) is paid, with a 14-day free trial."],
-      ["How do I pay less for Ghost(Pro)?", "Subscribe yearly; Ghost states plans cost less yearly than monthly."],
+      ["Is Ghost free?", "Ghost's software is free and open source to self-host. Managed Ghost(Pro) is paid, with a 14-day free trial. Confirm the current price on the official pricing page before you buy, as terms can change."],
+      ["How do I pay less for Ghost(Pro)?", "Subscribe yearly; Ghost states plans cost less yearly than monthly. Confirm the current price on the official pricing page before you buy, as terms can change."],
     ],
   },
   {
@@ -526,7 +526,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does Synthesia have a student discount?", "No. Synthesia states it does not offer student discounts or different pricing for non-profits or educational institutions."],
-      ["Is there a free Synthesia plan?", "Yes. The Basic plan is free and includes 10 minutes of Studio video a month, with a watermark."],
+      ["Is there a free Synthesia plan?", "Yes. The Basic plan is free and includes 10 minutes of Studio video a month, with a watermark. Confirm the current price on the official pricing page before you buy, as terms can change."],
       ["Can I get a refund from Synthesia?", "Synthesia's policy states purchases are generally non-cancelable and non-refundable, except where a contract says otherwise."],
     ],
   },
