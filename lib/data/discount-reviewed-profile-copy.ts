@@ -731,6 +731,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Organization administration"
     ]
   },
+  "grammarly": {
+    "name": "Grammarly",
+    "website": "https://www.grammarly.com",
+    "pricingUrl": "https://www.grammarly.com/plans",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Grammarly is an AI writing assistant that checks grammar, clarity and tone and helps rewrite text across apps and browsers.",
+    "description": "Grammarly is an AI writing assistant that checks grammar, clarity and tone and helps rewrite text across apps and browsers.",
+    "longDescription": "Grammarly checks grammar, spelling, clarity and tone as you write, and its paid plans add AI rewriting and advanced suggestions. It works in browsers, desktop apps and documents. Paid plans cost less per month when billed annually, and educational institutions can arrange discounted licences through Grammarly's sales team. Subscriptions renew automatically at the standard rate, and promotional prices apply to one period only. Decide whether the free plan covers your writing before paying.",
+    "keyFeatures": [
+      "Grammar and spelling checks",
+      "Clarity and tone suggestions",
+      "AI rewriting",
+      "Works across apps and browsers",
+      "Team style guides"
+    ]
+  },
   "gravity-forms": {
     "name": "Gravity Forms",
     "website": "https://www.gravityforms.com",
@@ -1240,6 +1257,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Transcript translation options"
     ]
   },
+  "onepassword": {
+    "name": "1Password",
+    "website": "https://1password.com",
+    "pricingUrl": "https://1password.com/pricing/business",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "1Password is a password manager for individuals, families and businesses, with secure vaults, sharing, passkeys and admin controls.",
+    "description": "1Password is a password manager for individuals, families and businesses, with secure vaults, sharing, passkeys and admin controls.",
+    "longDescription": "1Password stores passwords, passkeys and other secrets in encrypted vaults, with autofill across browsers and devices. Personal plans cover individuals and families, while Teams and Business add admin controls and shared vaults. Every plan can be tried free for 14 days without a credit card. Students can get free years through the GitHub Student Developer Pack, and 1Password offers discounts to eligible nonprofits and journalists through sales. Compare the number of users and the admin features you need before choosing a business plan.",
+    "keyFeatures": [
+      "Password and passkey vaults",
+      "Secure sharing",
+      "Browser and app autofill",
+      "Admin controls",
+      "Breach monitoring"
+    ]
+  },
   "otter-ai": {
     "name": "Otter.ai",
     "website": "https://otter.ai",
@@ -1696,6 +1730,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Assigned developer seats"
     ]
   },
+  "squarespace": {
+    "name": "Squarespace",
+    "website": "https://www.squarespace.com",
+    "pricingUrl": "https://www.squarespace.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Squarespace is a website builder with designer templates, hosting, domains, online stores and marketing tools in one subscription.",
+    "description": "Squarespace is a website builder with designer templates, hosting, domains, online stores and marketing tools in one subscription.",
+    "longDescription": "Squarespace bundles website templates, hosting, domains and commerce tools into a single subscription. Every site starts with a 14-day free trial, and annual plans cost less than monthly and include a year of free domain registration. Plans differ mainly in commerce features and transaction fees, so the right plan depends on whether you sell online. Students can get a discount on a first annual plan through Squarespace's student program, and Squarespace publishes occasional promo codes on its own coupons page. Compare the renewal price, since discounts apply to the first payment.",
+    "keyFeatures": [
+      "Website templates",
+      "Hosting and SSL",
+      "Domains",
+      "Online store",
+      "Email marketing"
+    ]
+  },
   "sunsama": {
     "name": "Sunsama",
     "website": "https://www.sunsama.com",
@@ -1882,6 +1933,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Next.js integration"
     ]
   },
+  "wix": {
+    "name": "Wix",
+    "website": "https://www.wix.com",
+    "pricingUrl": "https://www.wix.com/plans",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Wix is a website builder with drag-and-drop design, hosting, domains, online stores and business tools, with a free plan and Premium plans.",
+    "description": "Wix is a website builder with drag-and-drop design, hosting, domains, online stores and business tools, with a free plan and Premium plans.",
+    "longDescription": "Wix lets you build and host a website with a drag-and-drop editor, templates and business apps for stores, bookings and marketing. The free plan shows Wix ads and uses a Wix subdomain; Premium plans add a custom domain and more resources. Yearly and multi-year plans cost less than monthly and include a free domain voucher for a year. Nonprofits can get a large discount on a 2-year plan through TechSoup, and new Premium plans include a 14-day money-back guarantee. Prices vary by region, so check the price shown for your location.",
+    "keyFeatures": [
+      "Drag-and-drop editor",
+      "Hosting and domains",
+      "Online store",
+      "Bookings and business apps",
+      "Free plan"
+    ]
+  },
   "wp-mail-smtp": {
     "name": "WP Mail SMTP",
     "website": "https://wpmailsmtp.com",
@@ -1933,6 +2001,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent marketing integrations"
     ]
   },
+  "xero": {
+    "name": "Xero",
+    "website": "https://www.xero.com",
+    "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Xero is cloud accounting software for small businesses, with invoicing, bank reconciliation, bill payments, reporting and payroll add-ons.",
+    "description": "Xero is cloud accounting software for small businesses, with invoicing, bank reconciliation, bill payments, reporting and payroll add-ons.",
+    "longDescription": "Xero provides online accounting for small businesses, covering invoicing, bank feeds and reconciliation, bills and financial reporting, with add-ons such as inventory and payroll. US plans are billed monthly and differ by invoicing limits and features. New customers may be offered an introductory discount for their first months, and eligible nonprofits can claim a nonprofit discount by contacting Xero. Compare the plan's limits with your monthly invoices and bills, and include add-on costs, before choosing.",
+    "keyFeatures": [
+      "Invoicing",
+      "Bank reconciliation",
+      "Bill payments",
+      "Financial reporting",
+      "Payroll add-on"
+    ]
+  },
   "xtiles": {
     "name": "xTiles",
     "website": "https://xtiles.app",
@@ -1965,6 +2050,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Task usage reporting",
       "Workflow collaboration",
       "Platform automation tools"
+    ]
+  },
+  "zendesk": {
+    "name": "Zendesk",
+    "website": "https://www.zendesk.com",
+    "pricingUrl": "https://www.zendesk.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Zendesk is a customer service platform with ticketing, messaging, help centers, AI agents and agent copilot, priced per agent.",
+    "description": "Zendesk is a customer service platform with ticketing, messaging, help centers, AI agents and agent copilot, priced per agent.",
+    "longDescription": "Zendesk provides customer service software for handling tickets, messaging and voice from one workspace, with help centers and AI tools. Plans are priced per agent and cost less when paid yearly. A 14-day free trial gives access to the Suite Professional plan. Startups that are new to Zendesk can apply for its startup program, which offers free access for a baseline period and longer terms through partners. Count the agents who handle tickets and the AI add-ons you need before comparing plans.",
+    "keyFeatures": [
+      "Ticketing and messaging",
+      "Help center",
+      "AI agents and Copilot",
+      "Workflow automation",
+      "Reporting"
+    ]
+  },
+  "zoom": {
+    "name": "Zoom",
+    "website": "https://zoom.us",
+    "pricingUrl": "https://zoom.us/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",
+    "description": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",
+    "longDescription": "Zoom Workplace combines video meetings, team chat and collaboration tools, with webinars and large meetings available as add-ons. The free Basic plan limits meetings to 40 minutes and 100 participants, while paid plans extend meeting length and add features such as cloud recording. Prices are per user, with lower rates when billed annually. Verified nonprofits can apply for Zoom Cares pricing, and accredited schools buy education bundles through Zoom or its resellers. Compare the meeting length and participant limits you actually need before choosing a plan.",
+    "keyFeatures": [
+      "Video meetings",
+      "Team chat",
+      "Webinars",
+      "AI meeting summaries",
+      "Cloud recording"
     ]
   }
 } satisfies Record<string, Pick<DetailedTool,
