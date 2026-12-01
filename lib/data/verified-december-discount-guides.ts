@@ -91,7 +91,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Confirm whether the Free plan's one event type and one calendar connection cover your scheduling.",
       "Use the two-week Teams Plus trial to test the features you would pay for.",
       "Choose Standard or Teams and select yearly billing on the pricing page for the published saving.",
-      "For teams above 30 seats, check the annual tier price that applies to your seat count before checkout.",
+      "For teams above 30 seats, check the annual tier price that applies to your seat count before checkout; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["Billing period", "The published 17% and 20% savings require yearly billing."],
@@ -143,7 +143,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Start the free trial from Shopify's pricing page and note the introductory price shown for your store's location.",
       "Build and test the store during the trial and reduced-price months; Shopify does not extend or reset them.",
       "Set up Shopify Payments and connect or buy a domain early to qualify for new-merchant credits.",
-      "Once the plan is settled, compare yearly and monthly billing and switch to yearly if the store will run for twelve months.",
+      "Once the plan is settled, compare yearly and monthly billing and switch to yearly if the store will run for twelve months; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["New merchants", "Promotional pricing, rewards credits and domain credits are for new merchants on eligible plans."],
@@ -167,7 +167,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
   },
   {
     slug: "digitalocean", name: "DigitalOcean", url: "https://www.digitalocean.com/pricing",
-    searchTitle: "DigitalOcean Promo Codes & Credits: What's Actually Available",
+    searchTitle: "DigitalOcean Discounts & Credits: What's Actually Available",
     meta: "DigitalOcean credits checked on official pages: the current new-user credit, the paused startup program and how the referral program works.",
     intro: "DigitalOcean's pricing page currently describes a $5 credit valid for 90 days, not the larger credits many coupon sites still advertise. Its startup program is paused for new applicants until early 2027.",
     summary: "Treat old promo codes with caution and check the credit shown when you sign up. For lower ongoing costs, size resources correctly and use the free tiers for static sites and the container registry.",
@@ -195,7 +195,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "Create an account and confirm the credit amount and expiry shown in your billing dashboard.",
       "Use the credit within 90 days on the project you are evaluating; unused credit expires.",
       "Deploy static sites on the free tier where possible and size Droplets or apps to actual load.",
-      "If you are an eligible startup, check the Hatch page for the 2027 relaunch before using other credits.",
+      "If you are an eligible startup, check the Hatch page for the 2027 relaunch before using other credits; before renewal, check the renewal price and whether the plan still fits.",
     ],
     eligibility: [
       ["New-user credit", "The pricing FAQ describes a $5 credit valid for 90 days; eligibility details are shown at signup."],
