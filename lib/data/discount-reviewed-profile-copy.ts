@@ -105,6 +105,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team billing"
     ]
   },
+  "apollo-io": {
+    "name": "Apollo.io",
+    "website": "https://www.apollo.io",
+    "pricingUrl": "https://www.apollo.io/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Apollo.io is a sales intelligence and engagement platform combining a B2B contact database with email sequences, dialing and CRM integrations.",
+    "description": "Apollo.io is a sales intelligence and engagement platform combining a B2B contact database with email sequences, dialing and CRM integrations.",
+    "longDescription": "Apollo.io is a sales intelligence and engagement platform combining a B2B contact database with email sequences, dialing and CRM integrations.\n\nCompare b2b contact database, email sequences, dialer and call recording, crm integrations, credit-based data enrichment against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "B2B contact database",
+      "Email sequences",
+      "Dialer and call recording",
+      "CRM integrations",
+      "Credit-based data enrichment"
+    ]
+  },
   "asana": {
     "name": "Asana",
     "website": "https://asana.com",
@@ -190,6 +207,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Payments and reminders"
     ]
   },
+  "calendly": {
+    "name": "Calendly",
+    "website": "https://calendly.com",
+    "pricingUrl": "https://calendly.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.",
+    "description": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.",
+    "longDescription": "Calendly is a scheduling platform for booking pages, event types, calendar connections and team routing.\n\nCompare booking pages, event types, calendar connections, team scheduling, plan-dependent integrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Booking pages",
+      "Event types",
+      "Calendar connections",
+      "Team scheduling",
+      "Plan-dependent integrations"
+    ]
+  },
+  "chatgpt": {
+    "name": "ChatGPT",
+    "website": "https://chatgpt.com",
+    "pricingUrl": "https://chatgpt.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.",
+    "description": "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.",
+    "longDescription": "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.\n\nCompare conversational ai assistant, file and data analysis, image generation, custom gpts, team workspaces on business against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Conversational AI assistant",
+      "File and data analysis",
+      "Image generation",
+      "Custom GPTs",
+      "Team workspaces on Business"
+    ]
+  },
   "checkly": {
     "name": "Checkly",
     "website": "https://www.checklyhq.com",
@@ -205,6 +256,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Uptime monitoring",
       "Monitoring as code",
       "Team alerting workflows"
+    ]
+  },
+  "claude-ai": {
+    "name": "Claude",
+    "website": "https://claude.com",
+    "pricingUrl": "https://claude.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Claude is Anthropic's AI assistant for writing, analysis, coding and research, available free and on Pro, Max, Team and Enterprise plans.",
+    "description": "Claude is Anthropic's AI assistant for writing, analysis, coding and research, available free and on Pro, Max, Team and Enterprise plans.",
+    "longDescription": "Claude is Anthropic's AI assistant for writing, analysis, coding and research, available free and on Pro, Max, Team and Enterprise plans.\n\nCompare ai assistant for writing and analysis, coding help, file and document analysis, projects, team and enterprise workspaces against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI assistant for writing and analysis",
+      "Coding help",
+      "File and document analysis",
+      "Projects",
+      "Team and Enterprise workspaces"
+    ]
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "website": "https://www.cloudflare.com",
+    "pricingUrl": "https://www.cloudflare.com/plans/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Cloudflare provides a CDN, DNS, DDoS protection, a web application firewall and a developer platform including Workers, R2 storage and more.",
+    "description": "Cloudflare provides a CDN, DNS, DDoS protection, a web application firewall and a developer platform including Workers, R2 storage and more.",
+    "longDescription": "Cloudflare provides a CDN, DNS, DDoS protection, a web application firewall and a developer platform including Workers, R2 storage and more.\n\nCompare cdn and dns, ddos protection and waf, ssl/tls, workers serverless platform, r2 object storage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "CDN and DNS",
+      "DDoS protection and WAF",
+      "SSL/TLS",
+      "Workers serverless platform",
+      "R2 object storage"
+    ]
+  },
+  "cloudways": {
+    "name": "Cloudways",
+    "website": "https://www.cloudways.com",
+    "pricingUrl": "https://www.cloudways.com/en/pricing.php",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Cloudways is a managed cloud hosting platform that runs WordPress and PHP apps on providers such as DigitalOcean, AWS and Google Cloud, billed pay-as-you-go.",
+    "description": "Cloudways is a managed cloud hosting platform that runs WordPress and PHP apps on providers such as DigitalOcean, AWS and Google Cloud, billed pay-as-you-go.",
+    "longDescription": "Cloudways is a managed cloud hosting platform that runs WordPress and PHP apps on providers such as DigitalOcean, AWS and Google Cloud, billed pay-as-you-go.\n\nCompare managed cloud servers, choice of cloud provider, pay-as-you-go billing, staging and backups, free migrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed cloud servers",
+      "Choice of cloud provider",
+      "Pay-as-you-go billing",
+      "Staging and backups",
+      "Free migrations"
     ]
   },
   "coderabbit": {
@@ -258,6 +360,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team subscriptions"
     ]
   },
+  "datadog": {
+    "name": "Datadog",
+    "website": "https://www.datadoghq.com",
+    "pricingUrl": "https://www.datadoghq.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Datadog is an observability platform for infrastructure monitoring, APM, logs, real user monitoring and security, priced per product.",
+    "description": "Datadog is an observability platform for infrastructure monitoring, APM, logs, real user monitoring and security, priced per product.",
+    "longDescription": "Datadog is an observability platform for infrastructure monitoring, APM, logs, real user monitoring and security, priced per product.\n\nCompare infrastructure monitoring, apm and tracing, log management, real user monitoring, security monitoring against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Infrastructure monitoring",
+      "APM and tracing",
+      "Log management",
+      "Real user monitoring",
+      "Security monitoring"
+    ]
+  },
   "deadline-funnel": {
     "name": "Deadline Funnel",
     "website": "https://www.deadlinefunnel.com",
@@ -289,6 +408,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Recording and podcast workflows",
       "AI audio and video tools",
       "Media-minute and AI-credit plan allowances"
+    ]
+  },
+  "digitalocean": {
+    "name": "DigitalOcean",
+    "website": "https://www.digitalocean.com",
+    "pricingUrl": "https://www.digitalocean.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.",
+    "description": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.",
+    "longDescription": "DigitalOcean is a cloud platform offering virtual machines (Droplets), managed databases, App Platform, object storage and GPU infrastructure billed by usage.\n\nCompare droplets (virtual machines), app platform, managed databases, spaces object storage, gpu droplets against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Droplets (virtual machines)",
+      "App Platform",
+      "Managed databases",
+      "Spaces object storage",
+      "GPU Droplets"
     ]
   },
   "dropbox": {
@@ -323,6 +459,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Scheduled backups",
       "Recovery workflows",
       "Plan-dependent remote storage integrations"
+    ]
+  },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "website": "https://elevenlabs.io",
+    "pricingUrl": "https://elevenlabs.io/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.",
+    "description": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.",
+    "longDescription": "ElevenLabs provides AI text-to-speech, voice cloning, dubbing and voice agents through a web studio and API.\n\nCompare text to speech, voice cloning, dubbing, voice agents, api access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text to speech",
+      "Voice cloning",
+      "Dubbing",
+      "Voice agents",
+      "API access"
     ]
   },
   "elicit": {
@@ -493,6 +646,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflow actions"
     ]
   },
+  "freshdesk": {
+    "name": "Freshdesk",
+    "website": "https://www.freshworks.com",
+    "pricingUrl": "https://www.freshworks.com/freshdesk/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Freshdesk is a customer support help desk from Freshworks, with ticketing, automations, a knowledge base and AI assistance, priced per agent.",
+    "description": "Freshdesk is a customer support help desk from Freshworks, with ticketing, automations, a knowledge base and AI assistance, priced per agent.",
+    "longDescription": "Freshdesk is a customer support help desk from Freshworks, with ticketing, automations, a knowledge base and AI assistance, priced per agent.\n\nCompare ticketing, automations, knowledge base, ai agent and copilot, reporting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Ticketing",
+      "Automations",
+      "Knowledge base",
+      "AI agent and copilot",
+      "Reporting"
+    ]
+  },
+  "ghost": {
+    "name": "Ghost",
+    "website": "https://ghost.org",
+    "pricingUrl": "https://ghost.org/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Ghost is an open-source publishing platform for newsletters, memberships and paid subscriptions, available as managed Ghost(Pro) hosting or self-hosted.",
+    "description": "Ghost is an open-source publishing platform for newsletters, memberships and paid subscriptions, available as managed Ghost(Pro) hosting or self-hosted.",
+    "longDescription": "Ghost is an open-source publishing platform for newsletters, memberships and paid subscriptions, available as managed Ghost(Pro) hosting or self-hosted.\n\nCompare newsletter publishing, memberships and paid subscriptions, themes and custom design, native analytics, open source and self-hostable against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Newsletter publishing",
+      "Memberships and paid subscriptions",
+      "Themes and custom design",
+      "Native analytics",
+      "Open source and self-hostable"
+    ]
+  },
   "github": {
     "name": "GitHub",
     "website": "https://github.com",
@@ -510,6 +697,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Packages and Pages"
     ]
   },
+  "gitlab": {
+    "name": "GitLab",
+    "website": "https://about.gitlab.com",
+    "pricingUrl": "https://about.gitlab.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.",
+    "description": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.",
+    "longDescription": "GitLab is a DevSecOps platform combining source control, CI/CD pipelines, security scanning and planning in one application, available as SaaS or self-managed.\n\nCompare git repositories, ci/cd pipelines, security scanning, issue and planning tools, saas or self-managed against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Git repositories",
+      "CI/CD pipelines",
+      "Security scanning",
+      "Issue and planning tools",
+      "SaaS or self-managed"
+    ]
+  },
   "google-workspace": {
     "name": "Google Workspace",
     "website": "https://workspace.google.com",
@@ -525,6 +729,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Shared file storage",
       "Video meetings",
       "Organization administration"
+    ]
+  },
+  "grammarly": {
+    "name": "Grammarly",
+    "website": "https://www.grammarly.com",
+    "pricingUrl": "https://www.grammarly.com/plans",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Grammarly is an AI writing assistant that checks grammar, clarity and tone and helps rewrite text across apps and browsers.",
+    "description": "Grammarly is an AI writing assistant that checks grammar, clarity and tone and helps rewrite text across apps and browsers.",
+    "longDescription": "Grammarly checks grammar, spelling, clarity and tone as you write, and its paid plans add AI rewriting and advanced suggestions. It works in browsers, desktop apps and documents. Paid plans cost less per month when billed annually, and educational institutions can arrange discounted licences through Grammarly's sales team. Subscriptions renew automatically at the standard rate, and promotional prices apply to one period only. Decide whether the free plan covers your writing before paying.",
+    "keyFeatures": [
+      "Grammar and spelling checks",
+      "Clarity and tone suggestions",
+      "AI rewriting",
+      "Works across apps and browsers",
+      "Team style guides"
     ]
   },
   "gravity-forms": {
@@ -559,6 +780,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Failure notifications",
       "Check history",
       "Hosted and self-hosted choices"
+    ]
+  },
+  "heygen": {
+    "name": "HeyGen",
+    "website": "https://www.heygen.com",
+    "pricingUrl": "https://www.heygen.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "HeyGen is an AI video platform for creating avatar-led videos, translations and voice clones from text, billed in credits.",
+    "description": "HeyGen is an AI video platform for creating avatar-led videos, translations and voice clones from text, billed in credits.",
+    "longDescription": "HeyGen is an AI video platform for creating avatar-led videos, translations and voice clones from text, billed in credits.\n\nCompare ai video avatars, custom avatars, video translation, voice cloning, credit-based plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI video avatars",
+      "Custom avatars",
+      "Video translation",
+      "Voice cloning",
+      "Credit-based plans"
     ]
   },
   "hubspot": {
@@ -714,6 +952,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reports and notebooks"
     ]
   },
+  "kinsta": {
+    "name": "Kinsta",
+    "website": "https://kinsta.com",
+    "pricingUrl": "https://kinsta.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Kinsta provides managed WordPress hosting on Google Cloud infrastructure, with staging, backups, a CDN and expert support.",
+    "description": "Kinsta provides managed WordPress hosting on Google Cloud infrastructure, with staging, backups, a CDN and expert support.",
+    "longDescription": "Kinsta provides managed WordPress hosting on Google Cloud infrastructure, with staging, backups, a CDN and expert support.\n\nCompare managed wordpress hosting, free staging environments, automatic backups, cdn and edge caching, 24/7 support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed WordPress hosting",
+      "Free staging environments",
+      "Automatic backups",
+      "CDN and edge caching",
+      "24/7 support"
+    ]
+  },
+  "lemlist": {
+    "name": "lemlist",
+    "website": "https://www.lemlist.com",
+    "pricingUrl": "https://www.lemlist.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "lemlist is a cold outreach platform for personalized email and multichannel sequences with lead data, warm-up and sending automation.",
+    "description": "lemlist is a cold outreach platform for personalized email and multichannel sequences with lead data, warm-up and sending automation.",
+    "longDescription": "lemlist is a cold outreach platform for personalized email and multichannel sequences with lead data, warm-up and sending automation.\n\nCompare personalized email sequences, multichannel outreach, lead database and enrichment, email warm-up, crm integrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Personalized email sequences",
+      "Multichannel outreach",
+      "Lead database and enrichment",
+      "Email warm-up",
+      "CRM integrations"
+    ]
+  },
   "linear": {
     "name": "Linear",
     "website": "https://linear.app",
@@ -746,6 +1018,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Rewriting assistance",
       "Typing shortcuts",
       "Supported writing integrations"
+    ]
+  },
+  "mailchimp": {
+    "name": "Mailchimp",
+    "website": "https://mailchimp.com",
+    "pricingUrl": "https://mailchimp.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.",
+    "description": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.",
+    "longDescription": "Mailchimp is an email and marketing automation platform with audience management, campaign sending, automations and plan-dependent reporting.\n\nCompare email campaigns, audience management, marketing automations, signup forms, plan-dependent reporting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Email campaigns",
+      "Audience management",
+      "Marketing automations",
+      "Signup forms",
+      "Plan-dependent reporting"
+    ]
+  },
+  "make": {
+    "name": "Make",
+    "website": "https://www.make.com",
+    "pricingUrl": "https://www.make.com/en/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.",
+    "description": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.",
+    "longDescription": "Make is a visual automation platform for building scenarios that connect apps, move data and run workflows, billed by credits.\n\nCompare visual scenario builder, app integrations, data stores, scheduling and webhooks, credit-based usage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual scenario builder",
+      "App integrations",
+      "Data stores",
+      "Scheduling and webhooks",
+      "Credit-based usage"
     ]
   },
   "microsoft-365": {
@@ -850,6 +1156,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Paid article reading and backup"
     ]
   },
+  "n8n": {
+    "name": "n8n",
+    "website": "https://n8n.io",
+    "pricingUrl": "https://n8n.io/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "n8n is a workflow automation tool with a visual editor, available as a hosted cloud service or self-hosted, billed by workflow executions.",
+    "description": "n8n is a workflow automation tool with a visual editor, available as a hosted cloud service or self-hosted, billed by workflow executions.",
+    "longDescription": "n8n is a workflow automation tool with a visual editor, available as a hosted cloud service or self-hosted, billed by workflow executions.\n\nCompare visual workflow editor, hundreds of integrations, code nodes, self-hosting option, execution-based pricing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual workflow editor",
+      "Hundreds of integrations",
+      "Code nodes",
+      "Self-hosting option",
+      "Execution-based pricing"
+    ]
+  },
+  "netlify": {
+    "name": "Netlify",
+    "website": "https://www.netlify.com",
+    "pricingUrl": "https://www.netlify.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Netlify is a platform for building, deploying and hosting web projects, with deploy previews, serverless functions and a global edge network, billed in credits.",
+    "description": "Netlify is a platform for building, deploying and hosting web projects, with deploy previews, serverless functions and a global edge network, billed in credits.",
+    "longDescription": "Netlify is a platform for building, deploying and hosting web projects, with deploy previews, serverless functions and a global edge network, billed in credits.\n\nCompare git-based deploys, deploy previews, serverless and edge functions, global edge network, credit-based usage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Git-based deploys",
+      "Deploy previews",
+      "Serverless and edge functions",
+      "Global edge network",
+      "Credit-based usage"
+    ]
+  },
   "nifty": {
     "name": "Nifty",
     "website": "https://niftypm.com",
@@ -915,6 +1255,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Audio and video file transcription",
       "AI summaries and notes",
       "Transcript translation options"
+    ]
+  },
+  "onepassword": {
+    "name": "1Password",
+    "website": "https://1password.com",
+    "pricingUrl": "https://1password.com/pricing/business",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "1Password is a password manager for individuals, families and businesses, with secure vaults, sharing, passkeys and admin controls.",
+    "description": "1Password is a password manager for individuals, families and businesses, with secure vaults, sharing, passkeys and admin controls.",
+    "longDescription": "1Password stores passwords, passkeys and other secrets in encrypted vaults, with autofill across browsers and devices. Personal plans cover individuals and families, while Teams and Business add admin controls and shared vaults. Every plan can be tried free for 14 days without a credit card. Students can get free years through the GitHub Student Developer Pack, and 1Password offers discounts to eligible nonprofits and journalists through sales. Compare the number of users and the admin features you need before choosing a business plan.",
+    "keyFeatures": [
+      "Password and passkey vaults",
+      "Secure sharing",
+      "Browser and app autofill",
+      "Admin controls",
+      "Breach monitoring"
     ]
   },
   "otter-ai": {
@@ -984,6 +1341,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Caching-plugin compatibility"
     ]
   },
+  "pipedrive": {
+    "name": "Pipedrive",
+    "website": "https://www.pipedrive.com",
+    "pricingUrl": "https://www.pipedrive.com/en/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.",
+    "description": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.",
+    "longDescription": "Pipedrive is a sales CRM built around visual deal pipelines, activity tracking and sales automation for small and mid-sized teams.\n\nCompare visual sales pipeline, deal and activity tracking, email integration, sales automation, reporting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual sales pipeline",
+      "Deal and activity tracking",
+      "Email integration",
+      "Sales automation",
+      "Reporting"
+    ]
+  },
   "plutio": {
     "name": "Plutio",
     "website": "https://www.plutio.com",
@@ -999,6 +1373,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Invoices",
       "Time tracking",
       "Client portals"
+    ]
+  },
+  "postman": {
+    "name": "Postman",
+    "website": "https://www.postman.com",
+    "pricingUrl": "https://www.postman.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.",
+    "description": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.",
+    "longDescription": "Postman is an API platform for designing, testing, documenting and monitoring APIs, with collections, workspaces and automation.\n\nCompare api client and collections, automated api tests, api documentation, monitoring, team workspaces against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "API client and collections",
+      "Automated API tests",
+      "API documentation",
+      "Monitoring",
+      "Team workspaces"
+    ]
+  },
+  "railway": {
+    "name": "Railway",
+    "website": "https://railway.com",
+    "pricingUrl": "https://railway.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Railway is an application hosting platform for deploying services, databases and workers from a repository, billed by resource usage.",
+    "description": "Railway is an application hosting platform for deploying services, databases and workers from a repository, billed by resource usage.",
+    "longDescription": "Railway is an application hosting platform for deploying services, databases and workers from a repository, billed by resource usage.\n\nCompare one-click deploys from git, managed databases, usage-based billing, preview environments, team workspaces against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "One-click deploys from Git",
+      "Managed databases",
+      "Usage-based billing",
+      "Preview environments",
+      "Team workspaces"
     ]
   },
   "ranktracker": {
@@ -1220,6 +1628,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team and API options"
     ]
   },
+  "shopify": {
+    "name": "Shopify",
+    "website": "https://www.shopify.com",
+    "pricingUrl": "https://www.shopify.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.",
+    "description": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.",
+    "longDescription": "Shopify is an e-commerce platform for building an online store, managing products and orders, and taking payments online and in person.\n\nCompare online store builder, product and order management, shopify payments, point of sale, app ecosystem against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Online store builder",
+      "Product and order management",
+      "Shopify Payments",
+      "Point of sale",
+      "App ecosystem"
+    ]
+  },
   "shortpixel": {
     "name": "ShortPixel",
     "website": "https://shortpixel.com",
@@ -1235,6 +1660,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "WordPress integration",
       "API access",
       "Subscription and one-time options"
+    ]
+  },
+  "siteground": {
+    "name": "SiteGround",
+    "website": "https://www.siteground.com",
+    "pricingUrl": "https://www.siteground.com/web-hosting.htm",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.",
+    "description": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.",
+    "longDescription": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.\n\nCompare shared wordpress hosting, daily backups, staging, built-in caching, free domain for the first year against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shared WordPress hosting",
+      "Daily backups",
+      "Staging",
+      "Built-in caching",
+      "Free domain for the first year"
     ]
   },
   "smartsuite": {
@@ -1288,6 +1730,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Assigned developer seats"
     ]
   },
+  "squarespace": {
+    "name": "Squarespace",
+    "website": "https://www.squarespace.com",
+    "pricingUrl": "https://www.squarespace.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Squarespace is a website builder with designer templates, hosting, domains, online stores and marketing tools in one subscription.",
+    "description": "Squarespace is a website builder with designer templates, hosting, domains, online stores and marketing tools in one subscription.",
+    "longDescription": "Squarespace bundles website templates, hosting, domains and commerce tools into a single subscription. Every site starts with a 14-day free trial, and annual plans cost less than monthly and include a year of free domain registration. Plans differ mainly in commerce features and transaction fees, so the right plan depends on whether you sell online. Students can get a discount on a first annual plan through Squarespace's student program, and Squarespace publishes occasional promo codes on its own coupons page. Compare the renewal price, since discounts apply to the first payment.",
+    "keyFeatures": [
+      "Website templates",
+      "Hosting and SSL",
+      "Domains",
+      "Online store",
+      "Email marketing"
+    ]
+  },
   "sunsama": {
     "name": "Sunsama",
     "website": "https://www.sunsama.com",
@@ -1303,6 +1762,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Calendar integrations",
       "Weekly review",
       "Shared workspace billing"
+    ]
+  },
+  "surfer-seo": {
+    "name": "Surfer",
+    "website": "https://surfer.ai",
+    "pricingUrl": "https://surfer.ai/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Surfer is an SEO content tool that helps plan, write and optimize articles against search results, with AI writing and search visibility tracking.",
+    "description": "Surfer is an SEO content tool that helps plan, write and optimize articles against search results, with AI writing and search visibility tracking.",
+    "longDescription": "Surfer is an SEO content tool that helps plan, write and optimize articles against search results, with AI writing and search visibility tracking.\n\nCompare content editor, seo audits, ai writing, topical maps, ai search visibility tracking against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Content editor",
+      "SEO audits",
+      "AI writing",
+      "Topical maps",
+      "AI search visibility tracking"
+    ]
+  },
+  "synthesia": {
+    "name": "Synthesia",
+    "website": "https://www.synthesia.io",
+    "pricingUrl": "https://www.synthesia.io/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Synthesia is an AI video platform for creating presenter-led videos from text with AI avatars, voices and dubbing.",
+    "description": "Synthesia is an AI video platform for creating presenter-led videos from text with AI avatars, voices and dubbing.",
+    "longDescription": "Synthesia is an AI video platform for creating presenter-led videos from text with AI avatars, voices and dubbing.\n\nCompare ai avatars, text-to-video, ai voices, video dubbing, templates and brand kits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI avatars",
+      "Text-to-video",
+      "AI voices",
+      "Video dubbing",
+      "Templates and brand kits"
     ]
   },
   "text-blaze": {
@@ -1336,6 +1829,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI notes and summaries",
       "Searchable meeting conversations",
       "CRM and collaboration workflows"
+    ]
+  },
+  "todoist": {
+    "name": "Todoist",
+    "website": "https://todoist.com",
+    "pricingUrl": "https://todoist.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.",
+    "description": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.",
+    "longDescription": "Todoist is a task manager for personal and team to-do lists, with projects, filters, reminders and shared team workspaces.\n\nCompare tasks and projects, filters and labels, reminders, team workspaces, calendar integration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Tasks and projects",
+      "Filters and labels",
+      "Reminders",
+      "Team workspaces",
+      "Calendar integration"
     ]
   },
   "tradingview": {
@@ -1406,6 +1916,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Client license options"
     ]
   },
+  "vercel": {
+    "name": "Vercel",
+    "website": "https://vercel.com",
+    "pricingUrl": "https://vercel.com/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Vercel is a frontend cloud for deploying web apps and Next.js projects, with preview deployments, edge network delivery and serverless functions.",
+    "description": "Vercel is a frontend cloud for deploying web apps and Next.js projects, with preview deployments, edge network delivery and serverless functions.",
+    "longDescription": "Vercel is a frontend cloud for deploying web apps and Next.js projects, with preview deployments, edge network delivery and serverless functions.\n\nCompare git-based deployments, preview deployments, global edge network, serverless and edge functions, next.js integration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Git-based deployments",
+      "Preview deployments",
+      "Global edge network",
+      "Serverless and edge functions",
+      "Next.js integration"
+    ]
+  },
+  "wix": {
+    "name": "Wix",
+    "website": "https://www.wix.com",
+    "pricingUrl": "https://www.wix.com/plans",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Wix is a website builder with drag-and-drop design, hosting, domains, online stores and business tools, with a free plan and Premium plans.",
+    "description": "Wix is a website builder with drag-and-drop design, hosting, domains, online stores and business tools, with a free plan and Premium plans.",
+    "longDescription": "Wix lets you build and host a website with a drag-and-drop editor, templates and business apps for stores, bookings and marketing. The free plan shows Wix ads and uses a Wix subdomain; Premium plans add a custom domain and more resources. Yearly and multi-year plans cost less than monthly and include a free domain voucher for a year. Nonprofits can get a large discount on a 2-year plan through TechSoup, and new Premium plans include a 14-day money-back guarantee. Prices vary by region, so check the price shown for your location.",
+    "keyFeatures": [
+      "Drag-and-drop editor",
+      "Hosting and domains",
+      "Online store",
+      "Bookings and business apps",
+      "Free plan"
+    ]
+  },
   "wp-mail-smtp": {
     "name": "WP Mail SMTP",
     "website": "https://wpmailsmtp.com",
@@ -1457,6 +2001,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent marketing integrations"
     ]
   },
+  "xero": {
+    "name": "Xero",
+    "website": "https://www.xero.com",
+    "pricingUrl": "https://www.xero.com/us/pricing-plans/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Xero is cloud accounting software for small businesses, with invoicing, bank reconciliation, bill payments, reporting and payroll add-ons.",
+    "description": "Xero is cloud accounting software for small businesses, with invoicing, bank reconciliation, bill payments, reporting and payroll add-ons.",
+    "longDescription": "Xero provides online accounting for small businesses, covering invoicing, bank feeds and reconciliation, bills and financial reporting, with add-ons such as inventory and payroll. US plans are billed monthly and differ by invoicing limits and features. New customers may be offered an introductory discount for their first months, and eligible nonprofits can claim a nonprofit discount by contacting Xero. Compare the plan's limits with your monthly invoices and bills, and include add-on costs, before choosing.",
+    "keyFeatures": [
+      "Invoicing",
+      "Bank reconciliation",
+      "Bill payments",
+      "Financial reporting",
+      "Payroll add-on"
+    ]
+  },
   "xtiles": {
     "name": "xTiles",
     "website": "https://xtiles.app",
@@ -1489,6 +2050,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Task usage reporting",
       "Workflow collaboration",
       "Platform automation tools"
+    ]
+  },
+  "zendesk": {
+    "name": "Zendesk",
+    "website": "https://www.zendesk.com",
+    "pricingUrl": "https://www.zendesk.com/pricing/",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Zendesk is a customer service platform with ticketing, messaging, help centers, AI agents and agent copilot, priced per agent.",
+    "description": "Zendesk is a customer service platform with ticketing, messaging, help centers, AI agents and agent copilot, priced per agent.",
+    "longDescription": "Zendesk provides customer service software for handling tickets, messaging and voice from one workspace, with help centers and AI tools. Plans are priced per agent and cost less when paid yearly. A 14-day free trial gives access to the Suite Professional plan. Startups that are new to Zendesk can apply for its startup program, which offers free access for a baseline period and longer terms through partners. Count the agents who handle tickets and the AI add-ons you need before comparing plans.",
+    "keyFeatures": [
+      "Ticketing and messaging",
+      "Help center",
+      "AI agents and Copilot",
+      "Workflow automation",
+      "Reporting"
+    ]
+  },
+  "zoom": {
+    "name": "Zoom",
+    "website": "https://zoom.us",
+    "pricingUrl": "https://zoom.us/pricing",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",
+    "description": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",
+    "longDescription": "Zoom Workplace combines video meetings, team chat and collaboration tools, with webinars and large meetings available as add-ons. The free Basic plan limits meetings to 40 minutes and 100 participants, while paid plans extend meeting length and add features such as cloud recording. Prices are per user, with lower rates when billed annually. Verified nonprofits can apply for Zoom Cares pricing, and accredited schools buy education bundles through Zoom or its resellers. Compare the meeting length and participant limits you actually need before choosing a plan.",
+    "keyFeatures": [
+      "Video meetings",
+      "Team chat",
+      "Webinars",
+      "AI meeting summaries",
+      "Cloud recording"
     ]
   }
 } satisfies Record<string, Pick<DetailedTool,
