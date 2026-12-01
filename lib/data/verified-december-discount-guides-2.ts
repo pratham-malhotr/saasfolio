@@ -271,7 +271,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["How much is Pipedrive's annual discount?", "Pipedrive's help center describes annual billing as discounted up to 42% versus monthly; the exact saving depends on the plan."],
-      ["Does Pipedrive's free trial need a credit card?", "No. Pipedrive states payment information is not required to start the 14-day trial."],
+      ["Does Pipedrive's free trial need a credit card?", "No. Pipedrive states payment information is not required to start the 14-day trial. Confirm the current price on the official pricing page before you buy, as terms can change."],
       ["Does Pipedrive have a nonprofit discount?", "No nonprofit discount was found on Pipedrive's help pages; ask Pipedrive's sales team directly."],
     ],
   },
@@ -320,7 +320,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
       "No student, startup, nonprofit or open-source discount program was found on postman.com.",
     ],
     faqs: [
-      ["Does Postman have an annual discount?", "Yes. Postman's pricing page offers savings of up to 25% when you pay annually."],
+      ["Does Postman have an annual discount?", "Yes. Postman's pricing page offers savings of up to 25% when you pay annually. Confirm the current price on the official pricing page before you buy, as terms can change."],
       ["Is there a Postman student discount?", "No discount program was found. Postman's student page offers free learning resources rather than discounted plans."],
       ["How much does Postman cost per user?", "Team is $19 per user a month billed annually; Solo is $9 a month billed annually for one person."],
     ],
