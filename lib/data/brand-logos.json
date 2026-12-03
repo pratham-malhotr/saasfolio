@@ -1,4 +1,10 @@
 {
+  "activecampaign": {
+    "src": "/brand-logos/activecampaign.webp",
+    "source": "https://www.activecampaign.com/dist/favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-03"
+  },
   "adobe-creative-cloud": {
     "src": "/brand-logos/adobe-creative-cloud.webp",
     "source": "https://www.adobe.com/apple-touch-icon.png",
@@ -35,6 +41,12 @@
     "sourceWidth": 146,
     "fetchedAt": "2026-11-27"
   },
+  "amplitude": {
+    "src": "/brand-logos/amplitude.webp",
+    "source": "https://amplitude.com/nextjs-public/favicon/android-chrome-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-03"
+  },
   "anytrack": {
     "src": "/brand-logos/anytrack.webp",
     "source": "https://anytrack.io/favicon.svg",
@@ -47,11 +59,29 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "auth0": {
+    "src": "/brand-logos/auth0.webp",
+    "source": "https://cdn.auth0.com/website/website/favicons/auth0-favicon.svg",
+    "sourceWidth": 133,
+    "fetchedAt": "2026-12-03"
+  },
+  "aws": {
+    "src": "/brand-logos/aws.webp",
+    "source": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
+    "sourceWidth": 114,
+    "fetchedAt": "2026-12-03"
+  },
   "baremetrics": {
     "src": "/brand-logos/baremetrics.webp",
     "source": "https://baremetrics.com/hubfs/baremetrics-mark.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
+  },
+  "basecamp": {
+    "src": "/brand-logos/basecamp.webp",
+    "source": "https://basecamp.com/assets/images/general/favicon.svg?v=1.6.47",
+    "sourceWidth": 133,
+    "fetchedAt": "2026-12-03"
   },
   "baserow": {
     "src": "/brand-logos/baserow.webp",
@@ -88,6 +118,12 @@
     "source": "https://www.browserstack.com/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
+  },
+  "buffer": {
+    "src": "/brand-logos/buffer.webp",
+    "source": "https://buffer.com/icons/favicon.svg",
+    "sourceWidth": 2133,
+    "fetchedAt": "2026-12-03"
   },
   "buttondown": {
     "src": "/brand-logos/buttondown.webp",
@@ -299,6 +335,12 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "google-cloud": {
+    "src": "/brand-logos/google-cloud.webp",
+    "source": "https://www.gstatic.com/cgc/super_cloud_gradient.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-03"
+  },
   "granola": {
     "src": "/brand-logos/granola.webp",
     "source": "https://www.granola.ai/favicon/favicon.svg",
@@ -329,6 +371,18 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
   },
+  "help-scout": {
+    "src": "/brand-logos/help-scout.webp",
+    "source": "https://www.helpscout.com/images/favicon/favicon.svg",
+    "sourceWidth": 400,
+    "fetchedAt": "2026-12-03"
+  },
+  "heroku": {
+    "src": "/brand-logos/heroku.webp",
+    "source": "https://www.heroku.com/wp-content/uploads/2025/01/apple-touch-icon-180x180-1.png?w=180",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-03"
+  },
   "hetzner": {
     "src": "/brand-logos/hetzner.webp",
     "source": "https://www.hetzner.com/_resources/themes/hetzner/images/favicons/android-icon-192x192.png",
@@ -340,6 +394,12 @@
     "source": "https://hiverhq.com/wp-content/uploads/2026/07/favicon-300x300.png",
     "sourceWidth": 300,
     "fetchedAt": "2026-11-27"
+  },
+  "hootsuite": {
+    "src": "/brand-logos/hootsuite.webp",
+    "source": "https://www.hootsuite.com/images/apple-touch-icon.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-03"
   },
   "hostinger": {
     "src": "/brand-logos/hostinger.webp",
@@ -383,11 +443,23 @@
     "sourceWidth": 267,
     "fetchedAt": "2026-11-27"
   },
+  "jetbrains": {
+    "src": "/brand-logos/jetbrains.webp",
+    "source": "https://www.jetbrains.com/icon-512.png?r=1234",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-03"
+  },
   "jira": {
     "src": "/brand-logos/jira.webp",
     "source": "https://www.atlassian.com/apple-touch-icon.png",
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
+  },
+  "jotform": {
+    "src": "/brand-logos/jotform.webp",
+    "source": "https://cdn.jotfor.ms/assets/img/favicons/apple-touch-icon.png",
+    "sourceWidth": 57,
+    "fetchedAt": "2026-12-03"
   },
   "kinsta": {
     "src": "/brand-logos/kinsta.webp",
@@ -443,6 +515,12 @@
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
   },
+  "mongodb": {
+    "src": "/brand-logos/mongodb.webp",
+    "source": "https://www.mongodb.com/favicon.ico",
+    "sourceWidth": 64,
+    "fetchedAt": "2026-12-03"
+  },
   "monsterinsights": {
     "src": "/brand-logos/monsterinsights.webp",
     "source": "https://www.monsterinsights.com/wp-content/themes/monsterinsightsv7/assets/img/mascot@2x.png",
@@ -460,6 +538,12 @@
     "source": "https://www.usemotion.com/favicon.svg",
     "sourceWidth": 525,
     "fetchedAt": "2026-11-27"
+  },
+  "moz-pro": {
+    "src": "/brand-logos/moz-pro.webp",
+    "source": "https://moz.com/apple-touch-icon.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-03"
   },
   "mymind": {
     "src": "/brand-logos/mymind.webp",
@@ -556,6 +640,12 @@
     "source": "https://pocketbase.io/images/favicon/safari-pinned-tab.svg",
     "sourceWidth": 12153,
     "fetchedAt": "2026-11-27"
+  },
+  "posthog": {
+    "src": "/brand-logos/posthog.webp",
+    "source": "https://posthog.com/favicon.svg?v=b269535480be66be70f82b8086587ec6",
+    "sourceWidth": 250,
+    "fetchedAt": "2026-12-03"
   },
   "predis-ai": {
     "src": "/brand-logos/predis-ai.webp",
@@ -659,6 +749,12 @@
     "sourceWidth": 114,
     "fetchedAt": "2026-11-27"
   },
+  "sketch": {
+    "src": "/brand-logos/sketch.webp",
+    "source": "https://www.sketch.com/images/metadata/icon-16.svg",
+    "sourceWidth": 67,
+    "fetchedAt": "2026-12-03"
+  },
   "slack": {
     "src": "/brand-logos/slack.webp",
     "source": "https://slack.com/favicon.ico",
@@ -688,6 +784,12 @@
     "source": "https://www.sourcery.ai/favicon.svg",
     "sourceWidth": 4321,
     "fetchedAt": "2026-11-27"
+  },
+  "sprout-social": {
+    "src": "/brand-logos/sprout-social.webp",
+    "source": "https://media.sproutsocial.com/uploads/favicon_browser.svg",
+    "sourceWidth": 67,
+    "fetchedAt": "2026-12-03"
   },
   "streamyard": {
     "src": "/brand-logos/streamyard.webp",
@@ -743,6 +845,12 @@
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
   },
+  "toggl-track": {
+    "src": "/brand-logos/toggl-track.webp",
+    "source": "https://cdn.prod.website-files.com/69d5a66e796fcbe57f498e94/69f33041c3cd5f4319432537_webClip.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-03"
+  },
   "tradingview": {
     "src": "/brand-logos/tradingview.webp",
     "source": "https://static.tradingview.com/static/images/favicon/android-chrome-512x512.png",
@@ -796,6 +904,12 @@
     "source": "https://docs.vultr.com/favicon.ico?favicon.2w_f2zapo3cfk.ico?dpl=92146ef06512267c202206aa662be932d6ffde1f",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
+  },
+  "webflow": {
+    "src": "/brand-logos/webflow.webp",
+    "source": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/686d53d0446d4237b2f38c5f_webclip.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-03"
   },
   "wispr-flow": {
     "src": "/brand-logos/wispr-flow.webp",
