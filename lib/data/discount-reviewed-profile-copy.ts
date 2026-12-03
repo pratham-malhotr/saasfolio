@@ -3,6 +3,23 @@
 import type { DetailedTool } from "@/lib/types";
 
 export const DISCOUNT_REVIEWED_PROFILE_COPY = {
+  "activecampaign": {
+    "name": "ActiveCampaign",
+    "website": "https://www.activecampaign.com",
+    "pricingUrl": "https://www.activecampaign.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "ActiveCampaign is an email marketing and automation platform for customer journeys, segmentation and CRM, priced by contacts.",
+    "description": "ActiveCampaign is an email marketing and automation platform for customer journeys, segmentation and CRM, priced by contacts.",
+    "longDescription": "ActiveCampaign combines email marketing, automation workflows, segmentation and a sales CRM, so small businesses can run customer journeys across email and other channels. Pricing depends on the plan and the number of contacts, and annual plans cost less than monthly. Nonprofits can request a discount with proof of status.",
+    "keyFeatures": [
+      "Email campaigns",
+      "Marketing automation",
+      "Audience segmentation",
+      "Landing pages and forms",
+      "Sales CRM"
+    ]
+  },
   "adobe-creative-cloud": {
     "name": "Adobe Creative Cloud",
     "website": "https://www.adobe.com",
@@ -105,6 +122,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team billing"
     ]
   },
+  "amplitude": {
+    "name": "Amplitude",
+    "website": "https://amplitude.com",
+    "pricingUrl": "https://amplitude.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Amplitude is a product analytics platform with session replay, experimentation, guides and surveys, and a free plan for 2M events a month.",
+    "description": "Amplitude is a product analytics platform with session replay, experimentation, guides and surveys, and a free plan for 2M events a month.",
+    "longDescription": "Amplitude tracks how people use a product, from funnels and retention to session replays, experiments and in-app guides. Its free plan includes 2M events a month, and paid plans scale with event volume. Early-stage startups that meet Amplitude's size and funding limits can get the Growth plan free for a year through Amplitude for Startups, followed by a discounted Plus plan.",
+    "keyFeatures": [
+      "Product analytics",
+      "Session replay",
+      "Feature experimentation",
+      "Guides and surveys",
+      "AI analytics agents"
+    ]
+  },
   "apollo-io": {
     "name": "Apollo.io",
     "website": "https://www.apollo.io",
@@ -137,6 +171,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflow rules",
       "Team coordination",
       "Plan-dependent reporting"
+    ]
+  },
+  "auth0": {
+    "name": "Auth0",
+    "website": "https://auth0.com",
+    "pricingUrl": "https://auth0.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Auth0 is a customer identity platform for login, single sign-on, multi-factor authentication and authorisation, with a free plan.",
+    "description": "Auth0 is a customer identity platform for login, single sign-on, multi-factor authentication and authorisation, with a free plan.",
+    "longDescription": "Auth0, part of Okta, provides hosted login, social and enterprise sign-in, multi-factor authentication and authorisation for web and mobile apps. Its free plan covers a generous number of monthly active users, and paid B2C and B2B plans add features such as enterprise connections and organisations. Eligible startups can get the B2B Professional plan free for a year.",
+    "keyFeatures": [
+      "Universal login",
+      "Single sign-on",
+      "Multi-factor authentication",
+      "Enterprise connections",
+      "Organizations for B2B"
+    ]
+  },
+  "aws": {
+    "name": "AWS",
+    "website": "https://aws.amazon.com",
+    "pricingUrl": "https://aws.amazon.com/startups/credits/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Amazon Web Services is a cloud platform for compute, storage, databases, AI and networking, billed by usage, with credit programs for startups.",
+    "description": "Amazon Web Services is a cloud platform for compute, storage, databases, AI and networking, billed by usage, with credit programs for startups.",
+    "longDescription": "Amazon Web Services offers hundreds of cloud services for compute, storage, databases, AI and networking, billed by usage. Costs depend on the services, regions and instance sizes you choose, so architecture decisions drive the bill. Startups can apply for AWS Activate credits, either directly as self-funded founders or through an accelerator, angel investor or venture firm that is an Activate Provider.",
+    "keyFeatures": [
+      "Compute (EC2, Lambda)",
+      "Storage (S3)",
+      "Managed databases",
+      "AI and machine learning services",
+      "Global networking"
+    ]
+  },
+  "basecamp": {
+    "name": "Basecamp",
+    "website": "https://basecamp.com",
+    "pricingUrl": "https://basecamp.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Basecamp is a project management and team communication tool with to-dos, message boards, schedules, docs and chat in each project.",
+    "description": "Basecamp is a project management and team communication tool with to-dos, message boards, schedules, docs and chat in each project.",
+    "longDescription": "Basecamp keeps each project's to-dos, messages, schedules, documents and chat in one place, so teams and clients have a single place to check progress. Pricing is flat per month by package rather than per seat on its larger plans, with a free plan for one project. Teachers, students and 501(c)(3) nonprofits can request a discount by email after signing up.",
+    "keyFeatures": [
+      "To-do lists",
+      "Message boards",
+      "Schedules",
+      "Docs and files",
+      "Group chat"
     ]
   },
   "baserow": {
@@ -188,6 +273,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Manual testing sessions",
       "Visual testing products",
       "Accessibility testing products"
+    ]
+  },
+  "buffer": {
+    "name": "Buffer",
+    "website": "https://buffer.com",
+    "pricingUrl": "https://buffer.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Buffer is a social media management tool for scheduling posts, engaging with comments and analysing performance, priced per connected channel.",
+    "description": "Buffer is a social media management tool for scheduling posts, engaging with comments and analysing performance, priced per connected channel.",
+    "longDescription": "Buffer helps small teams plan, publish and analyse social media posts across the major networks from one calendar. Its free plan covers a few channels, and paid plans are priced per connected channel, so the bill grows with the number of social accounts rather than the number of users on some plans. Yearly billing costs less than monthly. Qualifying nonprofits and large open-source projects can apply for Buffer's 50% discount on paid plans.",
+    "keyFeatures": [
+      "Post scheduling",
+      "Engagement inbox",
+      "Analytics",
+      "AI assistant",
+      "Start Page link-in-bio"
     ]
   },
   "cal-com": {
@@ -714,6 +816,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "SaaS or self-managed"
     ]
   },
+  "google-cloud": {
+    "name": "Google Cloud",
+    "website": "https://cloud.google.com",
+    "pricingUrl": "https://cloud.google.com/startup",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Google Cloud is a cloud platform for compute, data, AI and Gemini models, billed by usage, with a startup program offering credits.",
+    "description": "Google Cloud is a cloud platform for compute, data, AI and Gemini models, billed by usage, with a startup program offering credits.",
+    "longDescription": "Google Cloud provides compute, storage, data analytics, AI services and access to Gemini models, billed by usage. New customers can start with a free trial, and the Google for Startups Cloud Program offers credits and technical support to early-stage and funded startups. Costs after credits depend on the services, regions and machine types you choose.",
+    "keyFeatures": [
+      "Compute Engine and Cloud Run",
+      "BigQuery",
+      "Vertex AI and Gemini models",
+      "Cloud Storage",
+      "Kubernetes Engine"
+    ]
+  },
   "google-workspace": {
     "name": "Google Workspace",
     "website": "https://workspace.google.com",
@@ -782,6 +901,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Hosted and self-hosted choices"
     ]
   },
+  "help-scout": {
+    "name": "Help Scout",
+    "website": "https://www.helpscout.com",
+    "pricingUrl": "https://www.helpscout.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Help Scout is a customer support platform with shared inboxes, a knowledge base, live chat and AI answers, priced per user.",
+    "description": "Help Scout is a customer support platform with shared inboxes, a knowledge base, live chat and AI answers, priced per user.",
+    "longDescription": "Help Scout gives support teams a shared inbox for email, chat and social conversations, a knowledge base, in-app messages and reporting, with AI features that answer common questions. Plans are priced per user and differ by inboxes, knowledge bases and automation. Startups, non-profits, B Corps and mission-driven organisations can apply for Help Scout's discount programs.",
+    "keyFeatures": [
+      "Shared inbox",
+      "Knowledge base",
+      "Live chat and messages",
+      "AI agent and Copilot",
+      "Reporting"
+    ]
+  },
+  "heroku": {
+    "name": "Heroku",
+    "website": "https://www.heroku.com",
+    "pricingUrl": "https://www.heroku.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Heroku is a cloud application platform that runs apps in managed containers called dynos, with managed Postgres and Key-Value Store.",
+    "description": "Heroku is a cloud application platform that runs apps in managed containers called dynos, with managed Postgres and Key-Value Store.",
+    "longDescription": "Heroku, part of Salesforce, lets developers deploy apps from Git to managed containers called dynos, with managed data services such as Heroku Postgres and Key-Value Store. Pricing is per dyno and per data plan, so small apps can run on low-cost tiers. Students verified through the GitHub Student Developer Pack can receive monthly platform credits for two years.",
+    "keyFeatures": [
+      "Managed dynos",
+      "Heroku Postgres",
+      "Heroku Key-Value Store",
+      "Git-based deploys",
+      "Elements add-on marketplace"
+    ]
+  },
   "heygen": {
     "name": "HeyGen",
     "website": "https://www.heygen.com",
@@ -797,6 +950,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Video translation",
       "Voice cloning",
       "Credit-based plans"
+    ]
+  },
+  "hootsuite": {
+    "name": "Hootsuite",
+    "website": "https://www.hootsuite.com",
+    "pricingUrl": "https://www.hootsuite.com/plans",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Hootsuite is a social media management platform for scheduling, engagement, listening, analytics and employee advocacy, priced per user.",
+    "description": "Hootsuite is a social media management platform for scheduling, engagement, listening, analytics and employee advocacy, priced per user.",
+    "longDescription": "Hootsuite helps teams plan and publish posts across social networks, answer messages from one inbox, monitor their brand and report on results. Plans are priced per user and differ by the number of social accounts, automation and approval workflows. Nonprofits can apply for HootGiving pricing, and paid plans start with a free trial.",
+    "keyFeatures": [
+      "Post scheduling",
+      "Unified social inbox",
+      "Social listening",
+      "Analytics and reporting",
+      "AI content creation"
     ]
   },
   "hubspot": {
@@ -918,6 +1088,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent reviews and exports"
     ]
   },
+  "jetbrains": {
+    "name": "JetBrains",
+    "website": "https://www.jetbrains.com",
+    "pricingUrl": "https://www.jetbrains.com/startups/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "JetBrains makes professional IDEs such as IntelliJ IDEA, PyCharm and WebStorm, plus team tools and AI coding assistance, sold as subscriptions.",
+    "description": "JetBrains makes professional IDEs such as IntelliJ IDEA, PyCharm and WebStorm, plus team tools and AI coding assistance, sold as subscriptions.",
+    "longDescription": "JetBrains builds IDEs for most major languages, including IntelliJ IDEA for Java and Kotlin, PyCharm for Python, WebStorm for JavaScript and Rider for .NET. Licences are sold per user as subscriptions, either for a single IDE or as the All Products Pack, which bundles the IDEs with extensions, profilers and JetBrains AI credits. Companies pay for organisation licences, while individuals can buy personal licences. Young startups can apply for the JetBrains Startup Program for a large discount on up to 10 subscriptions.",
+    "keyFeatures": [
+      "IntelliJ IDEA, PyCharm and WebStorm IDEs",
+      "All Products Pack",
+      "JetBrains AI",
+      "Profilers and extensions",
+      "Team and learning tools"
+    ]
+  },
   "jira": {
     "name": "Jira",
     "website": "https://www.atlassian.com",
@@ -933,6 +1120,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Configurable workflows",
       "Team reporting",
       "Marketplace integrations"
+    ]
+  },
+  "jotform": {
+    "name": "Jotform",
+    "website": "https://www.jotform.com",
+    "pricingUrl": "https://www.jotform.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Jotform is an online form builder for surveys, registrations, payments and approvals, with a free plan and paid single-user and Enterprise plans.",
+    "description": "Jotform is an online form builder for surveys, registrations, payments and approvals, with a free plan and paid single-user and Enterprise plans.",
+    "longDescription": "Jotform lets teams build forms for registrations, applications, payments and surveys without code, and route submissions into tables, reports and approval workflows. The free plan limits forms and monthly submissions, and paid single-user plans raise those limits. Enterprise plans add multiple users and administration. Approved nonprofits and educational institutions get large discounts, which makes Jotform a common choice for schools and charities.",
+    "keyFeatures": [
+      "Drag-and-drop form builder",
+      "Payment forms",
+      "Approval workflows",
+      "Tables and reports",
+      "Form templates"
     ]
   },
   "julius-ai": {
@@ -1071,6 +1275,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Administration and security"
     ]
   },
+  "microsoft-azure": {
+    "name": "Microsoft Azure",
+    "website": "https://azure.microsoft.com",
+    "pricingUrl": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Microsoft Azure is a cloud platform for compute, databases, AI and developer services, billed by usage, with free credits for new customers, students and startups.",
+    "description": "Microsoft Azure is a cloud platform for compute, databases, AI and developer services, billed by usage, with free credits for new customers, students and startups.",
+    "longDescription": "Microsoft Azure provides cloud compute, storage, databases, AI services and developer tools, billed by usage with free monthly amounts of many popular services. New customers can start with a free account that includes credit, students can get Azure for Students without a credit card, and startups can claim credits through Azure for Startups. Costs after credits depend on the services and regions you use.",
+    "keyFeatures": [
+      "Virtual machines and containers",
+      "Azure SQL and Cosmos DB",
+      "Azure AI services",
+      "App Service hosting",
+      "Free monthly service allowances"
+    ]
+  },
+  "mixpanel": {
+    "name": "Mixpanel",
+    "website": "https://mixpanel.com",
+    "pricingUrl": "https://mixpanel.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Mixpanel is a product analytics platform for funnels, retention, session replay and experiments, with a free plan and usage-based paid plans.",
+    "description": "Mixpanel is a product analytics platform for funnels, retention, session replay and experiments, with a free plan and usage-based paid plans.",
+    "longDescription": "Mixpanel tracks user behaviour as events so product teams can analyse funnels, retention and feature adoption, watch session replays and run experiments. It has a free plan and paid plans priced by event volume. Eligible startups can apply for a free first year that includes every feature and add-on, which makes it a strong option for early products that want full analytics without a bill.",
+    "keyFeatures": [
+      "Event analytics",
+      "Funnels and retention",
+      "Session Replay",
+      "Experiments",
+      "Metric trees"
+    ]
+  },
   "monday": {
     "name": "monday.com",
     "website": "https://monday.com",
@@ -1086,6 +1324,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflow automation",
       "Team collaboration",
       "Distinct business products"
+    ]
+  },
+  "mongodb": {
+    "name": "MongoDB Atlas",
+    "website": "https://www.mongodb.com",
+    "pricingUrl": "https://www.mongodb.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "MongoDB Atlas is a managed cloud database service for MongoDB, with a free tier, flexible clusters and dedicated clusters billed hourly.",
+    "description": "MongoDB Atlas is a managed cloud database service for MongoDB, with a free tier, flexible clusters and dedicated clusters billed hourly.",
+    "longDescription": "MongoDB Atlas runs managed MongoDB databases on AWS, Google Cloud and Azure, with search, vector search and backups built in. It offers a free-forever cluster for learning, a Flex tier for small or unpredictable workloads, and dedicated clusters billed by the hour for production. Startups can apply to MongoDB for Startups for Atlas credits and technical support.",
+    "keyFeatures": [
+      "Managed MongoDB clusters",
+      "Free-forever tier",
+      "Vector and full-text search",
+      "Multi-cloud deployment",
+      "Voyage AI embeddings"
     ]
   },
   "monsterinsights": {
@@ -1137,6 +1392,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI calendar",
       "AI meeting notes",
       "Team capacity planning"
+    ]
+  },
+  "moz-pro": {
+    "name": "Moz Pro",
+    "website": "https://moz.com",
+    "pricingUrl": "https://moz.com/products/pro/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Moz Pro is an SEO toolset for keyword research, rank tracking, site audits and link analysis, with plans billed monthly or yearly.",
+    "description": "Moz Pro is an SEO toolset for keyword research, rank tracking, site audits and link analysis, with plans billed monthly or yearly.",
+    "longDescription": "Moz Pro gives marketers keyword research, rank tracking, site audits and link analysis, along with Moz's Domain Authority metric. Plans differ by the number of tracked keywords, campaigns and users, and paying yearly reduces the base plan price. Moz offers a free trial and a free Community account with limited access, but no student discount.",
+    "keyFeatures": [
+      "Keyword research",
+      "Rank tracking",
+      "Site crawl and audits",
+      "Link research",
+      "Domain Authority"
     ]
   },
   "mymind": {
@@ -1375,6 +1647,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Client portals"
     ]
   },
+  "posthog": {
+    "name": "PostHog",
+    "website": "https://posthog.com",
+    "pricingUrl": "https://posthog.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "PostHog is a product analytics platform with session replay, feature flags, experiments, surveys and error tracking, priced by usage with a monthly free tier.",
+    "description": "PostHog is a product analytics platform with session replay, feature flags, experiments, surveys and error tracking, priced by usage with a monthly free tier.",
+    "longDescription": "PostHog combines product analytics, session replay, feature flags, experiments, surveys and error tracking in one platform. Pricing is usage-based with a free allowance on every product that resets monthly, so many small teams pay nothing. Early-stage startups that meet PostHog's age and funding limits can apply for a large block of credits for a year.",
+    "keyFeatures": [
+      "Product analytics",
+      "Session replay",
+      "Feature flags and experiments",
+      "Surveys",
+      "Error tracking"
+    ]
+  },
   "postman": {
     "name": "Postman",
     "website": "https://www.postman.com",
@@ -1457,6 +1746,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Alert routing",
       "Retrospectives",
       "AI-assisted investigation"
+    ]
+  },
+  "salesforce": {
+    "name": "Salesforce",
+    "website": "https://www.salesforce.com",
+    "pricingUrl": "https://www.salesforce.com/nonprofit/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Salesforce is a CRM platform for sales, service, marketing and nonprofit fundraising, with Nonprofit Cloud licenses available free to eligible nonprofits.",
+    "description": "Salesforce is a CRM platform for sales, service, marketing and nonprofit fundraising, with Nonprofit Cloud licenses available free to eligible nonprofits.",
+    "longDescription": "Salesforce provides CRM software for sales, customer service and marketing teams, and Nonprofit Cloud adapts the platform for fundraising, programs and volunteer management. Licenses are sold per user, with editions that add automation and customisation. Eligible nonprofits receive 10 Nonprofit Cloud licenses at no cost through the Power of Us Program and discounted pricing on additional licenses. Implementation often needs a partner or an experienced admin, so budget for setup as well as licenses.",
+    "keyFeatures": [
+      "CRM records",
+      "Sales automation",
+      "Nonprofit Cloud fundraising",
+      "Reporting and dashboards",
+      "AppExchange integrations"
     ]
   },
   "scholarcy": {
@@ -1679,6 +1985,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Free domain for the first year"
     ]
   },
+  "sketch": {
+    "name": "Sketch",
+    "website": "https://www.sketch.com",
+    "pricingUrl": "https://www.sketch.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Sketch is a Mac design app with real-time collaboration, prototyping and developer handoff, sold as a subscription per editor or as a Mac-only license.",
+    "description": "Sketch is a Mac design app with real-time collaboration, prototyping and developer handoff, sold as a subscription per editor or as a Mac-only license.",
+    "longDescription": "Sketch is a native Mac app for interface design, with collaborative workspaces, prototyping, shared libraries and developer handoff in the browser. Teams pay per editor for a subscription, while individuals can buy a Mac-only license with a year of updates. Students and teachers can use Sketch free, and recognised nonprofits get a large discount.",
+    "keyFeatures": [
+      "Mac design editor",
+      "Real-time collaboration",
+      "Prototyping",
+      "Developer handoff",
+      "Design system libraries"
+    ]
+  },
   "smartsuite": {
     "name": "SmartSuite",
     "website": "https://www.smartsuite.com",
@@ -1728,6 +2051,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Review rules",
       "GitHub and GitLab integration",
       "Assigned developer seats"
+    ]
+  },
+  "sprout-social": {
+    "name": "Sprout Social",
+    "website": "https://sproutsocial.com",
+    "pricingUrl": "https://sproutsocial.com/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Sprout Social is a social media management platform for publishing, engagement, listening and analytics, priced per seat.",
+    "description": "Sprout Social is a social media management platform for publishing, engagement, listening and analytics, priced per seat.",
+    "longDescription": "Sprout Social brings social publishing, a unified inbox, listening and reporting into one platform for marketing and customer care teams. Plans are priced per seat and differ by the number of social profiles and the depth of analytics and workflows. US 501(c)(3) nonprofits can get lower rates on the Professional and Advanced plans with an annual commitment.",
+    "keyFeatures": [
+      "Publishing and scheduling",
+      "Smart Inbox",
+      "Social listening",
+      "Analytics and reports",
+      "AI Assist"
     ]
   },
   "squarespace": {
@@ -1848,6 +2188,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Calendar integration"
     ]
   },
+  "toggl-track": {
+    "name": "Toggl Track",
+    "website": "https://toggl.com",
+    "pricingUrl": "https://toggl.com/track/pricing/",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Toggl Track is a time tracking tool for individuals and teams, with billable rates, project reports and a free plan for small teams.",
+    "description": "Toggl Track is a time tracking tool for individuals and teams, with billable rates, project reports and a free plan for small teams.",
+    "longDescription": "Toggl Track records time with a timer or manual entries, then turns it into reports by project, client and team member, with billable rates for invoicing. A free plan covers a limited number of users, and paid plans add billable rates, project tasks and team features. Students, nonprofits and educational institutions can request discounts from Toggl's support team.",
+    "keyFeatures": [
+      "One-click time tracking",
+      "Billable rates",
+      "Project and client reports",
+      "Team timesheets",
+      "Integrations"
+    ]
+  },
   "tradingview": {
     "name": "TradingView",
     "website": "https://www.tradingview.com",
@@ -1916,6 +2273,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Client license options"
     ]
   },
+  "unity": {
+    "name": "Unity",
+    "website": "https://unity.com",
+    "pricingUrl": "https://unity.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Unity is a real-time 3D development platform for games and interactive experiences, with a free Personal plan, a Student plan and paid Pro and Enterprise plans.",
+    "description": "Unity is a real-time 3D development platform for games and interactive experiences, with a free Personal plan, a Student plan and paid Pro and Enterprise plans.",
+    "longDescription": "Unity is a game engine and real-time 3D platform used for games, simulations and interactive experiences across mobile, desktop, console and XR. Unity Personal is free below a revenue and funding threshold, students can use the free Unity Student plan, and businesses above the threshold pay per seat for Pro or Enterprise. Console publishing and some services require paid plans.",
+    "keyFeatures": [
+      "Real-time 3D engine",
+      "Multi-platform publishing",
+      "Unity Cloud version control",
+      "Asset Store",
+      "Unity AI tools"
+    ]
+  },
   "vercel": {
     "name": "Vercel",
     "website": "https://vercel.com",
@@ -1931,6 +2305,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Global edge network",
       "Serverless and edge functions",
       "Next.js integration"
+    ]
+  },
+  "webflow": {
+    "name": "Webflow",
+    "website": "https://webflow.com",
+    "pricingUrl": "https://webflow.com/pricing",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Webflow is a visual website builder with CMS, hosting and design tools, with a free Starter workspace and paid site plans.",
+    "description": "Webflow is a visual website builder with CMS, hosting and design tools, with a free Starter workspace and paid site plans.",
+    "longDescription": "Webflow lets designers and marketers build production websites visually, with a CMS, hosting, animations and collaboration tools. Site plans are priced per site and cost less with yearly billing, while workspace plans cover team seats. A free Starter workspace lets you design before paying, and eligible nonprofits can get a discount on a Premium Site plan.",
+    "keyFeatures": [
+      "Visual site designer",
+      "Webflow CMS",
+      "Managed hosting",
+      "Interactions and animations",
+      "AI site building"
     ]
   },
   "wix": {
