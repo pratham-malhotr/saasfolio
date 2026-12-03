@@ -23,7 +23,7 @@ import { OfferReportLink } from "@/components/deals/OfferReportLink";
 import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
-  brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, getBrandDiscountData,
+  brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, brandSavingsSummary, getBrandDiscountData,
   getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage,
 } from "@/lib/brand-discounts";
 
@@ -69,7 +69,9 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
     ...(guide?.relatedSlugs || []).flatMap(slug => availableBrands.filter(other => other.slug === slug)),
     // Same-category brands first, partner brands ahead of others within that order.
     ...availableBrands.sort((a, b) => Number(b.categorySlug === tool.categorySlug) - Number(a.categorySlug === tool.categorySlug) || Number(isPartnerBrand(b.slug)) - Number(isPartnerBrand(a.slug))),
-  ].filter((other, index, all) => all.findIndex(brand => brand.slug === other.slug) === index).slice(0, 4);
+  ].filter((other, index, all) => all.findIndex(brand => brand.slug === other.slug) === index).slice(0, 8);
+  // Category level between the discounts index and the brand, matching the visible trail.
+  const categoryCrumb = { name: tool.category, path: `/deals/category/${tool.categorySlug}` };
   const pricingUrl = guide?.sourceUrl || tool.pricingUrl || tool.website;
   // Partner brands: action buttons go through the attributed redirect; evidence
   // and citation links keep the exact URL that was reviewed.
@@ -125,7 +127,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           // Mirrors the questions and answers rendered in the page's FAQ section.
           ...(faqs.length ? [{ ...faqSchema(faqs), "@id": absoluteUrl(`${path}#faq`) }] : []),
           softwareSchema(tool),
-          breadcrumbSchema([{ name: "Brand discounts", path: "/discounts" }, { name: `${tool.name} discounts`, path }]),
+          breadcrumbSchema([{ name: "Brand discounts", path: "/discounts" }, categoryCrumb, { name: `${tool.name} discounts`, path }]),
         ],
       }} />
 
@@ -134,6 +136,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           <nav aria-label="Breadcrumb" className="discount-guide-breadcrumb">
             <Link href="/">Home</Link><span aria-hidden="true">/</span>
             <Link href="/discounts">Brand discounts</Link><span aria-hidden="true">/</span>
+            <Link prefetch={false} href={categoryCrumb.path}>{categoryCrumb.name}</Link><span aria-hidden="true">/</span>
             <span aria-current="page">{tool.name}</span>
           </nav>
 
@@ -354,6 +357,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         <h2 className="font-display text-xl text-white font-bold">Compare more brand discounts</h2>
         <div className="grid gap-3 sm:grid-cols-2">{related.map(other => <Link key={other.slug} href={`/discounts/${other.slug}`} className="rounded-xl border border-white/10 px-4 py-4 space-y-2 hover:border-[#C6FF3D]/40">
           <span className="block text-sm font-semibold text-[#C6FF3D]">{other.name} discounts & offer terms →</span>
+          <span className="block text-xs text-zinc-300">{brandSavingsSummary(other)}</span>
           <span className="block text-xs text-zinc-500">{other.category}</span>
         </Link>)}</div>
       </nav>}
