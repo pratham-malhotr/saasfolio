@@ -546,6 +546,44 @@ test("automated brand review approves only DNS-proven, content-checked brands an
   });
 });
 
+test("automated brand review approves a genuine brand without DNS only when its official site confirms the submission", async () => {
+  await withResend(async sent => {
+    const genuine = "92aa27bf-1b80-4de7-a7dc-6fc50c3af820", risky = "0f4c7a51-2c3e-4f5b-9a8d-1b2c3d4e5f60", mismatched = "3c9d2e1f-4a5b-4c6d-8e7f-0a1b2c3d4e5f";
+    const site = host => ({ websiteUrl: `https://${host}`, pricingUrl: `https://${host}/pricing` });
+    const app = platform({
+      rows: { inquiries: [
+        { id: genuine, email: brandSubmission.founderEmail, status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.com") } },
+        { id: risky, email: "team@example.org", status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.org"), differentiator: `${brandSubmission.differentiator} Customers can also pay in crypto.` } },
+        { id: mismatched, email: "team@example.net", status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.net"), tagline: "An inventory scanner that tracks warehouse pallets and barcode labels automatically." } },
+      ] },
+      selectedRows: { brand_listings: null },
+      rpc: { approve_brand_listing: { data: "d35ea303-0fe5-4def-9d17-a992c83a7ba5", error: null } },
+      overrides: {
+        "node:dns/promises": { Resolver: class { async resolveTxt() { return []; } } },
+        "@/lib/published-catalog": { getPublishedTools: () => [] },
+        "@/lib/server/source-fetch.mjs": { pinnedPublicPage: async url => url.endsWith("/robots.txt") ? { status: 404, url } : { status: 200, url, html: url.endsWith("/pricing")
+          ? `<title>Example Studio pricing</title><p>${"Compare our plans and documentation for your project. ".repeat(8)}</p>`
+          : `<title>Example Studio workspace</title><p>${"Example Studio is a collaborative publishing workspace for small teams planning and reviewing their next website. ".repeat(3)}</p>` } },
+      },
+    });
+    const summary = await app.load("lib/server/brand-listings.ts").reviewPendingBrandSubmissions();
+    assert.deepEqual(summary, { checked: 3, approved: 1, awaitingDns: 2, needsEditor: 0 });
+    const approvals = app.rpcCalls.filter(call => call.name === "approve_brand_listing");
+    assert.deepEqual(approvals.map(call => call.args.receipt), [genuine]);
+    assert.equal(approvals[0].args.method, "automatic");
+    assert.equal(sent.length, 1);
+    assert.deepEqual(sent[0].body.to, [brandSubmission.founderEmail]);
+  });
+});
+
+test("tagline confirmation needs most distinctive words on the official site", () => {
+  const { siteConfirmsTagline } = platform({ overrides: { "@/lib/published-catalog": { getPublishedTools: () => [] } } }).load("lib/server/brand-listings.ts");
+  const site = "Nizlo remote monitoring and management for MSPs. Unlimited endpoints, Windows patch review, alerts.";
+  assert.equal(siteConfirmsTagline("Remote monitoring and management with unlimited endpoints for Windows.", site), true);
+  assert.equal(siteConfirmsTagline("The best crypto trading bot with guaranteed returns every single week.", site), false);
+  assert.equal(siteConfirmsTagline("Nizlo RMM", site), false);
+});
+
 test("brand submission needs no account and persists an editorial intake, never a publication", async () => {
   const app = platform();
   const response = await app.load("app/api/inquiries/route.ts").POST(request("/api/inquiries", {
