@@ -13,7 +13,20 @@ if (process.argv.includes("--prepare")) {
   if (exists) {
     await run("git", ["fetch", "origin", `${branch}:refs/remotes/origin/${branch}`]);
     await run("git", ["checkout", "-b", branch, `origin/${branch}`]);
-    await run("git", ["merge", "--no-edit", "origin/main"]);
+    try { await run("git", ["merge", "--no-edit", "origin/main"]); } catch (error) {
+      // The release branch only carries generated files, which the workflow
+      // regenerates right after this step. When main changed the same records
+      // (for example a guide batch rewrote guide-source-checks.json), take main's
+      // copy instead of failing every scheduled run until someone merges by hand.
+      // Any other conflict still stops the run for review.
+      const conflicted = (await run("git", ["diff", "--name-only", "--diff-filter=U"])).split("\n").filter(Boolean);
+      const generated = ["lib/data/offer-snapshot.json", "lib/data/offer-url-history.json", "lib/data/guide-source-checks.json", "lib/data/managed-catalog.json", "lib/data/managed-public-index.json"];
+      if (!conflicted.length || conflicted.some(file => !generated.includes(file))) throw error;
+      await run("git", ["checkout", "origin/main", "--", ...conflicted]);
+      await run("git", ["add", "--", ...conflicted]);
+      await run("git", ["commit", "--no-edit"]);
+      console.log(`Resolved generated-file conflicts with main's copy: ${conflicted.join(", ")}`);
+    }
   } else await run("git", ["checkout", "-b", branch]);
   console.log(`Prepared ${branch}. Existing release conflicts require review; branches are never force-pushed.`);
 } else {

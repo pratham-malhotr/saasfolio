@@ -19,7 +19,7 @@
   "adobe-creative-cloud": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:08:03.065Z",
+    "checkedAt": "2026-12-15T04:59:15.495Z",
     "tokens": [
       "1year"
     ],
@@ -72,7 +72,7 @@
   "airtable": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:08:05.442Z",
+    "checkedAt": "2026-12-15T04:59:16.571Z",
     "tokens": [
       "$12",
       "$144",
@@ -109,7 +109,7 @@
   "alitu": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:33.542Z",
+    "checkedAt": "2026-12-15T04:59:06.343Z",
     "tokens": [
       "2month",
       "7day"
@@ -285,7 +285,7 @@
   "box": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-11-28T00:07:59.705Z",
+    "checkedAt": "2026-12-15T04:59:14.254Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -293,10 +293,26 @@
       "https://www.box.com/industries/non-profit/: HTTP 403"
     ]
   },
+  "braintrust": {
+    "verifiedAt": "2026-12-15T05:09:21.725Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:21.725Z",
+    "tokens": [
+      "$100",
+      "12month",
+      "6month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.braintrust.dev/startups",
+      "https://www.braintrust.dev/pricing"
+    ]
+  },
   "browserstack": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:58.704Z",
+    "checkedAt": "2026-12-15T04:59:13.962Z",
     "tokens": [
       "25%"
     ],
@@ -375,7 +391,7 @@
   "canva": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-11-28T00:07:35.289Z",
+    "checkedAt": "2026-12-15T04:59:06.344Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -400,7 +416,7 @@
   "chatgpt": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-01T15:40:32.072Z",
+    "checkedAt": "2026-12-15T04:59:21.130Z",
     "tokens": [
       "$20",
       "$25",
@@ -408,6 +424,21 @@
     ],
     "missing": [
       "75%"
+    ]
+  },
+  "chatwoot": {
+    "verifiedAt": "2026-12-15T05:09:24.539Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:24.539Z",
+    "tokens": [
+      "$19",
+      "$39",
+      "15day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.chatwoot.com/pricing"
     ]
   },
   "checkly": {
@@ -445,7 +476,7 @@
   "clickup": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:35.740Z",
+    "checkedAt": "2026-12-15T04:59:06.344Z",
     "tokens": [
       "33%"
     ],
@@ -479,7 +510,7 @@
   "cloudways": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-01T15:33:17.627Z",
+    "checkedAt": "2026-12-15T04:59:20.735Z",
     "tokens": [
       "10%",
       "12month",
@@ -554,7 +585,7 @@
   "consensus": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:51.522Z",
+    "checkedAt": "2026-12-15T04:59:13.623Z",
     "tokens": [
       "25%",
       "40%"
@@ -564,7 +595,8 @@
       "40%"
     ],
     "errors": [
-      "https://help.consensus.app/en/articles/10064359-how-to-get-a-student-or-clinician-discount: HTTP 403"
+      "https://help.consensus.app/en/articles/10064359-how-to-get-a-student-or-clinician-discount: HTTP 403",
+      "https://help.consensus.app/en/articles/10087865-subscription-plans: HTTP 403"
     ]
   },
   "convertkit": {
@@ -584,10 +616,27 @@
       "https://help.kit.com/en/articles/4494683-creator-vs-pro-choose-the-right-plan: HTTP 403"
     ]
   },
+  "convex": {
+    "verifiedAt": "2026-12-15T05:09:21.724Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:21.724Z",
+    "tokens": [
+      "$30",
+      "1year",
+      "30%",
+      "3year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.convex.dev/startups",
+      "https://www.convex.dev/open-source"
+    ]
+  },
   "creatify": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:34.595Z",
+    "checkedAt": "2026-12-15T04:59:06.344Z",
     "tokens": [
       "30%"
     ],
@@ -835,7 +884,7 @@
   "fireflies-ai": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:39.734Z",
+    "checkedAt": "2026-12-15T04:59:07.966Z",
     "tokens": [
       "10%",
       "44%"
@@ -868,6 +917,23 @@
     "missing": [],
     "sources": [
       "https://fluentcrm.com/pricing/"
+    ]
+  },
+  "fly-io": {
+    "verifiedAt": "2026-12-15T05:09:21.725Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:21.725Z",
+    "tokens": [
+      "$1000",
+      "$100000",
+      "$25000",
+      "1year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://fly.io/startups/",
+      "https://fly.io/pricing/"
     ]
   },
   "flyingpress": {
@@ -1136,7 +1202,7 @@
   "hiver": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:30.063Z",
+    "checkedAt": "2026-12-15T04:59:06.343Z",
     "tokens": [
       "20%"
     ],
@@ -1395,6 +1461,26 @@
       "https://linguix.com/pricing"
     ]
   },
+  "livekit-cloud": {
+    "verifiedAt": "2026-12-15T05:09:21.725Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:21.725Z",
+    "tokens": [
+      "$10000",
+      "$23",
+      "$5",
+      "$500",
+      "$6000",
+      "$7000",
+      "12month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://livekit.com/startups",
+      "https://livekit.com/pricing"
+    ]
+  },
   "loom": {
     "verifiedAt": "2026-11-28T00:07:36.009Z",
     "status": "verified",
@@ -1446,7 +1532,7 @@
   "make": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-01T15:24:45.971Z",
+    "checkedAt": "2026-12-15T04:59:20.520Z",
     "tokens": [
       "$5",
       "3month",
@@ -1481,13 +1567,13 @@
   "microsoft-365": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-11-28T00:08:01.908Z",
+    "checkedAt": "2026-12-15T04:59:15.409Z",
     "tokens": [],
     "missing": [],
     "errors": [
-      "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing: The operation was aborted due to timeout",
-      "https://www.microsoft.com/en-us/nonprofits/microsoft-365: The operation was aborted due to timeout",
-      "https://www.microsoft.com/en-us/microsoft-365/enterprise/nonprofit-plans-and-pricing: The operation was aborted due to timeout"
+      "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing: fetch failed",
+      "https://www.microsoft.com/en-us/nonprofits/microsoft-365: fetch failed",
+      "https://www.microsoft.com/en-us/microsoft-365/enterprise/nonprofit-plans-and-pricing: fetch failed"
     ]
   },
   "microsoft-azure": {
@@ -1511,7 +1597,7 @@
   "miro": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:36.989Z",
+    "checkedAt": "2026-12-15T04:59:07.755Z",
     "tokens": [
       "20%",
       "30%",
@@ -1583,7 +1669,7 @@
   "morgen-calendar": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:45.980Z",
+    "checkedAt": "2026-12-15T04:59:10.132Z",
     "tokens": [
       "15%",
       "1year",
@@ -1664,11 +1750,27 @@
   "namecheap": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-11-28T00:07:26.831Z",
+    "checkedAt": "2026-12-15T04:59:06.343Z",
     "tokens": [],
     "missing": [],
     "errors": [
       "https://www.namecheap.com/promos/coupons/: HTTP 403"
+    ]
+  },
+  "neon": {
+    "verifiedAt": "2026-12-15T05:09:37.661Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:37.661Z",
+    "tokens": [
+      "$1",
+      "$1000",
+      "$200"
+    ],
+    "missing": [],
+    "sources": [
+      "https://neon.com/startups",
+      "https://neon.com/programs/open-source"
     ]
   },
   "netlify": {
@@ -1792,7 +1894,7 @@
   "otter-ai": {
     "status": "changed",
     "method": "savings-terms",
-    "checkedAt": "2026-11-28T00:07:41.171Z",
+    "checkedAt": "2026-12-15T04:59:08.017Z",
     "tokens": [],
     "missing": [
       "Nonprofit discount"
@@ -1805,7 +1907,7 @@
   "paperguide": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:50.236Z",
+    "checkedAt": "2026-12-15T04:59:12.880Z",
     "tokens": [
       "41%"
     ],
@@ -1979,10 +2081,24 @@
       "https://reclaim.ai/pricing"
     ]
   },
+  "resend": {
+    "verifiedAt": "2026-12-15T05:09:21.725Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:21.725Z",
+    "tokens": [
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://resend.com/nonprofits",
+      "https://resend.com/open-source"
+    ]
+  },
   "riverside-fm": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:07:41.327Z",
+    "checkedAt": "2026-12-15T04:59:10.050Z",
     "tokens": [
       "20%"
     ],
@@ -2024,7 +2140,7 @@
   "scholarcy": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-11-28T00:08:18.191Z",
+    "checkedAt": "2026-12-15T04:59:19.121Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2034,7 +2150,7 @@
   "scispace": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-11-28T00:07:49.978Z",
+    "checkedAt": "2026-12-15T04:59:12.258Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2172,14 +2288,16 @@
     ]
   },
   "shortpixel": {
-    "status": "changed",
+    "verifiedAt": "2026-12-15T04:59:19.061Z",
+    "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:08:15.847Z",
+    "checkedAt": "2026-12-15T04:59:19.061Z",
     "tokens": [
       "2month"
     ],
-    "missing": [
-      "2month"
+    "missing": [],
+    "sources": [
+      "https://shortpixel.com/pricing"
     ]
   },
   "siteground": {
@@ -2379,19 +2497,18 @@
     ]
   },
   "surfer-seo": {
-    "status": "error",
+    "verifiedAt": "2026-12-15T04:59:21.446Z",
+    "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-01T15:41:21.357Z",
+    "checkedAt": "2026-12-15T04:59:21.446Z",
     "tokens": [
       "17%"
     ],
-    "missing": [
-      "17%"
-    ],
-    "errors": [
-      "https://surfer.ai/pricing/: fetch failed",
-      "https://docs.surferseo.com/en/articles/7545943-pricing-faq: Insufficient visible source content",
-      "https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work: Insufficient visible source content"
+    "missing": [],
+    "sources": [
+      "https://surfer.ai/pricing/",
+      "https://docs.surferseo.com/en/articles/7545943-pricing-faq",
+      "https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work"
     ]
   },
   "synthesia": {
@@ -2431,6 +2548,20 @@
     "missing": [],
     "sources": [
       "https://tactiq.io/buy"
+    ]
+  },
+  "tailscale": {
+    "verifiedAt": "2026-12-15T05:09:24.484Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:24.484Z",
+    "tokens": [
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://tailscale.com/startup-program",
+      "https://tailscale.com/pricing"
     ]
   },
   "taplio": {
@@ -2575,10 +2706,29 @@
       "https://trustmary.com/pricing/"
     ]
   },
+  "turso": {
+    "verifiedAt": "2026-12-15T05:09:24.581Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T05:09:24.581Z",
+    "tokens": [
+      "$1",
+      "$24.92",
+      "$4.08",
+      "$4.99",
+      "$416.58",
+      "$82.42"
+    ],
+    "missing": [],
+    "sources": [
+      "https://turso.tech/pricing",
+      "https://turso.tech/startups"
+    ]
+  },
   "typeform": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-11-28T00:08:07.968Z",
+    "checkedAt": "2026-12-15T04:59:16.821Z",
     "tokens": [
       "25%",
       "40%",
@@ -2600,7 +2750,7 @@
   "typingmind": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-11-28T00:08:18.337Z",
+    "checkedAt": "2026-12-15T04:59:19.818Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2806,7 +2956,7 @@
   "zoom": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-01T17:42:19.520Z",
+    "checkedAt": "2026-12-15T04:59:21.611Z",
     "tokens": [
       "$10",
       "$14.16",
