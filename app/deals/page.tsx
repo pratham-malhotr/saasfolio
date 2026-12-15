@@ -1,3 +1,4 @@
+import { offerHref } from "@/lib/canonical-pages";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { collectionSchema } from "@/lib/structured-data";
 import { pageMetadata } from "@/lib/seo";
@@ -35,7 +36,7 @@ export default async function DealsPage({ searchParams }: { searchParams: Promis
         (deal.dealPrice ?? 0) <= 500 &&
         (category === "all" || deal.categorySlug === category || deal.category.toLowerCase() === category) &&
         (type === "all" || deal.dealType === type)
-      ).sort((a, b) => b.revealsCount - a.revealsCount).map((deal) => ({ name: deal.title, path: `/deals/${deal.slug}` })))} />}
+      ).sort((a, b) => b.revealsCount - a.revealsCount).map((deal) => ({ name: deal.title, path: offerHref(deal) })))} />}
       <DealsExplorer
         key={JSON.stringify([category, type, query])}
         initialDeals={allDeals}

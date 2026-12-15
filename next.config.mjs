@@ -57,12 +57,14 @@ const nextConfig = {
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
       {
+        // Pages revalidate on every visit; hashed build assets keep Next.js's
+        // one-year immutable caching (a catch-all here would override it).
+        source: "/:path((?!_next/static/|_next/image).*)",
+        headers: [{ key: "Cache-Control", value: "public, max-age=0, must-revalidate" }],
+      },
+      {
         source: "/:path*",
         headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=0, must-revalidate",
-          },
           {
             key: "X-DNS-Prefetch-Control",
             value: "on",

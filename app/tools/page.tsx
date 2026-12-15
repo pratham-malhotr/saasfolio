@@ -25,8 +25,8 @@ export default async function ToolsPage({ searchParams }: { searchParams: Promis
 
   return (
     <div className="min-h-screen bg-[#050505]">
-      <JsonLd data={collectionSchema(title, description, page > 1 ? `/tools?page=${page}` : "/tools", listedTools.map((tool) => ({ name: tool.name, path: `/tools/${tool.slug}` })))} />
-      <ToolsDirectoryClient key={page} initialPage={page} initialTools={allTools.map(({ id, slug, name, category, categorySlug, tagline, description, logoLetter, keyFeatures }) => ({ id, slug, name, category, categorySlug, tagline, description, logoLetter, keyFeatures }))} comparisonLinks={Object.fromEntries(allTools.map((tool) => [tool.slug, getComparisonHref(tool.slug, tool.alternatives[0]?.slug)]))} />
+      <JsonLd data={collectionSchema(title, description, page > 1 ? `/tools?page=${page}` : "/tools", listedTools.map((tool) => ({ name: tool.name, path: tool.profileHref || `/tools/${tool.slug}` })))} />
+      <ToolsDirectoryClient key={page} initialPage={page} initialTools={allTools.map(({ id, slug, name, category, categorySlug, tagline, description, logoLetter, keyFeatures, profileHref }) => ({ id, slug, name, category, categorySlug, tagline, description, logoLetter, keyFeatures, profileHref }))} comparisonLinks={Object.fromEntries(allTools.map((tool) => [tool.slug, getComparisonHref(tool.slug, tool.alternatives[0]?.slug)]))} />
     </div>
   );
 }

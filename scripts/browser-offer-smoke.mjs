@@ -12,6 +12,12 @@ const { SUPPORT_EMAIL } = loadCatalogModule("lib/site-contact.ts");
 const currentCoupons = getAllDeals().filter(deal => deal.code);
 const couponBrands = [...new Set(currentCoupons.map(deal => deal.toolSlug))].sort();
 const officialCoupons = currentCoupons.filter(deal => deal.sourceKind === "vendor");
+// Offers of brands with a published guide are sections of that guide (/deals/x redirects there).
+const { offerHref } = loadCatalogModule("lib/canonical-pages.ts");
+const offerPage = deal => offerHref(deal).split("#")[0];
+const offerScope = deal => offerHref(deal).includes("#") ? `#offer-${deal.slug}` : "main";
+const hostingerCode = getAllDeals().find(deal => deal.slug === "hostinger-couponspage-code");
+assert.ok(hostingerCode, "Hostinger reference coupon is in the catalog");
 const profile = await mkdtemp(join(tmpdir(), "saasfolio-browser-"));
 const chrome = spawn(process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", ["--headless=new", "--remote-debugging-pipe", `--user-data-dir=${profile}`, "--no-first-run", "--no-default-browser-check", "about:blank"], { stdio: ["ignore", "ignore", "ignore", "pipe", "pipe"] });
 let sequence = 0, buffer = "";
@@ -145,19 +151,18 @@ try {
     if (newTab) await send("Target.closeTarget", { targetId: target.targetId });
   }
   await auditHomeRefresh();
-  await navigate("/tools/hostinger");
-  // Wait for the production client bundle to hydrate before invoking its handler.
-  await until(() => evaluate("[...document.querySelectorAll('button')].some(button => Object.keys(button).some(key => key.startsWith('__reactProps')) && button.getAttribute('aria-label') === 'View Hostinger coupon code')"), "hydrated coupon action");
-  await evaluate("document.querySelector('button[aria-label=\"View Hostinger coupon code\"]').click()");
-  await until(() => evaluate("!!document.querySelector('[role=dialog] code')"), "coupon dialog");
-  assert.equal(await evaluate("document.querySelector('[role=dialog] code').textContent"), "COUPONSPAGE");
+  // The Hostinger code lives in its own section of the Hostinger guide.
+  const hostingerScope = offerScope(hostingerCode);
+  await navigate(offerPage(hostingerCode));
+  await until(() => evaluate(`Object.keys(document.querySelector(${JSON.stringify(`${hostingerScope} button[aria-label="Copy coupon code"]`)}) || {}).some(key => key.startsWith('__reactProps'))`), "hydrated coupon action");
+  assert.equal(await evaluate(`document.querySelector(${JSON.stringify(`${hostingerScope} code`)}).textContent`), "COUPONSPAGE");
   const tabsBeforeCopy = (await send("Target.getTargets")).targetInfos.length;
-  await evaluate("document.querySelector('[role=dialog] button[aria-label=\"Copy coupon code\"]').click()");
-  await until(() => evaluate("document.querySelector('[role=dialog]').textContent.includes('copy it manually')"), "clipboard denial fallback");
+  await evaluate(`document.querySelector(${JSON.stringify(`${hostingerScope} button[aria-label="Copy coupon code"]`)}).click()`);
+  await until(() => evaluate(`document.querySelector(${JSON.stringify(`${hostingerScope} [role=status]`)}).textContent.includes('copy it manually')`), "clipboard denial fallback");
   assert.equal((await send("Target.getTargets")).targetInfos.length, tabsBeforeCopy, "Copy must not open another tab");
-  assert.ok(await evaluate("document.querySelector('[role=dialog]').getBoundingClientRect().width <= innerWidth"), "mobile dialog fits the viewport");
-  await opensNativeLink('[role=dialog] a[href="/go/hostinger-couponspage-code"]');
-  await navigate("/deals/hostinger-couponspage-code");
+  assert.ok(await evaluate("document.documentElement.scrollWidth <= innerWidth"), "mobile coupon section fits the viewport");
+  await opensNativeLink(`${hostingerScope} a[href="/go/hostinger-couponspage-code"]`);
+  await navigate(offerPage(hostingerCode));
   await until(() => evaluate("document.querySelector('a[href=\"/go/hostinger-couponspage-code\"]')?.getBoundingClientRect().width > 0"), "visible coupon action");
   assert.ok(await evaluate("document.body.textContent.includes('COUPONSPAGE')"), "reported code stays visible");
   await page("Emulation.setScriptExecutionDisabled", { value: true });
@@ -167,16 +172,17 @@ try {
   // recorded source and native anchor are checked without following the new
   // provider links. audit:offer-flows verifies their HTTP redirect destinations.
   for (const coupon of officialCoupons) {
-    await navigate(`/deals/${coupon.slug}`);
-    await until(() => evaluate("Object.keys(document.querySelector('button[aria-label=\"Copy coupon code\"]') || {}).some(key => key.startsWith('__reactProps'))"), `${coupon.slug}: hydrated copy action`);
-    assert.equal(await evaluate("document.querySelector('main code').textContent"), coupon.code, `${coupon.slug}: exact source-reported code`);
-    assert.equal(await evaluate(`document.querySelector(${JSON.stringify(`main a[href="${coupon.sourceUrl}"]`)})?.href`), coupon.sourceUrl, `${coupon.slug}: original provider source`);
-    await evaluate("document.querySelector('button[aria-label=\"Copy coupon code\"]').click()");
-    await until(() => evaluate("document.querySelector('[role=status]').textContent.includes('copy it manually')"), `${coupon.slug}: denied clipboard fallback`);
+    const scope = offerScope(coupon);
+    await navigate(offerPage(coupon));
+    await until(() => evaluate(`Object.keys(document.querySelector(${JSON.stringify(`${scope} button[aria-label="Copy coupon code"]`)}) || {}).some(key => key.startsWith('__reactProps'))`), `${coupon.slug}: hydrated copy action`);
+    assert.equal(await evaluate(`document.querySelector(${JSON.stringify(`${scope} code`)}).textContent`), coupon.code, `${coupon.slug}: exact source-reported code`);
+    assert.equal(await evaluate(`document.querySelector(${JSON.stringify(`${scope} a[href="${coupon.sourceUrl}"]`)})?.href`), coupon.sourceUrl, `${coupon.slug}: original provider source`);
+    await evaluate(`document.querySelector(${JSON.stringify(`${scope} button[aria-label="Copy coupon code"]`)}).click()`);
+    await until(() => evaluate(`document.querySelector(${JSON.stringify(`${scope} [role=status]`)}).textContent.includes('copy it manually')`), `${coupon.slug}: denied clipboard fallback`);
     assert.ok(await evaluate("document.documentElement.scrollWidth <= innerWidth"), `${coupon.slug}: mobile coupon fits`);
-    assert.ok(await evaluate(`!!document.querySelector(${JSON.stringify(`main a[href="/go/${coupon.slug}"]`)})`), `${coupon.slug}: native provider anchor`);
+    assert.ok(await evaluate(`!!document.querySelector(${JSON.stringify(`${scope} a[href="/go/${coupon.slug}"]`)})`), `${coupon.slug}: native provider anchor`);
   }
-  await navigate("/tools/beehiiv");
+  await navigate(offerPage({ slug: "beehiiv-free-plan", toolSlug: "beehiiv" }));
   await until(() => evaluate("document.querySelector('a[href=\"/go/beehiiv-free-plan\"]')?.getBoundingClientRect().width > 0"), "visible free-plan action");
   await page("Emulation.setScriptExecutionDisabled", { value: true });
   await opensNativeLink('a[href="/go/beehiiv-free-plan"]');
@@ -209,7 +215,7 @@ try {
   assert.equal(correctionDraft.protocol, "mailto:");
   assert.equal(correctionDraft.pathname, SUPPORT_EMAIL);
   assert.equal(correctionDraft.searchParams.get("subject"), "Hostinger: offer or link correction");
-  assert.ok(correctionDraft.searchParams.get("body").includes("COUPONSPAGE") && correctionDraft.searchParams.get("body").includes("https://saasfolio.tech/deals/hostinger-couponspage-code"), "the native correction email retains the affected offer and code without JavaScript");
+  assert.ok(correctionDraft.searchParams.get("body").includes("COUPONSPAGE") && correctionDraft.searchParams.get("body").includes(`https://saasfolio.tech${offerHref(hostingerCode)}`), "the native correction email retains the affected offer and code without JavaScript");
   for (const [path, kind, subject, fields] of [
     ["/submit", "submission", "Brand submission: My brand", ["Brand:", "Official website", "Pricing or documentation URL", "Product use case and limitations", "Contact email"]],
   ]) {
@@ -262,7 +268,7 @@ try {
   await page("Emulation.setScriptExecutionDisabled", { value: true });
   await navigate("/");
   assert.ok(await evaluate("document.querySelector('main h1')?.checkVisibility({ checkVisibilityCSS: true }) && document.querySelector('[data-home-brands] a')?.checkVisibility({ checkVisibilityCSS: true })"), "cold no-JavaScript navigation exposes the real homepage and brand links");
-  await navigate("/deals/hostinger-couponspage-code");
+  await navigate(offerPage(hostingerCode));
   await opensNativeLink('a[href="/go/hostinger-couponspage-code"]');
   await page("Emulation.setScriptExecutionDisabled", { value: false });
   await page("Emulation.setDeviceMetricsOverride", { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });

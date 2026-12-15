@@ -17,7 +17,7 @@ try {
   await page("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
   for (const width of [390, 1440]) {
     await page("Emulation.setDeviceMetricsOverride", { width, height: 900, mobile: width === 390, deviceScaleFactor: 1 });
-    for (const path of ["/", "/editorial-policy", "/tools", "/tools?page=2", "/tools/notion", "/compare/obsidian-vs-notion", "/articles/build-a-saas-budget-before-buying", "/tools/cogniflow-ai"]) {
+    for (const path of ["/", "/editorial-policy", "/tools", "/tools?page=2", "/tools/bitwarden", "/compare/obsidian-vs-notion", "/articles/build-a-saas-budget-before-buying", "/tools/cogniflow-ai"]) {
       await navigate(path);
       const state = await evaluate(`(() => {const main=document.querySelector('main');return {title:document.title,heading:main.querySelector('h1').textContent,headingVisible:main.querySelector('h1').checkVisibility({checkVisibilityCSS:true}),width:document.documentElement.scrollWidth,headings:main.querySelectorAll('h1').length,text:main.innerText,canonical:document.querySelector('link[rel=canonical]')?.href,brokenFragments:[...main.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href')).filter(h=>h.length>1&&!document.getElementById(decodeURIComponent(h.slice(1))))};})()`);
       assert.equal(state.headings, 1, `${path}: one primary heading`);
@@ -38,7 +38,8 @@ try {
   await until(() => evaluate("Object.keys(document.querySelector('#software-search')).some(key=>key.startsWith('__reactProps'))"), "Software search hydration");
   await evaluate(`(() => {const input=document.querySelector('#software-search');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,'notion');input.dispatchEvent(new Event('input',{bubbles:true}));})()`);
   await until(() => evaluate("document.querySelector('[role=status]').textContent.includes('of 1 software profiles')"), "Published software search finds Notion across all pages");
-  assert.ok(await evaluate("!!document.querySelector('main a[href=\"/tools/notion\"]')"));
+  // Notion has a published guide, so the directory links straight to it rather than to a redirecting profile.
+  assert.ok(await evaluate("!!document.querySelector('main a[href=\"/discounts/notion\"]')"));
 
   await page("Emulation.setScriptExecutionDisabled", { value: true });
   for (const path of ["/", "/tools?page=2", "/editorial-policy", "/compare/pocketbase-vs-supabase", "/articles/saas-coupon-renewal-price-checklist"]) {

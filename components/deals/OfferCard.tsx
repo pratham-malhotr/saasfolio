@@ -35,7 +35,7 @@ export function OfferCard({ deal, letters, action, motionIndex }: {
   action?: ReactNode;
   motionIndex?: number;
 }) {
-  const href = `/deals/${deal.slug}`;
+  const href = deal.detailHref ?? `/deals/${deal.slug}`;
   const checkedAt = Date.parse(deal.checkedAt || "");
   const description = deal.description.replace(`${deal.title}. `, "");
   const period = deal.billingPeriod === "one-time" ? "one-time" : deal.billingPeriod || "monthly";

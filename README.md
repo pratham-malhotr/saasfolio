@@ -2,11 +2,11 @@
 
 SaaS brand guides, sourced offers, coupon discovery and software comparisons for [saasfolio.tech](https://saasfolio.tech).
 
-The application uses Next.js 16.4.2 App Router, React 19, TypeScript and Tailwind CSS 4. Public catalog pages are rendered from versioned source evidence and approved catalog releases. Accounts and private operational workflows use Supabase. Newsletter confirmation and signed delivery events use Resend.
+The application uses Next.js 16.4.5 App Router, React 19, TypeScript and Tailwind CSS 4. Public catalog pages are rendered from versioned source evidence and approved catalog releases. Accounts and private operational workflows use Supabase. Newsletter confirmation and signed delivery events use Resend.
 
 ## Local development
 
-Use Node 22 from `.nvmrc` (supported range is declared in `package.json`).
+Use Node 22 from `.nvmrc` (supported range `>=22.12.0 <27` is declared in `package.json`).
 
 ```sh
 git clone https://github.com/pratham-malhotr/saasfolio.git
@@ -17,7 +17,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open <http://localhost:3000>. Configure real provider values through your local environment or hosting secret manager. Public Supabase keys may enter the browser bundle; service keys and operational secrets must remain server-side. The development-only local account store is disabled by default and cannot be enabled in production.
+Once the dev server is running, open <http://localhost:3000>. Configure real provider values through your local environment or hosting secret manager. Public Supabase keys may enter the browser bundle; service keys and operational secrets must remain server-side. The development-only local account store is disabled by default and cannot be enabled in production.
 
 Read the installed Next.js guides in `node_modules/next/dist/docs/` before changing framework code, as required by [AGENTS.md](AGENTS.md).
 

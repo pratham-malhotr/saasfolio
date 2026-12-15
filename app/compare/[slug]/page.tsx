@@ -13,7 +13,7 @@ import type { Metadata } from "next";
 import { absoluteUrl, isoDate, pageMetadata } from "@/lib/seo";
 import { COMPARISON_SLUGS, comparisonCanonicalSlug, isCuratedComparison } from "@/lib/data/comparisons-data";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { breadcrumbSchema, organizationId, webPageSchema, softwareSchema } from "@/lib/structured-data";
+import { breadcrumbSchema, organizationId, webPageSchema, softwareSchema, editorId } from "@/lib/structured-data";
 import { getBrandDiscountData, hasBrandDiscountPage } from "@/lib/brand-discounts";
 import { RelatedDiscountGuides } from "@/components/seo/RelatedDiscountGuides";
 
@@ -112,7 +112,7 @@ export default async function ComparePage({
             mainEntityOfPage: { "@id": absoluteUrl(`${path}#webpage`) },
             about: software.map(tool => ({ "@id": tool["@id"] })),
             dateModified: isoDate(guide.reviewedAt),
-            author: { "@id": organizationId },
+            author: { "@id": editorId },
             publisher: { "@id": organizationId },
             citation: guide.sources.map(source => source.url),
           }] : []),

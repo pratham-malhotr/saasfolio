@@ -9,6 +9,7 @@ const origin = (process.argv[2] || "http://127.0.0.1:3210").replace(/\/$/, "");
 const { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } = loadCatalogModule("lib/seo.ts");
 const { getBrandDirectory } = loadCatalogModule("lib/brand-directory.ts");
 const { SUPPORT_EMAIL } = loadCatalogModule("lib/site-contact.ts");
+const { offerHref } = loadCatalogModule("lib/canonical-pages.ts");
 const brands = getBrandDirectory();
 function attr(node, name) { return node?.attrs?.find(attribute => attribute.name === name)?.value; }
 function elements(node, tag) { return [...(node.tagName === tag ? [node] : []), ...(node.childNodes || []).flatMap(child => elements(child, tag))]; }
@@ -58,11 +59,23 @@ assert.equal(manifest.description, SITE_DESCRIPTION);
 assert.equal(manifest.icons.length, 2);
 
 const directory = await page("/brands");
-assert.equal(elements(directory, "li").filter(node => attr(node, "data-brand")).length, brands.length);
+const profiles = brands.filter(brand => !brand.listed), listings = brands.filter(brand => brand.listed);
+const cards = elements(directory, "li").filter(node => attr(node, "data-brand"));
 const directoryLinks = new Set(elements(directory, "a").map(node => attr(node, "href")));
-for (const brand of brands) assert.ok(directoryLinks.has(`/${brand.hasGuide ? "discounts" : "tools"}/${brand.slug}`), brand.slug);
+// Every brand with a SaaSFolio page is in the initial HTML with an internal link.
+for (const brand of profiles) assert.ok(directoryLinks.has(`/${brand.hasGuide ? "discounts" : "tools"}/${brand.slug}`), brand.slug);
 const { getPublishedTools } = loadCatalogModule("lib/published-catalog.ts");
-assert.equal(brands.length, getPublishedTools().length);
+assert.equal(profiles.length, getPublishedTools().length);
+// Official-website listings have no SaaSFolio page: their cards link out without endorsement.
+const renderedListings = cards.filter(node => listings.some(brand => brand.slug === attr(node, "data-brand")));
+assert.ok(cards.length - renderedListings.length === profiles.length, "every profile card is rendered");
+assert.ok(listings.length === 0 || renderedListings.length > 0, "official-website listings are rendered");
+for (const card of renderedListings) {
+  const brand = listings.find(item => item.slug === attr(card, "data-brand"));
+  const link = elements(card, "a").find(node => attr(node, "href") === brand.website);
+  assert.ok(link && /nofollow/.test(attr(link, "rel") || ""), `${brand.slug}: listing links to its official website with nofollow`);
+  assert.ok(!directoryLinks.has(`/tools/${brand.slug}`), `${brand.slug}: no internal page link for a listing`);
+}
 const { getAllDeals } = loadCatalogModule("lib/data/deals-data.ts");
 const offers = getAllDeals();
 for (const brand of brands) assert.equal(brand.codeCount, offers.filter(offer => offer.toolSlug === brand.slug && offer.code).length);
@@ -76,7 +89,8 @@ assert.equal(draft.protocol, "mailto:");
 assert.equal(draft.pathname, SUPPORT_EMAIL);
 assert.equal(draft.searchParams.get("subject"), `${reported.toolName}: offer or link correction`);
 const message = draft.searchParams.get("body");
-assert.ok(message.includes(`${SITE_URL}/deals/${reported.slug}`));
+// The report names where the offer is published: its guide section, or its own page.
+assert.ok(message.includes(`${SITE_URL}${offerHref(reported)}`), "Correction names the offer's canonical location");
 if (reported.code) assert.ok(message.includes(reported.code));
 assert.ok(!elements(report, "form").some(node => attr(node, "id") === "contact-form"), "Server-rendered contact does not advertise an unavailable form");
 const invalid = await page("/contact?offer=https%3A%2F%2Fevil.example%2F");
@@ -90,4 +104,4 @@ for (const slug of ["beehiiv", "predis-ai"]) {
   assert.ok(elements(guide, "section").some(node => attr(node, "id") === "compare-costs"));
   assert.ok(elements(guide, "a").some(node => attr(node, "href") === `/contact?brand=${slug}#contact-form`));
 }
-console.log(`Brand identity audit passed: custom favicon and logo assets, Apple icon, manifest, matching browser/bot metadata, ${brands.length} directory brands, accurate coupon counts, source access disclosures and native contextual correction emails.`);
+console.log(`Brand identity audit passed: custom favicon and logo assets, Apple icon, manifest, matching browser/bot metadata, ${brands.length} directory brands (${brands.filter(brand => brand.listed).length} official-website listings), accurate coupon counts, source access disclosures and native contextual correction emails.`);

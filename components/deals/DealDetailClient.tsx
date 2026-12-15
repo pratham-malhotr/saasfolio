@@ -71,7 +71,7 @@ export function DealDetailClient({
               <div className="deal-detail-brand">
                 <BrandAvatar name={deal.toolName} slug={deal.toolSlug} category={deal.categorySlug} letters={tool?.logoLetter} />
                 <div>
-                  <Link href={tool ? `/tools/${tool.slug}` : "/tools"}>{deal.toolName}</Link>
+                  <Link href={tool ? tool.profileHref ?? `/tools/${tool.slug}` : "/tools"}>{deal.toolName}</Link>
                   <span>{OFFER_TYPES[deal.dealType]}</span>
                 </div>
               </div>
@@ -130,7 +130,7 @@ export function DealDetailClient({
                 <ul className="deal-siblings">
                   {siblingDeals.map(sibling => (
                     <li key={sibling.id}>
-                      <Link href={`/deals/${sibling.slug}`} prefetch={false}>
+                      <Link href={sibling.detailHref ?? `/deals/${sibling.slug}`} prefetch={false}>
                         <span><strong>{sibling.title}</strong><small>{offerValue(sibling)}</small></span>
                         <ArrowUpRight size={16} aria-hidden="true" />
                       </Link>
@@ -161,7 +161,7 @@ export function DealDetailClient({
                 <h2>About {tool.name}</h2>
                 <p className="deal-panel-copy">{tool.tagline}</p>
                 <div className="deal-profile-links">
-                  <Link className="deal-detail-link" href={`/tools/${tool.slug}`}>View profile <ArrowUpRight size={16} aria-hidden="true" /></Link>
+                  <Link className="deal-detail-link" href={tool.profileHref ?? `/tools/${tool.slug}`}>View profile <ArrowUpRight size={16} aria-hidden="true" /></Link>
                   <Link className="deal-detail-link" href={comparisonHref}>Compare alternatives <ArrowUpRight size={16} aria-hidden="true" /></Link>
                 </div>
               </section>

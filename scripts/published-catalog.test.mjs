@@ -3,6 +3,7 @@ import test from "node:test";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
 
 const published = loadCatalogModule("lib/published-catalog.ts");
+const canonical = loadCatalogModule("lib/canonical-pages.ts");
 const { getAllTools, getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
 const { BRAND_DISCOUNT_GUIDES } = loadCatalogModule("lib/data/brand-discount-guides.ts");
 const { COMPARISON_SLUGS } = loadCatalogModule("lib/data/comparisons-data.ts");
@@ -10,7 +11,7 @@ const { COMPARISON_GUIDES } = loadCatalogModule("lib/data/comparison-guides.ts")
 const { DETAILED_ARTICLES } = loadCatalogModule("lib/data/articles-data.ts");
 
 test("generated catalog records and a pricing link do not publish a profile", () => {
-  for (const slug of ["cogniflow-ai", "metricpulse", "syntaxai", "claude-ai", "phind"]) {
+  for (const slug of ["cogniflow-ai", "metricpulse", "syntaxai", "replit", "phind"]) {
     assert.ok(getToolBySlug(slug), `${slug} is retained in historical catalog data`);
     assert.equal(published.hasPublishedToolProfile(slug), false, slug);
     assert.equal(published.getPublishedTool(slug), undefined, slug);
@@ -68,7 +69,9 @@ test("browser search receives only public projections rather than the generated 
   assert.ok(catalog.tools.length && Array.isArray(catalog.offers) && catalog.articles.length);
   assert.ok(catalog.tools.every(tool => published.hasPublishedToolProfile(tool.slug) && !Object.hasOwn(tool, "longDescription") && !Object.hasOwn(tool, "reviews")));
   assert.ok(catalog.articles.every(article => !Object.hasOwn(article, "sections") && !Object.hasOwn(article, "sources")));
-  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 300000, "Search projection remains compact enough for the lazily loaded search index");
+  // Grows by roughly 0.4 KB per published brand; at 233 brands (Dec 2026) it is ~315 KB raw,
+  // ~58 KB gzipped. Revisit the offer projection before raising this again.
+  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 360000, "Search projection remains compact enough for the lazily loaded search index");
 });
 
 test("only comparisons with their own decision analysis enter the sitemap", () => {
@@ -82,7 +85,12 @@ test("only comparisons with their own decision analysis enter the sitemap", () =
   }
   assert.ok(!COMPARISON_SLUGS.includes("cogniflow-ai-vs-syntaxai"));
   const urls = loadCatalogModule("app/sitemap.ts").default().map(item => item.url);
-  for (const tool of getAllTools()) assert.equal(urls.includes(`https://saasfolio.tech/tools/${tool.slug}`), published.hasPublishedToolProfile(tool.slug), tool.slug);
+  // A published profile is listed only when its brand has no guide; otherwise it redirects to the guide.
+  for (const tool of getAllTools()) {
+    const standalone = published.hasPublishedToolProfile(tool.slug) && !canonical.brandGuideHref(tool.slug);
+    assert.equal(urls.includes(`https://saasfolio.tech/tools/${tool.slug}`), standalone, tool.slug);
+    if (canonical.brandGuideHref(tool.slug)) assert.ok(urls.includes(`https://saasfolio.tech/discounts/${tool.slug}`), `${tool.slug} guide listed`);
+  }
 });
 
 test("article decision exercises have unique anchors and matching navigation", () => {

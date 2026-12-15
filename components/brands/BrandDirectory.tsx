@@ -8,9 +8,12 @@ import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { CATEGORIES } from "@/lib/catalog-categories";
 
 const alphabet = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+// Brands with a SaaSFolio page always render; official-website listings render in
+// batches so the page stays light while the full list remains searchable.
+const LISTING_BATCH = 120;
 
 function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
-  const profile = `/tools/${brand.slug}`;
+  const profile = brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`;
   const offerStatus = brand.codeCount
     ? `${brand.codeCount} recorded coupon ${brand.codeCount === 1 ? "code" : "codes"} · not checkout tested`
     : brand.hasFreeOption ? "Free plan or trial recorded · check terms"
@@ -22,14 +25,14 @@ function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
         {brand.sponsored && <span className="brand-sponsor-label">Sponsored</span>}
       </div>
       <h3>
-        {brand.submitted
-          ? <a href={brand.website} rel={brand.sponsored ? "sponsored nofollow" : "ugc nofollow"}>{brand.name} <ArrowUpRight size={16} aria-hidden="true" /></a>
+        {brand.submitted || brand.listed
+          ? <a href={brand.website} rel={brand.sponsored ? "sponsored nofollow" : brand.submitted ? "ugc nofollow" : "nofollow noopener"}>{brand.name} <ArrowUpRight size={16} aria-hidden="true" /></a>
           : <Link href={profile}>{brand.name} <ArrowUpRight size={16} aria-hidden="true" /></Link>}
       </h3>
-      <p className="brand-card-meta">{brand.category} · {brand.pricingModel}</p>
+      <p className="brand-card-meta">{brand.pricingModel ? `${brand.category} · ${brand.pricingModel}` : brand.category}</p>
       <p className="brand-card-description line-clamp-3">{brand.description}</p>
       <div className="brand-card-bottom">
-        <p>{brand.submitted ? "Brand-submitted information" : offerStatus}</p>
+        <p>{brand.submitted ? "Brand-submitted information" : brand.listed ? "Description from the official website" : offerStatus}</p>
         {!brand.submitted && brand.hasGuide && <Link prefetch={false} href={`/discounts/${brand.slug}`} className="brand-text-link">{brand.name} discounts & coupon guide <ArrowUpRight size={14} aria-hidden="true" /></Link>}
       </div>
     </li>
@@ -41,6 +44,7 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
   const [category, setCategory] = useState(CATEGORIES.some(item => item.slug === initialCategory) ? initialCategory : "all");
   const [letter, setLetter] = useState("all");
   const [kind, setKind] = useState("all");
+  const [listingLimit, setListingLimit] = useState(LISTING_BATCH);
   const visible = useMemo(() => {
     const term = query.toLowerCase().trim();
     return brands.filter(brand =>
@@ -49,7 +53,12 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
       (!term || `${brand.name} ${brand.slug} ${brand.category} ${brand.description}`.toLowerCase().includes(term)) &&
       (kind === "all" || kind === "codes" && brand.codeCount > 0 || kind === "free" && brand.hasFreeOption || kind === "guides" && brand.hasGuide));
   }, [brands, query, category, letter, kind]);
-  const sponsored = visible.filter(brand => brand.sponsored);
+  const { shown, hiddenListings } = useMemo(() => {
+    let listed = 0;
+    const shown = visible.filter(brand => !brand.listed || brand.sponsored || listed++ < listingLimit);
+    return { shown, hiddenListings: visible.length - shown.length };
+  }, [visible, listingLimit]);
+  const sponsored = shown.filter(brand => brand.sponsored);
 
   return (
     <div className="brand-directory">
@@ -83,7 +92,7 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
         {["all", ...alphabet].map(value => <button key={value} type="button" aria-pressed={letter === value} aria-controls="brand-directory-results" onClick={() => setLetter(value)}>{value === "all" ? "All letters" : value}</button>)}
       </div>
       <div className="brand-result-meta">
-        <p role="status">Showing <strong>{visible.length}</strong> of {brands.length} brands</p>
+        <p role="status">Showing <strong>{shown.length}</strong> of {visible.length === brands.length ? brands.length : `${visible.length} matching`} brands</p>
         {(query || category !== "all" || letter !== "all" || kind !== "all") && <button type="button" className="brand-text-link" onClick={() => { setQuery(""); setCategory("all"); setLetter("all"); setKind("all"); }}>Clear filters</button>}
       </div>
 
@@ -93,7 +102,7 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
           <ul className="brand-grid">{sponsored.map(brand => <BrandCard key={brand.slug} brand={brand} />)}</ul>
         </section>}
         {alphabet.map(initial => {
-          const group = visible.filter(brand => !brand.sponsored && brand.letter === initial);
+          const group = shown.filter(brand => !brand.sponsored && brand.letter === initial);
           if (!group.length) return null;
           const heading = `letter-${initial === "#" ? "numbers" : initial}`;
           return <section key={initial} aria-labelledby={heading} className="brand-group">
@@ -101,6 +110,7 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
             <ul className="brand-grid">{group.map(brand => <BrandCard key={brand.slug} brand={brand} />)}</ul>
           </section>;
         })}
+        {hiddenListings > 0 && <button type="button" className="market-button market-button-secondary" onClick={() => setListingLimit(limit => limit + LISTING_BATCH * 3)}>Show {Math.min(hiddenListings, LISTING_BATCH * 3)} more brands</button>}
         {!visible.length && <p className="brand-empty">No brands match these filters. Try a different keyword, clear the filters, or <Link href="/submit">suggest a brand</Link>.</p>}
       </div>
     </div>

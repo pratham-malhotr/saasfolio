@@ -10,6 +10,8 @@ import { absoluteUrl, isoDate } from "@/lib/seo";
 import { getIndexableDiscountBrands, getBrandDiscountData } from "@/lib/brand-discounts";
 import { SAVINGS_COLLECTIONS } from "@/lib/data/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
+import { brandGuideHref } from "@/lib/canonical-pages";
+import { EDITOR_PATH } from "@/lib/data/authors";
 
 export const revalidate = 3600;
 
@@ -30,6 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/hosting"), lastModified: isoDate("2026-11-22"), changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl("/brands"), changeFrequency: "daily", priority: 0.8 },
     { url: absoluteUrl("/editorial-policy"), changeFrequency: "monthly", priority: 0.5 },
+    { url: absoluteUrl(EDITOR_PATH), changeFrequency: "monthly", priority: 0.5 },
     { url: absoluteUrl("/hosting-cost-calculator"), lastModified: isoDate("2026-11-22") },
     { url: absoluteUrl(FIRECRAWL_CALCULATOR_PATH), lastModified: isoDate("2026-11-25") },
     { url: absoluteUrl("/savings-calculator"), changeFrequency: "monthly", priority: 0.6 },
@@ -95,7 +98,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // Sourced offers; ordinary pricing links are excluded.
-  const dealsRoutes: MetadataRoute.Sitemap = getPublishedOffers(catalogDeals).map((deal) => ({
+  // Offers and profiles of brands with a published guide redirect to it; list only standalone pages.
+  const dealsRoutes: MetadataRoute.Sitemap = getPublishedOffers(catalogDeals).filter(deal => !brandGuideHref(deal.toolSlug)).map((deal) => ({
     url: absoluteUrl(`/deals/${deal.slug}`),
     lastModified: deal.updatedAt || deal.checkedAt,
     changeFrequency: "daily",
@@ -103,7 +107,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Software Catalog Tools
-  const toolsRoutes: MetadataRoute.Sitemap = getPublishedTools().map((tool) => ({
+  const toolsRoutes: MetadataRoute.Sitemap = getPublishedTools().filter(tool => !brandGuideHref(tool.slug)).map((tool) => ({
     url: absoluteUrl(`/tools/${tool.slug}`),
     lastModified: tool.updatedAt,
     changeFrequency: "weekly",

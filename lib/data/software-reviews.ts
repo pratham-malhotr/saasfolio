@@ -1,3 +1,4 @@
+import { brandGuideHref } from "@/lib/canonical-pages";
 import type { DetailedArticle } from "./articles-data";
 import { comparisonHeroPhoto, hostingCoverPhotos, type ResearchPhoto } from "./research-photography";
 
@@ -186,7 +187,7 @@ export const SOFTWARE_REVIEWS: DetailedArticle[] = reviews.map(review => {
     sections: [...sections.slice(0, -1), {
       ...closing,
       links: [
-        { label: `See ${review.name} features and offers`, href: `/tools/${review.toolSlug}` },
+        { label: `See ${review.name} features and offers`, href: brandGuideHref(review.toolSlug) || `/tools/${review.toolSlug}` },
         { label: "Read the side-by-side comparison", href: `/compare/${review.comparison}` },
       ],
     }],

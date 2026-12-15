@@ -267,7 +267,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
                   {filteredTools.map((tool) => (
                     <Link
                       key={tool.id}
-                      href={`/tools/${tool.slug}`}
+                      href={tool.profileHref ?? `/tools/${tool.slug}`}
                       onClick={onClose}
                       className="group flex items-center justify-between p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.07] hover:border-[#C6FF3D]/40 transition-all"
                     >
@@ -316,7 +316,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
                       className="group flex items-center justify-between p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.07] hover:border-[#C6FF3D]/40 transition-all"
                     >
                       <Link
-                        href={`/deals/${deal.slug}`}
+                        href={deal.detailHref ?? `/deals/${deal.slug}`}
                         onClick={onClose}
                         className="flex items-center gap-3 flex-1 min-w-0"
                       >
@@ -345,7 +345,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
                       <div className="flex items-center gap-2 shrink-0 ml-3">
                         <OfferAction deal={deal} onReveal={handleRevealAndRedirect} className="px-2.5 py-1.5 rounded-lg bg-[#C6FF3D] text-black font-mono font-bold text-[11px] hover:bg-[#D6FF66] transition-all flex items-center gap-1 shadow-[0_0_12px_rgba(198,255,61,0.25)] cursor-pointer" />
                         <Link
-                          href={`/deals/${deal.slug}`}
+                          href={deal.detailHref ?? `/deals/${deal.slug}`}
                           onClick={onClose}
                           className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-400 hover:text-white transition-colors"
                           title="View Details"

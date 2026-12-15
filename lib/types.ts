@@ -29,6 +29,8 @@ export interface SaaSDeal {
   id: string;
   title: string;
   slug: string;
+  /** Server-resolved canonical location (guide section or own page); set by getPublishedOffers. */
+  detailHref?: string;
   toolName: string;
   toolSlug: string;
   category: string;
@@ -64,6 +66,8 @@ export interface DetailedTool {
   id: string;
   name: string;
   slug: string;
+  /** Server-resolved canonical page (brand guide or profile); set by getPublishedTool. */
+  profileHref?: string;
   tagline: string;
   description: string;
   longDescription: string;

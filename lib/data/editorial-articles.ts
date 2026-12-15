@@ -1,3 +1,4 @@
+import { EDITOR_ARTICLE_AUTHOR } from "./authors";
 import { SOFTWARE_REVIEWS } from "./software-reviews";
 import { comparisonHeroPhoto, hostingCoverPhotos, type ResearchPhoto } from "./research-photography";
 import type { DetailedArticle } from "./articles-data";
@@ -159,6 +160,8 @@ export const EDITORIAL_ARTICLES: DetailedArticle[] = [...guides.map((guide, inde
   const relatedReview = relatedSoftwareReviews[article.slug];
   return {
     ...article,
+    // Every guide is published under its named editor (see lib/data/authors.ts).
+    author: EDITOR_ARTICLE_AUTHOR,
     coverImage: article.coverImage || editorialCoverPhotos[article.slug],
     relatedArticlesSlugs: [...new Set([relatedFlagshipGuides[article.slug], relatedReview, ...article.relatedArticlesSlugs].filter((slug): slug is string => Boolean(slug)))],
     sections,

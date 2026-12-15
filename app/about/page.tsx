@@ -1,5 +1,6 @@
 import { StaticPageSchema } from "@/components/seo/StaticPageSchema";
 import Link from "next/link";
+import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import { pageMetadata } from "@/lib/seo";
 import { getPublishedTools, getPublishedOffers } from "@/lib/published-catalog";
 
@@ -26,6 +27,7 @@ export default function AboutPage() {
       <p className="font-mono text-xs uppercase tracking-widest text-[#C6FF3D]">About SaaSFolio</p>
       <h1 className="font-display font-bold text-4xl sm:text-6xl text-white">SaaS discounts with sources you can check.</h1>
       <p className="text-lg text-zinc-400 leading-relaxed">SaaSFolio is a SaaS discount and software deals directory for founders, creators and teams. Our <Link href="/discounts" className="text-[#C6FF3D] underline">brand discount guides</Link> help you compare savings on beehiiv, Predis.ai, Taplio, Baremetrics and other subscriptions. Each guide explains offer status, eligibility and renewal terms before you visit a provider.</p>
+      <p className="text-zinc-400 leading-relaxed">SaaSFolio is run by <Link href={EDITOR_PATH} rel="author" className="text-[#C6FF3D] underline">{EDITOR.name}</Link>, its founder and editor.</p>
     </header>
     <div className="grid sm:grid-cols-2 gap-4">
       {[{ count: tools.length, label: "Software profiles with published buying guidance" }, { count: offers.length, label: "Sourced offers for those software profiles" }].map(item => <div key={item.label} className="rounded-2xl border border-white/10 p-6 bg-[#09090C]">

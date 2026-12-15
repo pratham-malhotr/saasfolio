@@ -1,3 +1,4 @@
+import { offerHref } from "@/lib/canonical-pages";
 import { notFound } from "next/navigation";
 import { DealsExplorer } from "@/components/deals/DealsExplorer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -37,7 +38,7 @@ export default async function CategoryDealsPage({ params }: { params: Promise<{ 
   const discountBrands = getIndexableDiscountBrands().filter(tool => tool.categorySlug === slug);
   return <div className="market-page">
     <JsonLd data={collectionSchema(content?.heading || `${category.name} Software Offers`, content?.description || category.description, `/deals/category/${slug}`,
-      categoryDeals.filter(deal => (deal.dealPrice ?? 0) <= 500).map(deal => ({ name: deal.title, path: `/deals/${deal.slug}` })))} />
+      categoryDeals.filter(deal => (deal.dealPrice ?? 0) <= 500).map(deal => ({ name: deal.title, path: offerHref(deal) })))} />
     <DealsExplorer key={slug} initialDeals={deals} initialCategory={slug} heading={content?.heading || `${category.name} Offers`} description={content?.answer || category.description}
       discountGuides={<RelatedDiscountGuides brands={discountBrands} deals={deals} heading={`${category.name} discounts by brand`} />}
       afterResults={<CategoryBuyingGuide slug={slug} />} />

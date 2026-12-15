@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getToolHref } from "@/lib/catalog-links";
 import { HOSTING_PROVIDERS } from "@/lib/data/hosting-providers";
 import { getAllDeals } from "@/lib/data/deals-data";
 import { getOfferHref } from "@/lib/offer-links";
@@ -9,6 +10,6 @@ export function HostingArticleActions({ slugs }: { slugs: string[] }) {
     const p = HOSTING_PROVIDERS.find(item => item.slug === slug);
     if (!p) return [];
     const deal = deals.find(d => d.toolSlug === slug);
-    return [<div key={slug} className="rounded-xl border border-white/10 p-4"><h3 className="font-semibold text-white">{p.name}</h3><p className="mb-4 mt-2 text-xs leading-6 text-zinc-500">{p.fit}</p><div className="flex flex-wrap gap-4 text-xs"><Link prefetch={false} href={`/tools/${slug}`} className="text-[#C6FF3D] underline">Provider profile</Link><a href={deal ? getOfferHref(deal) : p.sourceUrl} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-[#C6FF3D] underline">Check current plans ↗</a></div></div>];
+    return [<div key={slug} className="rounded-xl border border-white/10 p-4"><h3 className="font-semibold text-white">{p.name}</h3><p className="mb-4 mt-2 text-xs leading-6 text-zinc-500">{p.fit}</p><div className="flex flex-wrap gap-4 text-xs"><Link prefetch={false} href={getToolHref(slug)} className="text-[#C6FF3D] underline">Provider profile</Link><a href={deal ? getOfferHref(deal) : p.sourceUrl} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-[#C6FF3D] underline">Check current plans ↗</a></div></div>];
   })}</div><Link href="/hosting#cost-calculator" className="mt-5 inline-block text-sm text-[#C6FF3D] underline">Compare your quotes in the hosting cost calculator →</Link></aside>;
 }
