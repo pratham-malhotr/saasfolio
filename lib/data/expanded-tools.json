@@ -11236,5 +11236,41 @@
     "dealsCount": 0,
     "tier": "mid-tier",
     "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "tool-liite",
+    "name": "Liite",
+    "slug": "liite",
+    "tagline": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.",
+    "description": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.",
+    "longDescription": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.\n\nIts product areas include link-in-bio pages and small websites from blocks, event pages with rsvp and contact forms, html, zip and pdf upload hosting, short links with qr codes, cookie-free analytics. Compare these capabilities with your team's workflow, integrations, and budget.\n\nFollow the official pricing link for current plans, usage allowances, and billing terms. SaaSFolio does not assign a customer rating or claim a discount without a recorded source.",
+    "category": "Design & Creative Systems",
+    "categorySlug": "design",
+    "website": "https://liite.co",
+    "pricingUrl": "https://liite.co/",
+    "sourceUrl": "https://liite.co/",
+    "logoLetter": "LI",
+    "rating": 0,
+    "reviewCount": 0,
+    "pricingStart": 0,
+    "pricingModel": "Freemium",
+    "pricingVerified": false,
+    "verified": false,
+    "bestFor": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.",
+    "keyFeatures": [
+      "Link-in-bio pages and small websites from blocks",
+      "Event pages with RSVP and contact forms",
+      "HTML, zip and PDF upload hosting",
+      "Short links with QR codes",
+      "Cookie-free analytics"
+    ],
+    "pros": [],
+    "cons": [],
+    "pricingPlans": [],
+    "alternatives": [],
+    "reviews": [],
+    "dealsCount": 0,
+    "tier": "mid-tier",
+    "updatedAt": "2026-12-15T00:00:00.000Z"
   }
 ]

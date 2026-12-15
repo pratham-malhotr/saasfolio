@@ -1190,6 +1190,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "CRM integrations"
     ]
   },
+  "liite": {
+    "name": "Liite",
+    "website": "https://liite.co",
+    "pricingUrl": "https://liite.co/education",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.",
+    "description": "Liite is a page builder for link-in-bio pages, small websites and event pages, and it can also host uploaded HTML, zip or PDF files at a live link.",
+    "longDescription": "Liite lets you claim a page at liite.co/yourname and build it from blocks or on a free-form canvas, as a link in bio, a portfolio or a multi-page small website. You can also upload an HTML file, a zip or a PDF and get a live link at yourname.liite.site. Every page comes with a QR code, and short links can be redirected after they are printed. The Free plan covers one project, while Pro and Business add more projects, larger uploads, AI credits and your own domain. Students, educators, registered nonprofits and young startups get 60% off yearly Pro and Business.",
+    "keyFeatures": [
+      "Link-in-bio pages and small websites from blocks",
+      "Event pages with RSVP and contact forms",
+      "HTML, zip and PDF upload hosting",
+      "Short links with QR codes",
+      "Cookie-free analytics"
+    ]
+  },
   "linear": {
     "name": "Linear",
     "website": "https://linear.app",
