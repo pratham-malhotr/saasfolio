@@ -258,11 +258,28 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Administrative controls"
     ]
   },
+  "braintrust": {
+    "name": "Braintrust",
+    "website": "https://www.braintrust.dev",
+    "pricingUrl": "https://www.braintrust.dev/startups",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Braintrust is an AI evaluation and observability platform for tracing LLM apps, running evals, comparing prompts and monitoring production quality.",
+    "description": "Braintrust is an AI evaluation and observability platform for tracing LLM apps, running evals, comparing prompts and monitoring production quality.",
+    "longDescription": "Braintrust helps teams building AI products log and trace model calls, turn real user interactions into datasets, and run evaluations so prompt and model changes are tested before they ship. A playground supports comparing prompts and models side by side, and production monitoring flags regressions. It works with existing models and frameworks. Startups with at least $100k in funding can apply for six to twelve months of the Pro plan.",
+    "keyFeatures": [
+      "Tracing for LLM and agent calls",
+      "Evals and experiments",
+      "Prompt playground",
+      "Dataset management",
+      "Production monitoring"
+    ]
+  },
   "browserstack": {
     "name": "BrowserStack",
     "website": "https://www.browserstack.com",
     "pricingUrl": "https://www.browserstack.com/pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
     "pricingModel": "Free Trial",
     "tagline": "BrowserStack offers cloud-based browser and device testing products for manual, automated, visual and accessibility testing workflows.",
     "description": "BrowserStack offers cloud-based browser and device testing products for manual, automated, visual and accessibility testing workflows.",
@@ -341,6 +358,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Image generation",
       "Custom GPTs",
       "Team workspaces on Business"
+    ]
+  },
+  "chatwoot": {
+    "name": "Chatwoot",
+    "website": "https://www.chatwoot.com",
+    "pricingUrl": "https://www.chatwoot.com/pricing",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Chatwoot is an open-source omnichannel customer support desk with live chat, email and social inboxes, AI assistance and a self-hosted option.",
+    "description": "Chatwoot is an open-source omnichannel customer support desk with live chat, email and social inboxes, AI assistance and a self-hosted option.",
+    "longDescription": "Chatwoot brings live chat, email, social and messaging channels into one shared inbox for support teams, with a help center, automation rules and Captain AI for reply suggestions, summaries and translation. It is open source and can be self-hosted, or used as a cloud service billed per agent. The cloud plans range from a free Hacker plan for 2 agents to Startups, Business and Enterprise. Open source projects can get the Startups plan free of charge.",
+    "keyFeatures": [
+      "Omnichannel shared inbox",
+      "Live chat widget",
+      "Captain AI reply suggestions",
+      "Help center",
+      "Cloud or self-hosted"
     ]
   },
   "checkly": {
@@ -449,7 +483,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Consensus",
     "website": "https://consensus.app",
     "pricingUrl": "https://consensus.app/pricing/",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Scientific literature search software with paper search, AI research messages, study summaries and deeper review workflows through free and paid plans.",
     "description": "Scientific literature search software with paper search, AI research messages, study summaries and deeper review workflows through free and paid plans.",
@@ -460,6 +494,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Deep reviews",
       "Study Snapshots",
       "Team subscriptions"
+    ]
+  },
+  "convex": {
+    "name": "Convex",
+    "website": "https://www.convex.dev",
+    "pricingUrl": "https://www.convex.dev/startups",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Convex is a reactive backend platform with a TypeScript database, server functions, file storage and realtime sync, available as a cloud service or self-hosted.",
+    "description": "Convex is a reactive backend platform with a TypeScript database, server functions, file storage and realtime sync, available as a cloud service or self-hosted.",
+    "longDescription": "Convex combines a document database, server functions written in TypeScript and live queries that push updates to clients, so apps stay in sync without a separate cache or websocket layer. Teams can use the hosted Convex Cloud or run the open-source convex-backend themselves. Hosted plans charge for seats and usage above the included allowances. Early-stage startups can apply for up to a year of Convex Professional free.",
+    "keyFeatures": [
+      "Reactive TypeScript database",
+      "Server functions and scheduling",
+      "Realtime sync to clients",
+      "Authentication integrations",
+      "Open-source self-hosted backend"
     ]
   },
   "datadog": {
@@ -712,6 +763,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email sequences",
       "Marketing automation",
       "WordPress integrations"
+    ]
+  },
+  "fly-io": {
+    "name": "Fly.io",
+    "website": "https://fly.io",
+    "pricingUrl": "https://fly.io/startups/",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Fly.io runs apps in fast-booting VMs close to users, with managed Postgres, volumes, object storage, private networking and usage-based billing.",
+    "description": "Fly.io runs apps in fast-booting VMs close to users, with managed Postgres, volumes, object storage, private networking and usage-based billing.",
+    "longDescription": "Fly.io deploys Docker images as hardware-isolated microVMs called Machines, placed in regions near your users, and bills them by the second so idle Machines can stop. The platform adds managed Postgres, NVMe volumes, S3-compatible object storage, Redis and private networking between apps. Pricing is usage-based rather than per seat. Startups can apply for credits of up to $1,000, $25,000 or $100,000 depending on how they are funded.",
+    "keyFeatures": [
+      "Fly Machines microVMs in many regions",
+      "Managed Postgres",
+      "Volumes and object storage",
+      "Private networking and global routing",
+      "Per-second billing"
     ]
   },
   "flyingpress": {
@@ -1224,6 +1292,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Supported writing integrations"
     ]
   },
+  "livekit-cloud": {
+    "name": "LiveKit",
+    "website": "https://livekit.com",
+    "pricingUrl": "https://livekit.com/startups",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "LiveKit is an open-source realtime platform and cloud for voice, video and AI agents, with hosted agents, telephony, observability and inference.",
+    "description": "LiveKit is an open-source realtime platform and cloud for voice, video and AI agents, with hosted agents, telephony, observability and inference.",
+    "longDescription": "LiveKit provides an open-source media server and an agents framework for building realtime voice, video and physical AI applications, plus LiveKit Cloud to host them. Cloud plans add hosted agents, telephony, observability and inference, with usage billed on top of a plan fee. The Scale plan carries a $500 monthly fee. Early-stage AI startups can apply for a $23K Startup Program package that waives that fee for a year and adds Cloud and inference credits.",
+    "keyFeatures": [
+      "Open-source WebRTC media server",
+      "Hosted voice and video AI agents",
+      "Telephony integration",
+      "Observability for sessions",
+      "SDKs for web, mobile and servers"
+    ]
+  },
   "mailchimp": {
     "name": "Mailchimp",
     "website": "https://mailchimp.com",
@@ -1443,6 +1528,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Code nodes",
       "Self-hosting option",
       "Execution-based pricing"
+    ]
+  },
+  "neon": {
+    "name": "Neon",
+    "website": "https://neon.com",
+    "pricingUrl": "https://neon.com/startups",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Neon is serverless Postgres with autoscaling, branching and instant restore, now part of Databricks, with a free plan and usage-based paid plans.",
+    "description": "Neon is serverless Postgres with autoscaling, branching and instant restore, now part of Databricks, with a free plan and usage-based paid plans.",
+    "longDescription": "Neon separates storage from compute so Postgres databases can scale to zero, autoscale with traffic and branch instantly, which suits preview environments and AI app builders that create many databases. It also offers instant restore, vector search and managed authentication. Neon is now part of Databricks. Paid plans are billed on usage, and startups can apply through the Databricks Startup Program for up to $200K in credits.",
+    "keyFeatures": [
+      "Serverless Postgres with autoscaling",
+      "Database branching per pull request",
+      "Instant restore",
+      "Vector and full-text search",
+      "Free plan"
     ]
   },
   "netlify": {
@@ -1713,6 +1815,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "SERP analysis",
       "Backlink monitoring",
       "Website Audit"
+    ]
+  },
+  "resend": {
+    "name": "Resend",
+    "website": "https://resend.com",
+    "pricingUrl": "https://resend.com/nonprofits",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Resend is an email API for developers, with official SDKs, React Email, broadcasts, automations, inbound email and webhooks.",
+    "description": "Resend is an email API for developers, with official SDKs, React Email, broadcasts, automations, inbound email and webhooks.",
+    "longDescription": "Resend provides an API for sending transactional email, with official SDKs for Node.js, Python, Ruby, PHP, Go, Rust, Java and .NET, and React Email for building templates as components. It has grown to include broadcasts, audiences, automations, inbound email and dedicated IPs. Plans are tiered by sending volume, with a free tier for small projects. Registered nonprofits can apply for 50% off paid plans.",
+    "keyFeatures": [
+      "Transactional email API",
+      "Official SDKs in 9 languages",
+      "React Email templates",
+      "Broadcasts and automations",
+      "Inbound email and webhooks"
     ]
   },
   "riverside-fm": {
@@ -2138,6 +2257,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Templates and brand kits"
     ]
   },
+  "tailscale": {
+    "name": "Tailscale",
+    "website": "https://tailscale.com",
+    "pricingUrl": "https://tailscale.com/startup-program",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Tailscale is a WireGuard-based private network that connects devices, servers and cloud workloads with identity-based access controls.",
+    "description": "Tailscale is a WireGuard-based private network that connects devices, servers and cloud workloads with identity-based access controls.",
+    "longDescription": "Tailscale builds a private network between laptops, servers, containers and cloud resources on top of WireGuard, so teams can reach internal services without a traditional VPN concentrator. Access rules follow user and device identity, and the platform extends to Kubernetes, CI/CD runners, privileged access and AI agent connectivity. A free personal plan suits individuals, while companies pay for business plans. Early-stage startups can apply for a full year of a business plan at no cost.",
+    "keyFeatures": [
+      "WireGuard mesh networking",
+      "Identity-based access controls",
+      "Kubernetes and CI/CD connectivity",
+      "Privileged access management",
+      "Free personal plan"
+    ]
+  },
   "text-blaze": {
     "name": "Text Blaze",
     "website": "https://blaze.today",
@@ -2237,6 +2373,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflow automation",
       "Workspace views",
       "Project integrations"
+    ]
+  },
+  "turso": {
+    "name": "Turso",
+    "website": "https://turso.tech",
+    "pricingUrl": "https://turso.tech/pricing",
+    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Turso is a SQLite-compatible database platform for many small databases, with embedded replicas, sync and a free plan; it is now part of Supabase.",
+    "description": "Turso is a SQLite-compatible database platform for many small databases, with embedded replicas, sync and a free plan; it is now part of Supabase.",
+    "longDescription": "Turso builds on libSQL, a fork of SQLite, so teams can create very large numbers of lightweight databases, for example one per user or per tenant, and sync them to the edge or into the app. Paid plans add storage, rows read and written, point-in-time restore and compliance features. Turso is now part of Supabase. Yearly billing reduces the monthly price of each paid plan, and venture-backed startups can apply for credits.",
+    "keyFeatures": [
+      "SQLite-compatible databases",
+      "Many databases per account",
+      "Embedded replicas and sync",
+      "Point-in-time restore",
+      "Free plan"
     ]
   },
   "typeform": {

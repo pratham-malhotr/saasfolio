@@ -29,7 +29,7 @@ export default async function BrandsPage({ searchParams }: { searchParams: Promi
   const catalog = getBrandDirectory();
   const brands = await includeApprovedBrands(catalog);
   return <article className="market-page brand-page">
-    <JsonLd data={collectionSchema(title, description, "/brands", catalog.map(brand => ({ name: brand.name, path: brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}` })))} />
+    <JsonLd data={collectionSchema(title, description, "/brands", catalog.filter(brand => !brand.listed).map(brand => ({ name: brand.name, path: brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}` })))} />
     <header className="market-intro">
       <div className="market-shell market-intro-inner">
         <div>

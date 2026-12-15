@@ -166,7 +166,7 @@ export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
     const initial = entry.name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
     brands.set(entry.slug, { slug: entry.slug, name: entry.name, website, category: category.name, categorySlug: category.slug,
       description: entry.description, pricingModel, letter: /^[A-Z]$/.test(initial) ? initial : "#", codeCount: 0,
-      hasFreeOption: false, hasOffer: false, hasGuide: false, submitted: true, sponsored: entry.sponsored === true });
+      hasFreeOption: false, hasOffer: false, hasGuide: false, listed: false, submitted: true, sponsored: entry.sponsored === true });
   }
   return [...brands.values()].sort((left, right) => left.name.localeCompare(right.name, "en", { sensitivity: "base" }));
 }
