@@ -1,0 +1,817 @@
+# Brands for the /brands directory: Name|https://official-site|category-slug
+# Each row is listed only after scripts/verify-directory-listings.mjs confirms the
+# official site is live, identifies as the brand and publishes its own description.
+# Rows already in the catalog (same slug or domain) are skipped automatically.
+# AI tools
+Anthropic|https://www.anthropic.com|ai-tools
+Perplexity|https://www.perplexity.ai|ai-tools
+Mistral AI|https://mistral.ai|ai-tools
+Cohere|https://cohere.com|ai-tools
+Hugging Face|https://huggingface.co|ai-tools
+Replicate|https://replicate.com|ai-tools
+Together AI|https://www.together.ai|ai-tools
+Groq|https://groq.com|ai-tools
+Fireworks AI|https://fireworks.ai|ai-tools
+OpenRouter|https://openrouter.ai|ai-tools
+Midjourney|https://www.midjourney.com|ai-tools
+Runway|https://runwayml.com|ai-tools
+Pika|https://pika.art|ai-tools
+Luma AI|https://lumalabs.ai|ai-tools
+Ideogram|https://ideogram.ai|ai-tools
+Leonardo AI|https://leonardo.ai|ai-tools
+Krea|https://www.krea.ai|ai-tools
+Suno|https://suno.com|ai-tools
+Udio|https://www.udio.com|ai-tools
+Character.AI|https://character.ai|ai-tools
+Poe|https://poe.com|ai-tools
+You.com|https://you.com|ai-tools
+Phind|https://www.phind.com|ai-tools
+Cursor|https://cursor.com|ai-tools
+Windsurf|https://windsurf.com|ai-tools
+Codeium|https://codeium.com|ai-tools
+Tabnine|https://www.tabnine.com|ai-tools
+Replit|https://replit.com|ai-tools
+Lovable|https://lovable.dev|ai-tools
+Bolt|https://bolt.new|ai-tools
+v0|https://v0.app|ai-tools
+Copy.ai|https://www.copy.ai|ai-tools
+Writesonic|https://writesonic.com|ai-tools
+Rytr|https://rytr.me|ai-tools
+QuillBot|https://quillbot.com|ai-tools
+Wordtune|https://www.wordtune.com|ai-tools
+Writer|https://writer.com|ai-tools
+Tome|https://tome.app|ai-tools
+Gamma|https://gamma.app|ai-tools
+Beautiful.ai|https://www.beautiful.ai|ai-tools
+Synthflow|https://synthflow.ai|ai-tools
+Vapi|https://vapi.ai|ai-tools
+Retell AI|https://www.retellai.com|ai-tools
+Bland AI|https://www.bland.ai|ai-tools
+Deepgram|https://deepgram.com|ai-tools
+AssemblyAI|https://www.assemblyai.com|ai-tools
+Speechmatics|https://www.speechmatics.com|ai-tools
+Murf AI|https://murf.ai|ai-tools
+Play.ht|https://play.ht|ai-tools
+Lindy|https://www.lindy.ai|ai-tools
+Relevance AI|https://relevanceai.com|ai-tools
+Dust|https://dust.tt|ai-tools
+Glean|https://www.glean.com|ai-tools
+Harvey|https://www.harvey.ai|ai-tools
+Pinecone|https://www.pinecone.io|ai-tools
+Weaviate|https://weaviate.io|ai-tools
+Qdrant|https://qdrant.tech|ai-tools
+Chroma|https://www.trychroma.com|ai-tools
+LlamaIndex|https://www.llamaindex.ai|ai-tools
+Langfuse|https://langfuse.com|ai-tools
+Helicone|https://www.helicone.ai|ai-tools
+Weights & Biases|https://wandb.ai|ai-tools
+Scale AI|https://scale.com|ai-tools
+Labelbox|https://labelbox.com|ai-tools
+Descript Overdub|https://www.descript.com|ai-tools
+Captions|https://www.captions.ai|ai-tools
+Opus Clip|https://www.opus.pro|ai-tools
+Submagic|https://www.submagic.co|ai-tools
+Pictory|https://pictory.ai|ai-tools
+InVideo|https://invideo.io|ai-tools
+D-ID|https://www.d-id.com|ai-tools
+Remove.bg|https://www.remove.bg|ai-tools
+Clipdrop|https://clipdrop.co|ai-tools
+Magnific|https://magnific.ai|ai-tools
+Napkin AI|https://www.napkin.ai|ai-tools
+NotebookLM|https://notebooklm.google|ai-tools
+Mem|https://get.mem.ai|ai-tools
+Superhuman|https://superhuman.com|ai-tools
+Perplexity Comet|https://www.perplexity.ai/comet|ai-tools
+# Marketing
+Semrush|https://www.semrush.com|marketing
+SE Ranking|https://seranking.com|marketing
+Mangools|https://mangools.com|marketing
+Ubersuggest|https://neilpatel.com/ubersuggest/|marketing
+SpyFu|https://www.spyfu.com|marketing
+Screaming Frog|https://www.screamingfrog.co.uk|marketing
+Sitebulb|https://sitebulb.com|marketing
+Clearscope|https://www.clearscope.io|marketing
+MarketMuse|https://www.marketmuse.com|marketing
+Frase|https://www.frase.io|marketing
+NeuronWriter|https://neuronwriter.com|marketing
+BuzzSumo|https://buzzsumo.com|marketing
+Brand24|https://brand24.com|marketing
+Mention|https://mention.com|marketing
+Later|https://later.com|marketing
+Sendible|https://www.sendible.com|marketing
+Agorapulse|https://www.agorapulse.com|marketing
+SocialBee|https://socialbee.com|marketing
+Metricool|https://metricool.com|marketing
+Publer|https://publer.com|marketing
+Typefully|https://typefully.com|marketing
+Taplio|https://taplio.com|marketing
+Klaviyo|https://www.klaviyo.com|marketing
+Omnisend|https://www.omnisend.com|marketing
+Brevo|https://www.brevo.com|marketing
+Moosend|https://moosend.com|marketing
+GetResponse|https://www.getresponse.com|marketing
+AWeber|https://www.aweber.com|marketing
+Drip|https://www.drip.com|marketing
+Campaign Monitor|https://www.campaignmonitor.com|marketing
+Constant Contact|https://www.constantcontact.com|marketing
+Substack|https://substack.com|marketing
+Loops|https://loops.so|marketing
+Sender|https://www.sender.net|marketing
+Unbounce|https://unbounce.com|marketing
+Instapage|https://instapage.com|marketing
+Leadpages|https://www.leadpages.com|marketing
+ClickFunnels|https://www.clickfunnels.com|marketing
+Systeme.io|https://systeme.io|marketing
+OptinMonster|https://optinmonster.com|marketing
+Sumo|https://sumo.com|marketing
+Hotjar|https://www.hotjar.com|marketing
+Crazy Egg|https://www.crazyegg.com|marketing
+VWO|https://vwo.com|marketing
+Optimizely|https://www.optimizely.com|marketing
+Bitly|https://bitly.com|marketing
+Rebrandly|https://www.rebrandly.com|marketing
+Dub|https://dub.co|marketing
+Linktree|https://linktr.ee|marketing
+Beacons|https://beacons.ai|marketing
+Kajabi|https://kajabi.com|marketing
+Teachable|https://teachable.com|marketing
+Thinkific|https://www.thinkific.com|marketing
+Podia|https://www.podia.com|marketing
+Circle|https://circle.so|marketing
+Skool|https://www.skool.com|marketing
+Mighty Networks|https://www.mightynetworks.com|marketing
+Gumroad|https://gumroad.com|marketing
+Lemon Squeezy|https://www.lemonsqueezy.com|marketing
+Rewardful|https://www.rewardful.com|marketing
+PartnerStack|https://partnerstack.com|marketing
+Impact.com|https://impact.com|marketing
+Tolt|https://tolt.com|marketing
+SparkLoop|https://sparkloop.app|marketing
+Podcastle|https://podcastle.ai|marketing
+Transistor|https://transistor.fm|marketing
+Buzzsprout|https://www.buzzsprout.com|marketing
+Captivate|https://www.captivate.fm|marketing
+Vidyard|https://www.vidyard.com|marketing
+Wistia|https://wistia.com|marketing
+Vimeo|https://vimeo.com|marketing
+StreamYard|https://streamyard.com|marketing
+Restream|https://restream.io|marketing
+Senja|https://senja.io|marketing
+Testimonial.to|https://testimonial.to|marketing
+Trustpilot|https://business.trustpilot.com|marketing
+Yotpo|https://www.yotpo.com|marketing
+# CRM & sales
+Close|https://www.close.com|crm-sales
+Attio|https://attio.com|crm-sales
+Folk|https://www.folk.app|crm-sales
+Copper|https://www.copper.com|crm-sales
+Freshsales|https://www.freshworks.com/crm/sales/|crm-sales
+Zoho CRM|https://www.zoho.com/crm/|crm-sales
+Keap|https://keap.com|crm-sales
+Nutshell|https://www.nutshell.com|crm-sales
+Capsule CRM|https://capsulecrm.com|crm-sales
+Less Annoying CRM|https://www.lessannoyingcrm.com|crm-sales
+Streak|https://www.streak.com|crm-sales
+Twenty|https://twenty.com|crm-sales
+Clay|https://www.clay.com|crm-sales
+ZoomInfo|https://www.zoominfo.com|crm-sales
+Lusha|https://www.lusha.com|crm-sales
+Hunter|https://hunter.io|crm-sales
+Snov.io|https://snov.io|crm-sales
+Instantly|https://instantly.ai|crm-sales
+Smartlead|https://www.smartlead.ai|crm-sales
+Reply.io|https://reply.io|crm-sales
+Outreach|https://www.outreach.io|crm-sales
+Salesloft|https://www.salesloft.com|crm-sales
+Gong|https://www.gong.io|crm-sales
+Chorus|https://www.zoominfo.com/products/chorus|crm-sales
+Seamless.AI|https://seamless.ai|crm-sales
+RocketReach|https://rocketreach.co|crm-sales
+Dripify|https://dripify.io|crm-sales
+Expandi|https://expandi.io|crm-sales
+Waalaxy|https://www.waalaxy.com|crm-sales
+PandaDoc|https://www.pandadoc.com|crm-sales
+Proposify|https://www.proposify.com|crm-sales
+Qwilr|https://qwilr.com|crm-sales
+DocuSign|https://www.docusign.com|crm-sales
+Dropbox Sign|https://sign.dropbox.com|crm-sales
+SignWell|https://www.signwell.com|crm-sales
+Chili Piper|https://www.chilipiper.com|crm-sales
+SavvyCal|https://savvycal.com|crm-sales
+Zendesk Sell|https://www.zendesk.com/sell/|crm-sales
+Crisp|https://crisp.chat|crm-sales
+Tidio|https://www.tidio.com|crm-sales
+LiveChat|https://www.livechat.com|crm-sales
+Front|https://front.com|crm-sales
+Gorgias|https://www.gorgias.com|crm-sales
+Kustomer|https://www.kustomer.com|crm-sales
+Gladly|https://www.gladly.com|crm-sales
+Groove|https://www.groovehq.com|crm-sales
+Plain|https://www.plain.com|crm-sales
+Pylon|https://www.usepylon.com|crm-sales
+Aircall|https://aircall.io|crm-sales
+Dialpad|https://www.dialpad.com|crm-sales
+RingCentral|https://www.ringcentral.com|crm-sales
+JustCall|https://justcall.io|crm-sales
+CloudTalk|https://www.cloudtalk.io|crm-sales
+OpenPhone|https://www.openphone.com|crm-sales
+# Developer tools
+Bitwarden Secrets Manager|https://bitwarden.com/products/secrets-manager/|dev-tools
+Doppler|https://www.doppler.com|dev-tools
+Infisical|https://infisical.com|dev-tools
+LaunchDarkly|https://launchdarkly.com|dev-tools
+Statsig|https://www.statsig.com|dev-tools
+GrowthBook|https://www.growthbook.io|dev-tools
+Unleash|https://www.getunleash.io|dev-tools
+Flagsmith|https://www.flagsmith.com|dev-tools
+CircleCI|https://circleci.com|dev-tools
+Buildkite|https://buildkite.com|dev-tools
+Depot|https://depot.dev|dev-tools
+Bitrise|https://bitrise.io|dev-tools
+Codemagic|https://codemagic.io|dev-tools
+Expo|https://expo.dev|dev-tools
+Nx|https://nx.dev|dev-tools
+Turborepo|https://turborepo.com|dev-tools
+Graphite|https://graphite.dev|dev-tools
+Greptile|https://www.greptile.com|dev-tools
+Snyk|https://snyk.io|dev-tools
+Socket|https://socket.dev|dev-tools
+Semgrep|https://semgrep.dev|dev-tools
+SonarQube|https://www.sonarsource.com/products/sonarqube/|dev-tools
+Codecov|https://about.codecov.io|dev-tools
+Chromatic|https://www.chromatic.com|dev-tools
+Storybook|https://storybook.js.org|dev-tools
+Cypress|https://www.cypress.io|dev-tools
+Playwright|https://playwright.dev|dev-tools
+LambdaTest|https://www.lambdatest.com|dev-tools
+Sauce Labs|https://saucelabs.com|dev-tools
+QA Wolf|https://www.qawolf.com|dev-tools
+Mabl|https://www.mabl.com|dev-tools
+Insomnia|https://insomnia.rest|dev-tools
+Hoppscotch|https://hoppscotch.com|dev-tools
+Bruno|https://www.usebruno.com|dev-tools
+Stoplight|https://stoplight.io|dev-tools
+ReadMe|https://readme.com|dev-tools
+Mintlify|https://www.mintlify.com|dev-tools
+GitBook|https://www.gitbook.com|dev-tools
+Docusaurus|https://docusaurus.io|dev-tools
+Speakeasy|https://www.speakeasy.com|dev-tools
+Stainless|https://www.stainless.com|dev-tools
+Kong|https://konghq.com|dev-tools
+Tyk|https://tyk.io|dev-tools
+Svix|https://www.svix.com|dev-tools
+Hookdeck|https://hookdeck.com|dev-tools
+Inngest|https://www.inngest.com|dev-tools
+Trigger.dev|https://trigger.dev|dev-tools
+Temporal|https://temporal.io|dev-tools
+Upstash|https://upstash.com|dev-tools
+Redis|https://redis.io|dev-tools
+Aiven|https://aiven.io|dev-tools
+Xata|https://xata.io|dev-tools
+Prisma|https://www.prisma.io|dev-tools
+Drizzle|https://orm.drizzle.team|dev-tools
+Hasura|https://hasura.io|dev-tools
+Appwrite|https://appwrite.io|dev-tools
+Nhost|https://nhost.io|dev-tools
+Firebase|https://firebase.google.com|dev-tools
+Clerk|https://clerk.com|dev-tools
+WorkOS|https://workos.com|dev-tools
+Stytch|https://stytch.com|dev-tools
+Kinde|https://kinde.com|dev-tools
+Descope|https://www.descope.com|dev-tools
+FusionAuth|https://fusionauth.io|dev-tools
+Algolia|https://www.algolia.com|dev-tools
+Typesense|https://typesense.org|dev-tools
+Meilisearch|https://www.meilisearch.com|dev-tools
+Elastic|https://www.elastic.co|dev-tools
+Cloudinary|https://cloudinary.com|dev-tools
+ImageKit|https://imagekit.io|dev-tools
+Uploadcare|https://uploadcare.com|dev-tools
+Mux|https://www.mux.com|dev-tools
+Twilio|https://www.twilio.com|dev-tools
+Vonage|https://www.vonage.com|dev-tools
+Plivo|https://www.plivo.com|dev-tools
+MessageBird|https://bird.com|dev-tools
+Postmark|https://postmarkapp.com|dev-tools
+SendGrid|https://sendgrid.com|dev-tools
+Mailgun|https://www.mailgun.com|dev-tools
+Mailtrap|https://mailtrap.io|dev-tools
+Amazon SES|https://aws.amazon.com/ses/|dev-tools
+Knock|https://knock.app|dev-tools
+Novu|https://novu.co|dev-tools
+OneSignal|https://onesignal.com|dev-tools
+Pusher|https://pusher.com|dev-tools
+Ably|https://ably.com|dev-tools
+Liveblocks|https://liveblocks.io|dev-tools
+Stream|https://getstream.io|dev-tools
+Sendbird|https://sendbird.com|dev-tools
+Agora|https://www.agora.io|dev-tools
+Daily|https://www.daily.co|dev-tools
+Mapbox|https://www.mapbox.com|dev-tools
+Retool|https://retool.com|dev-tools
+Appsmith|https://www.appsmith.com|dev-tools
+Budibase|https://budibase.com|dev-tools
+ToolJet|https://www.tooljet.com|dev-tools
+Bubble|https://bubble.io|dev-tools
+FlutterFlow|https://www.flutterflow.io|dev-tools
+Glide|https://www.glideapps.com|dev-tools
+Softr|https://www.softr.io|dev-tools
+Adalo|https://www.adalo.com|dev-tools
+Xano|https://www.xano.com|dev-tools
+WeWeb|https://www.weweb.io|dev-tools
+Pipedream|https://pipedream.com|dev-tools
+Activepieces|https://www.activepieces.com|dev-tools
+Tray.ai|https://tray.ai|dev-tools
+Workato|https://www.workato.com|dev-tools
+Pabbly Connect|https://www.pabbly.com/connect/|dev-tools
+Grafana Cloud|https://grafana.com|dev-tools
+New Relic|https://newrelic.com|dev-tools
+Honeycomb|https://www.honeycomb.io|dev-tools
+Better Stack|https://betterstack.com|dev-tools
+Axiom|https://axiom.co|dev-tools
+Highlight|https://www.highlight.io|dev-tools
+LogRocket|https://logrocket.com|dev-tools
+Rollbar|https://rollbar.com|dev-tools
+Bugsnag|https://www.bugsnag.com|dev-tools
+Raygun|https://raygun.com|dev-tools
+PagerDuty|https://www.pagerduty.com|dev-tools
+Opsgenie|https://www.atlassian.com/software/opsgenie|dev-tools
+UptimeRobot|https://uptimerobot.com|dev-tools
+Pingdom|https://www.pingdom.com|dev-tools
+StatusPage|https://www.atlassian.com/software/statuspage|dev-tools
+Instatus|https://instatus.com|dev-tools
+Cronitor|https://cronitor.io|dev-tools
+Docker|https://www.docker.com|dev-tools
+Gitpod|https://www.gitpod.io|dev-tools
+CodeSandbox|https://codesandbox.io|dev-tools
+StackBlitz|https://stackblitz.com|dev-tools
+Warp|https://www.warp.dev|dev-tools
+Raycast|https://www.raycast.com|dev-tools
+Zed|https://zed.dev|dev-tools
+Sourcegraph|https://sourcegraph.com|dev-tools
+Bitbucket|https://bitbucket.org|dev-tools
+Terraform Cloud|https://www.hashicorp.com/products/terraform|dev-tools
+Pulumi|https://www.pulumi.com|dev-tools
+Spacelift|https://spacelift.io|dev-tools
+env0|https://www.env0.com|dev-tools
+# Design
+Canva Pro|https://www.canva.com|design
+Penpot|https://penpot.app|design
+Framer Motion|https://motion.dev|design
+Spline|https://spline.design|design
+Rive|https://rive.app|design
+LottieFiles|https://lottiefiles.com|design
+Uizard|https://uizard.io|design
+Relume|https://www.relume.io|design
+Visily|https://www.visily.ai|design
+Balsamiq|https://balsamiq.com|design
+Whimsical|https://whimsical.com|design
+Lucid|https://www.lucidchart.com|design
+Excalidraw|https://excalidraw.com|design
+tldraw|https://www.tldraw.com|design
+Pitch|https://pitch.com|design
+Prezi|https://prezi.com|design
+Visme|https://www.visme.co|design
+Piktochart|https://piktochart.com|design
+VistaCreate|https://create.vista.com|design
+Kittl|https://www.kittl.com|design
+Affinity|https://www.affinity.studio|design
+Pixelmator Pro|https://www.pixelmator.com/pro/|design
+Photopea|https://www.photopea.com|design
+Coolors|https://coolors.co|design
+Iconify|https://iconify.design|design
+Noun Project|https://thenounproject.com|design
+Unsplash+|https://unsplash.com/plus|design
+Envato|https://elements.envato.com|design
+Creative Market|https://creativemarket.com|design
+Storyset|https://storyset.com|design
+Zeplin|https://zeplin.io|design
+Maze|https://maze.co|design
+UserTesting|https://www.usertesting.com|design
+Lyssna|https://www.lyssna.com|design
+Dovetail|https://dovetail.com|design
+Webflow Enterprise|https://webflow.com/enterprise|design
+Wix Studio|https://www.wix.com/studio|design
+Squarespace Domains|https://domains.squarespace.com|design
+Readymag|https://readymag.com|design
+Tilda|https://tilda.cc|design
+Dorik|https://dorik.com|design
+Durable|https://durable.co|design
+Hostinger Website Builder|https://www.hostinger.com/website-builder|design
+Elementor|https://elementor.com|design
+Divi|https://www.elegantthemes.com/gallery/divi/|design
+Bricks Builder|https://bricksbuilder.io|design
+Kadence|https://www.kadencewp.com|design
+GeneratePress|https://generatepress.com|design
+Astra|https://wpastra.com|design
+# Analytics
+Google Analytics|https://marketingplatform.google.com/about/analytics/|analytics
+Fathom Analytics|https://usefathom.com|analytics
+Simple Analytics|https://www.simpleanalytics.com|analytics
+Pirsch|https://pirsch.io|analytics
+GoatCounter|https://www.goatcounter.com|analytics
+Matomo|https://matomo.org|analytics
+Heap|https://www.heap.io|analytics
+Pendo|https://www.pendo.io|analytics
+FullStory|https://www.fullstory.com|analytics
+Smartlook|https://www.smartlook.com|analytics
+Microsoft Clarity|https://clarity.microsoft.com|analytics
+Segment|https://segment.com|analytics
+RudderStack|https://www.rudderstack.com|analytics
+Snowplow|https://snowplow.io|analytics
+June|https://june.so|analytics
+ChartMogul|https://chartmogul.com|analytics
+ProfitWell|https://www.paddle.com/profitwell-metrics|analytics
+Databox|https://databox.com|analytics
+Geckoboard|https://www.geckoboard.com|analytics
+Looker Studio|https://lookerstudio.google.com|analytics
+Metabase|https://www.metabase.com|analytics
+Hex|https://hex.tech|analytics
+Mode|https://mode.com|analytics
+Tableau|https://www.tableau.com|analytics
+Power BI|https://www.microsoft.com/en-us/power-platform/products/power-bi|analytics
+Sigma Computing|https://www.sigmacomputing.com|analytics
+Preset|https://preset.io|analytics
+Lightdash|https://www.lightdash.com|analytics
+Fivetran|https://www.fivetran.com|analytics
+Airbyte|https://airbyte.com|analytics
+dbt|https://www.getdbt.com|analytics
+Snowflake|https://www.snowflake.com|analytics
+Databricks|https://www.databricks.com|analytics
+BigQuery|https://cloud.google.com/bigquery|analytics
+ClickHouse|https://clickhouse.com|analytics
+MotherDuck|https://motherduck.com|analytics
+Tinybird|https://www.tinybird.co|analytics
+Supermetrics|https://supermetrics.com|analytics
+Whatagraph|https://whatagraph.com|analytics
+AgencyAnalytics|https://agencyanalytics.com|analytics
+Similarweb|https://www.similarweb.com|analytics
+SparkToro|https://sparktoro.com|analytics
+Typeform Analytics|https://www.typeform.com|analytics
+SurveyMonkey|https://www.surveymonkey.com|analytics
+Tally|https://tally.so|analytics
+Qualtrics|https://www.qualtrics.com|analytics
+Hotjar Surveys|https://www.hotjar.com/surveys/|analytics
+Fillout|https://www.fillout.com|analytics
+Paperform|https://paperform.co|analytics
+Formstack|https://www.formstack.com|analytics
+Google Forms|https://www.google.com/forms/about/|analytics
+# Hosting
+Render|https://render.com|hosting
+Koyeb|https://www.koyeb.com|hosting
+Northflank|https://northflank.com|hosting
+Coolify Cloud|https://coolify.io|hosting
+Linode|https://www.linode.com|hosting
+Vultr|https://www.vultr.com|hosting
+Hetzner|https://www.hetzner.com|hosting
+OVHcloud|https://www.ovhcloud.com|hosting
+Scaleway|https://www.scaleway.com|hosting
+UpCloud|https://upcloud.com|hosting
+Bluehost|https://www.bluehost.com|hosting
+HostGator|https://www.hostgator.com|hosting
+DreamHost|https://www.dreamhost.com|hosting
+A2 Hosting|https://www.a2hosting.com|hosting
+InMotion Hosting|https://www.inmotionhosting.com|hosting
+GreenGeeks|https://www.greengeeks.com|hosting
+WP Engine|https://wpengine.com|hosting
+Flywheel|https://getflywheel.com|hosting
+Pressable|https://pressable.com|hosting
+Rocket.net|https://rocket.net|hosting
+WordPress.com|https://wordpress.com|hosting
+Hostwinds|https://www.hostwinds.com|hosting
+ScalaHosting|https://www.scalahosting.com|hosting
+Liquid Web|https://www.liquidweb.com|hosting
+Nexcess|https://www.nexcess.net|hosting
+IONOS|https://www.ionos.com|hosting
+GoDaddy|https://www.godaddy.com|hosting
+Porkbun|https://porkbun.com|hosting
+Dynadot|https://www.dynadot.com|hosting
+Spaceship|https://www.spaceship.com|hosting
+Cloudflare Registrar|https://www.cloudflare.com/products/registrar/|hosting
+Bunny.net|https://bunny.net|hosting
+Fastly|https://www.fastly.com|hosting
+Akamai|https://www.akamai.com|hosting
+Backblaze|https://www.backblaze.com|hosting
+Wasabi|https://wasabi.com|hosting
+Tigris|https://www.tigrisdata.com|hosting
+Deno Deploy|https://deno.com/deploy|hosting
+Firebase Hosting|https://firebase.google.com/products/hosting|hosting
+GitHub Pages|https://pages.github.com|hosting
+Surge|https://surge.sh|hosting
+Zeabur|https://zeabur.com|hosting
+Sevalla|https://sevalla.com|hosting
+Laravel Forge|https://forge.laravel.com|hosting
+Ploi|https://ploi.io|hosting
+RunCloud|https://runcloud.io|hosting
+SpinupWP|https://spinupwp.com|hosting
+Plesk|https://www.plesk.com|hosting
+cPanel|https://cpanel.net|hosting
+# Finance
+Stripe|https://stripe.com|finance
+Paddle|https://www.paddle.com|finance
+Chargebee|https://www.chargebee.com|finance
+Recurly|https://recurly.com|finance
+Maxio|https://www.maxio.com|finance
+Lago|https://www.getlago.com|finance
+Orb|https://www.withorb.com|finance
+PayPal|https://www.paypal.com|finance
+Square|https://squareup.com|finance
+Wise Business|https://wise.com/business/|finance
+Payoneer|https://www.payoneer.com|finance
+Mercury|https://mercury.com|finance
+Brex|https://www.brex.com|finance
+Ramp|https://ramp.com|finance
+Relay|https://relayfi.com|finance
+Novo|https://www.novo.co|finance
+Bluevine|https://www.bluevine.com|finance
+QuickBooks|https://quickbooks.intuit.com|finance
+FreshBooks|https://www.freshbooks.com|finance
+Wave|https://www.waveapps.com|finance
+Zoho Books|https://www.zoho.com/books/|finance
+Sage|https://www.sage.com|finance
+NetSuite|https://www.netsuite.com|finance
+Bench|https://www.bench.co|finance
+Pilot|https://pilot.com|finance
+Puzzle|https://puzzle.io|finance
+Gusto|https://gusto.com|finance
+Rippling|https://www.rippling.com|finance
+Deel|https://www.deel.com|finance
+Remote|https://remote.com|finance
+Oyster|https://www.oysterhr.com|finance
+Justworks|https://www.justworks.com|finance
+Bill.com|https://www.bill.com|finance
+Expensify|https://www.expensify.com|finance
+Navan|https://navan.com|finance
+Pleo|https://www.pleo.io|finance
+Spendesk|https://www.spendesk.com|finance
+Tipalti|https://tipalti.com|finance
+Invoice Ninja|https://invoiceninja.com|finance
+Bonsai|https://www.hellobonsai.com|finance
+HoneyBook|https://www.honeybook.com|finance
+Dubsado|https://www.dubsado.com|finance
+Carta|https://carta.com|finance
+Pulley|https://pulley.com|finance
+Stripe Atlas|https://stripe.com/atlas|finance
+Clerky|https://www.clerky.com|finance
+Firstbase|https://www.firstbase.io|finance
+Doola|https://www.doola.com|finance
+Avalara|https://www.avalara.com|finance
+TaxJar|https://www.taxjar.com|finance
+Quaderno|https://quaderno.io|finance
+# Productivity
+Obsidian|https://obsidian.md|productivity
+Evernote|https://evernote.com|productivity
+Bear|https://bear.app|productivity
+Craft|https://www.craft.do|productivity
+Logseq|https://logseq.com|productivity
+Roam Research|https://roamresearch.com|productivity
+Heptabase|https://heptabase.com|productivity
+Capacities|https://capacities.io|productivity
+Anytype|https://anytype.io|productivity
+Coda|https://coda.io|productivity
+Slite|https://slite.com|productivity
+Nuclino|https://www.nuclino.com|productivity
+Tettra|https://tettra.com|productivity
+Guru|https://www.getguru.com|productivity
+Notion Calendar|https://www.notion.com/product/calendar|productivity
+Sunsama|https://www.sunsama.com|productivity
+Akiflow Pro|https://akiflow.com|productivity
+TickTick|https://ticktick.com|productivity
+Things|https://culturedcode.com/things/|productivity
+Any.do|https://www.any.do|productivity
+Microsoft To Do|https://to-do.office.com|productivity
+Things 3|https://culturedcode.com/things/|productivity
+Cron|https://cron.com|productivity
+Vimcal|https://www.vimcal.com|productivity
+Clockwise|https://www.getclockwise.com|productivity
+Doodle|https://doodle.com|productivity
+Acuity Scheduling|https://acuityscheduling.com|productivity
+YouCanBookMe|https://youcanbook.me|productivity
+TidyCal|https://tidycal.com|productivity
+Zcal|https://zcal.co|productivity
+Slack|https://slack.com|productivity
+Microsoft Teams|https://www.microsoft.com/en-us/microsoft-teams/group-chat-software|productivity
+Discord|https://discord.com|productivity
+Mattermost|https://mattermost.com|productivity
+Rocket.Chat|https://www.rocket.chat|productivity
+Zulip|https://zulip.com|productivity
+Twist|https://twist.com|productivity
+Element|https://element.io|productivity
+Google Meet|https://meet.google.com|productivity
+Whereby|https://whereby.com|productivity
+Around|https://www.around.co|productivity
+Tuple|https://tuple.app|productivity
+Pop|https://pop.com|productivity
+Gather|https://www.gather.town|productivity
+Tella|https://www.tella.tv|productivity
+Screen Studio|https://screen.studio|productivity
+CleanShot X|https://cleanshot.com|productivity
+Snagit|https://www.techsmith.com/snagit/|productivity
+Camtasia|https://www.techsmith.com/camtasia/|productivity
+Cap|https://cap.so|productivity
+Arc|https://arc.net|productivity
+SetApp|https://setapp.com|productivity
+Alfred|https://www.alfredapp.com|productivity
+TextExpander|https://textexpander.com|productivity
+1Password Teams|https://1password.com/business|productivity
+LastPass|https://www.lastpass.com|productivity
+Dashlane|https://www.dashlane.com|productivity
+Proton|https://proton.me|productivity
+Fastmail|https://www.fastmail.com|productivity
+Hey|https://www.hey.com|productivity
+Spark Mail|https://sparkmailapp.com|productivity
+Shortwave|https://www.shortwave.com|productivity
+Missive|https://missiveapp.com|productivity
+SaneBox|https://www.sanebox.com|productivity
+Readwise|https://readwise.io|productivity
+Raindrop.io|https://raindrop.io|productivity
+Pocket|https://getpocket.com|productivity
+Instapaper|https://www.instapaper.com|productivity
+DeepL|https://www.deepl.com|productivity
+LanguageTool|https://languagetool.org|productivity
+ProWritingAid|https://prowritingaid.com|productivity
+Hemingway Editor|https://hemingwayapp.com|productivity
+Scrivener|https://www.literatureandlatte.com/scrivener/overview|productivity
+Ulysses|https://ulysses.app|productivity
+iA Writer|https://ia.net/writer|productivity
+Smallpdf|https://smallpdf.com|productivity
+iLovePDF|https://www.ilovepdf.com|productivity
+PDFelement|https://pdf.wondershare.com|productivity
+Adobe Acrobat|https://www.adobe.com/acrobat.html|productivity
+Box Notes|https://www.box.com/notes|productivity
+pCloud|https://www.pcloud.com|productivity
+Sync.com|https://www.sync.com|productivity
+Tresorit|https://tresorit.com|productivity
+OneDrive|https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage|productivity
+Google Drive|https://workspace.google.com/products/drive/|productivity
+WeTransfer|https://wetransfer.com|productivity
+Toggl Plan|https://toggl.com/plan/|productivity
+Clockify|https://clockify.me|productivity
+Harvest|https://www.getharvest.com|productivity
+Timely|https://www.timely.com|productivity
+RescueTime|https://www.rescuetime.com|productivity
+Hubstaff|https://hubstaff.com|productivity
+Time Doctor|https://www.timedoctor.com|productivity
+Rize|https://rize.io|productivity
+# Security
+NordLayer|https://nordlayer.com|security
+NordVPN|https://nordvpn.com|security
+Surfshark|https://surfshark.com|security
+ExpressVPN|https://www.expressvpn.com|security
+Proton VPN|https://protonvpn.com|security
+Mullvad|https://mullvad.net|security
+Twingate|https://www.twingate.com|security
+Cloudflare Zero Trust|https://www.cloudflare.com/zero-trust/|security
+Okta|https://www.okta.com|security
+JumpCloud|https://jumpcloud.com|security
+Keeper|https://www.keepersecurity.com|security
+NordPass|https://nordpass.com|security
+Passbolt|https://www.passbolt.com|security
+Vanta|https://www.vanta.com|security
+Drata|https://drata.com|security
+Secureframe|https://secureframe.com|security
+Sprinto|https://sprinto.com|security
+Thoropass|https://thoropass.com|security
+Kolide|https://www.kolide.com|security
+1Password Extended Access Management|https://1password.com/product/extended-access-management|security
+CrowdStrike|https://www.crowdstrike.com|security
+SentinelOne|https://www.sentinelone.com|security
+Malwarebytes|https://www.malwarebytes.com|security
+Bitdefender|https://www.bitdefender.com|security
+Norton|https://us.norton.com|security
+Kaspersky|https://www.kaspersky.com|security
+ESET|https://www.eset.com|security
+Wiz|https://www.wiz.io|security
+Orca Security|https://orca.security|security
+Aikido|https://www.aikido.dev|security
+GitGuardian|https://www.gitguardian.com|security
+Detectify|https://detectify.com|security
+Intruder|https://www.intruder.io|security
+HackerOne|https://www.hackerone.com|security
+Bugcrowd|https://www.bugcrowd.com|security
+Cloudflare WAF|https://www.cloudflare.com/application-services/products/waf/|security
+Sucuri|https://sucuri.net|security
+Wordfence|https://www.wordfence.com|security
+Patchstack|https://patchstack.com|security
+Let's Encrypt|https://letsencrypt.org|security
+SSL.com|https://www.ssl.com|security
+Termly|https://termly.io|security
+Iubenda|https://www.iubenda.com|security
+Cookiebot|https://www.cookiebot.com|security
+OneTrust|https://www.onetrust.com|security
+Osano|https://www.osano.com|security
+DeleteMe|https://joindeleteme.com|security
+Incogni|https://incogni.com|security
+SimpleLogin|https://simplelogin.io|security
+Tutanota|https://tuta.com|security
+# E-commerce
+Shopify Plus|https://www.shopify.com/plus|ecommerce
+BigCommerce|https://www.bigcommerce.com|ecommerce
+WooCommerce|https://woocommerce.com|ecommerce
+Wix eCommerce|https://www.wix.com/ecommerce/website|ecommerce
+Squarespace Commerce|https://www.squarespace.com/ecommerce-website|ecommerce
+Ecwid|https://www.ecwid.com|ecommerce
+Shift4Shop|https://www.shift4shop.com|ecommerce
+Volusion|https://www.volusion.com|ecommerce
+PrestaShop|https://prestashop.com|ecommerce
+Magento|https://business.adobe.com/products/magento/magento-commerce.html|ecommerce
+Saleor|https://saleor.io|ecommerce
+Medusa|https://medusajs.com|ecommerce
+Swell|https://www.swell.is|ecommerce
+Sellfy|https://sellfy.com|ecommerce
+Payhip|https://payhip.com|ecommerce
+SendOwl|https://www.sendowl.com|ecommerce
+ThriveCart|https://thrivecart.com|ecommerce
+SamCart|https://www.samcart.com|ecommerce
+Shopify POS|https://www.shopify.com/pos|ecommerce
+Printful|https://www.printful.com|ecommerce
+Printify|https://printify.com|ecommerce
+Gelato|https://www.gelato.com|ecommerce
+Spocket|https://www.spocket.co|ecommerce
+DSers|https://www.dsers.com|ecommerce
+Zendrop|https://www.zendrop.com|ecommerce
+ShipStation|https://www.shipstation.com|ecommerce
+Shippo|https://goshippo.com|ecommerce
+EasyPost|https://www.easypost.com|ecommerce
+ShipBob|https://www.shipbob.com|ecommerce
+AfterShip|https://www.aftership.com|ecommerce
+Loop Returns|https://www.loopreturns.com|ecommerce
+ReCharge|https://getrecharge.com|ecommerce
+Smile.io|https://smile.io|ecommerce
+LoyaltyLion|https://loyaltylion.com|ecommerce
+Judge.me|https://judge.me|ecommerce
+Okendo|https://www.okendo.io|ecommerce
+Stamped|https://stamped.io|ecommerce
+Postscript|https://postscript.io|ecommerce
+Attentive|https://www.attentive.com|ecommerce
+Privy|https://www.privy.com|ecommerce
+Justuno|https://www.justuno.com|ecommerce
+Triple Whale|https://www.triplewhale.com|ecommerce
+Northbeam|https://www.northbeam.io|ecommerce
+Helium 10|https://www.helium10.com|ecommerce
+Jungle Scout|https://www.junglescout.com|ecommerce
+Sellerboard|https://sellerboard.com|ecommerce
+Etsy|https://www.etsy.com/sell|ecommerce
+Faire|https://www.faire.com|ecommerce
+Snipcart|https://snipcart.com|ecommerce
+Foxy.io|https://www.foxy.io|ecommerce
+# Project management
+Asana Business|https://asana.com/pricing|project-management
+Trello|https://trello.com|project-management
+Wrike|https://www.wrike.com|project-management
+Smartsheet|https://www.smartsheet.com|project-management
+Teamwork.com|https://www.teamwork.com|project-management
+Zoho Projects|https://www.zoho.com/projects/|project-management
+Height|https://height.app|project-management
+Shortcut|https://www.shortcut.com|project-management
+Plane|https://plane.so|project-management
+Taiga|https://taiga.io|project-management
+YouTrack|https://www.jetbrains.com/youtrack/|project-management
+Pivotal Tracker|https://www.pivotaltracker.com|project-management
+Productboard|https://www.productboard.com|project-management
+Aha!|https://www.aha.io|project-management
+Canny|https://canny.io|project-management
+Featurebase|https://www.featurebase.app|project-management
+Frill|https://frill.co|project-management
+Hive|https://hive.com|project-management
+Teamgantt|https://www.teamgantt.com|project-management
+GanttPRO|https://ganttpro.com|project-management
+Instagantt|https://www.instagantt.com|project-management
+ProofHub|https://www.proofhub.com|project-management
+Paymo|https://www.paymo.app|project-management
+Productive|https://productive.io|project-management
+Float|https://www.float.com|project-management
+Resource Guru|https://resourceguruapp.com|project-management
+Kantata|https://www.kantata.com|project-management
+Scoro|https://www.scoro.com|project-management
+Workamajig|https://www.workamajig.com|project-management
+Notion Projects|https://www.notion.com/product/projects|project-management
+Airtable Enterprise|https://www.airtable.com/enterprise|project-management
+Microsoft Planner|https://www.microsoft.com/en-us/microsoft-365/planner/microsoft-planner|project-management
+Lark|https://www.larksuite.com|project-management
+Quire|https://quire.io|project-management
+MeisterTask|https://www.meistertask.com|project-management
+Kanbanize|https://businessmap.io|project-management
+Planable|https://planable.io|project-management
+Filestage|https://filestage.io|project-management
+Ziflow|https://www.ziflow.com|project-management
+Markup.io|https://www.markup.io|project-management
+BugHerd|https://bugherd.com|project-management
+Marker.io|https://marker.io|project-management
+Userback|https://userback.io|project-management
+Loom for Teams|https://www.loom.com/business|project-management
+Range|https://www.range.co|project-management
+Geekbot|https://geekbot.com|project-management
+Status Hero|https://statushero.com|project-management
+Lattice|https://lattice.com|project-management
+15Five|https://www.15five.com|project-management
+Culture Amp|https://www.cultureamp.com|project-management
+BambooHR|https://www.bamboohr.com|project-management
+Personio|https://www.personio.com|project-management
+HiBob|https://www.hibob.com|project-management
+Workable|https://www.workable.com|project-management
+Greenhouse|https://www.greenhouse.com|project-management
+Lever|https://www.lever.co|project-management
+Ashby|https://www.ashbyhq.com|project-management
+Recruitee|https://recruitee.com|project-management
+Teamtailor|https://www.teamtailor.com|project-management

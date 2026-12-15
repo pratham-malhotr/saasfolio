@@ -54,7 +54,8 @@
     "test:browser:publisher": "node scripts/browser-publisher-content.mjs",
     "test:browser:brands": "node scripts/browser-brand-submission.mjs",
     "test:browser:intake": "node scripts/browser-brand-intake.mjs",
-    "validate:publisher": "node scripts/validate-publisher-content.mjs"
+    "validate:publisher": "node scripts/validate-publisher-content.mjs",
+    "directory:verify": "node scripts/verify-directory-listings.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

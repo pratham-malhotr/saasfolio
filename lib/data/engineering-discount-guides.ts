@@ -187,4 +187,6 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
   },
 ];
 
-export const ENGINEERING_DISCOUNT_ENTRIES: DiscountGuideEntry[] = entries.map(entry => ({ reviewedAt: "2026-10-27", ...entry }));
+// Guides whose stated figures were re-read on the official pages after the batch review.
+const REFRESHED_AT: Record<string, string> = { browserstack: "2026-12-15" };
+export const ENGINEERING_DISCOUNT_ENTRIES: DiscountGuideEntry[] = entries.map(entry => ({ reviewedAt: REFRESHED_AT[entry.slug] ?? "2026-10-27", ...entry }));

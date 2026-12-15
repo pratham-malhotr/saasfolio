@@ -347,7 +347,7 @@ const entries: Entry[] = [
     faqs: [["Does a Castmagic discount guarantee publishable content?", "No. Test representative recordings and review generated drafts before purchasing. A subscription price does not establish accuracy, quality or time saved."], ["Should I include extra Castmagic seats in the annual comparison?", "Yes. Compare the complete workspace quote, including collaborators and any capacity needed by your production schedule."]],
   },
   {
-    slug: "alitu", name: "Alitu", reviewedAt: "2026-10-23", url: "https://alitu.com/pricing",
+    slug: "alitu", name: "Alitu", reviewedAt: "2026-12-15", url: "https://alitu.com/pricing",
     meta: "Explore Alitu discounts, annual billing and trial terms. Compare podcast production, hosting downloads and publishing needs before committing to a subscription.",
     intro: "Compare an Alitu discount against your complete podcast workflow, including editing and hosting. The provider's annual billing route and its trial have different commitments and should be evaluated separately.",
     summary: "Take a suitable recording through cleanup, editing and publication, then check the hosting needs of the show. Compare the full production setup with your existing tools rather than assuming that replacing several subscriptions automatically creates a saving.",
@@ -556,7 +556,7 @@ const entries: Entry[] = [
     faqs: [["Does every Figma collaborator need the same paid seat?", "No such requirement should be assumed. Compare the work each person performs with the current seat capabilities, including limited review access."], ["Does annual Figma billing include every future seat automatically?", "Check the provider's additional-seat rules for the chosen package and review approvals. An annual term does not establish identical billing for all later additions."]],
   },
   {
-    slug: "clickup", name: "ClickUp", reviewedAt: "2026-10-23", newProfile: false, url: "https://clickup.com/pricing",
+    slug: "clickup", name: "ClickUp", reviewedAt: "2026-12-15", newProfile: false, url: "https://clickup.com/pricing",
     meta: "Compare ClickUp discounts, yearly savings and organization eligibility. Check Workspace seats, paid features and AI costs before choosing a project plan.",
     intro: "A ClickUp discount should be compared for the Workspace and collaborators doing the work. Annual billing and custom nonprofit or educator pricing are separate routes whose scope needs confirmation.",
     summary: "Test a project from task creation to reporting, including the views, automation and collaboration required by the team. Count paid users and any separately purchased capabilities before comparing yearly billing with an approved organization quote.",
