@@ -1,9 +1,9 @@
 {
   "activecampaign": {
-    "verifiedAt": "2026-12-19T19:55:52.872Z",
+    "verifiedAt": "2026-12-20T10:15:41.960Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:52.872Z",
+    "checkedAt": "2026-12-20T10:15:41.960Z",
     "tokens": [
       "14day",
       "20%",
@@ -19,7 +19,7 @@
   "adobe-creative-cloud": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:00.293Z",
+    "checkedAt": "2026-12-20T10:14:46.279Z",
     "tokens": [
       "1year"
     ],
@@ -32,10 +32,10 @@
     ]
   },
   "affine": {
-    "verifiedAt": "2026-12-19T19:54:39.309Z",
+    "verifiedAt": "2026-12-20T10:14:25.752Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:39.309Z",
+    "checkedAt": "2026-12-20T10:14:25.752Z",
     "tokens": [
       "15%"
     ],
@@ -45,10 +45,10 @@
     ]
   },
   "ahrefs": {
-    "verifiedAt": "2026-12-19T19:54:44.005Z",
+    "verifiedAt": "2026-12-20T10:14:31.845Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:44.005Z",
+    "checkedAt": "2026-12-20T10:14:31.845Z",
     "tokens": [
       "17%"
     ],
@@ -59,10 +59,10 @@
     ]
   },
   "aioseo": {
-    "verifiedAt": "2026-12-19T19:55:06.122Z",
+    "verifiedAt": "2026-12-20T10:14:53.450Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:06.122Z",
+    "checkedAt": "2026-12-20T10:14:53.450Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -72,7 +72,7 @@
   "airtable": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:02.142Z",
+    "checkedAt": "2026-12-20T10:14:48.190Z",
     "tokens": [
       "$12",
       "$144",
@@ -90,10 +90,10 @@
     ]
   },
   "akiflow": {
-    "verifiedAt": "2026-12-19T19:54:42.416Z",
+    "verifiedAt": "2026-12-20T10:14:28.498Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:42.416Z",
+    "checkedAt": "2026-12-20T10:14:28.498Z",
     "tokens": [
       "40%",
       "44%",
@@ -109,7 +109,7 @@
   "alitu": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:31.059Z",
+    "checkedAt": "2026-12-20T10:14:17.464Z",
     "tokens": [
       "2month",
       "7day"
@@ -123,10 +123,10 @@
     ]
   },
   "amplitude": {
-    "verifiedAt": "2026-12-19T19:55:48.667Z",
+    "verifiedAt": "2026-12-20T10:15:37.666Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:48.667Z",
+    "checkedAt": "2026-12-20T10:15:37.666Z",
     "tokens": [
       "$10",
       "100%",
@@ -139,10 +139,10 @@
     ]
   },
   "anytrack": {
-    "verifiedAt": "2026-12-19T19:56:05.111Z",
+    "verifiedAt": "2026-12-20T10:15:53.893Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:05.111Z",
+    "checkedAt": "2026-12-20T10:15:53.893Z",
     "tokens": [
       "2month"
     ],
@@ -153,10 +153,10 @@
     ]
   },
   "apollo-io": {
-    "verifiedAt": "2026-12-19T19:55:27.356Z",
+    "verifiedAt": "2026-12-20T10:15:15.848Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:27.356Z",
+    "checkedAt": "2026-12-20T10:15:15.848Z",
     "tokens": [
       "1year",
       "50%"
@@ -168,10 +168,10 @@
     ]
   },
   "asana": {
-    "verifiedAt": "2026-12-19T19:55:00.822Z",
+    "verifiedAt": "2026-12-20T10:14:47.218Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:00.822Z",
+    "checkedAt": "2026-12-20T10:14:47.218Z",
     "tokens": [
       "50%"
     ],
@@ -182,10 +182,10 @@
     ]
   },
   "auth0": {
-    "verifiedAt": "2026-12-19T19:55:52.976Z",
+    "verifiedAt": "2026-12-20T10:15:42.143Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:52.976Z",
+    "checkedAt": "2026-12-20T10:15:42.143Z",
     "tokens": [
       "$1",
       "$5",
@@ -198,10 +198,10 @@
     ]
   },
   "aws": {
-    "verifiedAt": "2026-12-19T19:55:54.470Z",
+    "verifiedAt": "2026-12-20T10:15:42.359Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:54.470Z",
+    "checkedAt": "2026-12-20T10:15:42.359Z",
     "tokens": [
       "$1000",
       "$200000",
@@ -213,10 +213,10 @@
     ]
   },
   "baremetrics": {
-    "verifiedAt": "2026-12-19T19:56:05.212Z",
+    "verifiedAt": "2026-12-20T10:15:53.931Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:05.212Z",
+    "checkedAt": "2026-12-20T10:15:53.931Z",
     "tokens": [
       "35%"
     ],
@@ -227,10 +227,10 @@
     ]
   },
   "basecamp": {
-    "verifiedAt": "2026-12-19T19:55:47.673Z",
+    "verifiedAt": "2026-12-20T10:15:36.909Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:47.673Z",
+    "checkedAt": "2026-12-20T10:15:36.909Z",
     "tokens": [
       "$199",
       "$29",
@@ -245,10 +245,10 @@
     ]
   },
   "baserow": {
-    "verifiedAt": "2026-12-19T19:54:48.891Z",
+    "verifiedAt": "2026-12-20T10:14:35.497Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:48.891Z",
+    "checkedAt": "2026-12-20T10:14:35.497Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -258,10 +258,10 @@
     ]
   },
   "beehiiv": {
-    "verifiedAt": "2026-12-19T19:56:02.133Z",
+    "verifiedAt": "2026-12-20T10:15:50.860Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:02.133Z",
+    "checkedAt": "2026-12-20T10:15:50.860Z",
     "tokens": [
       "20%"
     ],
@@ -272,10 +272,10 @@
     ]
   },
   "bigin": {
-    "verifiedAt": "2026-12-19T19:54:32.766Z",
+    "verifiedAt": "2026-12-20T10:14:18.910Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:32.766Z",
+    "checkedAt": "2026-12-20T10:14:18.910Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -285,7 +285,7 @@
   "box": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:56.377Z",
+    "checkedAt": "2026-12-20T10:14:42.960Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -294,10 +294,10 @@
     ]
   },
   "braintrust": {
-    "verifiedAt": "2026-12-19T19:56:00.367Z",
+    "verifiedAt": "2026-12-20T10:15:48.429Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:00.367Z",
+    "checkedAt": "2026-12-20T10:15:48.429Z",
     "tokens": [
       "$100",
       "12month",
@@ -312,7 +312,7 @@
   "browserstack": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:55.191Z",
+    "checkedAt": "2026-12-20T10:14:41.617Z",
     "tokens": [
       "25%"
     ],
@@ -324,10 +324,10 @@
     ]
   },
   "buffer": {
-    "verifiedAt": "2026-12-19T19:55:46.905Z",
+    "verifiedAt": "2026-12-20T10:15:35.628Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:46.905Z",
+    "checkedAt": "2026-12-20T10:15:35.628Z",
     "tokens": [
       "$10",
       "$120",
@@ -343,10 +343,10 @@
     ]
   },
   "buttondown": {
-    "verifiedAt": "2026-12-19T19:54:28.295Z",
+    "verifiedAt": "2026-12-20T10:14:14.848Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:28.295Z",
+    "checkedAt": "2026-12-20T10:14:14.848Z",
     "tokens": [
       "50%"
     ],
@@ -356,10 +356,10 @@
     ]
   },
   "cal-com": {
-    "verifiedAt": "2026-12-19T19:55:16.123Z",
+    "verifiedAt": "2026-12-20T10:15:04.711Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:16.123Z",
+    "checkedAt": "2026-12-20T10:15:04.711Z",
     "tokens": [
       "$12",
       "$28",
@@ -371,10 +371,10 @@
     ]
   },
   "calendly": {
-    "verifiedAt": "2026-12-19T19:55:19.398Z",
+    "verifiedAt": "2026-12-20T10:15:07.863Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:19.398Z",
+    "checkedAt": "2026-12-20T10:15:07.863Z",
     "tokens": [
       "$10",
       "$16",
@@ -391,7 +391,7 @@
   "canva": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:32.786Z",
+    "checkedAt": "2026-12-20T10:14:18.973Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -401,10 +401,10 @@
     ]
   },
   "castmagic": {
-    "verifiedAt": "2026-12-19T19:54:31.016Z",
+    "verifiedAt": "2026-12-20T10:14:17.109Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:31.016Z",
+    "checkedAt": "2026-12-20T10:14:17.109Z",
     "tokens": [
       "30%"
     ],
@@ -416,7 +416,7 @@
   "chatgpt": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:36.163Z",
+    "checkedAt": "2026-12-20T10:15:24.749Z",
     "tokens": [
       "$20",
       "$25",
@@ -427,10 +427,10 @@
     ]
   },
   "chatwoot": {
-    "verifiedAt": "2026-12-19T19:56:01.008Z",
+    "verifiedAt": "2026-12-20T10:15:49.489Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:01.008Z",
+    "checkedAt": "2026-12-20T10:15:49.489Z",
     "tokens": [
       "$19",
       "$39",
@@ -442,10 +442,10 @@
     ]
   },
   "checkly": {
-    "verifiedAt": "2026-12-19T19:54:53.405Z",
+    "verifiedAt": "2026-12-20T10:14:39.973Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:53.405Z",
+    "checkedAt": "2026-12-20T10:14:39.973Z",
     "tokens": [
       "20%"
     ],
@@ -455,10 +455,10 @@
     ]
   },
   "claude-ai": {
-    "verifiedAt": "2026-12-19T19:55:36.725Z",
+    "verifiedAt": "2026-12-20T10:15:25.451Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:36.725Z",
+    "checkedAt": "2026-12-20T10:15:25.451Z",
     "tokens": [
       "$17",
       "$20",
@@ -476,7 +476,7 @@
   "clickup": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:32.944Z",
+    "checkedAt": "2026-12-20T10:14:19.241Z",
     "tokens": [
       "33%"
     ],
@@ -488,10 +488,10 @@
     ]
   },
   "cloudflare": {
-    "verifiedAt": "2026-12-19T19:55:33.311Z",
+    "verifiedAt": "2026-12-20T10:15:21.478Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:33.311Z",
+    "checkedAt": "2026-12-20T10:15:21.478Z",
     "tokens": [
       "$10",
       "$100",
@@ -508,10 +508,10 @@
     ]
   },
   "cloudways": {
-    "verifiedAt": "2026-12-19T19:55:31.390Z",
+    "verifiedAt": "2026-12-20T10:15:19.753Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:31.390Z",
+    "checkedAt": "2026-12-20T10:15:19.753Z",
     "tokens": [
       "10%",
       "12month",
@@ -526,10 +526,10 @@
     ]
   },
   "clueso": {
-    "verifiedAt": "2026-12-19T19:54:29.992Z",
+    "verifiedAt": "2026-12-20T10:14:16.177Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:29.992Z",
+    "checkedAt": "2026-12-20T10:14:16.177Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -540,7 +540,7 @@
     "verifiedAt": "2026-11-28T00:07:56.408Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:53.115Z",
+    "checkedAt": "2026-12-20T10:14:39.637Z",
     "tokens": [
       "20%"
     ],
@@ -549,10 +549,10 @@
     ]
   },
   "colossyan": {
-    "verifiedAt": "2026-12-19T19:54:32.185Z",
+    "verifiedAt": "2026-12-20T10:14:18.552Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:32.185Z",
+    "checkedAt": "2026-12-20T10:14:18.552Z",
     "tokens": [
       "34%"
     ],
@@ -565,7 +565,7 @@
     "verifiedAt": "2026-11-27T20:12:56.748Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:55.569Z",
+    "checkedAt": "2026-12-20T10:14:41.920Z",
     "tokens": [
       "50%",
       "75%"
@@ -578,7 +578,7 @@
   "consensus": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:48.487Z",
+    "checkedAt": "2026-12-20T10:14:35.264Z",
     "tokens": [
       "25%",
       "40%"
@@ -595,7 +595,7 @@
     "verifiedAt": "2026-11-27T15:28:18.175Z",
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:24.515Z",
+    "checkedAt": "2026-12-20T10:14:11.310Z",
     "tokens": [
       "2month"
     ],
@@ -609,10 +609,10 @@
     ]
   },
   "convex": {
-    "verifiedAt": "2026-12-19T19:55:57.906Z",
+    "verifiedAt": "2026-12-20T10:15:45.741Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:57.906Z",
+    "checkedAt": "2026-12-20T10:15:45.741Z",
     "tokens": [
       "$30",
       "1year",
@@ -628,7 +628,7 @@
   "creatify": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:31.767Z",
+    "checkedAt": "2026-12-20T10:14:18.135Z",
     "tokens": [
       "30%"
     ],
@@ -637,10 +637,10 @@
     ]
   },
   "datadog": {
-    "verifiedAt": "2026-12-19T19:55:26.449Z",
+    "verifiedAt": "2026-12-20T10:15:14.831Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:26.449Z",
+    "checkedAt": "2026-12-20T10:15:14.831Z",
     "tokens": [
       "$100",
       "2year",
@@ -654,10 +654,10 @@
     ]
   },
   "deadline-funnel": {
-    "verifiedAt": "2026-12-19T19:55:17.241Z",
+    "verifiedAt": "2026-12-20T10:15:05.919Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:17.241Z",
+    "checkedAt": "2026-12-20T10:15:05.919Z",
     "tokens": [
       "$119",
       "$149",
@@ -677,10 +677,10 @@
     ]
   },
   "descript": {
-    "verifiedAt": "2026-12-19T19:54:38.858Z",
+    "verifiedAt": "2026-12-20T10:14:25.444Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:38.858Z",
+    "checkedAt": "2026-12-20T10:14:25.444Z",
     "tokens": [
       "$8",
       "35%"
@@ -694,10 +694,10 @@
     ]
   },
   "digitalocean": {
-    "verifiedAt": "2026-12-19T19:55:22.962Z",
+    "verifiedAt": "2026-12-20T10:15:11.460Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:22.962Z",
+    "checkedAt": "2026-12-20T10:15:11.460Z",
     "tokens": [
       "$25",
       "$5",
@@ -711,10 +711,10 @@
     ]
   },
   "dropbox": {
-    "verifiedAt": "2026-12-19T19:54:56.376Z",
+    "verifiedAt": "2026-12-20T10:14:42.492Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:56.376Z",
+    "checkedAt": "2026-12-20T10:14:42.492Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -723,10 +723,10 @@
     ]
   },
   "dubble": {
-    "verifiedAt": "2026-12-19T19:54:29.910Z",
+    "verifiedAt": "2026-12-20T10:14:16.030Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:29.910Z",
+    "checkedAt": "2026-12-20T10:14:16.030Z",
     "tokens": [
       "20%"
     ],
@@ -736,10 +736,10 @@
     ]
   },
   "duplicator": {
-    "verifiedAt": "2026-12-19T19:55:08.725Z",
+    "verifiedAt": "2026-12-20T10:14:56.688Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:08.725Z",
+    "checkedAt": "2026-12-20T10:14:56.688Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -748,10 +748,10 @@
     ]
   },
   "elevenlabs": {
-    "verifiedAt": "2026-12-19T19:55:23.096Z",
+    "verifiedAt": "2026-12-20T10:15:11.893Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:23.096Z",
+    "checkedAt": "2026-12-20T10:15:11.893Z",
     "tokens": [
       "12month",
       "2month"
@@ -763,10 +763,10 @@
     ]
   },
   "elicit": {
-    "verifiedAt": "2026-12-19T19:54:47.797Z",
+    "verifiedAt": "2026-12-20T10:14:34.553Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:47.797Z",
+    "checkedAt": "2026-12-20T10:14:34.553Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -775,10 +775,10 @@
     ]
   },
   "fabric": {
-    "verifiedAt": "2026-12-19T19:54:40.682Z",
+    "verifiedAt": "2026-12-20T10:14:27.291Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:40.682Z",
+    "checkedAt": "2026-12-20T10:14:27.291Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -787,10 +787,10 @@
     ]
   },
   "famewall": {
-    "verifiedAt": "2026-12-19T19:54:28.682Z",
+    "verifiedAt": "2026-12-20T10:14:15.089Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:28.682Z",
+    "checkedAt": "2026-12-20T10:14:15.089Z",
     "tokens": [
       "20%"
     ],
@@ -800,10 +800,10 @@
     ]
   },
   "fathom": {
-    "verifiedAt": "2026-12-19T19:54:35.443Z",
+    "verifiedAt": "2026-12-20T10:14:21.701Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:35.443Z",
+    "checkedAt": "2026-12-20T10:14:21.701Z",
     "tokens": [
       "2year"
     ],
@@ -815,10 +815,10 @@
     ]
   },
   "fellow": {
-    "verifiedAt": "2026-12-19T19:54:27.184Z",
+    "verifiedAt": "2026-12-20T10:14:13.848Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:27.184Z",
+    "checkedAt": "2026-12-20T10:14:13.848Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -826,10 +826,10 @@
     ]
   },
   "fibery": {
-    "verifiedAt": "2026-12-19T19:54:50.328Z",
+    "verifiedAt": "2026-12-20T10:14:36.642Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:50.328Z",
+    "checkedAt": "2026-12-20T10:14:36.642Z",
     "tokens": [
       "6month"
     ],
@@ -840,10 +840,10 @@
     ]
   },
   "figma": {
-    "verifiedAt": "2026-12-19T19:54:32.893Z",
+    "verifiedAt": "2026-12-20T10:14:19.134Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:32.893Z",
+    "checkedAt": "2026-12-20T10:14:19.134Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -852,10 +852,10 @@
     ]
   },
   "firecrawl": {
-    "verifiedAt": "2026-12-19T19:55:16.886Z",
+    "verifiedAt": "2026-12-20T10:15:04.809Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:16.886Z",
+    "checkedAt": "2026-12-20T10:15:04.809Z",
     "tokens": [
       "$16",
       "$19",
@@ -877,7 +877,7 @@
   "fireflies-ai": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:36.994Z",
+    "checkedAt": "2026-12-20T10:14:23.062Z",
     "tokens": [
       "10%",
       "44%"
@@ -891,10 +891,10 @@
     ]
   },
   "fluent-forms": {
-    "verifiedAt": "2026-12-19T19:55:10.215Z",
+    "verifiedAt": "2026-12-20T10:14:58.876Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:10.215Z",
+    "checkedAt": "2026-12-20T10:14:58.876Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -902,10 +902,10 @@
     ]
   },
   "fluentcrm": {
-    "verifiedAt": "2026-12-19T19:55:11.047Z",
+    "verifiedAt": "2026-12-20T10:15:00.066Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:11.047Z",
+    "checkedAt": "2026-12-20T10:15:00.066Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -913,10 +913,10 @@
     ]
   },
   "fly-io": {
-    "verifiedAt": "2026-12-19T19:55:58.905Z",
+    "verifiedAt": "2026-12-20T10:15:47.631Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:58.905Z",
+    "checkedAt": "2026-12-20T10:15:47.631Z",
     "tokens": [
       "$1000",
       "$100000",
@@ -930,10 +930,10 @@
     ]
   },
   "flyingpress": {
-    "verifiedAt": "2026-12-19T19:55:13.210Z",
+    "verifiedAt": "2026-12-20T10:15:01.945Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:13.210Z",
+    "checkedAt": "2026-12-20T10:15:01.945Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -941,10 +941,10 @@
     ]
   },
   "formidable-forms": {
-    "verifiedAt": "2026-12-19T19:55:09.513Z",
+    "verifiedAt": "2026-12-20T10:14:57.968Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:09.513Z",
+    "checkedAt": "2026-12-20T10:14:57.968Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -952,10 +952,10 @@
     ]
   },
   "framer": {
-    "verifiedAt": "2026-12-19T19:54:24.515Z",
+    "verifiedAt": "2026-12-20T10:14:11.310Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:24.515Z",
+    "checkedAt": "2026-12-20T10:14:11.310Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -964,10 +964,10 @@
     ]
   },
   "freshdesk": {
-    "verifiedAt": "2026-12-19T19:55:30.048Z",
+    "verifiedAt": "2026-12-20T10:15:18.502Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:30.048Z",
+    "checkedAt": "2026-12-20T10:15:18.502Z",
     "tokens": [
       "$19",
       "$55",
@@ -981,10 +981,10 @@
     ]
   },
   "ghost": {
-    "verifiedAt": "2026-12-19T19:55:32.019Z",
+    "verifiedAt": "2026-12-20T10:15:20.843Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:32.019Z",
+    "checkedAt": "2026-12-20T10:15:20.843Z",
     "tokens": [
       "14day"
     ],
@@ -996,10 +996,10 @@
     ]
   },
   "github": {
-    "verifiedAt": "2026-12-19T19:55:18.433Z",
+    "verifiedAt": "2026-12-20T10:15:06.766Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:18.433Z",
+    "checkedAt": "2026-12-20T10:15:06.766Z",
     "tokens": [
       "25%"
     ],
@@ -1012,10 +1012,10 @@
     ]
   },
   "gitlab": {
-    "verifiedAt": "2026-12-19T19:55:23.036Z",
+    "verifiedAt": "2026-12-20T10:15:11.574Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:23.036Z",
+    "checkedAt": "2026-12-20T10:15:11.574Z",
     "tokens": [
       "$20",
       "$5",
@@ -1031,10 +1031,10 @@
     ]
   },
   "google-cloud": {
-    "verifiedAt": "2026-12-19T19:55:56.599Z",
+    "verifiedAt": "2026-12-20T10:15:45.566Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:56.599Z",
+    "checkedAt": "2026-12-20T10:15:45.566Z",
     "tokens": [
       "$100000",
       "$2000",
@@ -1052,10 +1052,10 @@
     ]
   },
   "google-workspace": {
-    "verifiedAt": "2026-12-19T19:54:58.572Z",
+    "verifiedAt": "2026-12-20T10:14:44.573Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:58.572Z",
+    "checkedAt": "2026-12-20T10:14:44.573Z",
     "tokens": [
       "16%",
       "1year"
@@ -1068,10 +1068,10 @@
     ]
   },
   "grammarly": {
-    "verifiedAt": "2026-12-19T19:55:45.402Z",
+    "verifiedAt": "2026-12-20T10:15:34.636Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:55:45.402Z",
+    "checkedAt": "2026-12-20T10:15:34.636Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1082,10 +1082,10 @@
     ]
   },
   "granola": {
-    "verifiedAt": "2026-12-19T19:54:25.813Z",
+    "verifiedAt": "2026-12-20T10:14:12.498Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:25.813Z",
+    "checkedAt": "2026-12-20T10:14:12.498Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1093,10 +1093,10 @@
     ]
   },
   "gravity-forms": {
-    "verifiedAt": "2026-12-19T19:55:09.945Z",
+    "verifiedAt": "2026-12-20T10:14:58.033Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:09.945Z",
+    "checkedAt": "2026-12-20T10:14:58.033Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1105,10 +1105,10 @@
     ]
   },
   "guideflow": {
-    "verifiedAt": "2026-12-19T19:54:28.944Z",
+    "verifiedAt": "2026-12-20T10:14:15.519Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:28.944Z",
+    "checkedAt": "2026-12-20T10:14:15.519Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1116,10 +1116,10 @@
     ]
   },
   "healthchecks-io": {
-    "verifiedAt": "2026-12-19T19:54:54.557Z",
+    "verifiedAt": "2026-12-20T10:14:40.919Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:54.557Z",
+    "checkedAt": "2026-12-20T10:14:40.919Z",
     "tokens": [
       "20%"
     ],
@@ -1129,10 +1129,10 @@
     ]
   },
   "hedra": {
-    "verifiedAt": "2026-12-19T19:54:32.129Z",
+    "verifiedAt": "2026-12-20T10:14:18.187Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:32.129Z",
+    "checkedAt": "2026-12-20T10:14:18.187Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1140,10 +1140,10 @@
     ]
   },
   "help-scout": {
-    "verifiedAt": "2026-12-19T19:55:52.483Z",
+    "verifiedAt": "2026-12-20T10:15:41.571Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:52.483Z",
+    "checkedAt": "2026-12-20T10:15:41.571Z",
     "tokens": [
       "$1",
       "$45",
@@ -1160,10 +1160,10 @@
     ]
   },
   "heroku": {
-    "verifiedAt": "2026-12-19T19:55:55.457Z",
+    "verifiedAt": "2026-12-20T10:15:43.358Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:55.457Z",
+    "checkedAt": "2026-12-20T10:15:43.358Z",
     "tokens": [
       "$13",
       "$312",
@@ -1177,10 +1177,10 @@
     ]
   },
   "heygen": {
-    "verifiedAt": "2026-12-19T19:55:38.365Z",
+    "verifiedAt": "2026-12-20T10:15:26.342Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:38.365Z",
+    "checkedAt": "2026-12-20T10:15:26.342Z",
     "tokens": [
       "$24",
       "$29",
@@ -1195,7 +1195,7 @@
   "hiver": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:27.721Z",
+    "checkedAt": "2026-12-20T10:14:14.522Z",
     "tokens": [
       "20%"
     ],
@@ -1205,9 +1205,9 @@
   },
   "hootsuite": {
     "verifiedAt": "2026-12-19T19:55:51.977Z",
-    "status": "verified",
+    "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:51.977Z",
+    "checkedAt": "2026-12-20T10:15:40.854Z",
     "tokens": [
       "$159",
       "$199",
@@ -1218,17 +1218,22 @@
       "14day",
       "60%"
     ],
-    "missing": [],
-    "sources": [
-      "https://www.hootsuite.com/plans",
-      "https://www.hootsuite.com/about/hootgiving"
+    "missing": [
+      "$159",
+      "$199",
+      "$39",
+      "$399",
+      "$79",
+      "$99",
+      "60%",
+      "Nonprofit discount"
     ]
   },
   "hostinger": {
-    "verifiedAt": "2026-12-19T19:54:24.515Z",
+    "verifiedAt": "2026-12-20T10:14:11.310Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:24.515Z",
+    "checkedAt": "2026-12-20T10:14:11.310Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1236,10 +1241,10 @@
     ]
   },
   "hubspot": {
-    "verifiedAt": "2026-12-19T19:55:18.488Z",
+    "verifiedAt": "2026-12-20T10:15:07.108Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:18.488Z",
+    "checkedAt": "2026-12-20T10:15:07.108Z",
     "tokens": [
       "15%",
       "25%",
@@ -1257,10 +1262,10 @@
     ]
   },
   "huly": {
-    "verifiedAt": "2026-12-19T19:54:40.563Z",
+    "verifiedAt": "2026-12-20T10:14:26.649Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:40.563Z",
+    "checkedAt": "2026-12-20T10:14:26.649Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1270,10 +1275,10 @@
     ]
   },
   "hyperping": {
-    "verifiedAt": "2026-12-19T19:54:54.365Z",
+    "verifiedAt": "2026-12-20T10:14:40.816Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:54.365Z",
+    "checkedAt": "2026-12-20T10:14:40.816Z",
     "tokens": [
       "2month"
     ],
@@ -1283,10 +1288,10 @@
     ]
   },
   "imagify": {
-    "verifiedAt": "2026-12-19T19:55:13.075Z",
+    "verifiedAt": "2026-12-20T10:15:01.275Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:13.075Z",
+    "checkedAt": "2026-12-20T10:15:01.275Z",
     "tokens": [
       "2month"
     ],
@@ -1296,10 +1301,10 @@
     ]
   },
   "incident-io": {
-    "verifiedAt": "2026-12-19T19:54:54.661Z",
+    "verifiedAt": "2026-12-20T10:14:41.286Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:54.661Z",
+    "checkedAt": "2026-12-20T10:14:41.286Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1307,10 +1312,10 @@
     ]
   },
   "intercom": {
-    "verifiedAt": "2026-12-19T19:55:04.620Z",
+    "verifiedAt": "2026-12-20T10:14:52.946Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:04.620Z",
+    "checkedAt": "2026-12-20T10:14:52.946Z",
     "tokens": [
       "25%",
       "50%",
@@ -1323,10 +1328,10 @@
     ]
   },
   "jenni-ai": {
-    "verifiedAt": "2026-12-19T19:55:14.610Z",
+    "verifiedAt": "2026-12-20T10:15:03.138Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:14.610Z",
+    "checkedAt": "2026-12-20T10:15:03.138Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1334,10 +1339,10 @@
     ]
   },
   "jetbrains": {
-    "verifiedAt": "2026-12-19T19:55:45.543Z",
+    "verifiedAt": "2026-12-20T10:15:35.040Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:45.543Z",
+    "checkedAt": "2026-12-20T10:15:35.040Z",
     "tokens": [
       "50%",
       "5year"
@@ -1351,7 +1356,7 @@
     "verifiedAt": "2026-11-27T20:12:56.589Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:55.557Z",
+    "checkedAt": "2026-12-20T10:14:41.807Z",
     "tokens": [
       "50%",
       "75%"
@@ -1362,10 +1367,10 @@
     ]
   },
   "jotform": {
-    "verifiedAt": "2026-12-19T19:55:46.933Z",
+    "verifiedAt": "2026-12-20T10:15:36.191Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:46.933Z",
+    "checkedAt": "2026-12-20T10:15:36.191Z",
     "tokens": [
       "30%",
       "50%"
@@ -1378,10 +1383,10 @@
     ]
   },
   "julius-ai": {
-    "verifiedAt": "2026-12-19T19:55:15.879Z",
+    "verifiedAt": "2026-12-20T10:15:04.359Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:15.879Z",
+    "checkedAt": "2026-12-20T10:15:04.359Z",
     "tokens": [
       "$20",
       "$45",
@@ -1395,10 +1400,10 @@
     ]
   },
   "kinsta": {
-    "verifiedAt": "2026-12-19T19:55:28.102Z",
+    "verifiedAt": "2026-12-20T10:15:16.255Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:28.102Z",
+    "checkedAt": "2026-12-20T10:15:16.255Z",
     "tokens": [
       "15%",
       "2month",
@@ -1412,10 +1417,10 @@
     ]
   },
   "lemlist": {
-    "verifiedAt": "2026-12-19T19:55:29.639Z",
+    "verifiedAt": "2026-12-20T10:15:18.225Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:29.639Z",
+    "checkedAt": "2026-12-20T10:15:18.225Z",
     "tokens": [
       "10%",
       "14day",
@@ -1429,10 +1434,10 @@
     ]
   },
   "linear": {
-    "verifiedAt": "2026-12-19T19:55:02.429Z",
+    "verifiedAt": "2026-12-20T10:14:50.560Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:55:02.429Z",
+    "checkedAt": "2026-12-20T10:14:50.560Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1441,10 +1446,10 @@
     ]
   },
   "linguix": {
-    "verifiedAt": "2026-12-19T19:55:14.010Z",
+    "verifiedAt": "2026-12-20T10:15:02.540Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:14.010Z",
+    "checkedAt": "2026-12-20T10:15:02.540Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1452,10 +1457,10 @@
     ]
   },
   "livekit-cloud": {
-    "verifiedAt": "2026-12-19T19:55:58.377Z",
+    "verifiedAt": "2026-12-20T10:15:47.138Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:58.377Z",
+    "checkedAt": "2026-12-20T10:15:47.138Z",
     "tokens": [
       "$10000",
       "$23",
@@ -1472,10 +1477,10 @@
     ]
   },
   "loom": {
-    "verifiedAt": "2026-12-19T19:54:33.405Z",
+    "verifiedAt": "2026-12-20T10:14:20.312Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:33.405Z",
+    "checkedAt": "2026-12-20T10:14:20.312Z",
     "tokens": [
       "17%",
       "75%"
@@ -1487,10 +1492,10 @@
     ]
   },
   "mailchimp": {
-    "verifiedAt": "2026-12-19T19:55:18.869Z",
+    "verifiedAt": "2026-12-20T10:15:07.399Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:18.869Z",
+    "checkedAt": "2026-12-20T10:15:07.399Z",
     "tokens": [
       "12month",
       "15%",
@@ -1504,10 +1509,10 @@
     ]
   },
   "mailerlite": {
-    "verifiedAt": "2026-12-19T19:54:24.513Z",
+    "verifiedAt": "2026-12-20T10:14:11.309Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:24.513Z",
+    "checkedAt": "2026-12-20T10:14:11.309Z",
     "tokens": [
       "10%",
       "30%"
@@ -1522,7 +1527,7 @@
   "make": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:23.714Z",
+    "checkedAt": "2026-12-20T10:15:12.460Z",
     "tokens": [
       "$5",
       "3month",
@@ -1541,10 +1546,10 @@
     ]
   },
   "meetgeek": {
-    "verifiedAt": "2026-12-19T19:54:27.101Z",
+    "verifiedAt": "2026-12-20T10:14:13.665Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:27.101Z",
+    "checkedAt": "2026-12-20T10:14:13.665Z",
     "tokens": [
       "30%",
       "40%"
@@ -1557,7 +1562,7 @@
   "microsoft-365": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:58.980Z",
+    "checkedAt": "2026-12-20T10:14:45.057Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -1567,10 +1572,10 @@
     ]
   },
   "microsoft-azure": {
-    "verifiedAt": "2026-12-19T19:55:54.694Z",
+    "verifiedAt": "2026-12-20T10:15:43.225Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:54.694Z",
+    "checkedAt": "2026-12-20T10:15:43.225Z",
     "tokens": [
       "$100",
       "$1000",
@@ -1587,7 +1592,7 @@
   "miro": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:34.835Z",
+    "checkedAt": "2026-12-20T10:14:20.901Z",
     "tokens": [
       "20%",
       "30%",
@@ -1602,10 +1607,10 @@
     ]
   },
   "mixpanel": {
-    "verifiedAt": "2026-12-19T19:55:49.995Z",
+    "verifiedAt": "2026-12-20T10:15:39.491Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:49.995Z",
+    "checkedAt": "2026-12-20T10:15:39.491Z",
     "tokens": [
       "$145000"
     ],
@@ -1616,10 +1621,10 @@
     ]
   },
   "monday": {
-    "verifiedAt": "2026-12-19T19:55:02.142Z",
+    "verifiedAt": "2026-12-20T10:14:50.322Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:02.142Z",
+    "checkedAt": "2026-12-20T10:14:50.322Z",
     "tokens": [
       "70%"
     ],
@@ -1630,10 +1635,10 @@
     ]
   },
   "mongodb": {
-    "verifiedAt": "2026-12-19T19:55:55.695Z",
+    "verifiedAt": "2026-12-20T10:15:43.743Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:55.695Z",
+    "checkedAt": "2026-12-20T10:15:43.743Z",
     "tokens": [
       "$0",
       "$56.94"
@@ -1645,10 +1650,10 @@
     ]
   },
   "monsterinsights": {
-    "verifiedAt": "2026-12-19T19:55:07.368Z",
+    "verifiedAt": "2026-12-20T10:14:54.695Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:07.368Z",
+    "checkedAt": "2026-12-20T10:14:54.695Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1659,7 +1664,7 @@
   "morgen-calendar": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:43.199Z",
+    "checkedAt": "2026-12-20T10:14:29.614Z",
     "tokens": [
       "15%",
       "1year",
@@ -1674,10 +1679,10 @@
     ]
   },
   "motion-calendar": {
-    "verifiedAt": "2026-12-19T19:54:43.844Z",
+    "verifiedAt": "2026-12-20T10:14:30.081Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:43.844Z",
+    "checkedAt": "2026-12-20T10:14:30.081Z",
     "tokens": [
       "33%"
     ],
@@ -1690,10 +1695,10 @@
     ]
   },
   "moz-pro": {
-    "verifiedAt": "2026-12-19T19:55:51.684Z",
+    "verifiedAt": "2026-12-20T10:15:40.486Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:51.684Z",
+    "checkedAt": "2026-12-20T10:15:40.486Z",
     "tokens": [
       "$79",
       "$99",
@@ -1705,10 +1710,10 @@
     ]
   },
   "mymind": {
-    "verifiedAt": "2026-12-19T19:54:40.659Z",
+    "verifiedAt": "2026-12-20T10:14:27.002Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:40.659Z",
+    "checkedAt": "2026-12-20T10:14:27.002Z",
     "tokens": [
       "20%"
     ],
@@ -1721,10 +1726,10 @@
     ]
   },
   "n8n": {
-    "verifiedAt": "2026-12-19T19:55:35.271Z",
+    "verifiedAt": "2026-12-20T10:15:24.252Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:35.271Z",
+    "checkedAt": "2026-12-20T10:15:24.252Z",
     "tokens": [
       "17%",
       "50%",
@@ -1740,7 +1745,7 @@
   "namecheap": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:24.515Z",
+    "checkedAt": "2026-12-20T10:14:11.310Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -1748,10 +1753,10 @@
     ]
   },
   "neon": {
-    "verifiedAt": "2026-12-19T19:55:59.369Z",
+    "verifiedAt": "2026-12-20T10:15:48.261Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:59.369Z",
+    "checkedAt": "2026-12-20T10:15:48.261Z",
     "tokens": [
       "$1",
       "$1000",
@@ -1764,10 +1769,10 @@
     ]
   },
   "netlify": {
-    "verifiedAt": "2026-12-19T19:55:29.241Z",
+    "verifiedAt": "2026-12-20T10:15:17.974Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:29.241Z",
+    "checkedAt": "2026-12-20T10:15:17.974Z",
     "tokens": [
       "$20",
       "$9"
@@ -1780,10 +1785,10 @@
     ]
   },
   "nifty": {
-    "verifiedAt": "2026-12-19T19:54:50.942Z",
+    "verifiedAt": "2026-12-20T10:14:37.311Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:50.942Z",
+    "checkedAt": "2026-12-20T10:14:37.311Z",
     "tokens": [
       "50%"
     ],
@@ -1793,10 +1798,10 @@
     ]
   },
   "nocodb": {
-    "verifiedAt": "2026-12-19T19:54:49.426Z",
+    "verifiedAt": "2026-12-20T10:14:36.099Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:49.426Z",
+    "checkedAt": "2026-12-20T10:14:36.099Z",
     "tokens": [
       "20%"
     ],
@@ -1807,24 +1812,22 @@
   },
   "notesnook": {
     "verifiedAt": "2026-12-19T19:54:52.983Z",
-    "status": "verified",
+    "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:52.983Z",
+    "checkedAt": "2026-12-20T10:14:38.976Z",
     "tokens": [
       "$19.99",
       "1year"
     ],
-    "missing": [],
-    "sources": [
-      "https://notesnook.com/pricing",
-      "https://notesnook.com/education"
+    "missing": [
+      "$19.99"
     ]
   },
   "notion": {
-    "verifiedAt": "2026-12-19T19:54:24.515Z",
+    "verifiedAt": "2026-12-20T10:14:11.310Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:24.515Z",
+    "checkedAt": "2026-12-20T10:14:11.310Z",
     "tokens": [
       "20%",
       "50%"
@@ -1838,10 +1841,10 @@
     ]
   },
   "notta": {
-    "verifiedAt": "2026-12-19T19:54:36.265Z",
+    "verifiedAt": "2026-12-20T10:14:22.403Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:36.265Z",
+    "checkedAt": "2026-12-20T10:14:22.403Z",
     "tokens": [
       "40%",
       "50%"
@@ -1853,10 +1856,10 @@
     ]
   },
   "ocoya": {
-    "verifiedAt": "2026-12-19T19:56:03.332Z",
+    "verifiedAt": "2026-12-20T10:15:51.549Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:03.332Z",
+    "checkedAt": "2026-12-20T10:15:51.549Z",
     "tokens": [
       "2month",
       "7day"
@@ -1867,10 +1870,10 @@
     ]
   },
   "onepassword": {
-    "verifiedAt": "2026-12-19T19:55:41.805Z",
+    "verifiedAt": "2026-12-20T10:15:31.184Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:41.805Z",
+    "checkedAt": "2026-12-20T10:15:31.184Z",
     "tokens": [
       "14day"
     ],
@@ -1884,7 +1887,7 @@
   "otter-ai": {
     "status": "changed",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:38.630Z",
+    "checkedAt": "2026-12-20T10:14:24.713Z",
     "tokens": [],
     "missing": [
       "Nonprofit discount"
@@ -1897,7 +1900,7 @@
   "paperguide": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:47.122Z",
+    "checkedAt": "2026-12-20T10:14:33.894Z",
     "tokens": [
       "41%"
     ],
@@ -1906,10 +1909,10 @@
     ]
   },
   "paperpal": {
-    "verifiedAt": "2026-12-19T19:55:14.462Z",
+    "verifiedAt": "2026-12-20T10:15:02.939Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:14.462Z",
+    "checkedAt": "2026-12-20T10:15:02.939Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1917,10 +1920,10 @@
     ]
   },
   "perfmatters": {
-    "verifiedAt": "2026-12-19T19:55:12.419Z",
+    "verifiedAt": "2026-12-20T10:15:00.728Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:12.419Z",
+    "checkedAt": "2026-12-20T10:15:00.728Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1928,10 +1931,10 @@
     ]
   },
   "photoroom": {
-    "verifiedAt": "2026-12-19T19:54:31.561Z",
+    "verifiedAt": "2026-12-20T10:14:17.772Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:31.561Z",
+    "checkedAt": "2026-12-20T10:14:17.772Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -1939,10 +1942,10 @@
     ]
   },
   "pipedrive": {
-    "verifiedAt": "2026-12-19T19:55:25.594Z",
+    "verifiedAt": "2026-12-20T10:15:14.385Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:25.594Z",
+    "checkedAt": "2026-12-20T10:15:14.385Z",
     "tokens": [
       "14day",
       "42%"
@@ -1955,10 +1958,10 @@
     ]
   },
   "pixelcut": {
-    "verifiedAt": "2026-12-19T19:54:31.634Z",
+    "verifiedAt": "2026-12-20T10:14:18.007Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:31.634Z",
+    "checkedAt": "2026-12-20T10:14:18.007Z",
     "tokens": [
       "20%"
     ],
@@ -1968,10 +1971,10 @@
     ]
   },
   "plutio": {
-    "verifiedAt": "2026-12-19T19:54:51.542Z",
+    "verifiedAt": "2026-12-20T10:14:38.390Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:51.542Z",
+    "checkedAt": "2026-12-20T10:14:38.390Z",
     "tokens": [
       "2month"
     ],
@@ -1981,10 +1984,10 @@
     ]
   },
   "posthog": {
-    "verifiedAt": "2026-12-19T19:55:49.329Z",
+    "verifiedAt": "2026-12-20T10:15:38.016Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:49.329Z",
+    "checkedAt": "2026-12-20T10:15:38.016Z",
     "tokens": [
       "$12000",
       "$5",
@@ -1999,10 +2002,10 @@
     ]
   },
   "postman": {
-    "verifiedAt": "2026-12-19T19:55:26.334Z",
+    "verifiedAt": "2026-12-20T10:15:14.689Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:26.334Z",
+    "checkedAt": "2026-12-20T10:15:14.689Z",
     "tokens": [
       "$19",
       "$9",
@@ -2014,10 +2017,10 @@
     ]
   },
   "predis-ai": {
-    "verifiedAt": "2026-12-19T19:56:01.652Z",
+    "verifiedAt": "2026-12-20T10:15:50.573Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:01.652Z",
+    "checkedAt": "2026-12-20T10:15:50.573Z",
     "tokens": [
       "3day"
     ],
@@ -2028,10 +2031,10 @@
     ]
   },
   "railway": {
-    "verifiedAt": "2026-12-19T19:55:38.387Z",
+    "verifiedAt": "2026-12-20T10:15:27.421Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:38.387Z",
+    "checkedAt": "2026-12-20T10:15:27.421Z",
     "tokens": [
       "$1",
       "$20",
@@ -2046,10 +2049,10 @@
     ]
   },
   "ranktracker": {
-    "verifiedAt": "2026-12-19T19:54:45.659Z",
+    "verifiedAt": "2026-12-20T10:14:32.349Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:45.659Z",
+    "checkedAt": "2026-12-20T10:14:32.349Z",
     "tokens": [
       "20%"
     ],
@@ -2059,10 +2062,10 @@
     ]
   },
   "reclaim-ai": {
-    "verifiedAt": "2026-12-19T19:54:27.683Z",
+    "verifiedAt": "2026-12-20T10:14:13.945Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:27.683Z",
+    "checkedAt": "2026-12-20T10:14:13.945Z",
     "tokens": [
       "20%"
     ],
@@ -2072,10 +2075,10 @@
     ]
   },
   "resend": {
-    "verifiedAt": "2026-12-19T19:56:00.392Z",
+    "verifiedAt": "2026-12-20T10:15:48.572Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:00.392Z",
+    "checkedAt": "2026-12-20T10:15:48.572Z",
     "tokens": [
       "50%"
     ],
@@ -2088,7 +2091,7 @@
   "riverside-fm": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:38.642Z",
+    "checkedAt": "2026-12-20T10:14:24.868Z",
     "tokens": [
       "20%"
     ],
@@ -2102,10 +2105,10 @@
     ]
   },
   "rootly": {
-    "verifiedAt": "2026-12-19T19:54:55.034Z",
+    "verifiedAt": "2026-12-20T10:14:41.319Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:55.034Z",
+    "checkedAt": "2026-12-20T10:14:41.319Z",
     "tokens": [
       "50%"
     ],
@@ -2115,10 +2118,10 @@
     ]
   },
   "salesforce": {
-    "verifiedAt": "2026-12-19T19:55:46.832Z",
+    "verifiedAt": "2026-12-20T10:15:35.487Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:46.832Z",
+    "checkedAt": "2026-12-20T10:15:35.487Z",
     "tokens": [
       "30day"
     ],
@@ -2130,7 +2133,7 @@
   "scholarcy": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:14.929Z",
+    "checkedAt": "2026-12-20T10:15:03.586Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2140,7 +2143,7 @@
   "scispace": {
     "status": "error",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:46.797Z",
+    "checkedAt": "2026-12-20T10:14:32.485Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2151,10 +2154,10 @@
     ]
   },
   "scribe-mail": {
-    "verifiedAt": "2026-12-19T19:55:17.503Z",
+    "verifiedAt": "2026-12-20T10:15:06.136Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:17.503Z",
+    "checkedAt": "2026-12-20T10:15:06.136Z",
     "tokens": [
       "14day",
       "20%",
@@ -2166,10 +2169,10 @@
     ]
   },
   "seedprod": {
-    "verifiedAt": "2026-12-19T19:55:08.054Z",
+    "verifiedAt": "2026-12-20T10:14:55.853Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:08.054Z",
+    "checkedAt": "2026-12-20T10:14:55.853Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2178,10 +2181,10 @@
     ]
   },
   "sembly-ai": {
-    "verifiedAt": "2026-12-19T19:54:36.416Z",
+    "verifiedAt": "2026-12-20T10:14:22.909Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:36.416Z",
+    "checkedAt": "2026-12-20T10:14:22.909Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2190,10 +2193,10 @@
     ]
   },
   "semrush": {
-    "verifiedAt": "2026-12-19T19:54:45.639Z",
+    "verifiedAt": "2026-12-20T10:14:32.135Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:45.639Z",
+    "checkedAt": "2026-12-20T10:14:32.135Z",
     "tokens": [
       "17%"
     ],
@@ -2205,10 +2208,10 @@
     ]
   },
   "sendible": {
-    "verifiedAt": "2026-12-19T19:55:15.763Z",
+    "verifiedAt": "2026-12-20T10:15:04.256Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:15.763Z",
+    "checkedAt": "2026-12-20T10:15:04.256Z",
     "tokens": [
       "15%"
     ],
@@ -2218,10 +2221,10 @@
     ]
   },
   "sentry": {
-    "verifiedAt": "2026-12-19T19:55:03.574Z",
+    "verifiedAt": "2026-12-20T10:14:50.649Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:03.574Z",
+    "checkedAt": "2026-12-20T10:14:50.649Z",
     "tokens": [
       "$5000",
       "12month"
@@ -2233,10 +2236,10 @@
     ]
   },
   "seopress": {
-    "verifiedAt": "2026-12-19T19:55:11.420Z",
+    "verifiedAt": "2026-12-20T10:15:00.280Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:11.420Z",
+    "checkedAt": "2026-12-20T10:15:00.280Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2244,10 +2247,10 @@
     ]
   },
   "serpstat": {
-    "verifiedAt": "2026-12-19T19:54:45.434Z",
+    "verifiedAt": "2026-12-20T10:14:31.892Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:45.434Z",
+    "checkedAt": "2026-12-20T10:14:31.892Z",
     "tokens": [
       "27%",
       "7day"
@@ -2263,7 +2266,7 @@
     "verifiedAt": "2026-12-19T10:09:19.382Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:19.686Z",
+    "checkedAt": "2026-12-20T10:15:07.977Z",
     "tokens": [
       "0.5%",
       "1%",
@@ -2279,10 +2282,10 @@
     ]
   },
   "shortpixel": {
-    "verifiedAt": "2026-12-19T19:55:12.508Z",
+    "verifiedAt": "2026-12-20T10:15:00.777Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:12.508Z",
+    "checkedAt": "2026-12-20T10:15:00.777Z",
     "tokens": [
       "2month"
     ],
@@ -2295,7 +2298,7 @@
     "verifiedAt": "2026-12-01T15:33:12.961Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:28.452Z",
+    "checkedAt": "2026-12-20T10:15:17.063Z",
     "tokens": [
       "$10.69",
       "$14.99",
@@ -2320,10 +2323,10 @@
     ]
   },
   "sketch": {
-    "verifiedAt": "2026-12-19T19:55:50.068Z",
+    "verifiedAt": "2026-12-20T10:15:39.539Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:50.068Z",
+    "checkedAt": "2026-12-20T10:15:39.539Z",
     "tokens": [
       "$12",
       "$24",
@@ -2337,10 +2340,10 @@
     ]
   },
   "slack": {
-    "verifiedAt": "2026-12-19T19:54:33.348Z",
+    "verifiedAt": "2026-12-20T10:14:19.749Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:33.348Z",
+    "checkedAt": "2026-12-20T10:14:19.749Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2349,10 +2352,10 @@
     ]
   },
   "smartlead": {
-    "verifiedAt": "2026-12-19T19:56:04.332Z",
+    "verifiedAt": "2026-12-20T10:15:52.743Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:04.332Z",
+    "checkedAt": "2026-12-20T10:15:52.743Z",
     "tokens": [
       "17%"
     ],
@@ -2362,10 +2365,10 @@
     ]
   },
   "smartsuite": {
-    "verifiedAt": "2026-12-19T19:54:50.648Z",
+    "verifiedAt": "2026-12-20T10:14:37.215Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:50.648Z",
+    "checkedAt": "2026-12-20T10:14:37.215Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2374,10 +2377,10 @@
     ]
   },
   "snov-io": {
-    "verifiedAt": "2026-12-19T19:56:03.082Z",
+    "verifiedAt": "2026-12-20T10:15:51.386Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:03.082Z",
+    "checkedAt": "2026-12-20T10:15:51.386Z",
     "tokens": [
       "25%",
       "3month",
@@ -2389,10 +2392,10 @@
     ]
   },
   "socialpilot": {
-    "verifiedAt": "2026-12-19T19:55:15.254Z",
+    "verifiedAt": "2026-12-20T10:15:04.137Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:15.254Z",
+    "checkedAt": "2026-12-20T10:15:04.137Z",
     "tokens": [
       "15%"
     ],
@@ -2402,10 +2405,10 @@
     ]
   },
   "sourcery": {
-    "verifiedAt": "2026-12-19T19:54:53.365Z",
+    "verifiedAt": "2026-12-20T10:14:39.739Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:53.365Z",
+    "checkedAt": "2026-12-20T10:14:39.739Z",
     "tokens": [
       "14day",
       "20%"
@@ -2416,10 +2419,10 @@
     ]
   },
   "sprout-social": {
-    "verifiedAt": "2026-12-19T19:55:52.334Z",
+    "verifiedAt": "2026-12-20T10:15:40.948Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:52.334Z",
+    "checkedAt": "2026-12-20T10:15:40.948Z",
     "tokens": [
       "$239",
       "$299",
@@ -2432,10 +2435,10 @@
     ]
   },
   "squarespace": {
-    "verifiedAt": "2026-12-19T19:55:40.505Z",
+    "verifiedAt": "2026-12-20T10:15:29.298Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:40.505Z",
+    "checkedAt": "2026-12-20T10:15:29.298Z",
     "tokens": [
       "10%",
       "14day",
@@ -2451,10 +2454,10 @@
     ]
   },
   "streamyard": {
-    "verifiedAt": "2026-12-19T19:56:04.482Z",
+    "verifiedAt": "2026-12-20T10:15:53.131Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:04.482Z",
+    "checkedAt": "2026-12-20T10:15:53.131Z",
     "tokens": [
       "22%",
       "7day"
@@ -2465,10 +2468,10 @@
     ]
   },
   "sunsama": {
-    "verifiedAt": "2026-12-19T19:54:43.052Z",
+    "verifiedAt": "2026-12-20T10:14:29.596Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:43.052Z",
+    "checkedAt": "2026-12-20T10:14:29.596Z",
     "tokens": [
       "14day"
     ],
@@ -2479,10 +2482,10 @@
     ]
   },
   "superwhisper": {
-    "verifiedAt": "2026-12-19T19:54:30.471Z",
+    "verifiedAt": "2026-12-20T10:14:16.817Z",
     "status": "verified",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:30.471Z",
+    "checkedAt": "2026-12-20T10:14:16.817Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2490,10 +2493,10 @@
     ]
   },
   "surfer-seo": {
-    "verifiedAt": "2026-12-19T19:55:38.836Z",
+    "verifiedAt": "2026-12-20T10:15:27.967Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:38.836Z",
+    "checkedAt": "2026-12-20T10:15:27.967Z",
     "tokens": [
       "17%"
     ],
@@ -2505,10 +2508,10 @@
     ]
   },
   "synthesia": {
-    "verifiedAt": "2026-12-19T19:55:32.585Z",
+    "verifiedAt": "2026-12-20T10:15:21.468Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:32.585Z",
+    "checkedAt": "2026-12-20T10:15:21.468Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2518,10 +2521,10 @@
     ]
   },
   "systeme-io": {
-    "verifiedAt": "2026-12-19T19:56:03.523Z",
+    "verifiedAt": "2026-12-20T10:15:52.655Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:03.523Z",
+    "checkedAt": "2026-12-20T10:15:52.655Z",
     "tokens": [
       "2month"
     ],
@@ -2531,10 +2534,10 @@
     ]
   },
   "tactiq": {
-    "verifiedAt": "2026-12-19T19:54:25.939Z",
+    "verifiedAt": "2026-12-20T10:14:12.608Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:25.939Z",
+    "checkedAt": "2026-12-20T10:14:12.608Z",
     "tokens": [
       "33%"
     ],
@@ -2544,10 +2547,10 @@
     ]
   },
   "tailscale": {
-    "verifiedAt": "2026-12-19T19:56:00.845Z",
+    "verifiedAt": "2026-12-20T10:15:49.164Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:00.845Z",
+    "checkedAt": "2026-12-20T10:15:49.164Z",
     "tokens": [
       "14day"
     ],
@@ -2558,10 +2561,10 @@
     ]
   },
   "taplio": {
-    "verifiedAt": "2026-12-19T19:56:03.429Z",
+    "verifiedAt": "2026-12-20T10:15:51.748Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:03.429Z",
+    "checkedAt": "2026-12-20T10:15:51.748Z",
     "tokens": [
       "$149",
       "$199",
@@ -2583,10 +2586,10 @@
     ]
   },
   "text-blaze": {
-    "verifiedAt": "2026-12-19T19:55:13.610Z",
+    "verifiedAt": "2026-12-20T10:15:02.388Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:13.610Z",
+    "checkedAt": "2026-12-20T10:15:02.388Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2597,7 +2600,7 @@
     "verifiedAt": "2026-11-28T00:07:38.298Z",
     "status": "changed",
     "method": "savings-terms",
-    "checkedAt": "2026-12-19T19:54:35.637Z",
+    "checkedAt": "2026-12-20T10:14:22.111Z",
     "tokens": [],
     "missing": [
       "Nonprofit discount"
@@ -2609,10 +2612,10 @@
     ]
   },
   "todoist": {
-    "verifiedAt": "2026-12-19T19:55:24.967Z",
+    "verifiedAt": "2026-12-20T10:15:13.421Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:24.967Z",
+    "checkedAt": "2026-12-20T10:15:13.421Z",
     "tokens": [
       "$10",
       "$5",
@@ -2632,10 +2635,10 @@
     ]
   },
   "toggl-track": {
-    "verifiedAt": "2026-12-19T19:55:57.693Z",
+    "verifiedAt": "2026-12-20T10:15:45.704Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:57.693Z",
+    "checkedAt": "2026-12-20T10:15:45.704Z",
     "tokens": [
       "100%",
       "12month",
@@ -2649,10 +2652,10 @@
     ]
   },
   "tradingview": {
-    "verifiedAt": "2026-12-19T19:55:17.122Z",
+    "verifiedAt": "2026-12-20T10:15:05.558Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:17.122Z",
+    "checkedAt": "2026-12-20T10:15:05.558Z",
     "tokens": [
       "17%"
     ],
@@ -2662,10 +2665,10 @@
     ]
   },
   "trello": {
-    "verifiedAt": "2026-12-19T19:54:55.951Z",
+    "verifiedAt": "2026-12-20T10:14:42.491Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:55.951Z",
+    "checkedAt": "2026-12-20T10:14:42.491Z",
     "tokens": [
       "75%"
     ],
@@ -2677,10 +2680,10 @@
     ]
   },
   "trupeer": {
-    "verifiedAt": "2026-12-19T19:54:30.022Z",
+    "verifiedAt": "2026-12-20T10:14:16.425Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:30.022Z",
+    "checkedAt": "2026-12-20T10:14:16.425Z",
     "tokens": [
       "20%"
     ],
@@ -2690,10 +2693,10 @@
     ]
   },
   "trustmary": {
-    "verifiedAt": "2026-12-19T19:54:28.715Z",
+    "verifiedAt": "2026-12-20T10:14:15.263Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:28.715Z",
+    "checkedAt": "2026-12-20T10:14:15.263Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2701,10 +2704,10 @@
     ]
   },
   "turso": {
-    "verifiedAt": "2026-12-19T19:56:01.084Z",
+    "verifiedAt": "2026-12-20T10:15:49.864Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:56:01.084Z",
+    "checkedAt": "2026-12-20T10:15:49.864Z",
     "tokens": [
       "$1",
       "$24.92",
@@ -2722,7 +2725,7 @@
   "typeform": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:04.662Z",
+    "checkedAt": "2026-12-20T10:14:53.067Z",
     "tokens": [
       "25%",
       "40%",
@@ -2744,7 +2747,7 @@
   "typingmind": {
     "status": "error",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:15.122Z",
+    "checkedAt": "2026-12-20T10:15:03.704Z",
     "tokens": [],
     "missing": [],
     "errors": [
@@ -2755,7 +2758,7 @@
     "verifiedAt": "2026-12-03T09:38:51.302Z",
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:56.086Z",
+    "checkedAt": "2026-12-20T10:15:44.546Z",
     "tokens": [
       "$200000",
       "$210",
@@ -2767,10 +2770,10 @@
     ]
   },
   "vercel": {
-    "verifiedAt": "2026-12-19T19:55:33.439Z",
+    "verifiedAt": "2026-12-20T10:15:22.310Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:33.439Z",
+    "checkedAt": "2026-12-20T10:15:22.310Z",
     "tokens": [
       "$20",
       "$30000"
@@ -2787,7 +2790,7 @@
     "verifiedAt": "2026-12-03T09:38:52.045Z",
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:56.135Z",
+    "checkedAt": "2026-12-20T10:15:45.319Z",
     "tokens": [
       "$15",
       "$25",
@@ -2804,10 +2807,10 @@
     ]
   },
   "wispr-flow": {
-    "verifiedAt": "2026-12-19T19:54:30.468Z",
+    "verifiedAt": "2026-12-20T10:14:16.613Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:30.468Z",
+    "checkedAt": "2026-12-20T10:14:16.613Z",
     "tokens": [
       "50%"
     ],
@@ -2817,10 +2820,10 @@
     ]
   },
   "wix": {
-    "verifiedAt": "2026-12-19T19:55:40.885Z",
+    "verifiedAt": "2026-12-20T10:15:29.647Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:40.885Z",
+    "checkedAt": "2026-12-20T10:15:29.647Z",
     "tokens": [
       "14day",
       "1year",
@@ -2836,10 +2839,10 @@
     ]
   },
   "wp-mail-smtp": {
-    "verifiedAt": "2026-12-19T19:55:09.327Z",
+    "verifiedAt": "2026-12-20T10:14:57.286Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:09.327Z",
+    "checkedAt": "2026-12-20T10:14:57.286Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2848,10 +2851,10 @@
     ]
   },
   "wp-rocket": {
-    "verifiedAt": "2026-12-19T19:55:12.149Z",
+    "verifiedAt": "2026-12-20T10:15:00.305Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:12.149Z",
+    "checkedAt": "2026-12-20T10:15:00.305Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2859,10 +2862,10 @@
     ]
   },
   "wpforms": {
-    "verifiedAt": "2026-12-19T19:55:05.209Z",
+    "verifiedAt": "2026-12-20T10:14:53.448Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:55:05.209Z",
+    "checkedAt": "2026-12-20T10:14:53.448Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2871,10 +2874,10 @@
     ]
   },
   "xero": {
-    "verifiedAt": "2026-12-19T19:55:44.006Z",
+    "verifiedAt": "2026-12-20T10:15:33.897Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:44.006Z",
+    "checkedAt": "2026-12-20T10:15:33.897Z",
     "tokens": [
       "$27",
       "$59",
@@ -2890,10 +2893,10 @@
     ]
   },
   "xtiles": {
-    "verifiedAt": "2026-12-19T19:54:52.196Z",
+    "verifiedAt": "2026-12-20T10:14:38.768Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:54:52.196Z",
+    "checkedAt": "2026-12-20T10:14:38.768Z",
     "tokens": [
       "1year",
       "50%"
@@ -2905,10 +2908,10 @@
     ]
   },
   "zapier": {
-    "verifiedAt": "2026-12-19T19:55:05.058Z",
+    "verifiedAt": "2026-12-20T10:14:53.067Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:05.058Z",
+    "checkedAt": "2026-12-20T10:14:53.067Z",
     "tokens": [
       "15%",
       "33%"
@@ -2921,10 +2924,10 @@
     ]
   },
   "zencastr": {
-    "verifiedAt": "2026-12-19T19:54:31.467Z",
+    "verifiedAt": "2026-12-20T10:14:17.695Z",
     "status": "verified",
     "method": "source-available",
-    "checkedAt": "2026-12-19T19:54:31.467Z",
+    "checkedAt": "2026-12-20T10:14:17.695Z",
     "tokens": [],
     "missing": [],
     "sources": [
@@ -2932,10 +2935,10 @@
     ]
   },
   "zendesk": {
-    "verifiedAt": "2026-12-19T19:55:42.876Z",
+    "verifiedAt": "2026-12-20T10:15:32.525Z",
     "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:42.876Z",
+    "checkedAt": "2026-12-20T10:15:32.525Z",
     "tokens": [
       "14day",
       "20%",
@@ -2951,7 +2954,7 @@
   "zoom": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-19T19:55:40.138Z",
+    "checkedAt": "2026-12-20T10:15:29.098Z",
     "tokens": [
       "$10",
       "$14.16",
