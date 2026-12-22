@@ -1,0 +1,3869 @@
+{
+  "generatedAt": "2026-11-28T07:27:25.969Z",
+  "origin": "http://127.0.0.1:3227",
+  "scope": "Production-build HTTP and content checks; public GETs; no accounts, emails, ads or consent submissions; not an AdSense approval prediction",
+  "summary": {
+    "publishedTools": 161,
+    "excludedLegacyTools": 634,
+    "publishedOffers": 100,
+    "originalComparisons": 13,
+    "sitemapPages": 509,
+    "contentPages": 509,
+    "largestHtmlBytes": 751918,
+    "scriptAssets": 43,
+    "largestScriptBytes": 241745,
+    "indexingErrors": 0,
+    "errors": 0
+  },
+  "indexing": {
+    "summary": {
+      "sitemapUrls": 509,
+      "importedUrls": 0,
+      "auditedUrls": 509,
+      "skippedUrls": 0,
+      "pageStatusCounts": {
+        "200": 509
+      },
+      "publicStatusCounts": {
+        "200": 509
+      },
+      "expectedPrivateStatusCounts": {},
+      "classificationCounts": {
+        "200": 509
+      },
+      "documentStatusCounts": {
+        "200": 2
+      },
+      "errors": 0,
+      "warnings": 0,
+      "affectedPages": 0
+    },
+    "failures": []
+  },
+  "content": [
+    {
+      "path": "/hosting",
+      "htmlBytes": 621975,
+      "visibleWords": 2849,
+      "links": 181,
+      "findings": []
+    },
+    {
+      "path": "/editorial-policy",
+      "htmlBytes": 364020,
+      "visibleWords": 666,
+      "links": 6,
+      "findings": []
+    },
+    {
+      "path": "/brands",
+      "htmlBytes": 696850,
+      "visibleWords": 6672,
+      "links": 299,
+      "findings": []
+    },
+    {
+      "path": "/hosting-cost-calculator",
+      "htmlBytes": 365801,
+      "visibleWords": 542,
+      "links": 3,
+      "findings": []
+    },
+    {
+      "path": "/firecrawl-pricing-calculator",
+      "htmlBytes": 363594,
+      "visibleWords": 452,
+      "links": 5,
+      "findings": []
+    },
+    {
+      "path": "/savings-calculator",
+      "htmlBytes": 359832,
+      "visibleWords": 318,
+      "links": 3,
+      "findings": []
+    },
+    {
+      "path": "/",
+      "htmlBytes": 474636,
+      "visibleWords": 846,
+      "links": 62,
+      "findings": []
+    },
+    {
+      "path": "/deals",
+      "htmlBytes": 722492,
+      "visibleWords": 4219,
+      "links": 311,
+      "findings": []
+    },
+    {
+      "path": "/discounts",
+      "htmlBytes": 751918,
+      "visibleWords": 6634,
+      "links": 305,
+      "findings": []
+    },
+    {
+      "path": "/compare",
+      "htmlBytes": 436347,
+      "visibleWords": 2590,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools",
+      "htmlBytes": 501036,
+      "visibleWords": 1013,
+      "links": 59,
+      "findings": []
+    },
+    {
+      "path": "/articles",
+      "htmlBytes": 613894,
+      "visibleWords": 2711,
+      "links": 95,
+      "findings": []
+    },
+    {
+      "path": "/about",
+      "htmlBytes": 365629,
+      "visibleWords": 509,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/contact",
+      "htmlBytes": 360527,
+      "visibleWords": 301,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/affiliate-disclosure",
+      "htmlBytes": 356973,
+      "visibleWords": 230,
+      "links": 2,
+      "findings": []
+    },
+    {
+      "path": "/privacy",
+      "htmlBytes": 371062,
+      "visibleWords": 762,
+      "links": 3,
+      "findings": []
+    },
+    {
+      "path": "/terms",
+      "htmlBytes": 364908,
+      "visibleWords": 436,
+      "links": 2,
+      "findings": []
+    },
+    {
+      "path": "/coupon-codes",
+      "htmlBytes": 441940,
+      "visibleWords": 1608,
+      "links": 46,
+      "findings": []
+    },
+    {
+      "path": "/startup-deals",
+      "htmlBytes": 449968,
+      "visibleWords": 1697,
+      "links": 61,
+      "findings": []
+    },
+    {
+      "path": "/student-discounts",
+      "htmlBytes": 403290,
+      "visibleWords": 1101,
+      "links": 31,
+      "findings": []
+    },
+    {
+      "path": "/nonprofit-discounts",
+      "htmlBytes": 471266,
+      "visibleWords": 1992,
+      "links": 73,
+      "findings": []
+    },
+    {
+      "path": "/discounts/adobe-creative-cloud",
+      "htmlBytes": 426668,
+      "visibleWords": 1664,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/affine",
+      "htmlBytes": 419486,
+      "visibleWords": 1554,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/ahrefs",
+      "htmlBytes": 421908,
+      "visibleWords": 1621,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/discounts/airtable",
+      "htmlBytes": 423184,
+      "visibleWords": 1601,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/akiflow",
+      "htmlBytes": 434161,
+      "visibleWords": 1859,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/alitu",
+      "htmlBytes": 411057,
+      "visibleWords": 1389,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/aioseo",
+      "htmlBytes": 422516,
+      "visibleWords": 1627,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/anytrack",
+      "htmlBytes": 426769,
+      "visibleWords": 1656,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/asana",
+      "htmlBytes": 429439,
+      "visibleWords": 1681,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/baremetrics",
+      "htmlBytes": 425868,
+      "visibleWords": 1692,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/baserow",
+      "htmlBytes": 435647,
+      "visibleWords": 1776,
+      "links": 47,
+      "findings": []
+    },
+    {
+      "path": "/discounts/beehiiv",
+      "htmlBytes": 445762,
+      "visibleWords": 2189,
+      "links": 44,
+      "findings": []
+    },
+    {
+      "path": "/discounts/bigin",
+      "htmlBytes": 416714,
+      "visibleWords": 1408,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/box",
+      "htmlBytes": 413912,
+      "visibleWords": 1480,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/discounts/browserstack",
+      "htmlBytes": 414395,
+      "visibleWords": 1486,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/buttondown",
+      "htmlBytes": 419295,
+      "visibleWords": 1425,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/cal-com",
+      "htmlBytes": 424495,
+      "visibleWords": 1704,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/canva",
+      "htmlBytes": 414754,
+      "visibleWords": 1437,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/castmagic",
+      "htmlBytes": 416629,
+      "visibleWords": 1386,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/checkly",
+      "htmlBytes": 428153,
+      "visibleWords": 1654,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/clickup",
+      "htmlBytes": 414291,
+      "visibleWords": 1407,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/clueso",
+      "htmlBytes": 409701,
+      "visibleWords": 1265,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/coderabbit",
+      "htmlBytes": 433987,
+      "visibleWords": 1753,
+      "links": 45,
+      "findings": []
+    },
+    {
+      "path": "/discounts/colossyan",
+      "htmlBytes": 425156,
+      "visibleWords": 1548,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/confluence",
+      "htmlBytes": 423414,
+      "visibleWords": 1601,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/consensus",
+      "htmlBytes": 415964,
+      "visibleWords": 1522,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/creatify",
+      "htmlBytes": 419112,
+      "visibleWords": 1543,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/deadline-funnel",
+      "htmlBytes": 435635,
+      "visibleWords": 1886,
+      "links": 45,
+      "findings": []
+    },
+    {
+      "path": "/discounts/descript",
+      "htmlBytes": 428998,
+      "visibleWords": 1802,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/dropbox",
+      "htmlBytes": 428653,
+      "visibleWords": 1688,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/dubble",
+      "htmlBytes": 416056,
+      "visibleWords": 1378,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/duplicator",
+      "htmlBytes": 422674,
+      "visibleWords": 1533,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/elicit",
+      "htmlBytes": 425190,
+      "visibleWords": 1700,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fabric",
+      "htmlBytes": 423960,
+      "visibleWords": 1662,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/famewall",
+      "htmlBytes": 416537,
+      "visibleWords": 1402,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fathom",
+      "htmlBytes": 437290,
+      "visibleWords": 1952,
+      "links": 43,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fellow",
+      "htmlBytes": 423843,
+      "visibleWords": 1581,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fibery",
+      "htmlBytes": 432248,
+      "visibleWords": 1765,
+      "links": 45,
+      "findings": []
+    },
+    {
+      "path": "/discounts/figma",
+      "htmlBytes": 418266,
+      "visibleWords": 1426,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/firecrawl",
+      "htmlBytes": 433009,
+      "visibleWords": 1971,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fireflies-ai",
+      "htmlBytes": 425822,
+      "visibleWords": 1713,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fluent-forms",
+      "htmlBytes": 414027,
+      "visibleWords": 1365,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/discounts/fluentcrm",
+      "htmlBytes": 411981,
+      "visibleWords": 1325,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/flyingpress",
+      "htmlBytes": 419737,
+      "visibleWords": 1476,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/formidable-forms",
+      "htmlBytes": 420500,
+      "visibleWords": 1460,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/framer",
+      "htmlBytes": 426735,
+      "visibleWords": 1707,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/github",
+      "htmlBytes": 431230,
+      "visibleWords": 1784,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/google-workspace",
+      "htmlBytes": 434576,
+      "visibleWords": 1817,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/granola",
+      "htmlBytes": 410279,
+      "visibleWords": 1283,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/gravity-forms",
+      "htmlBytes": 423315,
+      "visibleWords": 1545,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/guideflow",
+      "htmlBytes": 417128,
+      "visibleWords": 1419,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/healthchecks-io",
+      "htmlBytes": 429445,
+      "visibleWords": 1667,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/hedra",
+      "htmlBytes": 406823,
+      "visibleWords": 1164,
+      "links": 31,
+      "findings": []
+    },
+    {
+      "path": "/discounts/hiver",
+      "htmlBytes": 420007,
+      "visibleWords": 1567,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/hostinger",
+      "htmlBytes": 446155,
+      "visibleWords": 1988,
+      "links": 54,
+      "findings": []
+    },
+    {
+      "path": "/discounts/hubspot",
+      "htmlBytes": 431134,
+      "visibleWords": 1898,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/huly",
+      "htmlBytes": 411587,
+      "visibleWords": 1294,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/hyperping",
+      "htmlBytes": 427183,
+      "visibleWords": 1653,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/imagify",
+      "htmlBytes": 425890,
+      "visibleWords": 1629,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/incident-io",
+      "htmlBytes": 427295,
+      "visibleWords": 1623,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/intercom",
+      "htmlBytes": 435820,
+      "visibleWords": 1855,
+      "links": 46,
+      "findings": []
+    },
+    {
+      "path": "/discounts/jenni-ai",
+      "htmlBytes": 413379,
+      "visibleWords": 1400,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/jira",
+      "htmlBytes": 416532,
+      "visibleWords": 1511,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/julius-ai",
+      "htmlBytes": 420938,
+      "visibleWords": 1671,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/convertkit",
+      "htmlBytes": 416778,
+      "visibleWords": 1516,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/linear",
+      "htmlBytes": 430417,
+      "visibleWords": 1720,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/linguix",
+      "htmlBytes": 420906,
+      "visibleWords": 1508,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/loom",
+      "htmlBytes": 429141,
+      "visibleWords": 1712,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/mailerlite",
+      "htmlBytes": 425499,
+      "visibleWords": 1637,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/meetgeek",
+      "htmlBytes": 426674,
+      "visibleWords": 1612,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/microsoft-365",
+      "htmlBytes": 418391,
+      "visibleWords": 1543,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/miro",
+      "htmlBytes": 413513,
+      "visibleWords": 1401,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/monday",
+      "htmlBytes": 430553,
+      "visibleWords": 1721,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/monsterinsights",
+      "htmlBytes": 423286,
+      "visibleWords": 1493,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/morgen-calendar",
+      "htmlBytes": 423012,
+      "visibleWords": 1712,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/motion-calendar",
+      "htmlBytes": 433344,
+      "visibleWords": 1793,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/mymind",
+      "htmlBytes": 425555,
+      "visibleWords": 1633,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/namecheap",
+      "htmlBytes": 411723,
+      "visibleWords": 1425,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/nifty",
+      "htmlBytes": 432302,
+      "visibleWords": 1782,
+      "links": 43,
+      "findings": []
+    },
+    {
+      "path": "/discounts/nocodb",
+      "htmlBytes": 427451,
+      "visibleWords": 1652,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/notesnook",
+      "htmlBytes": 433349,
+      "visibleWords": 1805,
+      "links": 44,
+      "findings": []
+    },
+    {
+      "path": "/discounts/notion",
+      "htmlBytes": 447441,
+      "visibleWords": 2195,
+      "links": 49,
+      "findings": []
+    },
+    {
+      "path": "/discounts/notta",
+      "htmlBytes": 426729,
+      "visibleWords": 1731,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/ocoya",
+      "htmlBytes": 422339,
+      "visibleWords": 1687,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/discounts/otter-ai",
+      "htmlBytes": 423637,
+      "visibleWords": 1696,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/paperguide",
+      "htmlBytes": 413679,
+      "visibleWords": 1514,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/paperpal",
+      "htmlBytes": 421720,
+      "visibleWords": 1517,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/perfmatters",
+      "htmlBytes": 412542,
+      "visibleWords": 1361,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/photoroom",
+      "htmlBytes": 424369,
+      "visibleWords": 1573,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/pixelcut",
+      "htmlBytes": 416352,
+      "visibleWords": 1394,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/plutio",
+      "htmlBytes": 432121,
+      "visibleWords": 1777,
+      "links": 43,
+      "findings": []
+    },
+    {
+      "path": "/discounts/predis-ai",
+      "htmlBytes": 433729,
+      "visibleWords": 1950,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/ranktracker",
+      "htmlBytes": 421509,
+      "visibleWords": 1590,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/reclaim-ai",
+      "htmlBytes": 424707,
+      "visibleWords": 1574,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/riverside-fm",
+      "htmlBytes": 418249,
+      "visibleWords": 1554,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/rootly",
+      "htmlBytes": 427666,
+      "visibleWords": 1697,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/scholarcy",
+      "htmlBytes": 412720,
+      "visibleWords": 1458,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/scispace",
+      "htmlBytes": 415707,
+      "visibleWords": 1533,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/scribe-mail",
+      "htmlBytes": 439546,
+      "visibleWords": 2011,
+      "links": 46,
+      "findings": []
+    },
+    {
+      "path": "/discounts/seedprod",
+      "htmlBytes": 421882,
+      "visibleWords": 1516,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/sembly-ai",
+      "htmlBytes": 431213,
+      "visibleWords": 1829,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/semrush",
+      "htmlBytes": 432812,
+      "visibleWords": 1818,
+      "links": 41,
+      "findings": []
+    },
+    {
+      "path": "/discounts/sendible",
+      "htmlBytes": 431342,
+      "visibleWords": 1704,
+      "links": 43,
+      "findings": []
+    },
+    {
+      "path": "/discounts/sentry",
+      "htmlBytes": 425358,
+      "visibleWords": 1637,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/seopress",
+      "htmlBytes": 412036,
+      "visibleWords": 1336,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/serpstat",
+      "htmlBytes": 435256,
+      "visibleWords": 1901,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/shortpixel",
+      "htmlBytes": 413180,
+      "visibleWords": 1462,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/slack",
+      "htmlBytes": 426293,
+      "visibleWords": 1601,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/smartlead",
+      "htmlBytes": 427314,
+      "visibleWords": 1635,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/smartsuite",
+      "htmlBytes": 435474,
+      "visibleWords": 1742,
+      "links": 45,
+      "findings": []
+    },
+    {
+      "path": "/discounts/snov-io",
+      "htmlBytes": 425746,
+      "visibleWords": 1704,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/socialpilot",
+      "htmlBytes": 428081,
+      "visibleWords": 1658,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/sourcery",
+      "htmlBytes": 432883,
+      "visibleWords": 1759,
+      "links": 44,
+      "findings": []
+    },
+    {
+      "path": "/discounts/streamyard",
+      "htmlBytes": 437426,
+      "visibleWords": 1877,
+      "links": 45,
+      "findings": []
+    },
+    {
+      "path": "/discounts/sunsama",
+      "htmlBytes": 426463,
+      "visibleWords": 1673,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/superwhisper",
+      "htmlBytes": 418277,
+      "visibleWords": 1471,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/discounts/systeme-io",
+      "htmlBytes": 420503,
+      "visibleWords": 1562,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/discounts/tactiq",
+      "htmlBytes": 425993,
+      "visibleWords": 1634,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/taplio",
+      "htmlBytes": 456808,
+      "visibleWords": 2412,
+      "links": 55,
+      "findings": []
+    },
+    {
+      "path": "/discounts/text-blaze",
+      "htmlBytes": 418804,
+      "visibleWords": 1472,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/discounts/tldv",
+      "htmlBytes": 425187,
+      "visibleWords": 1691,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/tradingview",
+      "htmlBytes": 430966,
+      "visibleWords": 1846,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/trello",
+      "htmlBytes": 431752,
+      "visibleWords": 1743,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/trupeer",
+      "htmlBytes": 424368,
+      "visibleWords": 1541,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/trustmary",
+      "htmlBytes": 410389,
+      "visibleWords": 1270,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/typeform",
+      "htmlBytes": 417061,
+      "visibleWords": 1526,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/discounts/typingmind",
+      "htmlBytes": 410188,
+      "visibleWords": 1357,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/discounts/wispr-flow",
+      "htmlBytes": 427308,
+      "visibleWords": 1645,
+      "links": 39,
+      "findings": []
+    },
+    {
+      "path": "/discounts/wp-mail-smtp",
+      "htmlBytes": 422777,
+      "visibleWords": 1574,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/wp-rocket",
+      "htmlBytes": 422283,
+      "visibleWords": 1601,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/discounts/wpforms",
+      "htmlBytes": 432153,
+      "visibleWords": 1738,
+      "links": 46,
+      "findings": []
+    },
+    {
+      "path": "/discounts/xtiles",
+      "htmlBytes": 430079,
+      "visibleWords": 1734,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/discounts/zapier",
+      "htmlBytes": 433781,
+      "visibleWords": 1779,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/discounts/zencastr",
+      "htmlBytes": 410217,
+      "visibleWords": 1262,
+      "links": 32,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/ai-tools",
+      "htmlBytes": 412773,
+      "visibleWords": 850,
+      "links": 31,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/marketing",
+      "htmlBytes": 465810,
+      "visibleWords": 1500,
+      "links": 81,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/crm-sales",
+      "htmlBytes": 418390,
+      "visibleWords": 879,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/dev-tools",
+      "htmlBytes": 478762,
+      "visibleWords": 1673,
+      "links": 89,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/design",
+      "htmlBytes": 425503,
+      "visibleWords": 957,
+      "links": 42,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/analytics",
+      "htmlBytes": 404402,
+      "visibleWords": 690,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/hosting",
+      "htmlBytes": 421122,
+      "visibleWords": 885,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/finance",
+      "htmlBytes": 397754,
+      "visibleWords": 618,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/productivity",
+      "htmlBytes": 501144,
+      "visibleWords": 1892,
+      "links": 118,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/security",
+      "htmlBytes": 394401,
+      "visibleWords": 548,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/ecommerce",
+      "htmlBytes": 392490,
+      "visibleWords": 562,
+      "links": 9,
+      "findings": []
+    },
+    {
+      "path": "/deals/category/project-management",
+      "htmlBytes": 440495,
+      "visibleWords": 1140,
+      "links": 53,
+      "findings": []
+    },
+    {
+      "path": "/deals/duplicator-official-license-code",
+      "htmlBytes": 388775,
+      "visibleWords": 596,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/monsterinsights-official-intro-code",
+      "htmlBytes": 383820,
+      "visibleWords": 510,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/deals/seedprod-official-intro-code",
+      "htmlBytes": 386070,
+      "visibleWords": 567,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/wpforms-official-new-license-code",
+      "htmlBytes": 388551,
+      "visibleWords": 621,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/taplio-aware-transition",
+      "htmlBytes": 387877,
+      "visibleWords": 627,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/hostinger-couponspage-code",
+      "htmlBytes": 386973,
+      "visibleWords": 562,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/deals/wp-mail-smtp-official-dollar-code",
+      "htmlBytes": 388700,
+      "visibleWords": 617,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/hostinger-techradar-reported-code",
+      "htmlBytes": 387005,
+      "visibleWords": 562,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/deals/intercom-early-stage-year-one",
+      "htmlBytes": 385700,
+      "visibleWords": 549,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/siteground-startup-first-term-offer",
+      "htmlBytes": 384173,
+      "visibleWords": 535,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/deals/cloudways-two-month-introductory-offer",
+      "htmlBytes": 384135,
+      "visibleWords": 528,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/deals/confluence-community-cloud",
+      "htmlBytes": 387520,
+      "visibleWords": 527,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/trello-nonprofit-program",
+      "htmlBytes": 385851,
+      "visibleWords": 539,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/hostinger-vps-introductory-offer",
+      "htmlBytes": 386760,
+      "visibleWords": 580,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/deals/monday-nonprofit-additional-seats",
+      "htmlBytes": 386511,
+      "visibleWords": 558,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/asana-nonprofit-program",
+      "htmlBytes": 386197,
+      "visibleWords": 550,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/kinsta-three-month-introductory-offer",
+      "htmlBytes": 384213,
+      "visibleWords": 523,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/deals/nifty-nonprofit-education",
+      "htmlBytes": 386459,
+      "visibleWords": 558,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/rootly-startup-program",
+      "htmlBytes": 387094,
+      "visibleWords": 557,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/xtiles-education-year",
+      "htmlBytes": 387275,
+      "visibleWords": 544,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/zapier-annual-billing",
+      "htmlBytes": 386688,
+      "visibleWords": 542,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/scribe-mail-nonprofit-education",
+      "htmlBytes": 387472,
+      "visibleWords": 570,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/streamyard-yearly-individual",
+      "htmlBytes": 385131,
+      "visibleWords": 546,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/checkly-annual-billing",
+      "htmlBytes": 386979,
+      "visibleWords": 551,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/coderabbit-annual-billing",
+      "htmlBytes": 387580,
+      "visibleWords": 550,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/deadline-funnel-yearly-billing",
+      "htmlBytes": 387032,
+      "visibleWords": 559,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/firecrawl-annual-billing",
+      "htmlBytes": 386618,
+      "visibleWords": 554,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/healthchecks-io-annual-business",
+      "htmlBytes": 387777,
+      "visibleWords": 564,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/nocodb-annual-billing",
+      "htmlBytes": 387092,
+      "visibleWords": 538,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/sourcery-annual-billing",
+      "htmlBytes": 387363,
+      "visibleWords": 560,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/tradingview-annual-billing",
+      "htmlBytes": 376170,
+      "visibleWords": 428,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/deals/google-workspace-annual-commitment",
+      "htmlBytes": 388349,
+      "visibleWords": 560,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/sendible-yearly-plan-offer",
+      "htmlBytes": 387576,
+      "visibleWords": 577,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/socialpilot-annual-plan-offer",
+      "htmlBytes": 387080,
+      "visibleWords": 565,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/aioseo-first-year-published-offer",
+      "htmlBytes": 387268,
+      "visibleWords": 620,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/baserow-organization-program",
+      "htmlBytes": 388000,
+      "visibleWords": 545,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/digitalocean-hatch-startup-program",
+      "htmlBytes": 384445,
+      "visibleWords": 486,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/deals/dropbox-organization-program",
+      "htmlBytes": 387640,
+      "visibleWords": 544,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/fibery-startup-pro-access",
+      "htmlBytes": 386067,
+      "visibleWords": 543,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/formidable-forms-intro-license-offers",
+      "htmlBytes": 388173,
+      "visibleWords": 574,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/github-student-developer-pack",
+      "htmlBytes": 385790,
+      "visibleWords": 500,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/gravity-forms-nonprofit-license",
+      "htmlBytes": 388053,
+      "visibleWords": 590,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/hostinger-official-coupon",
+      "htmlBytes": 385672,
+      "visibleWords": 522,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/deals/hubspot-startup-program",
+      "htmlBytes": 383455,
+      "visibleWords": 478,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/hyperping-yearly-billing",
+      "htmlBytes": 387140,
+      "visibleWords": 553,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/imagify-yearly-two-months",
+      "htmlBytes": 387298,
+      "visibleWords": 575,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/incident-io-annual-team",
+      "htmlBytes": 387350,
+      "visibleWords": 545,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/linear-partner-startup-business",
+      "htmlBytes": 386401,
+      "visibleWords": 560,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/linguix-annual-pro-offer",
+      "htmlBytes": 382573,
+      "visibleWords": 527,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/deals/notesnook-education-year",
+      "htmlBytes": 388225,
+      "visibleWords": 563,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/plutio-yearly-billing",
+      "htmlBytes": 386413,
+      "visibleWords": 553,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/sentry-startup-credits",
+      "htmlBytes": 387188,
+      "visibleWords": 571,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/smartsuite-organization-program",
+      "htmlBytes": 387001,
+      "visibleWords": 533,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/wpforms-nonprofit-application",
+      "htmlBytes": 387490,
+      "visibleWords": 591,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/akiflow-free-trial",
+      "htmlBytes": 388286,
+      "visibleWords": 601,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/anytrack-free-trial",
+      "htmlBytes": 382401,
+      "visibleWords": 554,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/deals/baserow-free-plan",
+      "htmlBytes": 388717,
+      "visibleWords": 596,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/beehiiv-free-plan",
+      "htmlBytes": 386787,
+      "visibleWords": 560,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/bigin-free-trial",
+      "htmlBytes": 384724,
+      "visibleWords": 583,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/bitwarden-free-trial",
+      "htmlBytes": 376099,
+      "visibleWords": 453,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/deals/coderabbit-free-trial",
+      "htmlBytes": 388416,
+      "visibleWords": 603,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/colossyan-free-plan",
+      "htmlBytes": 385291,
+      "visibleWords": 571,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/creatify-free-plan",
+      "htmlBytes": 386629,
+      "visibleWords": 613,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/deadline-funnel-free-trial",
+      "htmlBytes": 388166,
+      "visibleWords": 624,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/fathom-free-trial",
+      "htmlBytes": 388118,
+      "visibleWords": 584,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/fellow-free-trial",
+      "htmlBytes": 387675,
+      "visibleWords": 615,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/fibery-free-trial",
+      "htmlBytes": 386845,
+      "visibleWords": 594,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/fireflies-ai-free-plan",
+      "htmlBytes": 382880,
+      "visibleWords": 525,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/deals/flyingpress-free-trial",
+      "htmlBytes": 387895,
+      "visibleWords": 588,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/hiver-free-trial",
+      "htmlBytes": 384676,
+      "visibleWords": 593,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/intercom-free-trial",
+      "htmlBytes": 385746,
+      "visibleWords": 578,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/loom-free-trial",
+      "htmlBytes": 387690,
+      "visibleWords": 590,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/meetgeek-free-trial",
+      "htmlBytes": 387832,
+      "visibleWords": 579,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/morgen-calendar-free-trial",
+      "htmlBytes": 388954,
+      "visibleWords": 617,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/motion-calendar-free-trial",
+      "htmlBytes": 388782,
+      "visibleWords": 601,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/nifty-free-trial",
+      "htmlBytes": 386878,
+      "visibleWords": 609,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/notesnook-free-trial",
+      "htmlBytes": 388727,
+      "visibleWords": 604,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/notion-startup-program",
+      "htmlBytes": 386949,
+      "visibleWords": 505,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/otter-ai-free-plan",
+      "htmlBytes": 388145,
+      "visibleWords": 574,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/paperpal-institutional-trial-enquiry",
+      "htmlBytes": 382013,
+      "visibleWords": 475,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/deals/photoroom-free-trial",
+      "htmlBytes": 385130,
+      "visibleWords": 580,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/plausible-analytics-free-trial",
+      "htmlBytes": 382491,
+      "visibleWords": 518,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/deals/plutio-free-trial",
+      "htmlBytes": 386944,
+      "visibleWords": 604,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/reclaim-ai-free-plan",
+      "htmlBytes": 387937,
+      "visibleWords": 590,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/scribe-mail-free-trial",
+      "htmlBytes": 387983,
+      "visibleWords": 627,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/sembly-ai-free-trial",
+      "htmlBytes": 388332,
+      "visibleWords": 586,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/semrush-free-trial",
+      "htmlBytes": 387099,
+      "visibleWords": 590,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/sendible-free-trial",
+      "htmlBytes": 387787,
+      "visibleWords": 602,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/serpstat-free-trial",
+      "htmlBytes": 387049,
+      "visibleWords": 598,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/slack-free-plan",
+      "htmlBytes": 387843,
+      "visibleWords": 572,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/smartlead-free-trial",
+      "htmlBytes": 385214,
+      "visibleWords": 602,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/smartsuite-free-trial",
+      "htmlBytes": 387446,
+      "visibleWords": 580,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/sourcery-free-trial",
+      "htmlBytes": 388110,
+      "visibleWords": 605,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/streamyard-free-trial",
+      "htmlBytes": 385965,
+      "visibleWords": 599,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/tactiq-free-plan",
+      "htmlBytes": 387493,
+      "visibleWords": 605,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/taplio-free-trial",
+      "htmlBytes": 387253,
+      "visibleWords": 640,
+      "links": 20,
+      "findings": []
+    },
+    {
+      "path": "/deals/text-blaze-free-plan",
+      "htmlBytes": 388373,
+      "visibleWords": 602,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/trupeer-free-trial",
+      "htmlBytes": 385149,
+      "visibleWords": 586,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/wispr-flow-free-plan",
+      "htmlBytes": 387814,
+      "visibleWords": 601,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/deals/wp-rocket-free-trial",
+      "htmlBytes": 387847,
+      "visibleWords": 628,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/adobe-creative-cloud",
+      "htmlBytes": 380813,
+      "visibleWords": 530,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/affine",
+      "htmlBytes": 379451,
+      "visibleWords": 506,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/ahrefs",
+      "htmlBytes": 379057,
+      "visibleWords": 491,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/airtable",
+      "htmlBytes": 380959,
+      "visibleWords": 491,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/akiflow",
+      "htmlBytes": 380890,
+      "visibleWords": 514,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/alitu",
+      "htmlBytes": 375542,
+      "visibleWords": 452,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/aioseo",
+      "htmlBytes": 380171,
+      "visibleWords": 561,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/anytrack",
+      "htmlBytes": 375523,
+      "visibleWords": 474,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/asana",
+      "htmlBytes": 381999,
+      "visibleWords": 515,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/baremetrics",
+      "htmlBytes": 376762,
+      "visibleWords": 462,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/baserow",
+      "htmlBytes": 381092,
+      "visibleWords": 514,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/beehiiv",
+      "htmlBytes": 384372,
+      "visibleWords": 592,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/bigin",
+      "htmlBytes": 375027,
+      "visibleWords": 475,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/bitwarden",
+      "htmlBytes": 375233,
+      "visibleWords": 406,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/tools/box",
+      "htmlBytes": 378902,
+      "visibleWords": 478,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/browserstack",
+      "htmlBytes": 379592,
+      "visibleWords": 485,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/buttondown",
+      "htmlBytes": 377899,
+      "visibleWords": 466,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/cal-com",
+      "htmlBytes": 381768,
+      "visibleWords": 507,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/canva",
+      "htmlBytes": 380694,
+      "visibleWords": 505,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/carrd",
+      "htmlBytes": 376967,
+      "visibleWords": 428,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/castmagic",
+      "htmlBytes": 376272,
+      "visibleWords": 453,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/checkly",
+      "htmlBytes": 380144,
+      "visibleWords": 513,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/clickup",
+      "htmlBytes": 383044,
+      "visibleWords": 500,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/cloudflare",
+      "htmlBytes": 378628,
+      "visibleWords": 492,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/cloudways",
+      "htmlBytes": 374144,
+      "visibleWords": 407,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/clueso",
+      "htmlBytes": 375937,
+      "visibleWords": 467,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/coderabbit",
+      "htmlBytes": 381268,
+      "visibleWords": 514,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/colossyan",
+      "htmlBytes": 375673,
+      "visibleWords": 462,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/confluence",
+      "htmlBytes": 378563,
+      "visibleWords": 482,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/consensus",
+      "htmlBytes": 379288,
+      "visibleWords": 489,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/coolify",
+      "htmlBytes": 379307,
+      "visibleWords": 436,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/creatify",
+      "htmlBytes": 374962,
+      "visibleWords": 449,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/deadline-funnel",
+      "htmlBytes": 379622,
+      "visibleWords": 510,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/descript",
+      "htmlBytes": 379135,
+      "visibleWords": 517,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/digitalocean",
+      "htmlBytes": 378430,
+      "visibleWords": 498,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/dreamhost",
+      "htmlBytes": 374580,
+      "visibleWords": 386,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/dropbox",
+      "htmlBytes": 378395,
+      "visibleWords": 489,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/dubble",
+      "htmlBytes": 375923,
+      "visibleWords": 460,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/duplicator",
+      "htmlBytes": 378184,
+      "visibleWords": 468,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/elicit",
+      "htmlBytes": 379208,
+      "visibleWords": 491,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/fabric",
+      "htmlBytes": 379733,
+      "visibleWords": 532,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/famewall",
+      "htmlBytes": 376248,
+      "visibleWords": 469,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/fathom",
+      "htmlBytes": 379327,
+      "visibleWords": 519,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/fellow",
+      "htmlBytes": 375208,
+      "visibleWords": 470,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/fibery",
+      "htmlBytes": 379101,
+      "visibleWords": 494,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/figma",
+      "htmlBytes": 380973,
+      "visibleWords": 478,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/firecrawl",
+      "htmlBytes": 378545,
+      "visibleWords": 505,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/fireflies-ai",
+      "htmlBytes": 380102,
+      "visibleWords": 523,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/fluent-forms",
+      "htmlBytes": 380981,
+      "visibleWords": 515,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/fluentcrm",
+      "htmlBytes": 378919,
+      "visibleWords": 460,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/fly-io",
+      "htmlBytes": 377558,
+      "visibleWords": 483,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/tools/flyingpress",
+      "htmlBytes": 378411,
+      "visibleWords": 479,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/formidable-forms",
+      "htmlBytes": 378754,
+      "visibleWords": 478,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/framer",
+      "htmlBytes": 380471,
+      "visibleWords": 493,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/ghost",
+      "htmlBytes": 376272,
+      "visibleWords": 422,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/tools/github",
+      "htmlBytes": 379502,
+      "visibleWords": 488,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/google-workspace",
+      "htmlBytes": 379283,
+      "visibleWords": 508,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/granola",
+      "htmlBytes": 376013,
+      "visibleWords": 453,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/gravity-forms",
+      "htmlBytes": 380672,
+      "visibleWords": 538,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/guideflow",
+      "htmlBytes": 376349,
+      "visibleWords": 464,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/healthchecks-io",
+      "htmlBytes": 380255,
+      "visibleWords": 515,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/hedra",
+      "htmlBytes": 375757,
+      "visibleWords": 452,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/hetzner",
+      "htmlBytes": 374644,
+      "visibleWords": 408,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/hiver",
+      "htmlBytes": 374924,
+      "visibleWords": 463,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/hostinger",
+      "htmlBytes": 384332,
+      "visibleWords": 600,
+      "links": 21,
+      "findings": []
+    },
+    {
+      "path": "/tools/hubspot",
+      "htmlBytes": 377973,
+      "visibleWords": 503,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/huly",
+      "htmlBytes": 379246,
+      "visibleWords": 498,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/hyperping",
+      "htmlBytes": 378651,
+      "visibleWords": 502,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/imagify",
+      "htmlBytes": 378394,
+      "visibleWords": 487,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/incident-io",
+      "htmlBytes": 378817,
+      "visibleWords": 494,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/intercom",
+      "htmlBytes": 382183,
+      "visibleWords": 530,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/jenni-ai",
+      "htmlBytes": 380776,
+      "visibleWords": 532,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/jira",
+      "htmlBytes": 379874,
+      "visibleWords": 490,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/julius-ai",
+      "htmlBytes": 378579,
+      "visibleWords": 504,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/kinsta",
+      "htmlBytes": 373764,
+      "visibleWords": 400,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/convertkit",
+      "htmlBytes": 384121,
+      "visibleWords": 546,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/linear",
+      "htmlBytes": 380957,
+      "visibleWords": 494,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/linguix",
+      "htmlBytes": 380088,
+      "visibleWords": 522,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/linode",
+      "htmlBytes": 374557,
+      "visibleWords": 407,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/loom",
+      "htmlBytes": 378576,
+      "visibleWords": 482,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/mailerlite",
+      "htmlBytes": 381721,
+      "visibleWords": 502,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/meetgeek",
+      "htmlBytes": 375365,
+      "visibleWords": 467,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/microsoft-365",
+      "htmlBytes": 380405,
+      "visibleWords": 496,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/miro",
+      "htmlBytes": 381543,
+      "visibleWords": 480,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/monday",
+      "htmlBytes": 382223,
+      "visibleWords": 507,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/monsterinsights",
+      "htmlBytes": 378473,
+      "visibleWords": 452,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/morgen-calendar",
+      "htmlBytes": 378949,
+      "visibleWords": 508,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/motion-calendar",
+      "htmlBytes": 379099,
+      "visibleWords": 511,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/mymind",
+      "htmlBytes": 379345,
+      "visibleWords": 518,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/namecheap",
+      "htmlBytes": 377370,
+      "visibleWords": 479,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/netlify",
+      "htmlBytes": 374305,
+      "visibleWords": 390,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/nifty",
+      "htmlBytes": 379019,
+      "visibleWords": 502,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/nocodb",
+      "htmlBytes": 379449,
+      "visibleWords": 500,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/notesnook",
+      "htmlBytes": 379414,
+      "visibleWords": 512,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/notion",
+      "htmlBytes": 383493,
+      "visibleWords": 547,
+      "links": 19,
+      "findings": []
+    },
+    {
+      "path": "/tools/notta",
+      "htmlBytes": 378858,
+      "visibleWords": 494,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/obsidian",
+      "htmlBytes": 377458,
+      "visibleWords": 422,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/ocoya",
+      "htmlBytes": 378696,
+      "visibleWords": 501,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/otter-ai",
+      "htmlBytes": 379602,
+      "visibleWords": 510,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/ovhcloud",
+      "htmlBytes": 374830,
+      "visibleWords": 418,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/paperguide",
+      "htmlBytes": 379347,
+      "visibleWords": 493,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/paperpal",
+      "htmlBytes": 380328,
+      "visibleWords": 523,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/perfmatters",
+      "htmlBytes": 379334,
+      "visibleWords": 478,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/photoroom",
+      "htmlBytes": 375293,
+      "visibleWords": 460,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/pixelcut",
+      "htmlBytes": 376086,
+      "visibleWords": 464,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/plausible",
+      "htmlBytes": 375377,
+      "visibleWords": 418,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/tools/plutio",
+      "htmlBytes": 379130,
+      "visibleWords": 502,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/pocketbase",
+      "htmlBytes": 378045,
+      "visibleWords": 428,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/predis-ai",
+      "htmlBytes": 381880,
+      "visibleWords": 555,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/railway",
+      "htmlBytes": 374505,
+      "visibleWords": 394,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/ranktracker",
+      "htmlBytes": 382158,
+      "visibleWords": 505,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/reclaim-ai",
+      "htmlBytes": 375457,
+      "visibleWords": 459,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/render",
+      "htmlBytes": 378508,
+      "visibleWords": 493,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/riverside-fm",
+      "htmlBytes": 380295,
+      "visibleWords": 512,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/rootly",
+      "htmlBytes": 378407,
+      "visibleWords": 484,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/scaleway",
+      "htmlBytes": 374502,
+      "visibleWords": 380,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/scholarcy",
+      "htmlBytes": 378979,
+      "visibleWords": 470,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/scispace",
+      "htmlBytes": 378896,
+      "visibleWords": 484,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/scribe-mail",
+      "htmlBytes": 379414,
+      "visibleWords": 510,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/seedprod",
+      "htmlBytes": 377598,
+      "visibleWords": 452,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/sembly-ai",
+      "htmlBytes": 378557,
+      "visibleWords": 525,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/semrush",
+      "htmlBytes": 378586,
+      "visibleWords": 498,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/sendible",
+      "htmlBytes": 379264,
+      "visibleWords": 475,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/sentry",
+      "htmlBytes": 378425,
+      "visibleWords": 492,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/seopress",
+      "htmlBytes": 378953,
+      "visibleWords": 482,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/serpstat",
+      "htmlBytes": 378459,
+      "visibleWords": 498,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/shortpixel",
+      "htmlBytes": 379111,
+      "visibleWords": 472,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/siteground",
+      "htmlBytes": 373962,
+      "visibleWords": 410,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/slack",
+      "htmlBytes": 381210,
+      "visibleWords": 481,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/smartlead",
+      "htmlBytes": 376625,
+      "visibleWords": 472,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/smartsuite",
+      "htmlBytes": 379667,
+      "visibleWords": 485,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/snov-io",
+      "htmlBytes": 382537,
+      "visibleWords": 541,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/socialpilot",
+      "htmlBytes": 380662,
+      "visibleWords": 523,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/sourcery",
+      "htmlBytes": 380320,
+      "visibleWords": 508,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/streamyard",
+      "htmlBytes": 377688,
+      "visibleWords": 500,
+      "links": 17,
+      "findings": []
+    },
+    {
+      "path": "/tools/sunsama",
+      "htmlBytes": 379796,
+      "visibleWords": 504,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/supabase",
+      "htmlBytes": 376383,
+      "visibleWords": 410,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/tools/superwhisper",
+      "htmlBytes": 376759,
+      "visibleWords": 477,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/systeme-io",
+      "htmlBytes": 377672,
+      "visibleWords": 497,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/tactiq",
+      "htmlBytes": 375122,
+      "visibleWords": 465,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/taplio",
+      "htmlBytes": 379550,
+      "visibleWords": 530,
+      "links": 18,
+      "findings": []
+    },
+    {
+      "path": "/tools/text-blaze",
+      "htmlBytes": 378251,
+      "visibleWords": 486,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/tldv",
+      "htmlBytes": 378881,
+      "visibleWords": 505,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/tradingview",
+      "htmlBytes": 378674,
+      "visibleWords": 503,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/trello",
+      "htmlBytes": 378163,
+      "visibleWords": 481,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/trupeer",
+      "htmlBytes": 375393,
+      "visibleWords": 466,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/trustmary",
+      "htmlBytes": 376076,
+      "visibleWords": 464,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/typeform",
+      "htmlBytes": 379021,
+      "visibleWords": 476,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/typingmind",
+      "htmlBytes": 379137,
+      "visibleWords": 483,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/tools/umami",
+      "htmlBytes": 377302,
+      "visibleWords": 424,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/upcloud",
+      "htmlBytes": 374777,
+      "visibleWords": 411,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/vaultwarden",
+      "htmlBytes": 378147,
+      "visibleWords": 420,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/vercel",
+      "htmlBytes": 375852,
+      "visibleWords": 422,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/tools/vultr",
+      "htmlBytes": 374802,
+      "visibleWords": 414,
+      "links": 10,
+      "findings": []
+    },
+    {
+      "path": "/tools/wispr-flow",
+      "htmlBytes": 375436,
+      "visibleWords": 474,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/wp-mail-smtp",
+      "htmlBytes": 378226,
+      "visibleWords": 483,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/tools/wp-rocket",
+      "htmlBytes": 380369,
+      "visibleWords": 556,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/wpforms",
+      "htmlBytes": 381745,
+      "visibleWords": 527,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/xtiles",
+      "htmlBytes": 378316,
+      "visibleWords": 497,
+      "links": 15,
+      "findings": []
+    },
+    {
+      "path": "/tools/zapier",
+      "htmlBytes": 379520,
+      "visibleWords": 497,
+      "links": 16,
+      "findings": []
+    },
+    {
+      "path": "/tools/zencastr",
+      "htmlBytes": 376080,
+      "visibleWords": 467,
+      "links": 14,
+      "findings": []
+    },
+    {
+      "path": "/compare/coderabbit-vs-sourcery",
+      "htmlBytes": 426925,
+      "visibleWords": 1181,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/compare/checkly-vs-healthchecks-io",
+      "htmlBytes": 426017,
+      "visibleWords": 1167,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/compare/baserow-vs-nocodb",
+      "htmlBytes": 425344,
+      "visibleWords": 1137,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/compare/linear-vs-jira",
+      "htmlBytes": 424986,
+      "visibleWords": 1137,
+      "links": 11,
+      "findings": []
+    },
+    {
+      "path": "/compare/fireflies-ai-vs-fathom",
+      "htmlBytes": 426351,
+      "visibleWords": 1117,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/compare/buttondown-vs-ghost",
+      "htmlBytes": 426791,
+      "visibleWords": 1147,
+      "links": 12,
+      "findings": []
+    },
+    {
+      "path": "/compare/wpforms-vs-fluent-forms",
+      "htmlBytes": 427386,
+      "visibleWords": 1149,
+      "links": 13,
+      "findings": []
+    },
+    {
+      "path": "/compare/coolify-vs-vercel",
+      "htmlBytes": 418852,
+      "visibleWords": 977,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/compare/carrd-vs-framer",
+      "htmlBytes": 419734,
+      "visibleWords": 1004,
+      "links": 8,
+      "findings": []
+    },
+    {
+      "path": "/compare/obsidian-vs-notion",
+      "htmlBytes": 419760,
+      "visibleWords": 992,
+      "links": 8,
+      "findings": []
+    },
+    {
+      "path": "/compare/pocketbase-vs-supabase",
+      "htmlBytes": 419370,
+      "visibleWords": 976,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/compare/umami-vs-plausible",
+      "htmlBytes": 417898,
+      "visibleWords": 977,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/compare/vaultwarden-vs-bitwarden",
+      "htmlBytes": 418816,
+      "visibleWords": 962,
+      "links": 7,
+      "findings": []
+    },
+    {
+      "path": "/articles/build-a-saas-budget-before-buying",
+      "htmlBytes": 399668,
+      "visibleWords": 1219,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/compare-saas-pricing-limits",
+      "htmlBytes": 401018,
+      "visibleWords": 1149,
+      "links": 26,
+      "findings": []
+    },
+    {
+      "path": "/articles/saas-coupon-renewal-price-checklist",
+      "htmlBytes": 398642,
+      "visibleWords": 1108,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/evaluate-ai-software-free-trials",
+      "htmlBytes": 398275,
+      "visibleWords": 1079,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/compare-saas-team-seat-costs",
+      "htmlBytes": 397787,
+      "visibleWords": 1057,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/lifetime-software-deal-checklist",
+      "htmlBytes": 396154,
+      "visibleWords": 1057,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/articles/compare-saas-deal-membership-fees",
+      "htmlBytes": 396754,
+      "visibleWords": 1051,
+      "links": 23,
+      "findings": []
+    },
+    {
+      "path": "/articles/verify-software-privacy-claims",
+      "htmlBytes": 398675,
+      "visibleWords": 1066,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/find-and-use-saas-coupon-codes",
+      "htmlBytes": 402283,
+      "visibleWords": 1334,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/articles/startup-software-credits-and-renewal-costs",
+      "htmlBytes": 405101,
+      "visibleWords": 1361,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/student-software-discounts-after-graduation",
+      "htmlBytes": 404509,
+      "visibleWords": 1267,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/hostinger-hosting-review",
+      "htmlBytes": 403001,
+      "visibleWords": 1360,
+      "links": 22,
+      "findings": []
+    },
+    {
+      "path": "/articles/cloudflare-pages-review",
+      "htmlBytes": 403140,
+      "visibleWords": 1301,
+      "links": 23,
+      "findings": []
+    },
+    {
+      "path": "/articles/digitalocean-app-platform-review",
+      "htmlBytes": 403171,
+      "visibleWords": 1281,
+      "links": 23,
+      "findings": []
+    },
+    {
+      "path": "/articles/hostinger-vs-siteground-wordpress-renewal",
+      "htmlBytes": 412873,
+      "visibleWords": 1542,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/hetzner-vs-ovhcloud-european-vps",
+      "htmlBytes": 411687,
+      "visibleWords": 1526,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/articles/scaleway-vs-hetzner-european-saas",
+      "htmlBytes": 412931,
+      "visibleWords": 1521,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/upcloud-vs-digitalocean-vps-application",
+      "htmlBytes": 412635,
+      "visibleWords": 1494,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/flyio-vs-render-stateful-docker-app",
+      "htmlBytes": 413165,
+      "visibleWords": 1596,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/articles/railway-vs-digitalocean-app-platform-storage",
+      "htmlBytes": 414453,
+      "visibleWords": 1601,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/cloudflare-workers-vs-vps-upload-api",
+      "htmlBytes": 415175,
+      "visibleWords": 1651,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/ghost-self-hosted-vs-managed-publishing",
+      "htmlBytes": 417652,
+      "visibleWords": 1677,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/articles/wordpress-cache-vs-hosting-upgrade-ttfb",
+      "htmlBytes": 413971,
+      "visibleWords": 1569,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/object-storage-vs-vps-disk-uploads",
+      "htmlBytes": 413637,
+      "visibleWords": 1596,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/staging-noindex-production-launch-checklist",
+      "htmlBytes": 413355,
+      "visibleWords": 1528,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/change-web-host-without-domain-transfer",
+      "htmlBytes": 413927,
+      "visibleWords": 1587,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/hosting-sla-vs-application-uptime-recovery",
+      "htmlBytes": 416230,
+      "visibleWords": 1598,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/annual-vps-vs-hourly-cloud-staging",
+      "htmlBytes": 414944,
+      "visibleWords": 1600,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/render-vs-railway-nodejs-side-project",
+      "htmlBytes": 417242,
+      "visibleWords": 1698,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/vercel-vs-vps-nextjs-saas",
+      "htmlBytes": 413980,
+      "visibleWords": 1606,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/cloudflare-pages-vs-netlify-affiliate-blog",
+      "htmlBytes": 417905,
+      "visibleWords": 1655,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/kinsta-vs-siteground-freelance-wordpress-clients",
+      "htmlBytes": 414444,
+      "visibleWords": 1565,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/hetzner-arm-vs-x86-docker-vps",
+      "htmlBytes": 413215,
+      "visibleWords": 1572,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/articles/postgres-on-vps-vs-managed-database",
+      "htmlBytes": 414814,
+      "visibleWords": 1596,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/vps-snapshots-vs-wordpress-backups",
+      "htmlBytes": 418654,
+      "visibleWords": 1685,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/articles/n8n-vps-sizing-concurrency-backups",
+      "htmlBytes": 417212,
+      "visibleWords": 1641,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/woocommerce-hosting-php-workers-vs-ram",
+      "htmlBytes": 417248,
+      "visibleWords": 1592,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/wordpress-hosting-email-vs-transactional-email",
+      "htmlBytes": 417367,
+      "visibleWords": 1609,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/hosting-bandwidth-overage-cost-guide",
+      "htmlBytes": 415058,
+      "visibleWords": 1589,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/multiple-client-websites-one-vps-isolation",
+      "htmlBytes": 417462,
+      "visibleWords": 1607,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/articles/hetzner-vs-digitalocean-small-business-vps",
+      "htmlBytes": 416863,
+      "visibleWords": 1607,
+      "links": 36,
+      "findings": []
+    },
+    {
+      "path": "/articles/vultr-vs-linode-small-application",
+      "htmlBytes": 412730,
+      "visibleWords": 1556,
+      "links": 33,
+      "findings": []
+    },
+    {
+      "path": "/articles/hostinger-vps-vs-managed-wordpress-solo-blogger",
+      "htmlBytes": 417918,
+      "visibleWords": 1619,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/articles/cloudways-vs-digitalocean-wordpress-management",
+      "htmlBytes": 416554,
+      "visibleWords": 1559,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/shared-vcpu-vs-dedicated-vcpu-wordpress",
+      "htmlBytes": 414714,
+      "visibleWords": 1546,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/coolify-vs-managed-hosting-solo-developer",
+      "htmlBytes": 418044,
+      "visibleWords": 1607,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/articles/vps-hosting-india-region-latency",
+      "htmlBytes": 418570,
+      "visibleWords": 1603,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/articles/hosting-introductory-discount-vs-renewal-cost",
+      "htmlBytes": 418607,
+      "visibleWords": 1592,
+      "links": 40,
+      "findings": []
+    },
+    {
+      "path": "/articles/website-migration-seo-checklist",
+      "htmlBytes": 417555,
+      "visibleWords": 1613,
+      "links": 37,
+      "findings": []
+    },
+    {
+      "path": "/articles/solo-publisher-wordpress-operating-plan",
+      "htmlBytes": 418308,
+      "visibleWords": 1608,
+      "links": 38,
+      "findings": []
+    },
+    {
+      "path": "/articles/taplio-pricing-starter-vs-growth-vs-pro",
+      "htmlBytes": 412720,
+      "visibleWords": 1587,
+      "links": 30,
+      "findings": []
+    },
+    {
+      "path": "/articles/taplio-vs-authoredup",
+      "htmlBytes": 413704,
+      "visibleWords": 1555,
+      "links": 31,
+      "findings": []
+    },
+    {
+      "path": "/articles/beehiiv-vs-kit-newsletter",
+      "htmlBytes": 415157,
+      "visibleWords": 1558,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/systeme-io-free-plan-limits",
+      "htmlBytes": 413677,
+      "visibleWords": 1449,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/streamyard-vs-riverside-video-podcast",
+      "htmlBytes": 416021,
+      "visibleWords": 1515,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/coderabbit-review-github-pull-requests",
+      "htmlBytes": 405051,
+      "visibleWords": 1081,
+      "links": 26,
+      "findings": []
+    },
+    {
+      "path": "/articles/checkly-review-api-playwright-monitoring",
+      "htmlBytes": 405166,
+      "visibleWords": 1083,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/supabase-review-multi-tenant-saas",
+      "htmlBytes": 404663,
+      "visibleWords": 1067,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/baserow-review-postgresql-operations",
+      "htmlBytes": 405058,
+      "visibleWords": 1074,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/fireflies-ai-review-client-meetings",
+      "htmlBytes": 405364,
+      "visibleWords": 1046,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/buttondown-review-paid-newsletter",
+      "htmlBytes": 404862,
+      "visibleWords": 1068,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/fluent-forms-review-wordpress-leads",
+      "htmlBytes": 405370,
+      "visibleWords": 1073,
+      "links": 27,
+      "findings": []
+    },
+    {
+      "path": "/articles/zapier-vs-make-vs-n8n-pricing",
+      "htmlBytes": 444021,
+      "visibleWords": 2914,
+      "links": 35,
+      "findings": []
+    },
+    {
+      "path": "/articles/asana-vs-monday-vs-clickup-pricing",
+      "htmlBytes": 437815,
+      "visibleWords": 2298,
+      "links": 34,
+      "findings": []
+    },
+    {
+      "path": "/articles/intercom-early-stage-vs-zendesk-for-startups",
+      "htmlBytes": 434178,
+      "visibleWords": 2372,
+      "links": 31,
+      "findings": []
+    },
+    {
+      "path": "/articles/smartlead-vs-snov-io",
+      "htmlBytes": 422703,
+      "visibleWords": 1816,
+      "links": 24,
+      "findings": []
+    },
+    {
+      "path": "/articles/cal-com-vs-calendly",
+      "htmlBytes": 418926,
+      "visibleWords": 1601,
+      "links": 23,
+      "findings": []
+    },
+    {
+      "path": "/articles/beehiiv-vs-kit-vs-substack",
+      "htmlBytes": 434339,
+      "visibleWords": 2298,
+      "links": 28,
+      "findings": []
+    }
+  ],
+  "probes": [
+    {
+      "path": "/tools/cogniflow-ai",
+      "status": 200,
+      "noindex": true,
+      "findings": []
+    },
+    {
+      "path": "/tools/claude-ai",
+      "status": 200,
+      "noindex": true,
+      "findings": []
+    },
+    {
+      "path": "/tools/metricpulse",
+      "status": 200,
+      "noindex": true,
+      "findings": []
+    },
+    {
+      "path": "/tools?page=2",
+      "status": 200,
+      "noindex": false,
+      "findings": []
+    },
+    {
+      "path": "/tools?page=9999",
+      "status": 404,
+      "noindex": true,
+      "findings": []
+    },
+    {
+      "path": "/tools/publisher-nonexistent",
+      "status": 404,
+      "noindex": true,
+      "findings": []
+    },
+    {
+      "path": "/editorial-policy",
+      "status": 200,
+      "noindex": false,
+      "findings": []
+    }
+  ],
+  "scripts": [
+    {
+      "path": "/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+      "status": 200,
+      "bytes": 203722
+    },
+    {
+      "path": "/_next/static/chunks/3794-8ccaf3ad8a419c8d.js",
+      "status": 200,
+      "bytes": 241745
+    },
+    {
+      "path": "/_next/static/chunks/main-app-4963a011db58ea55.js",
+      "status": 200,
+      "bytes": 472
+    },
+    {
+      "path": "/_next/static/chunks/8500-107859ed31978aa3.js",
+      "status": 200,
+      "bytes": 7643
+    },
+    {
+      "path": "/_next/static/chunks/3311-769badd80a4602da.js",
+      "status": 200,
+      "bytes": 56608
+    },
+    {
+      "path": "/_next/static/chunks/app/layout-c025f16fa7ef6a3b.js",
+      "status": 200,
+      "bytes": 25259
+    },
+    {
+      "path": "/_next/static/chunks/app/global-error-5631d114762a5428.js",
+      "status": 200,
+      "bytes": 2729
+    },
+    {
+      "path": "/_next/static/chunks/app/error-187070f1e509c4a2.js",
+      "status": 200,
+      "bytes": 2968
+    },
+    {
+      "path": "/_next/static/chunks/8437-f247c3c76d03ac75.js",
+      "status": 200,
+      "bytes": 14384
+    },
+    {
+      "path": "/_next/static/chunks/app/hosting/page-8f0e630f73ef4286.js",
+      "status": 200,
+      "bytes": 22727
+    },
+    {
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "status": 200,
+      "bytes": 112594
+    },
+    {
+      "path": "/_next/static/chunks/webpack-afe30a73b6b44ab2.js",
+      "status": 200,
+      "bytes": 3533
+    },
+    {
+      "path": "/_next/static/chunks/app/editorial-policy/page-d68a8af7a4da7065.js",
+      "status": 200,
+      "bytes": 203
+    },
+    {
+      "path": "/_next/static/chunks/app/page-aa074dbde8e61e9e.js",
+      "status": 200,
+      "bytes": 4313
+    },
+    {
+      "path": "/_next/static/chunks/app/brands/page-b4996459f28759e2.js",
+      "status": 200,
+      "bytes": 14633
+    },
+    {
+      "path": "/_next/static/chunks/app/hosting-cost-calculator/page-4887bc394b6db561.js",
+      "status": 200,
+      "bytes": 5924
+    },
+    {
+      "path": "/_next/static/chunks/app/firecrawl-pricing-calculator/page-047e08539028e105.js",
+      "status": 200,
+      "bytes": 5964
+    },
+    {
+      "path": "/_next/static/chunks/app/savings-calculator/page-56a7f09c756d36ab.js",
+      "status": 200,
+      "bytes": 4580
+    },
+    {
+      "path": "/_next/static/chunks/3172-12e77cd40d949209.js",
+      "status": 200,
+      "bytes": 10810
+    },
+    {
+      "path": "/_next/static/chunks/3789-9317c08e6ecedc5e.js",
+      "status": 200,
+      "bytes": 26778
+    },
+    {
+      "path": "/_next/static/chunks/app/deals/page-07a078327e1fe94c.js",
+      "status": 200,
+      "bytes": 144
+    },
+    {
+      "path": "/_next/static/chunks/app/discounts/page-0bb600759142187d.js",
+      "status": 200,
+      "bytes": 2828
+    },
+    {
+      "path": "/_next/static/chunks/2477-c736aea7dfec915e.js",
+      "status": 200,
+      "bytes": 9774
+    },
+    {
+      "path": "/_next/static/chunks/app/compare/page-55cc2875dd4eae2c.js",
+      "status": 200,
+      "bytes": 1814
+    },
+    {
+      "path": "/_next/static/chunks/app/tools/page-75a692d72e90f56a.js",
+      "status": 200,
+      "bytes": 13494
+    },
+    {
+      "path": "/_next/static/chunks/app/articles/page-961797ad514df9c2.js",
+      "status": 200,
+      "bytes": 11040
+    },
+    {
+      "path": "/_next/static/chunks/app/about/page-d68a8af7a4da7065.js",
+      "status": 200,
+      "bytes": 203
+    },
+    {
+      "path": "/_next/static/chunks/app/contact/page-6b223e838bcf4406.js",
+      "status": 200,
+      "bytes": 19629
+    },
+    {
+      "path": "/_next/static/chunks/app/affiliate-disclosure/page-db8ab4e89dff5fd9.js",
+      "status": 200,
+      "bytes": 2780
+    },
+    {
+      "path": "/_next/static/chunks/app/privacy/page-db8ab4e89dff5fd9.js",
+      "status": 200,
+      "bytes": 2780
+    },
+    {
+      "path": "/_next/static/chunks/app/terms/page-db8ab4e89dff5fd9.js",
+      "status": 200,
+      "bytes": 2780
+    },
+    {
+      "path": "/_next/static/chunks/app/coupon-codes/page-5b6bf17cbb12a1e8.js",
+      "status": 200,
+      "bytes": 7118
+    },
+    {
+      "path": "/_next/static/chunks/app/startup-deals/page-5b6bf17cbb12a1e8.js",
+      "status": 200,
+      "bytes": 7118
+    },
+    {
+      "path": "/_next/static/chunks/app/student-discounts/page-5b6bf17cbb12a1e8.js",
+      "status": 200,
+      "bytes": 7118
+    },
+    {
+      "path": "/_next/static/chunks/app/nonprofit-discounts/page-5b6bf17cbb12a1e8.js",
+      "status": 200,
+      "bytes": 7118
+    },
+    {
+      "path": "/_next/static/chunks/app/discounts/%5Bslug%5D/page-881e259567549a4e.js",
+      "status": 200,
+      "bytes": 12103
+    },
+    {
+      "path": "/_next/static/chunks/app/deals/category/%5Bslug%5D/page-8bf33f080bb51ce5.js",
+      "status": 200,
+      "bytes": 143
+    },
+    {
+      "path": "/_next/static/chunks/37-de3a29620070d4b2.js",
+      "status": 200,
+      "bytes": 7454
+    },
+    {
+      "path": "/_next/static/chunks/app/deals/%5Bslug%5D/page-931d85cf201fe5ed.js",
+      "status": 200,
+      "bytes": 23485
+    },
+    {
+      "path": "/_next/static/chunks/app/tools/%5Bslug%5D/page-646b64e1789c4be4.js",
+      "status": 200,
+      "bytes": 23028
+    },
+    {
+      "path": "/_next/static/chunks/app/compare/%5Bslug%5D/page-b23ce9c208bd9e52.js",
+      "status": 200,
+      "bytes": 16351
+    },
+    {
+      "path": "/_next/static/chunks/9479-4888ba320e40236d.js",
+      "status": 200,
+      "bytes": 9117
+    },
+    {
+      "path": "/_next/static/chunks/app/articles/%5Bslug%5D/page-96bcdcb46b12f042.js",
+      "status": 200,
+      "bytes": 32858
+    }
+  ]
+}

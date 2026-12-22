@@ -1,0 +1,952 @@
+{
+  "checkedAt": "2026-11-28T06:17:46.715Z",
+  "origin": "http://127.0.0.1:3227",
+  "rankingMeasurement": false,
+  "searchVolumeMeasurement": false,
+  "searchConsoleData": false,
+  "summary": {
+    "pages": 48,
+    "queryCases": 126,
+    "passed": 48,
+    "failures": 0
+  },
+  "failures": [],
+  "pages": [
+    {
+      "path": "/",
+      "title": "Find SaaS Tools, Software Reviews & Deals | SaaSFolio",
+      "primaryQuery": "find SaaS tools",
+      "words": 841,
+      "queries": [
+        {
+          "query": "find SaaS tools",
+          "tokensPresent": true
+        },
+        {
+          "query": "software reviews",
+          "tokensPresent": true
+        },
+        {
+          "query": "web hosting comparisons",
+          "tokensPresent": true
+        },
+        {
+          "query": "software deals",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/brands",
+      "title": "Software Brands A–Z & SaaS Companies | SaaSFolio",
+      "primaryQuery": "software brands A–Z",
+      "words": 6674,
+      "queries": [
+        {
+          "query": "software brands A–Z",
+          "tokensPresent": true
+        },
+        {
+          "query": "software brands by category",
+          "tokensPresent": true
+        },
+        {
+          "query": "SaaS product profiles",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/tools",
+      "title": "SaaS Product Profiles & Software Alternatives | SaaSFolio",
+      "primaryQuery": "SaaS product profiles",
+      "words": 1013,
+      "queries": [
+        {
+          "query": "SaaS product profiles",
+          "tokensPresent": true
+        },
+        {
+          "query": "software features",
+          "tokensPresent": true
+        },
+        {
+          "query": "pricing links",
+          "tokensPresent": true
+        },
+        {
+          "query": "software alternatives",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare",
+      "title": "Compare SaaS Tools Side by Side | SaaSFolio",
+      "primaryQuery": "compare SaaS tools",
+      "words": 2590,
+      "queries": [
+        {
+          "query": "compare SaaS tools",
+          "tokensPresent": true
+        },
+        {
+          "query": "software comparisons",
+          "tokensPresent": true
+        },
+        {
+          "query": "software pricing models",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/hosting",
+      "title": "Web Hosting Comparisons: VPS & Managed Hosting | SaaSFolio",
+      "primaryQuery": "web hosting comparisons",
+      "words": 2849,
+      "queries": [
+        {
+          "query": "web hosting comparisons",
+          "tokensPresent": true
+        },
+        {
+          "query": "VPS hosting",
+          "tokensPresent": true
+        },
+        {
+          "query": "managed WordPress hosting",
+          "tokensPresent": true
+        },
+        {
+          "query": "web hosting provider",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/hosting-cost-calculator",
+      "title": "Web Hosting Renewal Cost Calculator | SaaSFolio",
+      "primaryQuery": "web hosting renewal cost calculator",
+      "words": 542,
+      "queries": [
+        {
+          "query": "web hosting renewal cost calculator",
+          "tokensPresent": true
+        },
+        {
+          "query": "hosting introductory rate",
+          "tokensPresent": true
+        },
+        {
+          "query": "full cost of web hosting",
+          "tokensPresent": true
+        },
+        {
+          "query": "web hosting renewal price",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/savings-calculator",
+      "title": "SaaS Savings Calculator: Monthly vs Annual Billing | SaaSFolio",
+      "primaryQuery": "SaaS savings calculator",
+      "words": 297,
+      "queries": [
+        {
+          "query": "SaaS savings calculator",
+          "tokensPresent": true
+        },
+        {
+          "query": "monthly and annual software costs",
+          "tokensPresent": true
+        },
+        {
+          "query": "membership fee",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles",
+      "title": "Software Buying Guides, Reviews & Comparisons | SaaSFolio",
+      "primaryQuery": "software buying guides",
+      "words": 2678,
+      "queries": [
+        {
+          "query": "software buying guides",
+          "tokensPresent": true
+        },
+        {
+          "query": "LinkedIn tools",
+          "tokensPresent": true
+        },
+        {
+          "query": "newsletter platforms",
+          "tokensPresent": true
+        },
+        {
+          "query": "hosting renewal costs",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/discounts",
+      "title": "Software Discounts by Brand: SaaS Savings Guides | SaaSFolio",
+      "primaryQuery": "software discounts by brand",
+      "words": 6634,
+      "queries": [
+        {
+          "query": "software discounts by brand",
+          "tokensPresent": true
+        },
+        {
+          "query": "brand SaaS discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "software savings guides",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals",
+      "title": "SaaS Deals, Software Offers & Free Trials | SaaSFolio",
+      "primaryQuery": "SaaS deals",
+      "words": 4260,
+      "queries": [
+        {
+          "query": "SaaS deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "software offers",
+          "tokensPresent": true
+        },
+        {
+          "query": "SaaS free trials",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/coupon-codes",
+      "title": "Software Coupon Codes & SaaS Promo Codes | SaaSFolio",
+      "primaryQuery": "Software coupon codes",
+      "words": 1608,
+      "queries": [
+        {
+          "query": "Software coupon codes",
+          "tokensPresent": true
+        },
+        {
+          "query": "SaaS promo codes",
+          "tokensPresent": true
+        },
+        {
+          "query": "software discount codes",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/startup-deals",
+      "title": "Startup Software Deals, Discounts & Credits | SaaSFolio",
+      "primaryQuery": "Startup software deals",
+      "words": 1697,
+      "queries": [
+        {
+          "query": "Startup software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "SaaS discounts for startups",
+          "tokensPresent": true
+        },
+        {
+          "query": "startup software credits",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/student-discounts",
+      "title": "Student Software Discounts & Education Offers | SaaSFolio",
+      "primaryQuery": "Student software discounts",
+      "words": 1101,
+      "queries": [
+        {
+          "query": "Student software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "education software offers",
+          "tokensPresent": true
+        },
+        {
+          "query": "software discounts for students",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/nonprofit-discounts",
+      "title": "Nonprofit Software Discounts & SaaS Programs | SaaSFolio",
+      "primaryQuery": "Nonprofit software discounts",
+      "words": 2071,
+      "queries": [
+        {
+          "query": "Nonprofit software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "nonprofit SaaS programs",
+          "tokensPresent": true
+        },
+        {
+          "query": "software discounts for nonprofits",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/ai-tools",
+      "title": "AI Tool Discounts, Deals & Free Trials | SaaSFolio",
+      "primaryQuery": "AI tool discounts",
+      "words": 850,
+      "queries": [
+        {
+          "query": "AI tool discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "AI software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "AI tool free trials",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/marketing",
+      "title": "Marketing Software Deals & Email Tool Discounts | SaaSFolio",
+      "primaryQuery": "marketing software deals",
+      "words": 1500,
+      "queries": [
+        {
+          "query": "marketing software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "email marketing software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "newsletter software deals",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/crm-sales",
+      "title": "CRM Software Discounts & Sales Tool Deals | SaaSFolio",
+      "primaryQuery": "CRM software discounts",
+      "words": 879,
+      "queries": [
+        {
+          "query": "CRM software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "sales tool deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "startup CRM offers",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/dev-tools",
+      "title": "Developer Tool Discounts, Credits & Software Deals | SaaSFolio",
+      "primaryQuery": "developer tool discounts",
+      "words": 1655,
+      "queries": [
+        {
+          "query": "developer tool discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "developer software credits",
+          "tokensPresent": true
+        },
+        {
+          "query": "API tool deals",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/design",
+      "title": "Design Software Discounts & Creative Tool Deals | SaaSFolio",
+      "primaryQuery": "design software discounts",
+      "words": 957,
+      "queries": [
+        {
+          "query": "design software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "creative tool deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "design software student offers",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/analytics",
+      "title": "Analytics Software Deals & Tracking Tool Discounts | SaaSFolio",
+      "primaryQuery": "analytics software deals",
+      "words": 690,
+      "queries": [
+        {
+          "query": "analytics software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "tracking tool discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "analytics software free trials",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/hosting",
+      "title": "Web Hosting Deals, Discounts & Promo Codes | SaaSFolio",
+      "primaryQuery": "web hosting deals",
+      "words": 885,
+      "queries": [
+        {
+          "query": "web hosting deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "hosting discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "hosting promo codes",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/finance",
+      "title": "Billing & Invoicing Software Deals and Discounts | SaaSFolio",
+      "primaryQuery": "invoicing software deals",
+      "words": 618,
+      "queries": [
+        {
+          "query": "invoicing software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "billing software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "invoicing software free trials",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/productivity",
+      "title": "Productivity Software Discounts & Workspace Deals | SaaSFolio",
+      "primaryQuery": "productivity software discounts",
+      "words": 1892,
+      "queries": [
+        {
+          "query": "productivity software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "workspace deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "productivity student offers",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/security",
+      "title": "Security Software Deals, VPN & Password Tool Discounts | SaaSFolio",
+      "primaryQuery": "security software deals",
+      "words": 548,
+      "queries": [
+        {
+          "query": "security software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "VPN offers",
+          "tokensPresent": true
+        },
+        {
+          "query": "password tool discounts",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/ecommerce",
+      "title": "Ecommerce Software Deals & Store Tool Discounts | SaaSFolio",
+      "primaryQuery": "ecommerce software deals",
+      "words": 562,
+      "queries": [
+        {
+          "query": "ecommerce software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "store tool discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "checkout software free trials",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/deals/category/project-management",
+      "title": "Project Management Software Discounts & Team Deals | SaaSFolio",
+      "primaryQuery": "project management software discounts",
+      "words": 1181,
+      "queries": [
+        {
+          "query": "project management software discounts",
+          "tokensPresent": true
+        },
+        {
+          "query": "team software deals",
+          "tokensPresent": true
+        },
+        {
+          "query": "nonprofit project management offers",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/coderabbit-vs-sourcery",
+      "title": "CodeRabbit vs Sourcery: GitHub PR Reviews and Team Rules | SaaSFolio",
+      "primaryQuery": "CodeRabbit vs Sourcery",
+      "words": 1181,
+      "queries": [
+        {
+          "query": "CodeRabbit vs Sourcery",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/checkly-vs-healthchecks-io",
+      "title": "Checkly vs Healthchecks.io: API Checks vs Cron Monitoring | SaaSFolio",
+      "primaryQuery": "Checkly vs Healthchecks.io",
+      "words": 1167,
+      "queries": [
+        {
+          "query": "Checkly vs Healthchecks.io",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/baserow-vs-nocodb",
+      "title": "Baserow vs NocoDB: Working With Existing PostgreSQL Data | SaaSFolio",
+      "primaryQuery": "Baserow vs NocoDB",
+      "words": 1137,
+      "queries": [
+        {
+          "query": "Baserow vs NocoDB",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/linear-vs-jira",
+      "title": "Linear vs Jira: GitHub PR Workflows for Engineering Teams | SaaSFolio",
+      "primaryQuery": "Linear vs Jira",
+      "words": 1137,
+      "queries": [
+        {
+          "query": "Linear vs Jira",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/fireflies-ai-vs-fathom",
+      "title": "Fireflies.ai vs Fathom: Recording and Recap Sharing Controls | SaaSFolio",
+      "primaryQuery": "Fireflies.ai vs Fathom",
+      "words": 1117,
+      "queries": [
+        {
+          "query": "Fireflies.ai vs Fathom",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/buttondown-vs-ghost",
+      "title": "Buttondown vs Ghost: Paid Newsletters and Membership Sites | SaaSFolio",
+      "primaryQuery": "Buttondown vs Ghost",
+      "words": 1147,
+      "queries": [
+        {
+          "query": "Buttondown vs Ghost",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/compare/wpforms-vs-fluent-forms",
+      "title": "WPForms vs Fluent Forms: Conditional Notifications and Lead Routing | SaaSFolio",
+      "primaryQuery": "WPForms vs Fluent Forms",
+      "words": 1149,
+      "queries": [
+        {
+          "query": "WPForms vs Fluent Forms",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/coderabbit-review-github-pull-requests",
+      "title": "CodeRabbit review for small GitHub teams | SaaSFolio",
+      "primaryQuery": "CodeRabbit review for small GitHub teams",
+      "words": 1082,
+      "queries": [
+        {
+          "query": "CodeRabbit review for small GitHub teams",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/checkly-review-api-playwright-monitoring",
+      "title": "Checkly review for API and Playwright monitoring | SaaSFolio",
+      "primaryQuery": "Checkly review for API and Playwright monitoring",
+      "words": 1084,
+      "queries": [
+        {
+          "query": "Checkly review for API and Playwright monitoring",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/supabase-review-multi-tenant-saas",
+      "title": "Supabase review for multi-tenant SaaS | SaaSFolio",
+      "primaryQuery": "Supabase review for multi-tenant SaaS",
+      "words": 1068,
+      "queries": [
+        {
+          "query": "Supabase review for multi-tenant SaaS",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/baserow-review-postgresql-operations",
+      "title": "Baserow review for PostgreSQL operations teams | SaaSFolio",
+      "primaryQuery": "Baserow review for PostgreSQL operations teams",
+      "words": 1075,
+      "queries": [
+        {
+          "query": "Baserow review for PostgreSQL operations teams",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/fireflies-ai-review-client-meetings",
+      "title": "Fireflies.ai review for client meetings | SaaSFolio",
+      "primaryQuery": "Fireflies.ai review for client meetings",
+      "words": 1047,
+      "queries": [
+        {
+          "query": "Fireflies.ai review for client meetings",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/buttondown-review-paid-newsletter",
+      "title": "Buttondown review for an independent paid newsletter | SaaSFolio",
+      "primaryQuery": "Buttondown review for an independent paid newsletter",
+      "words": 1069,
+      "queries": [
+        {
+          "query": "Buttondown review for an independent paid newsletter",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/fluent-forms-review-wordpress-leads",
+      "title": "Fluent Forms review for WordPress lead routing | SaaSFolio",
+      "primaryQuery": "Fluent Forms review for WordPress lead routing",
+      "words": 1074,
+      "queries": [
+        {
+          "query": "Fluent Forms review for WordPress lead routing",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/find-and-use-saas-coupon-codes",
+      "title": "How to Find SaaS Coupon Codes and Check the Real Saving | SaaSFolio",
+      "primaryQuery": "how to find SaaS coupon codes",
+      "words": 1335,
+      "queries": [
+        {
+          "query": "how to find SaaS coupon codes",
+          "tokensPresent": true
+        },
+        {
+          "query": "check a software promo code",
+          "tokensPresent": true
+        },
+        {
+          "query": "compare coupon savings",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/startup-software-credits-and-renewal-costs",
+      "title": "Startup Software Credits: Eligibility, Expiry and Renewal Costs | SaaSFolio",
+      "primaryQuery": "startup software credits",
+      "words": 1362,
+      "queries": [
+        {
+          "query": "startup software credits",
+          "tokensPresent": true
+        },
+        {
+          "query": "startup credit expiry",
+          "tokensPresent": true
+        },
+        {
+          "query": "startup software renewal costs",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/student-software-discounts-after-graduation",
+      "title": "Student Software Discounts: Verification and Access After Graduation | SaaSFolio",
+      "primaryQuery": "student software discounts after graduation",
+      "words": 1268,
+      "queries": [
+        {
+          "query": "student software discounts after graduation",
+          "tokensPresent": true
+        },
+        {
+          "query": "education account verification",
+          "tokensPresent": true
+        },
+        {
+          "query": "student software account ownership",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/taplio-pricing-starter-vs-growth-vs-pro",
+      "title": "Taplio Pricing: Starter vs Growth vs Pro | SaaSFolio",
+      "primaryQuery": "Taplio pricing",
+      "words": 1588,
+      "queries": [
+        {
+          "query": "Taplio pricing",
+          "tokensPresent": true
+        },
+        {
+          "query": "Taplio Starter",
+          "tokensPresent": true
+        },
+        {
+          "query": "Taplio Growth",
+          "tokensPresent": true
+        },
+        {
+          "query": "Taplio Pro trial",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/taplio-vs-authoredup",
+      "title": "Taplio vs AuthoredUp for LinkedIn Publishing | SaaSFolio",
+      "primaryQuery": "Taplio vs AuthoredUp",
+      "words": 1556,
+      "queries": [
+        {
+          "query": "Taplio vs AuthoredUp",
+          "tokensPresent": true
+        },
+        {
+          "query": "LinkedIn scheduling",
+          "tokensPresent": true
+        },
+        {
+          "query": "company page publishing",
+          "tokensPresent": true
+        },
+        {
+          "query": "analytics export",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/beehiiv-vs-kit-newsletter",
+      "title": "beehiiv vs Kit for Your First 1,000 Subscribers | SaaSFolio",
+      "primaryQuery": "beehiiv vs Kit",
+      "words": 1559,
+      "queries": [
+        {
+          "query": "beehiiv vs Kit",
+          "tokensPresent": true
+        },
+        {
+          "query": "newsletter free plan",
+          "tokensPresent": true
+        },
+        {
+          "query": "email sequences",
+          "tokensPresent": true
+        },
+        {
+          "query": "paid newsletter fees",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/systeme-io-free-plan-limits",
+      "title": "Systeme.io Free Plan Limits: When to Upgrade | SaaSFolio",
+      "primaryQuery": "Systeme.io free plan limits",
+      "words": 1450,
+      "queries": [
+        {
+          "query": "Systeme.io free plan limits",
+          "tokensPresent": true
+        },
+        {
+          "query": "sales funnels",
+          "tokensPresent": true
+        },
+        {
+          "query": "automation rules",
+          "tokensPresent": true
+        },
+        {
+          "query": "evergreen webinar",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "/articles/streamyard-vs-riverside-video-podcast",
+      "title": "StreamYard vs Riverside for Video Podcasts | SaaSFolio",
+      "primaryQuery": "StreamYard vs Riverside for video podcasts",
+      "words": 1516,
+      "queries": [
+        {
+          "query": "StreamYard vs Riverside for video podcasts",
+          "tokensPresent": true
+        },
+        {
+          "query": "local recording",
+          "tokensPresent": true
+        },
+        {
+          "query": "separate tracks",
+          "tokensPresent": true
+        },
+        {
+          "query": "livestream destinations",
+          "tokensPresent": true
+        }
+      ],
+      "status": "pass"
+    }
+  ]
+}

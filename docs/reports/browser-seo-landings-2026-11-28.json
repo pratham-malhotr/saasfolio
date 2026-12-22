@@ -1,0 +1,490 @@
+{
+  "checkedAt": "2026-11-28T06:19:59.905Z",
+  "origin": "http://127.0.0.1:3227",
+  "pages": [
+    {
+      "path": "/",
+      "width": 390,
+      "heading": "Find the right software. Pay less for it."
+    },
+    {
+      "path": "/brands",
+      "width": 390,
+      "heading": "Software brands A–Z"
+    },
+    {
+      "path": "/tools",
+      "width": 390,
+      "heading": "SaaS product profiles"
+    },
+    {
+      "path": "/compare",
+      "width": 390,
+      "heading": "Compare SaaS toolsside by side."
+    },
+    {
+      "path": "/hosting",
+      "width": 390,
+      "heading": "Web hostingcomparisons."
+    },
+    {
+      "path": "/hosting-cost-calculator",
+      "width": 390,
+      "heading": "Web hosting renewal cost calculator"
+    },
+    {
+      "path": "/savings-calculator",
+      "width": 390,
+      "heading": "SaaS savings calculator"
+    },
+    {
+      "path": "/articles",
+      "width": 390,
+      "heading": "Software buying guides"
+    },
+    {
+      "path": "/discounts",
+      "width": 390,
+      "heading": "Software discounts by brand"
+    },
+    {
+      "path": "/deals",
+      "width": 390,
+      "heading": "SaaS deals & software offers"
+    },
+    {
+      "path": "/coupon-codes",
+      "width": 390,
+      "heading": "Software coupon codes & SaaS promo codes"
+    },
+    {
+      "path": "/startup-deals",
+      "width": 390,
+      "heading": "Startup software deals, discounts & credits"
+    },
+    {
+      "path": "/student-discounts",
+      "width": 390,
+      "heading": "Student software discounts & education offers"
+    },
+    {
+      "path": "/nonprofit-discounts",
+      "width": 390,
+      "heading": "Nonprofit software discounts & SaaS programs"
+    },
+    {
+      "path": "/deals/category/ai-tools",
+      "width": 390,
+      "heading": "AI tool discounts & deals"
+    },
+    {
+      "path": "/deals/category/marketing",
+      "width": 390,
+      "heading": "Marketing software deals & discounts"
+    },
+    {
+      "path": "/deals/category/crm-sales",
+      "width": 390,
+      "heading": "CRM software discounts & sales tool deals"
+    },
+    {
+      "path": "/deals/category/dev-tools",
+      "width": 390,
+      "heading": "Developer tool discounts & credits"
+    },
+    {
+      "path": "/deals/category/design",
+      "width": 390,
+      "heading": "Design software discounts & creative tool deals"
+    },
+    {
+      "path": "/deals/category/analytics",
+      "width": 390,
+      "heading": "Analytics software deals & discounts"
+    },
+    {
+      "path": "/deals/category/hosting",
+      "width": 390,
+      "heading": "Web hosting deals, discounts & promo codes"
+    },
+    {
+      "path": "/deals/category/finance",
+      "width": 390,
+      "heading": "Billing & invoicing software deals"
+    },
+    {
+      "path": "/deals/category/productivity",
+      "width": 390,
+      "heading": "Productivity software discounts & workspace deals"
+    },
+    {
+      "path": "/deals/category/security",
+      "width": 390,
+      "heading": "Security software deals & discounts"
+    },
+    {
+      "path": "/deals/category/ecommerce",
+      "width": 390,
+      "heading": "Ecommerce software deals & store tool discounts"
+    },
+    {
+      "path": "/deals/category/project-management",
+      "width": 390,
+      "heading": "Project management software discounts & team deals"
+    },
+    {
+      "path": "/compare/coderabbit-vs-sourcery",
+      "width": 390,
+      "heading": "CodeRabbit VS Sourcery"
+    },
+    {
+      "path": "/compare/checkly-vs-healthchecks-io",
+      "width": 390,
+      "heading": "Checkly VS Healthchecks.io"
+    },
+    {
+      "path": "/compare/baserow-vs-nocodb",
+      "width": 390,
+      "heading": "Baserow VS NocoDB"
+    },
+    {
+      "path": "/compare/linear-vs-jira",
+      "width": 390,
+      "heading": "Linear VS Jira"
+    },
+    {
+      "path": "/compare/fireflies-ai-vs-fathom",
+      "width": 390,
+      "heading": "Fireflies.ai VS Fathom"
+    },
+    {
+      "path": "/compare/buttondown-vs-ghost",
+      "width": 390,
+      "heading": "Buttondown VS Ghost"
+    },
+    {
+      "path": "/compare/wpforms-vs-fluent-forms",
+      "width": 390,
+      "heading": "WPForms VS Fluent Forms"
+    },
+    {
+      "path": "/articles/coderabbit-review-github-pull-requests",
+      "width": 390,
+      "heading": "CodeRabbit review for small GitHub teams"
+    },
+    {
+      "path": "/articles/checkly-review-api-playwright-monitoring",
+      "width": 390,
+      "heading": "Checkly review for API and Playwright monitoring"
+    },
+    {
+      "path": "/articles/supabase-review-multi-tenant-saas",
+      "width": 390,
+      "heading": "Supabase review for multi-tenant SaaS"
+    },
+    {
+      "path": "/articles/baserow-review-postgresql-operations",
+      "width": 390,
+      "heading": "Baserow review for PostgreSQL operations teams"
+    },
+    {
+      "path": "/articles/fireflies-ai-review-client-meetings",
+      "width": 390,
+      "heading": "Fireflies.ai review for client meetings"
+    },
+    {
+      "path": "/articles/buttondown-review-paid-newsletter",
+      "width": 390,
+      "heading": "Buttondown review for an independent paid newsletter"
+    },
+    {
+      "path": "/articles/fluent-forms-review-wordpress-leads",
+      "width": 390,
+      "heading": "Fluent Forms review for WordPress lead routing"
+    },
+    {
+      "path": "/articles/find-and-use-saas-coupon-codes",
+      "width": 390,
+      "heading": "How to Find SaaS Coupon Codes and Check the Real Saving"
+    },
+    {
+      "path": "/articles/startup-software-credits-and-renewal-costs",
+      "width": 390,
+      "heading": "Startup Software Credits: Eligibility, Expiry and Renewal Costs"
+    },
+    {
+      "path": "/articles/student-software-discounts-after-graduation",
+      "width": 390,
+      "heading": "Student Software Discounts: Verification and Access After Graduation"
+    },
+    {
+      "path": "/articles/taplio-pricing-starter-vs-growth-vs-pro",
+      "width": 390,
+      "heading": "Taplio Pricing: Starter vs Growth vs Pro"
+    },
+    {
+      "path": "/articles/taplio-vs-authoredup",
+      "width": 390,
+      "heading": "Taplio vs AuthoredUp for LinkedIn Publishing"
+    },
+    {
+      "path": "/articles/beehiiv-vs-kit-newsletter",
+      "width": 390,
+      "heading": "beehiiv vs Kit for Your First 1,000 Subscribers"
+    },
+    {
+      "path": "/articles/systeme-io-free-plan-limits",
+      "width": 390,
+      "heading": "Systeme.io Free Plan Limits: When to Upgrade"
+    },
+    {
+      "path": "/articles/streamyard-vs-riverside-video-podcast",
+      "width": 390,
+      "heading": "StreamYard vs Riverside for Video Podcasts"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "heading": "Find the right software. Pay less for it."
+    },
+    {
+      "path": "/brands",
+      "width": 1440,
+      "heading": "Software brands A–Z"
+    },
+    {
+      "path": "/tools",
+      "width": 1440,
+      "heading": "SaaS product profiles"
+    },
+    {
+      "path": "/compare",
+      "width": 1440,
+      "heading": "Compare SaaS toolsside by side."
+    },
+    {
+      "path": "/hosting",
+      "width": 1440,
+      "heading": "Web hostingcomparisons."
+    },
+    {
+      "path": "/hosting-cost-calculator",
+      "width": 1440,
+      "heading": "Web hosting renewal cost calculator"
+    },
+    {
+      "path": "/savings-calculator",
+      "width": 1440,
+      "heading": "SaaS savings calculator"
+    },
+    {
+      "path": "/articles",
+      "width": 1440,
+      "heading": "Software buying guides"
+    },
+    {
+      "path": "/discounts",
+      "width": 1440,
+      "heading": "Software discounts by brand"
+    },
+    {
+      "path": "/deals",
+      "width": 1440,
+      "heading": "SaaS deals & software offers"
+    },
+    {
+      "path": "/coupon-codes",
+      "width": 1440,
+      "heading": "Software coupon codes & SaaS promo codes"
+    },
+    {
+      "path": "/startup-deals",
+      "width": 1440,
+      "heading": "Startup software deals, discounts & credits"
+    },
+    {
+      "path": "/student-discounts",
+      "width": 1440,
+      "heading": "Student software discounts & education offers"
+    },
+    {
+      "path": "/nonprofit-discounts",
+      "width": 1440,
+      "heading": "Nonprofit software discounts & SaaS programs"
+    },
+    {
+      "path": "/deals/category/ai-tools",
+      "width": 1440,
+      "heading": "AI tool discounts & deals"
+    },
+    {
+      "path": "/deals/category/marketing",
+      "width": 1440,
+      "heading": "Marketing software deals & discounts"
+    },
+    {
+      "path": "/deals/category/crm-sales",
+      "width": 1440,
+      "heading": "CRM software discounts & sales tool deals"
+    },
+    {
+      "path": "/deals/category/dev-tools",
+      "width": 1440,
+      "heading": "Developer tool discounts & credits"
+    },
+    {
+      "path": "/deals/category/design",
+      "width": 1440,
+      "heading": "Design software discounts & creative tool deals"
+    },
+    {
+      "path": "/deals/category/analytics",
+      "width": 1440,
+      "heading": "Analytics software deals & discounts"
+    },
+    {
+      "path": "/deals/category/hosting",
+      "width": 1440,
+      "heading": "Web hosting deals, discounts & promo codes"
+    },
+    {
+      "path": "/deals/category/finance",
+      "width": 1440,
+      "heading": "Billing & invoicing software deals"
+    },
+    {
+      "path": "/deals/category/productivity",
+      "width": 1440,
+      "heading": "Productivity software discounts & workspace deals"
+    },
+    {
+      "path": "/deals/category/security",
+      "width": 1440,
+      "heading": "Security software deals & discounts"
+    },
+    {
+      "path": "/deals/category/ecommerce",
+      "width": 1440,
+      "heading": "Ecommerce software deals & store tool discounts"
+    },
+    {
+      "path": "/deals/category/project-management",
+      "width": 1440,
+      "heading": "Project management software discounts & team deals"
+    },
+    {
+      "path": "/compare/coderabbit-vs-sourcery",
+      "width": 1440,
+      "heading": "CodeRabbit VS Sourcery"
+    },
+    {
+      "path": "/compare/checkly-vs-healthchecks-io",
+      "width": 1440,
+      "heading": "Checkly VS Healthchecks.io"
+    },
+    {
+      "path": "/compare/baserow-vs-nocodb",
+      "width": 1440,
+      "heading": "Baserow VS NocoDB"
+    },
+    {
+      "path": "/compare/linear-vs-jira",
+      "width": 1440,
+      "heading": "Linear VS Jira"
+    },
+    {
+      "path": "/compare/fireflies-ai-vs-fathom",
+      "width": 1440,
+      "heading": "Fireflies.ai VS Fathom"
+    },
+    {
+      "path": "/compare/buttondown-vs-ghost",
+      "width": 1440,
+      "heading": "Buttondown VS Ghost"
+    },
+    {
+      "path": "/compare/wpforms-vs-fluent-forms",
+      "width": 1440,
+      "heading": "WPForms VS Fluent Forms"
+    },
+    {
+      "path": "/articles/coderabbit-review-github-pull-requests",
+      "width": 1440,
+      "heading": "CodeRabbit review for small GitHub teams"
+    },
+    {
+      "path": "/articles/checkly-review-api-playwright-monitoring",
+      "width": 1440,
+      "heading": "Checkly review for API and Playwright monitoring"
+    },
+    {
+      "path": "/articles/supabase-review-multi-tenant-saas",
+      "width": 1440,
+      "heading": "Supabase review for multi-tenant SaaS"
+    },
+    {
+      "path": "/articles/baserow-review-postgresql-operations",
+      "width": 1440,
+      "heading": "Baserow review for PostgreSQL operations teams"
+    },
+    {
+      "path": "/articles/fireflies-ai-review-client-meetings",
+      "width": 1440,
+      "heading": "Fireflies.ai review for client meetings"
+    },
+    {
+      "path": "/articles/buttondown-review-paid-newsletter",
+      "width": 1440,
+      "heading": "Buttondown review for an independent paid newsletter"
+    },
+    {
+      "path": "/articles/fluent-forms-review-wordpress-leads",
+      "width": 1440,
+      "heading": "Fluent Forms review for WordPress lead routing"
+    },
+    {
+      "path": "/articles/find-and-use-saas-coupon-codes",
+      "width": 1440,
+      "heading": "How to Find SaaS Coupon Codes and Check the Real Saving"
+    },
+    {
+      "path": "/articles/startup-software-credits-and-renewal-costs",
+      "width": 1440,
+      "heading": "Startup Software Credits: Eligibility, Expiry and Renewal Costs"
+    },
+    {
+      "path": "/articles/student-software-discounts-after-graduation",
+      "width": 1440,
+      "heading": "Student Software Discounts: Verification and Access After Graduation"
+    },
+    {
+      "path": "/articles/taplio-pricing-starter-vs-growth-vs-pro",
+      "width": 1440,
+      "heading": "Taplio Pricing: Starter vs Growth vs Pro"
+    },
+    {
+      "path": "/articles/taplio-vs-authoredup",
+      "width": 1440,
+      "heading": "Taplio vs AuthoredUp for LinkedIn Publishing"
+    },
+    {
+      "path": "/articles/beehiiv-vs-kit-newsletter",
+      "width": 1440,
+      "heading": "beehiiv vs Kit for Your First 1,000 Subscribers"
+    },
+    {
+      "path": "/articles/systeme-io-free-plan-limits",
+      "width": 1440,
+      "heading": "Systeme.io Free Plan Limits: When to Upgrade"
+    },
+    {
+      "path": "/articles/streamyard-vs-riverside-video-podcast",
+      "width": 1440,
+      "heading": "StreamYard vs Riverside for Video Podcasts"
+    }
+  ],
+  "noJavaScriptVisits": 8,
+  "runtimeErrors": [],
+  "failedAssets": [],
+  "writes": []
+}
