@@ -12,6 +12,9 @@ export type ListingRow = [string, string, string, string, string];
 // Official-website listings render in batches so the page stays light while the full list remains searchable.
 export const LISTING_BATCH = 120;
 
+// One collator for ~4,000 names: String#localeCompare with options builds one per comparison.
+export const byBrandName = new Intl.Collator("en", { sensitivity: "base" });
+
 export const letterOf = (name: string) => {
   const initial = name.normalize("NFKD").replace(/[̀-ͯ]/g, "").charAt(0).toUpperCase();
   return /^[A-Z]$/.test(initial) ? initial : "#";
