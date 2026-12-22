@@ -40,8 +40,8 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
   "adobe-creative-cloud": {
     "name": "Adobe Creative Cloud",
     "website": "https://www.adobe.com",
-    "pricingUrl": "https://www.adobe.com/creativecloud/plans.html",
-    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "pricingUrl": "https://www.adobe.com/education/students/creativecloud.html",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Free Trial",
     "tagline": "Adobe Creative Cloud offers subscriptions to creative applications for image editing, design, illustration, video and related production workflows.",
     "description": "Adobe Creative Cloud offers subscriptions to creative applications for image editing, design, illustration, video and related production workflows.",
@@ -109,7 +109,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Airtable",
     "website": "https://airtable.com",
     "pricingUrl": "https://airtable.com/pricing",
-    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Airtable connects structured data, interfaces and automations for teams building shared operational workflows and internal applications.",
     "description": "Airtable connects structured data, interfaces and automations for teams building shared operational workflows and internal applications.",
@@ -137,6 +137,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Daily planning",
       "AI assistant",
       "Team billing"
+    ]
+  },
+  "alitu": {
+    "name": "Alitu",
+    "website": "https://alitu.com",
+    "pricingUrl": "https://alitu.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Alitu is an all-in-one podcast maker that records, cleans up, edits, transcribes and publishes episodes, with optional built-in podcast hosting.",
+    "description": "Alitu is an all-in-one podcast maker that records, cleans up, edits, transcribes and publishes episodes, with optional built-in podcast hosting.",
+    "longDescription": "Alitu is built for podcasters who want to skip technical audio work. It records solo or remote interviews, removes background noise and hum, levels and masters audio, adds theme music and transitions, and lets you edit by text or waveform before exporting or publishing. Subscribers get transcription, AI help with titles and descriptions, royalty-free music and an optional hosting add-on that is free up to a monthly download allowance. One plan includes every feature, billed monthly or annually after a free trial.",
+    "keyFeatures": [
+      "Automatic audio cleanup and levelling",
+      "Text and waveform editing",
+      "Solo and remote studio recording",
+      "Transcription and AI show notes",
+      "Podcast hosting and website"
     ]
   },
   "amplitude": {
@@ -347,11 +364,11 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "BrowserStack",
     "website": "https://www.browserstack.com",
     "pricingUrl": "https://www.browserstack.com/pricing",
-    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Free Trial",
     "tagline": "BrowserStack offers cloud-based browser and device testing products for manual, automated, visual and accessibility testing workflows.",
     "description": "BrowserStack offers cloud-based browser and device testing products for manual, automated, visual and accessibility testing workflows.",
-    "longDescription": "BrowserStack provides several products for checking applications across browser, device and testing contexts. A release team should identify its required coverage and distinguish manual sessions from automated parallel execution before selecting a subscription. Visual, accessibility and other testing products can introduce separate commercial requirements. Its discount guide compares eligible annual selectors within the correct configuration and explains why a starting rate or maximum saving should not be extrapolated across the entire product portfolio.",
+    "longDescription": "BrowserStack runs manual and automated tests on real desktop browsers and real iOS and Android devices in the cloud. Live covers interactive cross-browser testing, Automate runs Selenium, Playwright and similar suites in parallel, Percy handles visual review, and further products cover app testing, accessibility and test management. Plans are sold per product, for individuals or teams, on monthly or annual billing, with volume pricing through sales. Open-source projects can apply for free access to Live, Automate and Percy.",
     "keyFeatures": [
       "Browser and device testing",
       "Automated test execution",
@@ -432,7 +449,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "ChatGPT",
     "website": "https://chatgpt.com",
     "pricingUrl": "https://chatgpt.com/pricing",
-    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.",
     "description": "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.",
@@ -513,6 +530,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team management with SSO on Pro"
     ]
   },
+  "clickup": {
+    "name": "ClickUp",
+    "website": "https://clickup.com",
+    "pricingUrl": "https://clickup.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Unify project tracking, sprint management, documentation, whiteboard brainstorming, and time logging in one configurable platform.",
+    "description": "Unify project tracking, sprint management, documentation, whiteboard brainstorming, and time logging in one configurable platform.",
+    "longDescription": "ClickUp combines tasks, docs, chat, whiteboards, dashboards and time tracking in one workspace, with more than 15 views such as List, Board, Gantt and Calendar. Paid plans add unlimited storage, automations, AI credits and admin controls, and are billed per workspace member. ClickUp's pricing page lists savings of up to 33% on yearly billing, and its startup program offers credit to qualifying funded startups.",
+    "keyFeatures": [
+      "Customizable workspace views",
+      "ClickUp AI in docs and tasks",
+      "Native time tracking",
+      "Collaborative Docs",
+      "Automations and dashboards"
+    ]
+  },
   "cloudflare": {
     "name": "Cloudflare",
     "website": "https://www.cloudflare.com",
@@ -551,11 +585,11 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "CodeRabbit",
     "website": "https://www.coderabbit.ai",
     "pricingUrl": "https://www.coderabbit.ai/pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "CodeRabbit provides AI-assisted code review across pull requests and developer workflows, with commercial plans and public-repository access.",
     "description": "CodeRabbit provides AI-assisted code review across pull requests and developer workflows, with commercial plans and public-repository access.",
-    "longDescription": "CodeRabbit adds automated review assistance to a software team's change process. Evaluate representative pull requests, the usefulness of suggestions and how developers handle feedback before deciding which subscription fits. Review scope, paid developers and organization controls matter more than the size of a promotional percentage. Public-repository access has a different eligibility model from private commercial work. The discount guide compares current annual plans and their continuing cost without assuming older plan entitlements still apply.",
+    "longDescription": "CodeRabbit reviews pull requests, IDE changes and CLI diffs, leaving inline comments, summaries and one-click fixes, and adds a prioritised PR queue (Triage), change explanations (Explain) and, on higher plans, security review (Secure). New self-serve organisations pay per review in Carrots, with Essentials, Advanced and Enterprise tiers; earlier customers can keep seat-based subscriptions. A Free plan covers limited local reviews, open-source projects get free reviews on public repositories, and VC- or accelerator-backed startups under $25 million in funding can apply for a Startup Program.",
     "keyFeatures": [
       "Pull request code review",
       "Review summaries",
@@ -568,7 +602,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Confluence",
     "website": "https://www.atlassian.com",
     "pricingUrl": "https://www.atlassian.com/software/confluence/pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Confluence is a shared knowledge and collaboration workspace for creating, organizing and discussing team documentation.",
     "description": "Confluence is a shared knowledge and collaboration workspace for creating, organizing and discussing team documentation.",
@@ -585,7 +619,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Consensus",
     "website": "https://consensus.app",
     "pricingUrl": "https://consensus.app/pricing/",
-    "updatedAt": "2026-12-15T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Scientific literature search software with paper search, AI research messages, study summaries and deeper review workflows through free and paid plans.",
     "description": "Scientific literature search software with paper search, AI research messages, study summaries and deeper review workflows through free and paid plans.",
@@ -596,6 +630,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Deep reviews",
       "Study Snapshots",
       "Team subscriptions"
+    ]
+  },
+  "convertkit": {
+    "name": "Kit (ConvertKit)",
+    "website": "https://kit.com",
+    "pricingUrl": "https://kit.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Kit, formerly ConvertKit, is an email marketing platform for creators with landing pages, forms, automations, paid newsletters and digital product sales.",
+    "description": "Kit, formerly ConvertKit, is an email marketing platform for creators with landing pages, forms, automations, paid newsletters and digital product sales.",
+    "longDescription": "Kit, formerly ConvertKit, is built for creators who grow and monetise an email list. The Free plan covers up to 10,000 subscribers with unlimited landing pages, forms and broadcasts, plus the ability to sell digital products and subscriptions. Creator adds visual automations, sequences, integrations and removal of Kit branding, and Pro adds deliverability reporting, engagement scoring, unlimited users and a referral system. Paid plans are priced by subscriber count, billed monthly or annually, with a 14-day free trial and free migration from other platforms.",
+    "keyFeatures": [
+      "Landing pages and opt-in forms",
+      "Visual automations and email sequences",
+      "Subscriber tagging and segmentation",
+      "Paid newsletters and digital products",
+      "Creator recommendations network"
     ]
   },
   "convex": {
@@ -664,6 +715,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "A/B testing",
       "Surveys and popup CTAs",
       "Error tracking and conversion funnels"
+    ]
+  },
+  "creatify": {
+    "name": "Creatify",
+    "website": "https://creatify.ai",
+    "pricingUrl": "https://creatify.ai/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Creatify is an AI ad creation platform that turns product links, scripts and prompts into video and image ads with AI actors, templates and an ad agent.",
+    "description": "Creatify is an AI ad creation platform that turns product links, scripts and prompts into video and image ads with AI actors, templates and an ad agent.",
+    "longDescription": "Creatify generates video and image ads from product links, scripts and prompts, using realistic AI actors, custom avatars, ad templates and a playground of video and image models. Its Ad Agent and Max assistant can research competitors, create variations and launch ads on connected ad accounts. Plans run on monthly credits: a Free plan with 10 credits a month and watermarked exports, Standard, Pro and Ultra for individuals, and Business for teams, with yearly billing priced below monthly and an API for developers.",
+    "keyFeatures": [
+      "URL-to-video ad generation",
+      "AI actors and custom avatars",
+      "Image and carousel ads",
+      "Ad Agent and ad launcher",
+      "Model playground with third-party video models"
     ]
   },
   "customer-io": {
@@ -957,7 +1025,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Fireflies.ai",
     "website": "https://fireflies.ai",
     "pricingUrl": "https://fireflies.ai/pricing",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "AI meeting assistant for recording, transcribing and searching conversations, with summaries and integrations for team follow-up.",
     "description": "AI meeting assistant for recording, transcribing and searching conversations, with summaries and integrations for team follow-up.",
@@ -1292,6 +1360,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Credit-based plans"
     ]
   },
+  "hiver": {
+    "name": "Hiver",
+    "website": "https://hiverhq.com",
+    "pricingUrl": "https://hiverhq.com/pricing/hiver-omni",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Hiver is a customer support platform for shared inboxes, ticketing, automation and omnichannel workflows, available as Hiver Omni or inside Gmail.",
+    "description": "Hiver is a customer support platform for shared inboxes, ticketing, automation and omnichannel workflows, available as Hiver Omni or inside Gmail.",
+    "longDescription": "Hiver gives support, finance and operations teams shared inboxes, ticket assignment, SLAs, automations and reporting, either as the standalone Hiver Omni platform or as a helpdesk inside Gmail. Plans are priced per user, with Growth, Pro and Elite tiers billed monthly or annually, and AI features such as Frontline Agent and Assist Agent billed by usage. New accounts get a trial of the Elite plan, and startups that meet Hiver's funding and headcount limits can apply for a three-year discount on the Pro plan.",
+    "keyFeatures": [
+      "Shared inboxes and ticketing",
+      "Omnichannel support across email, chat and voice",
+      "Automations and SLAs",
+      "AI agents for resolution and replies",
+      "Analytics and customer portal"
+    ]
+  },
   "hootsuite": {
     "name": "Hootsuite",
     "website": "https://www.hootsuite.com",
@@ -1466,7 +1551,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Jira",
     "website": "https://www.atlassian.com",
     "pricingUrl": "https://www.atlassian.com/software/jira/pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Jira provides work tracking, planning and configurable project workflows for software delivery and other business teams.",
     "description": "Jira provides work tracking, planning and configurable project workflows for software delivery and other business teams.",
@@ -1517,7 +1602,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Julius AI",
     "website": "https://julius.ai",
     "pricingUrl": "https://julius.ai/pricing",
-    "updatedAt": "2026-11-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Julius AI analyzes spreadsheets, CSV files and databases through chat, turning questions into charts, statistics and shareable reports.",
     "description": "Julius AI analyzes spreadsheets, CSV files and databases through chat, turning questions into charts, statistics and shareable reports.",
@@ -1720,8 +1805,8 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
   "microsoft-365": {
     "name": "Microsoft 365",
     "website": "https://www.microsoft.com",
-    "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "pricingUrl": "https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Paid",
     "tagline": "Microsoft 365 combines productivity applications, organizational collaboration and plan-dependent email, administration, identity and security capabilities.",
     "description": "Microsoft 365 combines productivity applications, organizational collaboration and plan-dependent email, administration, identity and security capabilities.",
@@ -1802,6 +1887,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Analytics and reader feedback"
     ]
   },
+  "miro": {
+    "name": "Miro",
+    "website": "https://miro.com",
+    "pricingUrl": "https://miro.com/pricing/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Infinite collaborative visual canvas for sprint retrospectives, system architecture diagrams, user journey maps, product roadmaps, and wireframing.",
+    "description": "Infinite collaborative visual canvas for sprint retrospectives, system architecture diagrams, user journey maps, product roadmaps, and wireframing.",
+    "longDescription": "Miro is a visual collaboration platform built around an infinite whiteboard for brainstorming, diagramming, workshops and planning, with templates, data tables, prototypes and AI features. A free plan covers three editable boards, and Starter, Business and Enterprise plans add unlimited boards, guests, security and AI credits. Miro's pricing page lists 20% off for annual billing, and it runs separate programs for nonprofits, startups and education.",
+    "keyFeatures": [
+      "Infinite collaborative canvas",
+      "Technical diagramming shape packs",
+      "Miro AI for mind maps and summaries",
+      "Voting, timers and workshop tools",
+      "Jira, Confluence and Figma integrations"
+    ]
+  },
   "mixpanel": {
     "name": "Mixpanel",
     "website": "https://mixpanel.com",
@@ -1874,11 +1976,11 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Morgen Calendar",
     "website": "https://www.morgen.so",
     "pricingUrl": "https://www.morgen.so/pricing",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Free Trial",
-    "tagline": "Morgen combines calendars, task time blocking, scheduling links and an AI planner, with individual or team subscriptions and application-based education, nonprofit and switching offers.",
-    "description": "Morgen combines calendars, task time blocking, scheduling links and an AI planner, with individual or team subscriptions and application-based education, nonprofit and switching offers.",
-    "longDescription": "Morgen combines calendars, task time blocking, scheduling links and an AI planner, with individual or team subscriptions and application-based education, nonprofit and switching offers.\n\nCompare multiple calendar management, task time blocking, ai planner, scheduling links, team workflows against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "tagline": "Morgen combines calendars, task time blocking, scheduling links and an AI planner, with individual or team subscriptions and request-based education and nonprofit discounts.",
+    "description": "Morgen combines calendars, task time blocking, scheduling links and an AI planner, with individual or team subscriptions and request-based education and nonprofit discounts.",
+    "longDescription": "Morgen brings Google, Outlook, iCloud and Fastmail calendars together with tasks from tools such as Todoist, Notion, ClickUp and Linear, so you can time-block your day in one view. Its planner fits tasks around meetings and re-plans when the day changes, scheduling links read real availability, and calendar sync copies personal events to a work calendar. There is one plan, Morgen Pro, on desktop, mobile and the web, plus a team plan, all starting with a 14-day free trial that needs no card.",
     "keyFeatures": [
       "Multiple calendar management",
       "Task time blocking",
@@ -1970,6 +2072,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Code nodes",
       "Self-hosting option",
       "Execution-based pricing"
+    ]
+  },
+  "namecheap": {
+    "name": "Namecheap",
+    "website": "https://www.namecheap.com",
+    "pricingUrl": "https://www.namecheap.com/promos/coupons/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Namecheap is an ICANN-accredited domain registrar that also sells shared, WordPress, reseller and VPS hosting, business email and SSL certificates.",
+    "description": "Namecheap is an ICANN-accredited domain registrar that also sells shared, WordPress, reseller and VPS hosting, business email and SSL certificates.",
+    "longDescription": "Namecheap registers and transfers domains and sells the services that usually go with them: Stellar shared hosting, WordPress and VPS hosting, Private Email, SSL certificates, PremiumDNS and CDN. Shared hosting is billed monthly, yearly or every two years, with lower effective rates on longer terms, and a money-back period on new hosting orders. Each month Namecheap posts new coupon codes on its promos page, typically for first-year domain registrations and transfers plus selected products.",
+    "keyFeatures": [
+      "Domain registration and transfers",
+      "Stellar shared hosting plans",
+      "Private Email and business email",
+      "SSL certificates",
+      "Domain privacy and PremiumDNS"
     ]
   },
   "neon": {
@@ -2128,7 +2247,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Otter.ai",
     "website": "https://otter.ai",
     "pricingUrl": "https://otter.ai/pricing",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "AI meeting transcription and notes software with searchable conversations, summaries and individual or shared workspace plans.",
     "description": "AI meeting transcription and notes software with searchable conversations, summaries and individual or shared workspace plans.",
@@ -2161,7 +2280,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Paperguide",
     "website": "https://paperguide.ai",
     "pricingUrl": "https://paperguide.ai/pricing/",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Research software combining paper discovery, reference management, evidence extraction and writing, with free and paid plans for individuals and teams.",
     "description": "Research software combining paper discovery, reference management, evidence extraction and writing, with free and paid plans for individuals and teams.",
@@ -2399,7 +2518,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Riverside",
     "website": "https://riverside.com",
     "pricingUrl": "https://riverside.com/pricing",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Free Trial",
     "tagline": "Remote audio and video production software for recording guests, editing content and publishing podcasts, streams or webinars.",
     "description": "Remote audio and video production software for recording guests, editing content and publishing podcasts, streams or webinars.",
@@ -2483,7 +2602,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Scholarcy",
     "website": "https://www.scholarcy.com",
     "pricingUrl": "https://www.scholarcy.com/pricing",
-    "updatedAt": "2026-10-28T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Scholarcy helps organize research reading through article summaries, flashcards and paid library features for saving and reviewing documents.",
     "description": "Scholarcy helps organize research reading through article summaries, flashcards and paid library features for saving and reviewing documents.",
@@ -2500,7 +2619,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "SciSpace",
     "website": "https://scispace.com",
     "pricingUrl": "https://scispace.com/pricing",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "AI research workspace for literature discovery, paper conversations, extraction and writing, with free access and paid research plans.",
     "description": "AI research workspace for literature discovery, paper conversations, extraction and writing, with free access and paid research plans.",
@@ -2737,17 +2856,17 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "SiteGround",
     "website": "https://www.siteground.com",
     "pricingUrl": "https://www.siteground.com/web-hosting.htm",
-    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Paid",
     "tagline": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.",
     "description": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.",
-    "longDescription": "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.\n\nCompare shared wordpress hosting, daily backups, staging, built-in caching, free domain for the first year against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "longDescription": "SiteGround sells shared web, WordPress and WooCommerce hosting on Google Cloud infrastructure in three plans, StartUp, GrowBig and GoGeek, plus cloud and reseller hosting. Every plan includes free daily backups, SSL, CDN, email and multilevel caching, with on-demand backups and staging from GrowBig up and Git staging and white-label access on GoGeek. New customers see discounted introductory prices for a prepaid first term, after which plans renew at regular rates that depend on the length of the prepaid period.",
     "keyFeatures": [
-      "Shared WordPress hosting",
-      "Daily backups",
-      "Staging",
-      "Built-in caching",
-      "Free domain for the first year"
+      "Shared WordPress and web hosting",
+      "Free daily backups",
+      "Staging on GrowBig and GoGeek",
+      "Built-in caching and free CDN",
+      "Free SSL and email"
     ]
   },
   "sketch": {
@@ -3043,7 +3162,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "tl;dv",
     "website": "https://tldv.io",
     "pricingUrl": "https://tldv.io/app/pricing/",
-    "updatedAt": "2026-10-26T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Meeting recording and transcription software with AI notes, searchable conversations and workflows for sharing customer insights.",
     "description": "Meeting recording and transcription software with AI notes, searchable conversations and workflows for sharing customer insights.",
@@ -3161,7 +3280,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Typeform",
     "website": "https://www.typeform.com",
     "pricingUrl": "https://www.typeform.com/pricing",
-    "updatedAt": "2026-10-27T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Typeform builds interactive forms, surveys and data-collection workflows with plan-dependent response capacity, collaboration and integrations.",
     "description": "Typeform builds interactive forms, surveys and data-collection workflows with plan-dependent response capacity, collaboration and integrations.",
@@ -3178,7 +3297,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "TypingMind",
     "website": "https://www.typingmind.com",
     "pricingUrl": "https://www.typingmind.com/",
-    "updatedAt": "2026-10-28T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Paid",
     "tagline": "TypingMind is an AI chat client with a one-time license route, multiple model-provider integrations and separately paid model API usage.",
     "description": "TypingMind is an AI chat client with a one-time license route, multiple model-provider integrations and separately paid model API usage.",
@@ -3195,11 +3314,11 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Unity",
     "website": "https://unity.com",
     "pricingUrl": "https://unity.com/pricing",
-    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Unity is a real-time 3D development platform for games and interactive experiences, with a free Personal plan, a Student plan and paid Pro and Enterprise plans.",
     "description": "Unity is a real-time 3D development platform for games and interactive experiences, with a free Personal plan, a Student plan and paid Pro and Enterprise plans.",
-    "longDescription": "Unity is a game engine and real-time 3D platform used for games, simulations and interactive experiences across mobile, desktop, console and XR. Unity Personal is free below a revenue and funding threshold, students can use the free Unity Student plan, and businesses above the threshold pay per seat for Pro or Enterprise. Console publishing and some services require paid plans.",
+    "longDescription": "Unity is a game engine and real-time 3D platform used to build games, simulations and interactive experiences for mobile, desktop, web, console and XR. Unity Personal is free for individuals and small organisations below a revenue and funding threshold, students and educators can verify for free education plans, and businesses above the threshold pay per seat for Pro, Enterprise or Industry. Paid plans add console publishing, Apple Vision Pro builds, more cloud storage and larger monthly credit allowances for Unity's AI tools.",
     "keyFeatures": [
       "Real-time 3D engine",
       "Multi-platform publishing",
@@ -3246,7 +3365,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Webflow",
     "website": "https://webflow.com",
     "pricingUrl": "https://webflow.com/pricing",
-    "updatedAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Webflow is a visual website builder with CMS, hosting and design tools, with a free Starter workspace and paid site plans.",
     "description": "Webflow is a visual website builder with CMS, hosting and design tools, with a free Starter workspace and paid site plans.",
@@ -3450,7 +3569,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Zoom",
     "website": "https://zoom.us",
     "pricingUrl": "https://zoom.us/pricing",
-    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",
     "description": "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.",

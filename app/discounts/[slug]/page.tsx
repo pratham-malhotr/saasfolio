@@ -24,7 +24,7 @@ import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
   brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, brandSavingsSummary, getBrandDiscountData,
-  getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage,
+  getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage, brandHeadlineSaving, getSavingsComparison,
 } from "@/lib/brand-discounts";
 
 export const revalidate = 3600;
@@ -81,12 +81,23 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   const pricingRel = partner ? "sponsored nofollow noopener noreferrer" : "nofollow noopener noreferrer";
   const latestCheck = offers.flatMap(offer => offer.checkedAt || []).sort().at(-1);
   // The guide is the brand's only page, so it carries the alternatives the old profile listed.
-  const alternatives = (getPublishedTool(tool.slug)?.alternatives || []).flatMap(alternative => {
-    const other = getToolBySlug(alternative.slug);
-    if (!other) return [];
-    const comparison = getComparisonHref(tool.slug, other.slug);
-    return [{ slug: other.slug, name: other.name, category: other.category, href: getToolHref(other.slug), comparison: comparison === "/compare" ? undefined : comparison }];
-  }).slice(0, 6);
+  const alternativeSlugs = (getPublishedTool(tool.slug)?.alternatives || []).flatMap(alternative => getToolBySlug(alternative.slug)?.slug || []);
+  // Alternatives without a guide of their own keep a plain link to their profile.
+  const guideSlugs = new Set(availableBrands.map(other => other.slug));
+  const alternatives = alternativeSlugs.filter(other => !guideSlugs.has(other)).flatMap(other => {
+    const alternative = getToolBySlug(other)!;
+    const comparison = getComparisonHref(tool.slug, other);
+    return [{ slug: other, name: alternative.name, category: alternative.category, href: getToolHref(other), comparison: comparison === "/compare" ? undefined : comparison }];
+  }).slice(0, 4);
+  // Savings side by side with similar brands, each row backed by its own current guide.
+  const savingsComparison = getSavingsComparison(tool, alternativeSlugs, { brands: availableBrands }).map(row => {
+    const comparison = getComparisonHref(tool.slug, row.slug);
+    return { ...row, comparison: comparison === "/compare" ? undefined : comparison };
+  });
+  const ownSaving = brandHeadlineSaving(tool) || savingsOptions[0]?.saving;
+  const comparedSlugs = new Set(savingsComparison.map(row => row.slug));
+  // The closing link list skips brands the comparison table already links to.
+  const moreBrands = related.filter(other => !comparedSlugs.has(other.slug)).slice(0, 6);
 
   return (
     <article className="market-page">
@@ -319,14 +330,28 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         <p className="text-sm text-zinc-400">If a listed offer is inaccurate, <Link href="/contact" className="text-[#C6FF3D] underline">report the {tool.name} offer to SaaSFolio</Link> with the listing and the provider’s response.</p>
       </section>}
 
-      {alternatives.length > 0 && <section id="alternatives" className="space-y-4 scroll-mt-28">
-        <h2 className="font-display text-2xl font-bold text-white">{tool.name} alternatives to compare</h2>
-        <p className="max-w-3xl text-zinc-400">Price the same seats, usage and billing term with each option, including renewal, before deciding a discount makes {tool.name} the cheaper choice.</p>
-        <ul className="grid gap-3 sm:grid-cols-2">{alternatives.map(alternative => <li key={alternative.slug} className="rounded-xl border border-white/10 px-4 py-4 space-y-2">
+      {(savingsComparison.length > 0 || alternatives.length > 0) && <section id="alternatives" className="space-y-4 scroll-mt-28">
+        <h2 className="font-display text-2xl font-bold text-white">Compare {tool.name} savings with alternatives</h2>
+        <p className="max-w-3xl text-zinc-400">Each saving below comes from that brand&apos;s own official pages and is inside its 30-day review window. Price the same seats, usage and billing term with each option, including renewal, before deciding a discount makes {tool.name} the cheaper choice.</p>
+        {savingsComparison.length > 0 && <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[600px] text-left text-sm">
+          <caption className="sr-only">Current verified savings for {tool.name} and similar software</caption>
+          <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Software</th><th scope="col" className="p-4">Current verified saving</th><th scope="col" className="p-4">Kind of saving</th><th scope="col" className="p-4"><span className="sr-only">Links</span></th></tr></thead>
+          <tbody className="text-zinc-300">
+            <tr className="border-t border-white/10 bg-[#C6FF3D]/[0.04]"><th scope="row" className="p-4 font-semibold text-white">{tool.name} <span className="text-xs font-normal text-zinc-500">(this guide)</span></th><td className="p-4">{ownSaving || "No current verified saving"}</td><td className="p-4 text-zinc-400">{[...new Set(savingsOptions.map(option => option.type))].join(", ") || "—"}</td><td className="p-4"><a href={savingsOptions.length > 0 ? "#provider-savings" : "#best-discount"} className="text-xs underline">Details</a></td></tr>
+            {savingsComparison.map(row => <tr key={row.slug} className="border-t border-white/10">
+              <th scope="row" className="p-4 font-medium"><Link prefetch={false} href={`/discounts/${row.slug}`} className="text-[#C6FF3D] hover:underline">{row.name}</Link><span className="block text-xs font-normal text-zinc-500">{row.category}</span></th>
+              <td className="p-4">{row.saving || "No current verified saving"}</td>
+              <td className="p-4 text-zinc-400">{row.kinds.join(", ") || "—"}</td>
+              <td className="p-4 space-y-1 text-xs"><Link prefetch={false} href={`/discounts/${row.slug}`} className="block underline">{row.name} discount guide</Link>{row.comparison && <Link prefetch={false} href={row.comparison} className="block underline">{tool.name} vs {row.name}</Link>}</td>
+            </tr>)}
+          </tbody>
+        </table></div>}
+        {alternatives.length > 0 && <ul className="grid gap-3 sm:grid-cols-2">{alternatives.map(alternative => <li key={alternative.slug} className="rounded-xl border border-white/10 px-4 py-4 space-y-2">
           <Link prefetch={false} href={alternative.href} className="block text-sm font-semibold text-[#C6FF3D] hover:underline">{alternative.name} →</Link>
-          <span className="block text-xs text-zinc-500">{alternative.category}</span>
+          <span className="block text-xs text-zinc-500">{alternative.category} · no discount guide yet</span>
           {alternative.comparison && <Link prefetch={false} href={alternative.comparison} className="block text-xs text-zinc-300 underline">{tool.name} vs {alternative.name}</Link>}
-        </li>)}</ul>
+        </li>)}</ul>}
+        <p className="text-sm text-zinc-400">See how these compare across the market in <Link prefetch={false} href="/saas-discount-statistics" className="text-[#C6FF3D] underline">SaaS discount statistics</Link>.</p>
       </section>}
 
       <BrandBuyingGuides slug={tool.slug} />
@@ -353,9 +378,9 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         </ul>
       </nav>
 
-      {related.length > 0 && <nav aria-label="More brand discounts" className="space-y-4">
+      {moreBrands.length > 0 && <nav aria-label="More brand discounts" className="space-y-4">
         <h2 className="font-display text-xl text-white font-bold">Compare more brand discounts</h2>
-        <div className="grid gap-3 sm:grid-cols-2">{related.map(other => <Link key={other.slug} href={`/discounts/${other.slug}`} className="rounded-xl border border-white/10 px-4 py-4 space-y-2 hover:border-[#C6FF3D]/40">
+        <div className="grid gap-3 sm:grid-cols-2">{moreBrands.map(other => <Link key={other.slug} href={`/discounts/${other.slug}`} className="rounded-xl border border-white/10 px-4 py-4 space-y-2 hover:border-[#C6FF3D]/40">
           <span className="block text-sm font-semibold text-[#C6FF3D]">{other.name} discounts & offer terms →</span>
           <span className="block text-xs text-zinc-300">{brandSavingsSummary(other)}</span>
           <span className="block text-xs text-zinc-500">{other.category}</span>

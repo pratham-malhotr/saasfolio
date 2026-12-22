@@ -49950,9 +49950,16 @@ const brandKey = (tool: DetailedTool) => tool.name.toLowerCase().replace(/[^a-z0
 export const TOOLS_DATA: DetailedTool[] = COMBINED_TOOLS_DATA.filter((tool, index, all) =>
   all.findIndex(other => brandKey(other) === brandKey(tool)) === index);
 
+// Lookups run thousands of times per render (offers, alternatives, publication
+// checks), so index the static catalog once instead of scanning it each call.
+// First match wins, as with Array.find over the same arrays.
+const TOOL_BY_SLUG = new Map<string, DetailedTool>();
+for (const tool of COMBINED_TOOLS_DATA) if (!TOOL_BY_SLUG.has(tool.slug)) TOOL_BY_SLUG.set(tool.slug, tool);
+const TOOL_BY_BRAND = new Map<string, DetailedTool>();
+for (const tool of TOOLS_DATA) if (!TOOL_BY_BRAND.has(brandKey(tool))) TOOL_BY_BRAND.set(brandKey(tool), tool);
 export function getToolBySlug(slug: string): DetailedTool | undefined {
-  const requested = COMBINED_TOOLS_DATA.find(tool => tool.slug === slug);
-  return requested ? TOOLS_DATA.find(tool => brandKey(tool) === brandKey(requested)) : undefined;
+  const requested = TOOL_BY_SLUG.get(slug);
+  return requested ? TOOL_BY_BRAND.get(brandKey(requested)) : undefined;
 }
 
 export function getAllTools(): DetailedTool[] {

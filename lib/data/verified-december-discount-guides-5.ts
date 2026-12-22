@@ -9,62 +9,6 @@ const REVIEWED_AT = "2026-12-01";
 
 const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
   {
-    slug: "zoom", name: "Zoom", url: "https://zoom.us/pricing",
-    searchTitle: "Zoom Discounts: 50% Off for Nonprofits & Annual Plan Pricing",
-    meta: "Zoom savings checked on official pages: 50% off for eligible nonprofits, lower annual prices for Pro and Business, and free Basic plan limits.",
-    intro: "Zoom gives verified nonprofits 50% off Zoom Workplace Pro, Business, Webinars and Large Meetings through Zoom Cares. Paying annually also lowers the per-user price of Pro and Business.",
-    summary: "Check whether the free Basic plan's 40-minute meetings are enough, then compare annual and monthly billing. Eligible nonprofits should apply through Zoom Cares before buying an annual plan.",
-    best: "For nonprofits the biggest published saving is Zoom Cares: 50% off Zoom Workplace Pro, Business, Large Meetings and Webinars on annual plans, for 501(c)(3) organizations and international equivalents with operating budgets of $10 million or less, verified by Goodstack. Everyone else saves by paying annually: Pro is $14.16 per user a month billed annually versus $16.99 monthly, and Business $18.33 versus $21.99.",
-    related: ["slack", "loom", "google-workspace", "microsoft-365"],
-    profile: { isNew: true, categorySlug: "productivity", pricingModel: "Freemium", description: "Zoom Workplace provides video meetings, team chat, webinars and AI meeting assistance, with a free Basic plan and paid per-user plans.", features: ["Video meetings", "Team chat", "Webinars", "AI meeting summaries", "Cloud recording"], longDescription: "Zoom Workplace combines video meetings, team chat and collaboration tools, with webinars and large meetings available as add-ons. The free Basic plan limits meetings to 40 minutes and 100 participants, while paid plans extend meeting length and add features such as cloud recording. Prices are per user, with lower rates when billed annually. Verified nonprofits can apply for Zoom Cares pricing, and accredited schools buy education bundles through Zoom or its resellers. Compare the meeting length and participant limits you actually need before choosing a plan." },
-    sources: [
-      { label: "Zoom Cares nonprofit discount", url: "https://www.zoom.com/en/zoom-cares/" },
-      { label: "Zoom education pricing", url: "https://zoom.us/pricing/education" },
-    ],
-    savings: [
-      { type: "Nonprofit discount", saving: "50% off Zoom Workplace Pro, Business, Webinars and Large Meetings for nonprofits", terms: "Zoom Cares offers 50% off select products on annual plans to 501(c)(3) organizations, public libraries and international equivalents with operating budgets of $10 million or less, verified by Goodstack. Education organizations are excluded and directed to education pricing. Existing customers qualify only if they bought annual plans on Zoom's website.", sourceUrl: "https://www.zoom.com/en/zoom-cares/" },
-      { type: "Annual billing", saving: "Lower per-user price with annual billing", terms: "Zoom's pricing page lists Pro at $16.99 per user a month billed monthly or $14.16 billed annually, and Business at $21.99 monthly or $18.33 annually.", sourceUrl: "https://zoom.us/pricing" },
-    ],
-    options: [
-      ["Basic (free)", "Short meetings and occasional use", "40 minutes per meeting and 100 participants"],
-      ["Pro or Business, billed annually", "Regular meetings and small teams", "$14.16 or $18.33 per user a month annually"],
-      ["Zoom Cares nonprofit pricing", "501(c)(3) or equivalent nonprofits under $10M budget", "50% off select products on annual plans"],
-    ],
-    sections: [
-      ["Check whether Basic is enough", "Zoom's free Basic plan allows meetings of up to 40 minutes with 100 participants, plus limited AI meeting summaries. If your meetings are short or you mainly join other people's meetings, you may not need a paid plan. The moment you host regular meetings longer than 40 minutes, or need cloud recording, a paid plan becomes worthwhile."],
-      ["Pay annually for Pro or Business", "The pricing page lists Pro at $16.99 per user a month billed monthly or $14.16 billed annually, and Business at $21.99 monthly or $18.33 annually. That is roughly a sixth cheaper on annual billing. Zoom also mentions quarterly billing and multi-year prepaid packages through sales. Commit annually once you know how many hosts actually need a paid licence."],
-      ["Nonprofits should apply through Zoom Cares", "Zoom Cares gives nonprofits 50% off Zoom Workplace Pro, Business, the Large Meeting add-on and Webinars, on annual plans only. Eligibility requires 501(c)(3) status or an officially recognised international equivalent, or a public library, and an operating budget of $10 million or less. Goodstack verifies eligibility and sends purchase instructions. Existing customers can apply only if they bought annual plans through Zoom's website, not through a sales quote."],
-      ["Schools buy education bundles instead", "Educational institutions are excluded from Zoom Cares and directed to Zoom One for Education. School and Campus is $10 per user a month billed annually with a minimum order of 20 licences, available through Zoom or its resellers rather than online. Higher education institutions on Enterprise agreements can add free student licences."],
-      ["License only the hosts", "Zoom charges per licensed user, but only people who host meetings need a licence; participants join free. Audit which colleagues actually schedule meetings and remove licences from occasional hosts, who can use Basic for short calls. That often saves more than the billing-term discount."],
-      ["Use the free plan for occasional hosts", "Not everyone who hosts a meeting needs a paid licence. Colleagues who host only short internal check-ins can stay on Basic, while people running client calls, webinars or long workshops get paid licences. Review licence usage before each annual renewal and reassign idle licences rather than buying new ones."],
-    ],
-    redeem: [
-      "Confirm whether the Basic plan's 40-minute limit affects your meetings.",
-      "Nonprofits: apply through Zoom Cares and complete Goodstack verification before buying.",
-      "Buy licences only for people who host meetings.",
-      "Choose annual billing for Pro or Business; before renewal, check the renewal price and whether the plan still fits.",
-    ],
-    eligibility: [
-      ["Nonprofits", "501(c)(3) or international equivalent, or public library, with an operating budget of $10 million or less."],
-      ["Products", "The nonprofit discount covers Pro, Business, Large Meetings and Webinars on annual plans."],
-      ["Education", "Schools are excluded from Zoom Cares and buy education bundles instead."],
-    ],
-    troubleshooting: [
-      ["An existing account cannot get the nonprofit price", "Zoom Cares covers existing customers only if they bought annual plans on Zoom's website, not through sales."],
-      ["Meetings end after 40 minutes", "That is the Basic plan limit; the host needs a paid licence for longer meetings."],
-    ],
-    notes: [
-      "Zoom Cares (reviewed 2026-12-01) offers nonprofits with operating budgets of $10 million or less 50% off select products on annual plans.",
-      "Zoom's pricing page lists Pro at $16.99 monthly or $14.16 billed annually, and Business at $21.99 or $18.33.",
-      "The free Basic plan limits meetings to 40 minutes and 100 participants.",
-    ],
-    faqs: [
-      ["Does Zoom have a nonprofit discount?", "Yes. Through Zoom Cares, eligible nonprofits with operating budgets of $10 million or less get 50% off Zoom Workplace Pro, Business, Large Meetings and Webinars on annual plans."],
-      ["How much does Zoom Pro cost annually?", "Zoom's pricing page lists Pro at $14.16 per user a month billed annually, compared with $16.99 billed monthly."],
-      ["Is there a Zoom education discount?", "Schools are excluded from Zoom Cares; they buy Zoom One for Education bundles, such as School and Campus at $10 per user a month billed annually with a 20-licence minimum."],
-    ],
-  },
-  {
     slug: "squarespace", name: "Squarespace", url: "https://www.squarespace.com/pricing",
     searchTitle: "Squarespace Discounts: 50% Student Offer, GIMME10 Code & Free Trial",
     meta: "Squarespace savings checked on official pages: 50% off a first annual plan for students, the GIMME10 code, a 14-day trial and a free first-year domain.",

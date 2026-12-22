@@ -24,6 +24,9 @@ import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_9 } from "@/lib/data/verified-decemb
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_10 } from "@/lib/data/verified-december-discount-guides-10";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_11 } from "@/lib/data/verified-december-discount-guides-11";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_12 } from "@/lib/data/verified-december-discount-guides-12";
+import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_13 } from "@/lib/data/verified-december-discount-guides-13";
+import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_14 } from "@/lib/data/verified-december-discount-guides-14";
+import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_15 } from "@/lib/data/verified-december-discount-guides-15";
 
 export const DISCOUNT_EXPANSION_ENTRIES = [
   ...MEETING_DISCOUNT_ENTRIES,
@@ -50,6 +53,9 @@ export const DISCOUNT_EXPANSION_ENTRIES = [
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_10,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_11,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_12,
+  ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_13,
+  ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_14,
+  ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_15,
 ];
 
 export const NEW_DISCOUNT_BRAND_SLUGS = DISCOUNT_EXPANSION_ENTRIES.filter(entry => entry.profile.isNew).map(entry => entry.slug);

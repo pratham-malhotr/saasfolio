@@ -172,57 +172,6 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
   },
   {
-    slug: "siteground", name: "SiteGround", url: "https://www.siteground.com/web-hosting.htm",
-    searchTitle: "SiteGround Discounts: Intro Prices vs Renewal Prices Explained",
-    meta: "SiteGround pricing checked on official pages: introductory first-term prices, the renewal prices that follow, and the 30-day money-back guarantee.",
-    intro: "SiteGround's shared hosting starts at $3.99 a month for the first 12-month term, then renews at the regular price, $17.99 a month for StartUp. Shared plans have a 30-day money-back guarantee.",
-    summary: "The headline price is a first-term introductory rate. Compare the renewal price as well, choose the longest term you are comfortable prepaying, and remember domain fees are not refundable.",
-    best: "SiteGround's introductory prices apply to the first 12-month prepaid term: StartUp $3.99, GrowBig $6.69 and GoGeek $10.69 a month, renewing at $17.99, $29.99 and $44.99 a month respectively. The FAQ confirms shared hosting carries a lower rate for the first term and returns to the standard renewal rate afterwards. No public coupon code was found; the discount is shown on SiteGround's sales pages.",
-    related: ["hostinger", "kinsta", "cloudways", "namecheap"],
-    profile: { isNew: false, categorySlug: "hosting", pricingModel: "Paid", description: "SiteGround provides shared WordPress and web hosting, plus cloud hosting, with daily backups, staging and its own caching tools.", features: ["Shared WordPress hosting", "Daily backups", "Staging", "Built-in caching", "Free domain for the first year"] },
-    sources: [
-      { label: "SiteGround current regular rates by term", url: "https://www.siteground.com/kb/current-rates-shared-hosting-plans" },
-      { label: "SiteGround money-back guarantee", url: "https://www.siteground.com/kb/do_i_get_a_refund" },
-    ],
-    options: [
-      ["StartUp, first 12 months", "A single new website", "$3.99 a month introductory, renewing at $17.99"],
-      ["GrowBig, first 12 months", "Several sites or growing traffic", "$6.69 a month introductory, renewing at $29.99"],
-      ["GoGeek, first 12 months", "Larger or more demanding sites", "$10.69 a month introductory, renewing at $44.99"],
-    ],
-    sections: [
-      ["Read the price as a first-term rate", "SiteGround's sales page shows StartUp at $3.99 a month, GrowBig at $6.69 and GoGeek at $10.69, each prepaid for 12 months. Its FAQ states shared hosting carries a lower rate for the first term and returns to the standard renewal rate after that. On the same page the renewal prices are $17.99, $29.99 and $44.99 a month. Budget for the renewal price from year two, because that is what you will pay long-term."],
-      ["Compare terms using the regular rate table", "SiteGround's knowledge base lists regular prices by term: for StartUp, $24.99 for one month, $17.99 for 12 months and $14.99 for 24 months, with similar steps for GrowBig and GoGeek. Longer terms cost less per month at renewal too. If you are confident the site will stay with SiteGround, a longer term reduces the renewal rate; if not, the 12-month introductory term limits your commitment."],
-      ["Use the money-back window to migrate and test", "Shared hosting plans have a 30-day money-back guarantee from activation, and cloud hosting 14 days. Domain name fees are not refundable, paid support and third-party services are excluded, and domain fees waived in a promotion may be charged on cancellation. Migrate your site in the first weeks and test speed and support before the window closes."],
-      ["Ask before renewing", "Renewals bill at the standard rate for your plan and term. SiteGround's FAQ says its support and retention teams can often offer a renewal discount or a longer-term rate, but this is discretionary rather than published. Contact them before the renewal date and compare their offer with moving to another host, counting migration time as part of the cost."],
-      ["Compare total cost over two or three years", "Because the introductory rate only covers the first term, compare hosts on the total cost over two or three years, not the first-month price. Add the renewal price, any paid add-ons and the domain renewal after its free first year. A host with a higher first-year price but a smaller renewal jump can be cheaper over time, so run the numbers for the term you expect to stay."],
-    ],
-    redeem: [
-      "Choose the plan by the number of sites and traffic you need.",
-      "Check the introductory price and the renewal price for that plan on SiteGround's sales page.",
-      "Prepay 12 months for the introductory rate, or longer for a lower regular rate.",
-      "Before renewal, contact SiteGround to ask about a renewal rate, then compare alternatives.",
-    ],
-    eligibility: [
-      ["Introductory price", "Applies to the first prepaid term; renewals bill at the standard rate."],
-      ["Money-back guarantee", "30 days for shared hosting and 14 days for cloud hosting, from activation."],
-      ["Exclusions", "Domain name fees, paid support and third-party services are not refundable."],
-    ],
-    troubleshooting: [
-      ["The renewal invoice was much higher", "Introductory prices apply to the first term only; renewals use the standard rate for your plan and term."],
-      ["The refund did not include the domain", "Domain name fees are not refundable under SiteGround's money-back guarantee."],
-    ],
-    notes: [
-      "SiteGround's sales page (reviewed 2026-12-01) shows StartUp $3.99, GrowBig $6.69 and GoGeek $10.69 a month for the first 12 months, renewing at $17.99, $29.99 and $44.99.",
-      "The knowledge base lists regular StartUp rates of $24.99 monthly, $17.99 on 12 months and $14.99 on 24 months.",
-      "Shared hosting has a 30-day money-back guarantee and cloud hosting 14 days; domain fees are not refundable.",
-    ],
-    faqs: [
-      ["What is SiteGround's renewal price?", "After the first term, SiteGround renews at the standard rate: $17.99 a month for StartUp, $29.99 for GrowBig and $44.99 for GoGeek on 12-month terms."],
-      ["Is there a SiteGround coupon code?", "No public code was found. SiteGround's introductory discount is shown on its sales pages and applies to the first term."],
-      ["Does SiteGround have a money-back guarantee?", "Yes. Shared hosting has a 30-day and cloud hosting a 14-day money-back guarantee; domain fees are not refundable."],
-    ],
-  },
-  {
     slug: "netlify", name: "Netlify", url: "https://www.netlify.com/pricing/",
     searchTitle: "Netlify Discounts: Free Open Source Plan & Plan Prices",
     meta: "Netlify savings checked on official pages: a free Open Source plan with 10,000 credits a month, Free plan credits and Personal and Pro prices.",

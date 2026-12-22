@@ -194,6 +194,55 @@ export function brandHeadlineSaving(tool: DetailedTool, catalogDeals = getAllDea
   return undefined;
 }
 
+export type SavingsComparisonRow = {
+  slug: string; name: string; category: string;
+  /** The current, officially sourced saving shown on the brand's own guide, if any. */
+  saving?: string;
+  kinds: string[];
+  /** Why the brand is listed: named as an alternative, a related guide, or same category. */
+  reason: "alternative" | "category" | "related";
+};
+
+function savingsRow(tool: DetailedTool, reason: SavingsComparisonRow["reason"], catalogDeals: SaaSDeal[]): SavingsComparisonRow {
+  const { savingsOptions } = getBrandDiscountData(tool, catalogDeals);
+  return {
+    slug: tool.slug, name: tool.name, category: tool.category, reason,
+    saving: brandHeadlineSaving(tool, catalogDeals) || savingsOptions[0]?.saving,
+    kinds: [...new Set(savingsOptions.map(option => option.type))],
+  };
+}
+
+// Brands to price against this one: named alternatives first, then same-category
+// guides that currently show a verified saving (the guide's own related picks
+// ahead of the rest), then related guides from other categories.
+// Only brands with their own indexable guide are listed, so every row links to
+// a page whose figures are inside their freshness window.
+export function getSavingsComparison(tool: DetailedTool, alternativeSlugs: string[], options: { brands?: DetailedTool[]; catalogDeals?: SaaSDeal[]; limit?: number } = {}): SavingsComparisonRow[] {
+  const catalogDeals = options.catalogDeals || getAllDeals();
+  const brands = (options.brands || getIndexableDiscountBrands()).filter(other => other.slug !== tool.slug);
+  const bySlug = new Map(brands.map(other => [other.slug, other]));
+  const limit = options.limit ?? 6;
+  const rows: SavingsComparisonRow[] = [];
+  const add = (other: DetailedTool | undefined, reason: SavingsComparisonRow["reason"], requireSaving: boolean) => {
+    if (!other || rows.length >= limit || rows.some(row => row.slug === other.slug)) return;
+    const row = savingsRow(other, reason, catalogDeals);
+    if (requireSaving && !row.saving) return;
+    rows.push(row);
+  };
+  for (const slug of alternativeSlugs) add(bySlug.get(slug), "alternative", false);
+  const relatedBrands = (BRAND_DISCOUNT_GUIDES[tool.slug]?.relatedSlugs || []).flatMap(slug => bySlug.get(slug) || []);
+  for (const other of relatedBrands) if (other.categorySlug === tool.categorySlug) add(other, "related", true);
+  // Start after this brand's alphabetical position so each guide in a category
+  // lists different neighbours instead of the same first few brands.
+  const sameCategory = brands.filter(other => other.categorySlug === tool.categorySlug);
+  const start = sameCategory.findIndex(other => other.name.localeCompare(tool.name, "en") > 0);
+  const rotated = start > 0 ? [...sameCategory.slice(start), ...sameCategory.slice(0, start)] : sameCategory;
+  for (const other of rotated) add(other, "category", true);
+  // Related guides from other categories only fill a short category.
+  for (const other of relatedBrands) add(other, "related", true);
+  return rows;
+}
+
 // Search title: the sourced value first, then the month the evidence was last
 // confirmed. The date is shown only while that evidence is inside its window.
 export function brandSearchTitle(tool: DetailedTool, catalogDeals = getAllDeals(), now = Date.now()): string {

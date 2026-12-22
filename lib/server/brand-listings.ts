@@ -3,6 +3,7 @@ import { Resolver } from "node:dns/promises";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import { BRAND_PRICING_MODELS, brandDraftFromSubmission } from "@/lib/brand-submission";
 import type { BrandDirectoryEntry } from "@/lib/brand-directory";
+import { byBrandName } from "@/lib/brand-directory-filter";
 import { getPublishedTools } from "@/lib/published-catalog";
 import { normalizePublicHttpsUrl } from "@/lib/public-url.mjs";
 import { HttpError, email, text } from "@/lib/server/http";
@@ -106,9 +107,19 @@ export async function approveVerifiedBrand(claim: Claim) {
   return typeof data === "string";
 }
 
+// /brands is rendered per request (its filters are URL parameters), so keep the
+// approved-brand list for a few minutes instead of querying Supabase on every
+// visit. A failed refresh keeps serving the last good list.
+const APPROVED_BRANDS_TTL = 5 * 60_000;
+// Untyped RPC rows, validated field by field below.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+let approvedBrands: { at: number; rows: any[] } | undefined;
+
 /** Approve a domain-verified claim and email the submitter once it is listed. */
 export async function approveAndNotify(claim: Claim) {
   const approved = await approveVerifiedBrand(claim);
+  // The next /brands render in this process should include the brand right away.
+  if (approved) approvedBrands = undefined;
   if (approved) await sendTransactionalEmail(brandApprovedEmail({ to: claim.address, brand: String(claim.payload.toolName), receipt: claim.receipt }));
   return approved;
 }
@@ -145,11 +156,19 @@ export async function reviewPendingBrandSubmissions({ maxAgeDays = 45, limit = 4
   return summary;
 }
 
-export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
-  if (!brandListingsEnabled()) return catalog;
+async function approvedBrandRows() {
+  if (approvedBrands && Date.now() - approvedBrands.at < APPROVED_BRANDS_TTL) return approvedBrands.rows;
   const { data, error } = await serviceClient().rpc("list_brand_directory")
     .abortSignal(AbortSignal.timeout(2500));
-  if (error || !Array.isArray(data)) return catalog;
+  if (error || !Array.isArray(data)) return approvedBrands?.rows ?? null;
+  approvedBrands = { at: Date.now(), rows: data };
+  return data;
+}
+
+export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
+  if (!brandListingsEnabled()) return catalog;
+  const data = await approvedBrandRows();
+  if (!data) return catalog;
   const brands = new Map(catalog.map(brand => [brand.slug, brand]));
   const hosts = new Set(catalog.flatMap(brand => normalizePublicHttpsUrl(brand.website) ? [brandHost(brand.website)] : []));
   for (const entry of data) {
@@ -168,5 +187,5 @@ export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
       description: entry.description, pricingModel, letter: /^[A-Z]$/.test(initial) ? initial : "#", codeCount: 0,
       hasFreeOption: false, hasOffer: false, hasGuide: false, listed: false, submitted: true, sponsored: entry.sponsored === true });
   }
-  return [...brands.values()].sort((left, right) => left.name.localeCompare(right.name, "en", { sensitivity: "base" }));
+  return [...brands.values()].sort((left, right) => byBrandName.compare(left.name, right.name));
 }

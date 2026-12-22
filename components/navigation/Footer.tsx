@@ -19,6 +19,7 @@ const groups = [
   {
     title: "Research",
     links: [
+      { href: "/saas-discount-statistics", label: "SaaS discount statistics" },
       { href: "/brands", label: "All brands A–Z" },
       { href: "/tools", label: "Software profiles" },
       { href: "/compare", label: "Compare software" },
