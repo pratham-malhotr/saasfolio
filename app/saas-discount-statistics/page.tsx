@@ -91,7 +91,7 @@ export default function SaasDiscountStatisticsPage() {
       <section id="saving-types" className="scroll-mt-28 space-y-4">
         <h2 className="font-display text-2xl font-bold text-white">How common each kind of SaaS saving is</h2>
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">Share of the {total} brands with at least one current, officially sourced saving. A brand can offer several kinds, so the shares add up to more than 100%.</p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[520px] text-left text-sm">
+        <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[520px] text-left text-sm">
           <caption className="sr-only">Number and share of SaaS brands offering each kind of saving</caption>
           <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Saving</th><th scope="col" className="p-4">Brands</th><th scope="col" className="p-4">Share</th></tr></thead>
           <tbody className="text-zinc-300">{stats.programs.map(entry => <tr key={entry.type} className="border-t border-white/10"><th scope="row" className="p-4 font-medium">{PROGRAM_LABELS[entry.type]}</th><td className="p-4">{entry.count}</td><td className="p-4">{entry.share}%</td></tr>)}</tbody>
@@ -102,7 +102,7 @@ export default function SaasDiscountStatisticsPage() {
       <section id="annual-billing" className="scroll-mt-28 space-y-4">
         <h2 className="font-display text-2xl font-bold text-white">How big are SaaS annual-billing discounts?</h2>
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{stats.annual.count} brands state their annual discount as a percentage or as months free. Median {percent(stats.annual.median)}, mean {percent(stats.annual.mean)}. &quot;Up to&quot; figures are counted at the stated maximum, which usually applies to the top plan.</p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[520px] text-left text-sm">
+        <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[520px] text-left text-sm">
           <caption className="sr-only">Distribution of annual-billing discounts</caption>
           <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Annual discount</th><th scope="col" className="p-4">Brands</th><th scope="col" className="p-4">Share</th></tr></thead>
           <tbody className="text-zinc-300">{stats.annual.bands.map(band => <tr key={band.label} className="border-t border-white/10"><th scope="row" className="p-4 font-medium">{band.label}</th><td className="p-4">{band.count}</td><td className="p-4">{band.share}%</td></tr>)}</tbody>
@@ -117,7 +117,7 @@ export default function SaasDiscountStatisticsPage() {
       {stats.categories.length > 0 && <section id="by-category" className="scroll-mt-28 space-y-4">
         <h2 className="font-display text-2xl font-bold text-white">Annual discounts by software category</h2>
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">Categories with at least five brands that state a numeric annual discount.</p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[560px] text-left text-sm">
+        <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[560px] text-left text-sm">
           <caption className="sr-only">Median and highest annual-billing discount by category</caption>
           <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Category</th><th scope="col" className="p-4">Brands</th><th scope="col" className="p-4">Median</th><th scope="col" className="p-4">Highest</th></tr></thead>
           <tbody className="text-zinc-300">{stats.categories.map(row => <tr key={row.categorySlug} className="border-t border-white/10"><th scope="row" className="p-4 font-medium"><Link prefetch={false} href={`/deals/category/${row.categorySlug}`} className="hover:underline">{row.category}</Link></th><td className="p-4">{row.brands}</td><td className="p-4">{percent(row.median)}</td><td className="p-4">{percent(row.highest)}</td></tr>)}</tbody>
@@ -127,7 +127,7 @@ export default function SaasDiscountStatisticsPage() {
       {stats.credits.length > 0 && <section id="startup-credits" className="scroll-mt-28 space-y-4">
         <h2 className="font-display text-2xl font-bold text-white">The largest SaaS and cloud startup credits</h2>
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">Maximum credits stated in US dollars by startup programs. Approval, eligibility and the amount you receive are set by each provider.</p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[640px] text-left text-sm">
+        <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[640px] text-left text-sm">
           <caption className="sr-only">Startup credit programs ranked by maximum published amount</caption>
           <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Brand</th><th scope="col" className="p-4">Up to</th><th scope="col" className="p-4">Offer as published</th><th scope="col" className="p-4">Source</th></tr></thead>
           <tbody className="text-zinc-300">{stats.credits.slice(0, 15).map(entry => <tr key={entry.brand.slug} className="border-t border-white/10">
