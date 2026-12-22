@@ -45,7 +45,11 @@ test("coupon inventory needs an actual recorded code and expires with the underl
 test("program directory entries resolve to available brand guidance without requiring a current offer", () => {
   for (const collection of SAVINGS_COLLECTIONS) {
     const programs = getCollectionPrograms(collection.slug);
-    assert.equal(programs.length, collection.programs.length, `${collection.slug}: no missing or unavailable brand`);
+    // Curated routes come first and none may go missing; guide-derived routes follow.
+    assert.deepEqual(programs.slice(0, collection.programs.length).map(program => program.brandSlug), collection.programs.map(program => program.brandSlug), `${collection.slug}: no missing or unavailable brand`);
+    assert.equal(new Set(programs.map(program => program.brandSlug)).size, programs.length, `${collection.slug}: one program route per brand`);
+    for (const program of programs.slice(collection.programs.length)) assert.ok(program.hasGuide && program.path === `/discounts/${program.brandSlug}`, `${program.brandSlug}: guide-derived routes link to the reviewed guide`);
+    if (collection.slug !== "coupon-codes") assert.ok(programs.length > collection.programs.length, `${collection.slug}: reviewed guide programs are listed`);
     for (const program of programs) {
       if (program.hasGuide || program.hasProfile) assert.match(program.path, /^\/(discounts|tools)\/[a-z0-9-]+$/);
       else assert.equal(program.path, program.sourceUrl, "Unreviewed profiles link to the official program rather than a thin directory entry");

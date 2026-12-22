@@ -3,11 +3,7 @@ import { getAllDeals } from "@/lib/data/deals-data";
 import { getIndexableDiscountBrands } from "@/lib/brand-discounts";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import DIRECTORY_LISTINGS from "@/lib/data/directory-listings.json";
-
-const letterOf = (name: string) => {
-  const initial = name.normalize("NFKD").replace(/[̀-ͯ]/g, "").charAt(0).toUpperCase();
-  return /^[A-Z]$/.test(initial) ? initial : "#";
-};
+import { LISTING_BATCH, letterOf, matchesBrand, type DirectoryFilters, type ListingRow } from "@/lib/brand-directory-filter";
 
 export function getBrandDirectory() {
   const offers = getAllDeals().filter(offer => offer.dealType !== "pricing");
@@ -28,3 +24,16 @@ export function getBrandDirectory() {
   return [...profiles, ...listings].sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
 }
 export type BrandDirectoryEntry = ReturnType<typeof getBrandDirectory>[number] & { sponsored?: boolean; submitted?: boolean };
+
+// The page HTML carries every brand with a SaaSFolio page and the first batch of
+// official-website listings matching the URL's filters; the client loads the
+// rest from /brand-directory.json when a visitor searches, filters or asks for more.
+
+export function initialDirectory(brands: BrandDirectoryEntry[], filters: DirectoryFilters) {
+  let listed = 0;
+  return brands.filter(brand => !brand.listed || brand.sponsored || matchesBrand(brand, filters) && listed++ < LISTING_BATCH);
+}
+
+export function directoryListingRows(): ListingRow[] {
+  return getBrandDirectory().filter(brand => brand.listed).map(brand => [brand.slug, brand.name, brand.website, brand.categorySlug, brand.description]);
+}

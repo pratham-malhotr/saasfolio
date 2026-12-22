@@ -41729,9 +41729,9 @@ const LEGACY_TOOLS_DATA: DetailedTool[] = [
   },
   {
     "id": "tool-plain-com",
-    "name": "Plain com",
+    "name": "Plain",
     "slug": "plain-com",
-    "tagline": "Plain com: Community & Support software built for modern teams",
+    "tagline": "B2B customer support platform",
     "description": "Save 20% on Plain com. Verified reviews, full pricing plans breakdown, key features, and top alternatives.",
     "longDescription": "Plain com is a leading Community & Support software platform. Designed to streamline day-to-day operations, Plain com provides enterprise-grade performance, intuitive workflows, and direct integrations for founders and engineering teams.",
     "category": "Community & Support",
@@ -48261,7 +48261,7 @@ const LEGACY_TOOLS_DATA: DetailedTool[] = [
   },
   {
     "id": "tool-teamwork-pm",
-    "name": "Teamwork PM",
+    "name": "Teamwork.com",
     "slug": "teamwork-pm",
     "tagline": "Teamwork PM: Productivity software built for modern teams",
     "description": "Save 25% on Teamwork PM. Verified reviews, full pricing plans breakdown, key features, and top alternatives.",

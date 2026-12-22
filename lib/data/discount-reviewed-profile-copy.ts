@@ -20,6 +20,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Sales CRM"
     ]
   },
+  "acuity-scheduling": {
+    "name": "Acuity Scheduling",
+    "website": "https://acuityscheduling.com",
+    "pricingUrl": "https://acuityscheduling.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Acuity Scheduling is online appointment booking software from Squarespace for service businesses, with payments, intake forms, reminders and packages.",
+    "description": "Acuity Scheduling is online appointment booking software from Squarespace for service businesses, with payments, intake forms, reminders and packages.",
+    "longDescription": "Acuity Scheduling lets service businesses such as salons, coaches, clinics and tutors publish booking pages, collect payments and intake forms, and send automatic confirmations and reminders. Plans are priced by the number of calendars, from Starter for a single calendar upward. Pricing is in USD and excludes taxes. Paying annually saves 20%, and there is a 7-day free trial.",
+    "keyFeatures": [
+      "Online booking pages",
+      "Payments via Stripe, Square and PayPal",
+      "Custom intake forms",
+      "Automated email reminders",
+      "Time zone conversion"
+    ]
+  },
   "adobe-creative-cloud": {
     "name": "Adobe Creative Cloud",
     "website": "https://www.adobe.com",
@@ -241,6 +258,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted deployment"
     ]
   },
+  "bitwarden": {
+    "name": "Bitwarden",
+    "website": "https://bitwarden.com",
+    "pricingUrl": "https://bitwarden.com/pricing/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bitwarden is an open source, end-to-end encrypted password manager for individuals, families and businesses, with a free plan and self-hosting options.",
+    "description": "Bitwarden is an open source, end-to-end encrypted password manager for individuals, families and businesses, with a free plan and self-hosting options.",
+    "longDescription": "Bitwarden stores passwords, passkeys and other credentials in an end-to-end encrypted vault that syncs across devices, and its code is open source. A free plan covers core password management, while Premium adds an integrated authenticator, file attachments and emergency access. Families, Teams and Enterprise plans add sharing and administration, and Enterprise supports SSO and self-hosting. Families covers 6 premium users on one annual plan, and Enterprise includes free Families plans for its users.",
+    "keyFeatures": [
+      "End-to-end encrypted vault",
+      "Free plan with unlimited passwords",
+      "Integrated authenticator on Premium",
+      "Secure sharing with Bitwarden Send",
+      "SSO and self-hosting on Enterprise"
+    ]
+  },
   "box": {
     "name": "Box",
     "website": "https://www.box.com",
@@ -275,6 +309,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Production monitoring"
     ]
   },
+  "brand24": {
+    "name": "Brand24",
+    "website": "https://brand24.com",
+    "pricingUrl": "https://brand24.com/prices/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Brand24 is a media monitoring tool that tracks mentions of a brand or keyword across social media, news, blogs, forums and reviews, with AI sentiment analysis.",
+    "description": "Brand24 is a media monitoring tool that tracks mentions of a brand or keyword across social media, news, blogs, forums and reviews, with AI sentiment analysis.",
+    "longDescription": "Brand24 monitors chosen keywords across social networks, news sites, blogs, forums, podcasts and review sites, and scores mentions with AI sentiment analysis. Higher plans add faster updates, AI insights, event detection and more tracked keywords and mentions. Plans are priced monthly or annually and start with a free 14-day trial. Annual billing gives up to 3 months free.",
+    "keyFeatures": [
+      "Social and web mention tracking",
+      "AI sentiment analysis",
+      "Real-time alerts",
+      "AI insights and topics",
+      "Reports and exports"
+    ]
+  },
+  "brevo": {
+    "name": "Brevo",
+    "website": "https://www.brevo.com",
+    "pricingUrl": "https://www.brevo.com/pricing/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Brevo is an email, SMS and WhatsApp marketing platform with transactional email, marketing automation and a built-in sales CRM.",
+    "description": "Brevo is an email, SMS and WhatsApp marketing platform with transactional email, marketing automation and a built-in sales CRM.",
+    "longDescription": "Brevo brings marketing campaigns, transactional messaging and customer data into one platform, with channels including email, SMS, WhatsApp and web and mobile push. Plans are priced by monthly email volume, with Starter, Standard and Professional tiers above a Free plan, and pay-as-you-go credits for senders who mail infrequently. Higher plans add automation, A/B testing, multi-user access and contact scoring. Brevo's pricing page lists 10% off when you pay yearly.",
+    "keyFeatures": [
+      "Email and SMS campaigns",
+      "Transactional email via API and SMTP",
+      "Marketing automation workflows",
+      "Sales CRM and pipelines",
+      "Pay-as-you-go email credits"
+    ]
+  },
   "browserstack": {
     "name": "BrowserStack",
     "website": "https://www.browserstack.com",
@@ -307,6 +375,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Analytics",
       "AI assistant",
       "Start Page link-in-bio"
+    ]
+  },
+  "buzzsprout-podcast": {
+    "name": "Buzzsprout",
+    "website": "https://www.buzzsprout.com",
+    "pricingUrl": "https://www.buzzsprout.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Buzzsprout is a podcast hosting platform that publishes audio and video podcasts to Apple Podcasts, Spotify, YouTube and other directories.",
+    "description": "Buzzsprout is a podcast hosting platform that publishes audio and video podcasts to Apple Podcasts, Spotify, YouTube and other directories.",
+    "longDescription": "Buzzsprout hosts podcasts and lists them in directories, with an Audio + Video plan that publishes video to Apple Podcasts, Spotify and YouTube. Paid plans include unlimited episodes, advanced stats, a podcast website and automatic transcripts, and are priced by upload hours. Optional add-ons include Cohost AI and Magic Mastering. A free plan covers 2 hours of uploads a month, and all plans can be paid annually for a discount.",
+    "keyFeatures": [
+      "Podcast hosting and directory listing",
+      "Video distribution to Apple, Spotify and YouTube",
+      "Automatic transcripts",
+      "Advanced stats",
+      "Cohost AI and Magic Mastering add-ons"
     ]
   },
   "cal-com": {
@@ -411,6 +496,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team and Enterprise workspaces"
     ]
   },
+  "cleanshot-x": {
+    "name": "CleanShot X",
+    "website": "https://cleanshot.com",
+    "pricingUrl": "https://cleanshot.com/discounts",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "CleanShot X is a Mac screenshot and screen recording app with annotation, scrolling capture, a video editor and optional cloud sharing.",
+    "description": "CleanShot X is a Mac screenshot and screen recording app with annotation, scrolling capture, a video editor and optional cloud sharing.",
+    "longDescription": "CleanShot X replaces the macOS screenshot tool with area, window and scrolling capture, annotation, screen recording and a video editor with smart zooms. Captures can be uploaded to CleanShot Cloud for quick sharing. It is sold as a one-time Basic licence or a Pro subscription with unlimited cloud storage and team features. Students get 30% off, and PixelSnap 2 users get 20% off.",
+    "keyFeatures": [
+      "Screenshots and scrolling capture",
+      "Screen recording with smart zooms",
+      "Annotation tools",
+      "Cloud upload and sharing",
+      "Team management with SSO on Pro"
+    ]
+  },
   "cloudflare": {
     "name": "Cloudflare",
     "website": "https://www.cloudflare.com",
@@ -513,6 +615,74 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Open-source self-hosted backend"
     ]
   },
+  "copy-ai": {
+    "name": "Copy.ai",
+    "website": "https://www.copy.ai",
+    "pricingUrl": "https://www.copy.ai/prices",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Copy.ai is a go-to-market AI platform that combines multi-model chat with workflow automation for sales and marketing teams.",
+    "description": "Copy.ai is a go-to-market AI platform that combines multi-model chat with workflow automation for sales and marketing teams.",
+    "longDescription": "Copy.ai positions itself as a GTM AI platform for sales, marketing and operations teams. Its Chat plan gives small teams unlimited words in chat with models from OpenAI, Anthropic and Gemini, while Growth and higher plans add monthly workflow credits for automated processes such as research and content generation. Enterprise adds API access, integrations and a designated account team. The pricing page marks annual billing as a 20% saving.",
+    "keyFeatures": [
+      "Chat with OpenAI, Anthropic and Gemini models",
+      "Unlimited chat projects",
+      "Workflow automation with credits",
+      "API access and bulk runs on Enterprise",
+      "Team seats on every plan"
+    ]
+  },
+  "craft-docs": {
+    "name": "Craft",
+    "website": "https://www.craft.do",
+    "pricingUrl": "https://www.craft.do/education",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Craft is a native document and note-taking app for iPhone, iPad, Mac, Windows and the web, with spaces, tasks, daily notes and publishing.",
+    "description": "Craft is a native document and note-taking app for iPhone, iPad, Mac, Windows and the web, with spaces, tasks, daily notes and publishing.",
+    "longDescription": "Craft is a writing and notes app built as native software for Apple devices and Windows, with a web app and full offline editing. Documents nest inside spaces, and tasks, daily notes and calendars sit alongside writing. Documents can be shared by link or published as websites, and the Craft Assistant helps summarise and draft. Craft offers a free Education plan for students and staff, and up to 50% off Plus and Team for charities, schools and educators.",
+    "keyFeatures": [
+      "Native apps with offline editing",
+      "Nested documents and spaces",
+      "Tasks, calendar and daily notes",
+      "Publish documents as websites",
+      "Built-in Craft Assistant"
+    ]
+  },
+  "crazy-egg": {
+    "name": "Crazy Egg",
+    "website": "https://www.crazyegg.com",
+    "pricingUrl": "https://www.crazyegg.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Crazy Egg is a website optimisation tool with heatmaps, session recordings, A/B testing and surveys.",
+    "description": "Crazy Egg is a website optimisation tool with heatmaps, session recordings, A/B testing and surveys.",
+    "longDescription": "Crazy Egg shows how visitors use a website through heatmaps and session recordings, and lets teams act on that with A/B tests, surveys and popup calls to action. Plans are tiered by tracked pageviews, heatmap reports and recordings, from Starter up to Enterprise, and all paid plans are billed annually. A free plan covers basic web analytics and instant heatmaps. Crazy Egg offers discounts to nonprofits and education customers through its sales team, and every paid plan has a 30-day free trial.",
+    "keyFeatures": [
+      "Heatmap reports",
+      "Session recordings",
+      "A/B testing",
+      "Surveys and popup CTAs",
+      "Error tracking and conversion funnels"
+    ]
+  },
+  "customer-io": {
+    "name": "Customer.io",
+    "website": "https://customer.io",
+    "pricingUrl": "https://customer.io/solutions/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Customer.io is a customer messaging platform for sending behaviour-triggered email, SMS, push and in-app messages from product and customer data.",
+    "description": "Customer.io is a customer messaging platform for sending behaviour-triggered email, SMS, push and in-app messages from product and customer data.",
+    "longDescription": "Customer.io sends lifecycle and transactional messages based on what people do in a product, using event and profile data sent from the app. Teams build journeys across email, SMS, push notifications and in-app messages, with segmentation and testing. Paid plans are priced by profiles and features. Startups that have raised less than $10 million can apply for up to 12 months free.",
+    "keyFeatures": [
+      "Behaviour-triggered campaigns",
+      "Email, SMS, push and in-app messages",
+      "Segmentation on product data",
+      "Transactional messaging API",
+      "Journeys and A/B testing"
+    ]
+  },
   "datadog": {
     "name": "Datadog",
     "website": "https://www.datadoghq.com",
@@ -547,6 +717,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Lead tracking"
     ]
   },
+  "deepl-pro": {
+    "name": "DeepL Pro",
+    "website": "https://www.deepl.com",
+    "pricingUrl": "https://www.deepl.com/en/pro",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "DeepL Pro is the paid version of the DeepL translator, with higher character limits, document translation, glossaries and data protection for individuals and teams.",
+    "description": "DeepL Pro is the paid version of the DeepL translator, with higher character limits, document translation, glossaries and data protection for individuals and teams.",
+    "longDescription": "DeepL Pro extends the free DeepL translator with monthly character allowances, whole-file translation, glossaries and saved translations, and a commitment not to train on customer data. Team plans add administration, analytics and single sign-on, and DeepL also sells an API and DeepL Voice. Plans are billed monthly or annually in local currency. Annual billing saves 16%, and Individual and Team plans start with a 30-day free trial.",
+    "keyFeatures": [
+      "Text and document translation",
+      "Glossaries and style rules",
+      "No training on your data",
+      "Team administration and SSO",
+      "DeepL Voice and Write Pro add-ons"
+    ]
+  },
   "descript": {
     "name": "Descript",
     "website": "https://www.descript.com",
@@ -561,6 +748,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Recording and podcast workflows",
       "AI audio and video tools",
       "Media-minute and AI-credit plan allowances"
+    ]
+  },
+  "dify-ai": {
+    "name": "Dify",
+    "website": "https://dify.ai",
+    "pricingUrl": "https://dify.ai/education",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Dify is an open source platform for building AI agents, chatbots and agentic workflows with a visual builder, knowledge bases and support for many model providers.",
+    "description": "Dify is an open source platform for building AI agents, chatbots and agentic workflows with a visual builder, knowledge bases and support for many model providers.",
+    "longDescription": "Dify lets teams design AI applications such as chatbots, agents and multi-step workflows on a visual canvas, connect them to knowledge bases and publish them as web apps or APIs. It works with many model providers, including your own API keys, and has a marketplace of tools and plugins. Dify Cloud has a free Sandbox and paid Professional and Team plans, while the Community Edition can be self-hosted for free. Verified students and educators can get the Yearly Professional plan's fee waived through Dify for Education.",
+    "keyFeatures": [
+      "Visual workflow and agent builder",
+      "RAG knowledge pipelines",
+      "Bring your own model API keys",
+      "Plugin marketplace",
+      "Cloud or self-hosted Community Edition"
     ]
   },
   "digitalocean": {
@@ -578,6 +782,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Managed databases",
       "Spaces object storage",
       "GPU Droplets"
+    ]
+  },
+  "directus": {
+    "name": "Directus",
+    "website": "https://directus.com",
+    "pricingUrl": "https://directus.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Directus is a backend and headless CMS that wraps any SQL database with REST and GraphQL APIs, a no-code data studio, automation flows and AI access.",
+    "description": "Directus is a backend and headless CMS that wraps any SQL database with REST and GraphQL APIs, a no-code data studio, automation flows and AI access.",
+    "longDescription": "Directus connects to a SQL database and generates APIs and an admin app for it, so teams can manage content and data without building a custom back office. It includes automation flows, fine-grained permissions, an AI assistant and MCP access for AI models. Directus can be self-hosted on every tier or run on Directus Cloud. Organizations under $5M in revenue and 50 employees can use it free through the Open Innovation Grant.",
+    "keyFeatures": [
+      "Instant REST and GraphQL APIs",
+      "No-code data studio",
+      "Automation Flows",
+      "Granular role-based access",
+      "Self-hosted or Directus Cloud"
     ]
   },
   "dropbox": {
@@ -681,6 +902,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team collaboration and CRM workflows"
     ]
   },
+  "feather-so": {
+    "name": "Feather",
+    "website": "https://feather.so",
+    "pricingUrl": "https://feather.so/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Feather turns Notion pages into SEO-optimised blogs with custom domains, themes and analytics.",
+    "description": "Feather turns Notion pages into SEO-optimised blogs with custom domains, themes and analytics.",
+    "longDescription": "Feather lets founders and marketers write in Notion and publish to a hosted blog that Feather keeps fast and search-friendly. Plans include unlimited blog sites and custom domains, advanced analytics, comments, email collection, localisation and programmatic SEO. Pricing is based on monthly pageviews, and Notion's free plan is enough to use it. Yearly billing gives 2 months free, and every plan starts with a 7-day free trial.",
+    "keyFeatures": [
+      "Publish from Notion",
+      "Unlimited blog sites and custom domains",
+      "Themes, fonts and colours",
+      "Email collection and comments",
+      "Programmatic SEO and localisation"
+    ]
+  },
   "fibery": {
     "name": "Fibery",
     "website": "https://fibery.com",
@@ -729,6 +967,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Search across meeting conversations",
       "Video and transcript exports on eligible plans",
       "Team integrations and AI-credit features"
+    ]
+  },
+  "fireworks-ai": {
+    "name": "Fireworks AI",
+    "website": "https://fireworks.ai",
+    "pricingUrl": "https://fireworks.ai/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Fireworks AI is an inference and training platform for running open AI models through OpenAI- and Anthropic-compatible APIs, with serverless, reserved and in-cloud deployment.",
+    "description": "Fireworks AI is an inference and training platform for running open AI models through OpenAI- and Anthropic-compatible APIs, with serverless, reserved and in-cloud deployment.",
+    "longDescription": "Fireworks AI serves open models such as DeepSeek, Kimi, GLM and Qwen through APIs compatible with OpenAI and Anthropic clients, so teams can switch by changing an endpoint. It also offers managed training, reserved throughput with an SLA, and Fireworks Sovereign for running inference in a customer's own cloud. Serverless usage is billed per token from prepaid credits with no commitment. Spot and Flex modes cost 50% less than Standard, and cached input is billed at a discount.",
+    "keyFeatures": [
+      "Serverless pay-per-token inference",
+      "OpenAI- and Anthropic-compatible APIs",
+      "Spot, Flex, Priority and Fast modes",
+      "Managed fine-tuning and Training API",
+      "Reserved throughput with SLAs"
     ]
   },
   "fluent-forms": {
@@ -952,6 +1207,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent workflow extensions"
     ]
   },
+  "harvest": {
+    "name": "Harvest",
+    "website": "https://www.getharvest.com",
+    "pricingUrl": "https://www.getharvest.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Harvest is time tracking and invoicing software for freelancers and teams, with expense tracking, capacity reporting and accounting integrations.",
+    "description": "Harvest is time tracking and invoicing software for freelancers and teams, with expense tracking, capacity reporting and accounting integrations.",
+    "longDescription": "Harvest records time against clients and projects, turns billable hours into invoices and tracks expenses. Team plans add reporting on capacity and project budgets, plus integrations with accounting and payment tools. A free plan covers one seat and two projects, and paid plans are priced per seat with a 30-day free trial. Paying annually gives a 20% discount.",
+    "keyFeatures": [
+      "Time tracking on web, desktop and mobile",
+      "Invoicing from tracked time",
+      "Expense tracking",
+      "Team capacity reports",
+      "Accounting and payment integrations"
+    ]
+  },
   "healthchecks-io": {
     "name": "Healthchecks.io",
     "website": "https://healthchecks.io",
@@ -1122,6 +1394,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Status communication"
     ]
   },
+  "inngest": {
+    "name": "Inngest",
+    "website": "https://www.inngest.com",
+    "pricingUrl": "https://www.inngest.com/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Inngest is a durable workflow and background job platform for running reliable steps, queues, schedules and AI agent workflows from your own code.",
+    "description": "Inngest is a durable workflow and background job platform for running reliable steps, queues, schedules and AI agent workflows from your own code.",
+    "longDescription": "Inngest lets developers write workflows as ordinary functions in their own codebase, while the platform handles retries, state, queues and scheduling between steps. It is used for background jobs, data pipelines and long-running AI agent workflows. Plans are priced by executions and concurrency, with a free tier and paid Pro and Enterprise tiers. Early-stage startups can apply for 50% off Pro for their first year.",
+    "keyFeatures": [
+      "Durable multi-step functions",
+      "Event-driven background jobs",
+      "Concurrency and throttling controls",
+      "Scheduled and delayed runs",
+      "Observability for every run"
+    ]
+  },
   "intercom": {
     "name": "Intercom",
     "website": "https://www.intercom.com",
@@ -1190,6 +1479,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Marketplace integrations"
     ]
   },
+  "jitter-video": {
+    "name": "Jitter",
+    "website": "https://help.jitter.video",
+    "pricingUrl": "https://help.jitter.video/en/articles/6545337-apply-for-jitter-for-education",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Jitter is a browser-based motion design tool for animating interfaces, social graphics and product videos, with video, GIF and Lottie export.",
+    "description": "Jitter is a browser-based motion design tool for animating interfaces, social graphics and product videos, with video, GIF and Lottie export.",
+    "longDescription": "Jitter lets designers animate UI mockups, social posts and product visuals in the browser, with templates, keyframe controls and imports from Figma. Exports range from GIF and MP4 to ProRes, WebM and Lottie, with resolution and frame rate depending on plan. There is a free plan and paid Pro, Max and Ultra tiers billed per editor. Students and educators can get advanced exports free on the Education plan.",
+    "keyFeatures": [
+      "Browser-based motion design",
+      "Templates and presets",
+      "Video, GIF and Lottie export",
+      "Figma import",
+      "Team workspaces"
+    ]
+  },
   "jotform": {
     "name": "Jotform",
     "website": "https://www.jotform.com",
@@ -1224,6 +1530,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reports and notebooks"
     ]
   },
+  "kagi": {
+    "name": "Kagi",
+    "website": "https://kagi.com",
+    "pricingUrl": "https://kagi.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Kagi is an ad-free, privacy-focused paid search engine with Kagi Assistant for AI chat, plus Summarize, Translate and Kagi Mail.",
+    "description": "Kagi is an ad-free, privacy-focused paid search engine with Kagi Assistant for AI chat, plus Summarize, Translate and Kagi Mail.",
+    "longDescription": "Kagi is a subscription search engine that shows no ads and does not track users, funding itself entirely through member fees. Plans include Kagi Assistant, which gives access to models from several AI providers, along with Summarize and Translate tools. Individual plans range from a capped Starter tier to unlimited Professional and Ultimate, with Family and Team options. Paying annually saves 10%, and unused months are credited back.",
+    "keyFeatures": [
+      "Ad-free, tracking-free search",
+      "Kagi Assistant with many AI models",
+      "Kagi Summarize and Translate",
+      "Personalized results and site ranking",
+      "Kagi Mail on Ultimate"
+    ]
+  },
   "kinsta": {
     "name": "Kinsta",
     "website": "https://kinsta.com",
@@ -1239,6 +1562,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Automatic backups",
       "CDN and edge caching",
       "24/7 support"
+    ]
+  },
+  "koyeb": {
+    "name": "Koyeb",
+    "website": "https://www.koyeb.com",
+    "pricingUrl": "https://www.koyeb.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Koyeb is a serverless platform for deploying apps, AI inference, sandboxes and databases on CPUs and GPUs with per-second billing and autoscaling.",
+    "description": "Koyeb is a serverless platform for deploying apps, AI inference, sandboxes and databases on CPUs and GPUs with per-second billing and autoscaling.",
+    "longDescription": "Koyeb deploys applications, APIs, AI inference endpoints and databases on high-performance infrastructure from a git push or a container image, with autoscaling across several regions. GPUs and CPUs are billed by the second, on top of a Pro, Scale or Enterprise plan. In 2026 Koyeb announced it is joining Mistral AI, while stating the platform will continue operating. Seed-stage startups can apply for up to $30k in compute credits through the Koyeb Startup Program.",
+    "keyFeatures": [
+      "Serverless CPU and GPU instances",
+      "Autoscaling and scale-to-zero",
+      "Per-second billing",
+      "Git push or container deploys",
+      "Managed Postgres"
+    ]
+  },
+  "langsmith": {
+    "name": "LangSmith",
+    "website": "https://www.langchain.com",
+    "pricingUrl": "https://www.langchain.com/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "LangSmith is LangChain's platform for tracing, evaluating, deploying and improving AI agents, with observability, evals and managed agent infrastructure.",
+    "description": "LangSmith is LangChain's platform for tracing, evaluating, deploying and improving AI agents, with observability, evals and managed agent infrastructure.",
+    "longDescription": "LangSmith, from the team behind LangChain, records traces of every agent and LLM call so developers can debug non-deterministic behaviour, run evaluations before and after releases, and collect expert feedback. It also hosts long-running agents through Agent Server, managed agents and sandboxes for running generated code. Pricing combines per-seat plans with pay-as-you-go usage, starting with a free Developer plan. Startups can apply for discounted seats or $10K in credits through LangSmith for Startups.",
+    "keyFeatures": [
+      "Agent tracing and observability",
+      "Evaluations and expert feedback",
+      "Agent Server deployment",
+      "Sandboxes for agent-generated code",
+      "Works with or without LangChain"
     ]
   },
   "lemlist": {
@@ -1343,6 +1700,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Credit-based usage"
     ]
   },
+  "mangools": {
+    "name": "Mangools",
+    "website": "https://mangools.com",
+    "pricingUrl": "https://mangools.com/discounts-and-coupon-codes",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Mangools is an SEO toolkit that bundles KWFinder, SERPChecker, SERPWatcher, LinkMiner and SiteProfiler under one subscription.",
+    "description": "Mangools is an SEO toolkit that bundles KWFinder, SERPChecker, SERPWatcher, LinkMiner and SiteProfiler under one subscription.",
+    "longDescription": "Mangools combines five SEO tools in one package: KWFinder for keyword research, SERPChecker for analysing search results, SERPWatcher for rank tracking, LinkMiner for backlinks and SiteProfiler for domain metrics. It also offers free mini tools such as a SERP simulator, a SERP location changer and an AI search grader. Subscriptions are sold monthly or annually and renew automatically. Mangools' discounts page lists up to 44% off on annual plans and a one-time 10% discount for new users who subscribe within an hour of registering.",
+    "keyFeatures": [
+      "KWFinder keyword research",
+      "SERPChecker SERP analysis",
+      "SERPWatcher rank tracking",
+      "LinkMiner backlink analysis",
+      "SiteProfiler domain metrics"
+    ]
+  },
   "microsoft-365": {
     "name": "Microsoft 365",
     "website": "https://www.microsoft.com",
@@ -1375,6 +1749,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Azure AI services",
       "App Service hosting",
       "Free monthly service allowances"
+    ]
+  },
+  "mighty-networks": {
+    "name": "Mighty Networks",
+    "website": "https://www.onmighty.com",
+    "pricingUrl": "https://www.onmighty.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Mighty Networks is a community platform for creators and brands to run memberships, courses, events and paid communities under their own brand.",
+    "description": "Mighty Networks is a community platform for creators and brands to run memberships, courses, events and paid communities under their own brand.",
+    "longDescription": "Mighty Networks lets creators and businesses host a community with discussion spaces, courses, live events and paid memberships, with options for branded apps. The site at mightynetworks.com now redirects to onmighty.com, where plans are listed. Each plan starts with a free trial, and Mighty offers free migration from other platforms. Annual billing gives 2 months free, plus an extra month when bought during the trial.",
+    "keyFeatures": [
+      "Community spaces and feeds",
+      "Courses and events",
+      "Paid memberships",
+      "Branded mobile apps",
+      "AI tools and analytics"
+    ]
+  },
+  "milanote": {
+    "name": "Milanote",
+    "website": "https://milanote.com",
+    "pricingUrl": "https://milanote.com/plans",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Milanote is a visual workspace for organising creative projects on boards of notes, images, links and files.",
+    "description": "Milanote is a visual workspace for organising creative projects on boards of notes, images, links and files.",
+    "longDescription": "Milanote lets designers, writers and creative teams lay out ideas on visual boards that mix notes, images, links, to-do lists and files. Boards can be shared with collaborators, and templates cover moodboards, creative briefs and storyboards, with apps for mobile, iPad, desktop and a web clipper. A free plan with no time limit covers up to 100 items, and paid plans remove the limits. Milanote's plans page lists lower prices for annual billing and a team plan for up to 10 people marked Save 50%.",
+    "keyFeatures": [
+      "Drag-and-drop boards",
+      "Notes, images, links and file uploads",
+      "Unlimited shared boards",
+      "Templates for briefs and moodboards",
+      "Web clipper, mobile and desktop apps"
+    ]
+  },
+  "mintlify": {
+    "name": "Mintlify",
+    "website": "https://www.mintlify.com",
+    "pricingUrl": "https://www.mintlify.com/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Mintlify is a documentation platform that builds developer docs from your repository, with an AI assistant for readers and automated doc updates.",
+    "description": "Mintlify is a documentation platform that builds developer docs from your repository, with an AI assistant for readers and automated doc updates.",
+    "longDescription": "Mintlify turns a documentation repository into a hosted docs site with API references, search and an AI assistant that answers readers' questions from the docs. Its agent can update documentation as code changes are merged. A free tier covers small projects, with Pro and Enterprise plans for teams. Startups and Y Combinator companies can apply for discounted or free Pro for 12 months.",
+    "keyFeatures": [
+      "Docs generated from your repo",
+      "AI assistant for doc readers",
+      "Automated updates on merge",
+      "API reference pages",
+      "Analytics and reader feedback"
     ]
   },
   "mixpanel": {
@@ -1496,6 +1921,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Domain Authority"
     ]
   },
+  "murf-ai": {
+    "name": "Murf AI",
+    "website": "https://murf.ai",
+    "pricingUrl": "https://murf.ai/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Murf AI is an AI voice generator with a studio for voiceovers, an API for text-to-speech and a dubbing product, offering 200+ voices.",
+    "description": "Murf AI is an AI voice generator with a studio for voiceovers, an API for text-to-speech and a dubbing product, offering 200+ voices.",
+    "longDescription": "Murf AI creates voiceovers from text using more than 200 voices, styles and accents, edited in a browser studio with timing and emphasis controls. Developers can use the Murf API for text-to-speech, and Murf also offers AI dubbing. Studio plans are priced monthly or yearly, with a free plan for testing. Yearly billing saves 33%, and API sign-ups receive $10 in free credits.",
+    "keyFeatures": [
+      "200+ AI voices and styles",
+      "Voiceover studio",
+      "Text-to-speech API",
+      "AI dubbing",
+      "Canva integration"
+    ]
+  },
   "mymind": {
     "name": "mymind",
     "website": "https://mymind.com",
@@ -1598,6 +2040,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted editions"
     ]
   },
+  "northflank": {
+    "name": "Northflank",
+    "website": "https://northflank.com",
+    "pricingUrl": "https://northflank.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Northflank is a cloud platform for deploying services, jobs, databases and GPU workloads on Northflank Cloud or in your own cloud account.",
+    "description": "Northflank is a cloud platform for deploying services, jobs, databases and GPU workloads on Northflank Cloud or in your own cloud account.",
+    "longDescription": "Northflank runs containerised services, scheduled jobs and managed databases with built-in CI, preview environments and autoscaling. Teams can deploy on Northflank Cloud or connect their own cloud account and run workloads there. Pricing is usage-based, billed to the second with no seat fees, after a free Sandbox tier. The pricing page notes volume discounts under a CSA but publishes no coupon code.",
+    "keyFeatures": [
+      "Container services and jobs",
+      "Managed databases and add-ons",
+      "Bring your own cloud (BYOC)",
+      "GPU workloads and autoscaling",
+      "Per-second usage billing"
+    ]
+  },
   "notesnook": {
     "name": "Notesnook",
     "website": "https://notesnook.com",
@@ -1631,6 +2090,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Transcript translation options"
     ]
   },
+  "obsidian": {
+    "name": "Obsidian",
+    "website": "https://obsidian.md",
+    "pricingUrl": "https://obsidian.md/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Obsidian is a free, local-first notes app built on plain Markdown files, with optional paid add-ons to sync notes across devices and publish them to the web.",
+    "description": "Obsidian is a free, local-first notes app built on plain Markdown files, with optional paid add-ons to sync notes across devices and publish them to the web.",
+    "longDescription": "Obsidian stores notes as plain Markdown files in a folder on your own device, with backlinks, a graph view and thousands of community plugins. The app is free for personal and commercial use. Obsidian Sync adds end-to-end encrypted syncing and version history, and Obsidian Publish turns notes into a website, both billed monthly or yearly. Students, faculty and nonprofit employees get 40% off Sync and Publish.",
+    "keyFeatures": [
+      "Local Markdown notes",
+      "Linked notes and graph view",
+      "Community plugins and themes",
+      "Optional encrypted Sync",
+      "Optional Publish for websites"
+    ]
+  },
   "onepassword": {
     "name": "1Password",
     "website": "https://1password.com",
@@ -1662,6 +2138,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI summaries and conversation chat",
       "Audio and video file imports",
       "Individual and team workspaces"
+    ]
+  },
+  "ovhcloud": {
+    "name": "OVHcloud",
+    "website": "https://startup.ovhcloud.com",
+    "pricingUrl": "https://startup.ovhcloud.com/en/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "OVHcloud is a European cloud provider offering public cloud, bare metal servers, hosted private cloud, VPS, web hosting and domains.",
+    "description": "OVHcloud is a European cloud provider offering public cloud, bare metal servers, hosted private cloud, VPS, web hosting and domains.",
+    "longDescription": "OVHcloud runs its own data centres and sells public cloud instances, managed databases, bare metal servers, hosted private cloud, VPS, web hosting and domain names. The company emphasises data sovereignty for European customers and transparent pricing with little or no egress charges. Products are billed hourly or monthly depending on the service. Startups and scaleups can apply to the OVHcloud Startup Program for up to €100,000 in free cloud credits.",
+    "keyFeatures": [
+      "Public cloud and managed Kubernetes",
+      "Bare metal dedicated servers",
+      "Hosted private cloud",
+      "VPS and web hosting",
+      "Anti-DDoS protection included"
     ]
   },
   "paperguide": {
@@ -1732,6 +2225,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reporting"
     ]
   },
+  "plain-com": {
+    "name": "Plain",
+    "website": "https://plain.com",
+    "pricingUrl": "https://plain.com/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Plain is a B2B customer support platform that brings Slack, email and in-app conversations into one workspace with AI triage, workflows and an API.",
+    "description": "Plain is a B2B customer support platform that brings Slack, email and in-app conversations into one workspace with AI triage, workflows and an API.",
+    "longDescription": "Plain is built for B2B support teams that handle customers across shared Slack channels, email and in-app chat. Conversations, account history and knowledge sit in one place, and AI agents can work on the same threads as the human team. Plans are priced per user, with lower rates for annual billing and a 7-day free trial. Early-stage startups can get the Horizon plan at half price for a year.",
+    "keyFeatures": [
+      "Shared inbox for Slack, email and chat",
+      "AI triage and agents",
+      "Workflow automation",
+      "Customer and account context",
+      "Full API access"
+    ]
+  },
+  "plausible": {
+    "name": "Plausible Analytics",
+    "website": "https://plausible.io",
+    "pricingUrl": "https://plausible.io/#pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Plausible Analytics is a lightweight, privacy-friendly website analytics tool that works without cookies and shows key traffic metrics on one dashboard.",
+    "description": "Plausible Analytics is a lightweight, privacy-friendly website analytics tool that works without cookies and shows key traffic metrics on one dashboard.",
+    "longDescription": "Plausible is an open-source, privacy-focused alternative to Google Analytics with a single-page dashboard, a small script and no cookies. It tracks pageviews, sources, goals and custom events, and can import historical Google Analytics data. Paid plans are priced by monthly pageviews, with higher tiers adding more sites and team members. Yearly billing gives 2 months free after a 30-day free trial.",
+    "keyFeatures": [
+      "Cookie-free website analytics",
+      "Goals and custom events",
+      "Google Analytics import",
+      "Email and Slack reports",
+      "Shared and embedded dashboards"
+    ]
+  },
   "plutio": {
     "name": "Plutio",
     "website": "https://www.plutio.com",
@@ -1781,6 +2308,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "API documentation",
       "Monitoring",
       "Team workspaces"
+    ]
+  },
+  "proton-pass": {
+    "name": "Proton Pass",
+    "website": "https://proton.me",
+    "pricingUrl": "https://proton.me/pass/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Proton Pass is an end-to-end encrypted password manager from Proton with passkeys, hide-my-email aliases, a built-in authenticator and secure sharing.",
+    "description": "Proton Pass is an end-to-end encrypted password manager from Proton with passkeys, hide-my-email aliases, a built-in authenticator and secure sharing.",
+    "longDescription": "Proton Pass stores passwords, passkeys, notes and cards in end-to-end encrypted vaults across browser, mobile and desktop apps. Paid plans add unlimited email aliases, a built-in authenticator, secure link sharing, Dark Web Monitoring and emergency access. It is sold alone or within Proton bundles, with lower monthly prices on 12-month plans. Verified students can get a larger first-year discount.",
+    "keyFeatures": [
+      "End-to-end encrypted vaults",
+      "Passkeys on all devices",
+      "Hide-my-email aliases",
+      "Built-in 2FA authenticator",
+      "Dark Web Monitoring"
     ]
   },
   "railway": {
@@ -1834,6 +2378,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Inbound email and webhooks"
     ]
   },
+  "retool": {
+    "name": "Retool",
+    "website": "https://retool.com",
+    "pricingUrl": "https://retool.com/startups",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Retool is a platform for building internal tools, workflows and AI apps on top of your databases and APIs, available in the cloud or self-hosted.",
+    "description": "Retool is a platform for building internal tools, workflows and AI apps on top of your databases and APIs, available in the cloud or self-hosted.",
+    "longDescription": "Retool lets teams assemble internal applications such as admin panels, dashboards and approval tools from prebuilt components wired to their own databases and APIs, with JavaScript where needed. It also offers workflows, a hosted database and mobile apps. Pricing is per builder and per internal user, with a 20% saving for annual billing. Early-stage startups can apply for a year free through Retool for Startups.",
+    "keyFeatures": [
+      "Drag-and-drop internal app builder",
+      "Connectors for databases and APIs",
+      "Workflows and scheduled jobs",
+      "Retool Database",
+      "Cloud or self-hosted deployment"
+    ]
+  },
   "riverside-fm": {
     "name": "Riverside",
     "website": "https://riverside.com",
@@ -1865,6 +2426,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Alert routing",
       "Retrospectives",
       "AI-assisted investigation"
+    ]
+  },
+  "runwayml": {
+    "name": "Runway",
+    "website": "https://runway.com",
+    "pricingUrl": "https://runway.com/educators",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Runway is an AI media platform for generating and editing video, images and audio with its own Gen models and models from other labs.",
+    "description": "Runway is an AI media platform for generating and editing video, images and audio with its own Gen models and models from other labs.",
+    "longDescription": "Runway offers generative video, image and audio tools in one workspace, including its own Gen-4.5 and Aleph models alongside models from other labs. Paid plans are credit-based, with credits on Standard, Pro and Max and a one-time allowance on the free plan. Runway also runs an API platform for developers and enterprise plans for creative teams. Yearly billing takes 20% off, and students and educators get 25% off any paid plan.",
+    "keyFeatures": [
+      "Text and image to video",
+      "AI image generation",
+      "Video editing with natural language",
+      "4K video upscaling",
+      "Credits shared across models"
+    ]
+  },
+  "saleor": {
+    "name": "Saleor",
+    "website": "https://saleor.io",
+    "pricingUrl": "https://saleor.io/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Saleor is an open-source, GraphQL-first headless commerce platform, also sold as the managed Saleor Cloud.",
+    "description": "Saleor is an open-source, GraphQL-first headless commerce platform, also sold as the managed Saleor Cloud.",
+    "longDescription": "Saleor provides an open-source GraphQL API for building custom storefronts and commerce back ends, aimed at developers and businesses that want to own their code and data. Saleor Cloud is the managed version, priced by monthly gross merchandise value, with Select for new projects, Volume for high-volume merchants and custom Enterprise agreements. Free development sandboxes let teams build and test before going live. Paying annually for Saleor Cloud gives two months free and includes onboarding and build services.",
+    "keyFeatures": [
+      "GraphQL commerce API",
+      "Free development sandboxes",
+      "GMV-based Cloud plans",
+      "High Tide burst allowances",
+      "Made-to-Measure build services"
     ]
   },
   "salesforce": {
@@ -1918,6 +2513,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Research writing tools"
     ]
   },
+  "scribe": {
+    "name": "Scribe",
+    "website": "https://scribe.com",
+    "pricingUrl": "https://scribe.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Scribe captures a process as you do it and turns it into a step-by-step guide with screenshots, for training, SOPs and support documentation.",
+    "description": "Scribe captures a process as you do it and turns it into a step-by-step guide with screenshots, for training, SOPs and support documentation.",
+    "longDescription": "Scribe records clicks and keystrokes in the browser or desktop and produces a written how-to guide with annotated screenshots, which can be edited, shared by link or embedded. Teams use it for onboarding, standard operating procedures and customer support. A free Basic plan covers browser capture, and Pro and Enterprise plans add desktop capture, branding and exports. Yearly billing saves 20%, and nonprofits and schools can request a Pro discount.",
+    "keyFeatures": [
+      "Automatic step-by-step guides",
+      "Screenshot editing and redaction",
+      "Company branding",
+      "Export to PDF, HTML and Markdown",
+      "Desktop app capture on Pro"
+    ]
+  },
   "scribe-mail": {
     "name": "Scribe Mail",
     "website": "https://www.scribe-mail.com",
@@ -1933,6 +2545,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Click and revenue tracking",
       "Google Workspace and Microsoft 365 sync",
       "API and webhooks"
+    ]
+  },
+  "se-ranking": {
+    "name": "SE Ranking",
+    "website": "https://seranking.com",
+    "pricingUrl": "https://seranking.com/subscription.html",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "SE Ranking is an SEO platform for rank tracking, keyword and backlink research, site audits and AI visibility tracking for agencies and in-house teams.",
+    "description": "SE Ranking is an SEO platform for rank tracking, keyword and backlink research, site audits and AI visibility tracking for agencies and in-house teams.",
+    "longDescription": "SE Ranking combines rank tracking across major search engines with keyword, competitor and backlink research, site audits, local and content marketing tools, and tracking of brand visibility in AI answer engines. Plans are sized by projects, tracked keywords and audit pages, with API credits on higher tiers. Each plan has a 14-day free trial. Annual billing saves 20% and includes free migration.",
+    "keyFeatures": [
+      "Daily rank tracking",
+      "Keyword, competitor and backlink research",
+      "Website and on-page audit",
+      "AI visibility tracking",
+      "Integrations with GSC and GA"
     ]
   },
   "seedprod": {
@@ -2000,6 +2629,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Approvals",
       "Reporting",
       "Plan-dependent white-label options"
+    ]
+  },
+  "senja": {
+    "name": "Senja",
+    "website": "https://senja.io",
+    "pricingUrl": "https://senja.io/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Senja collects text and video testimonials from customers and lets you display them on websites, in widgets and as social images.",
+    "description": "Senja collects text and video testimonials from customers and lets you display them on websites, in widgets and as social images.",
+    "longDescription": "Senja helps businesses gather testimonials through shareable forms, import existing reviews, and publish them as embeddable widgets, walls of love and social images. Every plan includes exports, with HD video downloads on paid plans. There is a free plan, with Starter and Pro plans billed monthly or yearly. Yearly billing gives 2 months free, and registered nonprofits get a discount.",
+    "keyFeatures": [
+      "Testimonial collection forms",
+      "Video testimonials",
+      "Embeddable widgets and walls of love",
+      "Import from review sites",
+      "Testimonial analytics"
     ]
   },
   "sentry": {
@@ -2121,6 +2767,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Design system libraries"
     ]
   },
+  "smartsheet": {
+    "name": "Smartsheet",
+    "website": "https://www.smartsheet.com",
+    "pricingUrl": "https://www.smartsheet.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Smartsheet is a work management platform that combines a spreadsheet-style grid with project, portfolio and resource planning.",
+    "description": "Smartsheet is a work management platform that combines a spreadsheet-style grid with project, portfolio and resource planning.",
+    "longDescription": "Smartsheet organises work in sheets that look like spreadsheets but add project views, automation, forms and dashboards. Pro suits teams of 1 to 10 Members, Business is for 3 or more Members with unlimited Guests, and Enterprise and Advanced Work Management cover portfolios, single sign-on and connected systems. Contributors are unlimited on paid plans. Yearly billing lowers the per-member price, and a 30-day free trial is available.",
+    "keyFeatures": [
+      "Spreadsheet-style sheets",
+      "Project views and dashboards",
+      "Workflow automation",
+      "Forms and reports",
+      "Portfolios on higher plans"
+    ]
+  },
   "smartsuite": {
     "name": "SmartSuite",
     "website": "https://www.smartsuite.com",
@@ -2172,6 +2835,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Assigned developer seats"
     ]
   },
+  "spline": {
+    "name": "Spline",
+    "website": "https://spline.design",
+    "pricingUrl": "https://spline.design/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Spline is a browser-based 3D and 2D design tool for building interactive scenes and exporting them to the web, iOS and Android.",
+    "description": "Spline is a browser-based 3D and 2D design tool for building interactive scenes and exporting them to the web, iOS and Android.",
+    "longDescription": "Spline lets designers create interactive 3D and 2D scenes in the browser and publish them to the web, iOS and Android without traditional 3D software. Paid plans add monthly credits for AI generation and cloud rendering, watermark-free exports and higher limits, while the free plan covers a limited number of personal files. Teams collaborate in real time in the same file. Yearly billing saves up to 20%, and students and educators can apply for an education discount on paid plans.",
+    "keyFeatures": [
+      "Real-time collaborative 3D editor",
+      "AI agent and 3D, texture and image generation",
+      "Web, iOS and Android exports",
+      "Interactions, APIs and webhooks",
+      "Material and audio library"
+    ]
+  },
   "sprout-social": {
     "name": "Sprout Social",
     "website": "https://sproutsocial.com",
@@ -2206,6 +2886,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email marketing"
     ]
   },
+  "strapi-cloud": {
+    "name": "Strapi Cloud",
+    "website": "https://strapi.io",
+    "pricingUrl": "https://strapi.io/pricing-cloud",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Strapi Cloud is the managed hosting service for Strapi, the open source headless CMS, with built-in database, CDN, email and push-to-deploy.",
+    "description": "Strapi Cloud is the managed hosting service for Strapi, the open source headless CMS, with built-in database, CDN, email and push-to-deploy.",
+    "longDescription": "Strapi is an open source headless CMS that gives developers a customizable content API and editors a friendly admin panel. Strapi Cloud hosts Strapi projects for you, with database, asset storage, CDN, email and deployments from Git included. Plans are priced per project, with higher tiers adding environments, backups and an uptime SLA. Yearly billing saves up to 17%, and open source projects and non-profits can apply for a discount code.",
+    "keyFeatures": [
+      "Managed Strapi hosting",
+      "Global CDN and custom domains",
+      "Built-in database and email",
+      "Push-to-deploy from Git",
+      "Backups and multiple environments"
+    ]
+  },
+  "submagic": {
+    "name": "Submagic",
+    "website": "https://www.submagic.co",
+    "pricingUrl": "https://www.submagic.co/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Submagic is an AI video editor that captions, cuts and clips long videos into short-form content for social platforms.",
+    "description": "Submagic is an AI video editor that captions, cuts and clips long videos into short-form content for social platforms.",
+    "longDescription": "Submagic is built for short-form video: it generates captions, removes silences and bad takes, cleans audio, adds b-roll and clips long videos into shorts. Plans are credit-based, with monthly credits for captioned videos and long-video clipping, and higher tiers allow longer videos and higher export quality. Teams and agencies can use the Business plan or a custom plan with API access. Submagic says yearly billing saves up to 41% compared with monthly.",
+    "keyFeatures": [
+      "AI captions with templates",
+      "Long video to short clips",
+      "Silence and bad-take removal",
+      "AI clean audio and b-roll",
+      "Publishing and analytics for social"
+    ]
+  },
   "sunsama": {
     "name": "Sunsama",
     "website": "https://www.sunsama.com",
@@ -2221,6 +2935,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Calendar integrations",
       "Weekly review",
       "Shared workspace billing"
+    ]
+  },
+  "supabase": {
+    "name": "Supabase",
+    "website": "https://supabase.com",
+    "pricingUrl": "https://supabase.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Supabase is an open source Postgres development platform with authentication, storage, edge functions, realtime and vector search in one project.",
+    "description": "Supabase is an open source Postgres development platform with authentication, storage, edge functions, realtime and vector search in one project.",
+    "longDescription": "Supabase gives each project a dedicated Postgres database plus authentication, file storage, serverless Edge Functions, realtime subscriptions and vector search, all managed from one dashboard. Developers can use one module or the whole suite, and the platform is open source and portable. Pricing combines a plan fee with hourly compute, starting with a free tier for small projects. Paid plans include $10/mo in compute credits that cover one Micro instance.",
+    "keyFeatures": [
+      "Managed Postgres database",
+      "Built-in auth with row-level security",
+      "S3-compatible file storage",
+      "Edge Functions",
+      "Realtime and pgvector support"
     ]
   },
   "surfer-seo": {
@@ -2272,6 +3003,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Kubernetes and CI/CD connectivity",
       "Privileged access management",
       "Free personal plan"
+    ]
+  },
+  "teamwork-pm": {
+    "name": "Teamwork.com",
+    "website": "https://www.teamwork.com",
+    "pricingUrl": "https://www.teamwork.com/startups/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Teamwork.com is project management software for client work, combining projects, resourcing, time tracking, budgets and profitability reporting.",
+    "description": "Teamwork.com is project management software for client work, combining projects, resourcing, time tracking, budgets and profitability reporting.",
+    "longDescription": "Teamwork.com is aimed at agencies and client-service teams that need to plan projects, schedule people, track time and see whether work is profitable. It includes intake forms, proofing and a help desk alongside project views such as boards and Gantt charts. There is a free plan for small teams and paid tiers priced per user, with a saving for yearly billing. Startups can apply for a year of free access.",
+    "keyFeatures": [
+      "Client project management",
+      "Resource and capacity planning",
+      "Time tracking and timesheets",
+      "Budgets and profitability",
+      "Task, board, Gantt and table views"
     ]
   },
   "text-blaze": {
@@ -2375,6 +3123,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Project integrations"
     ]
   },
+  "trigger-dev": {
+    "name": "Trigger.dev",
+    "website": "https://trigger.dev",
+    "pricingUrl": "https://trigger.dev/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Trigger.dev is an open source platform for long-running background tasks, scheduled jobs and AI agents written in TypeScript, with managed workers and observability.",
+    "description": "Trigger.dev is an open source platform for long-running background tasks, scheduled jobs and AI agents written in TypeScript, with managed workers and observability.",
+    "longDescription": "Trigger.dev lets developers write background jobs and AI agent workflows as TypeScript tasks in their own codebase, then runs them on managed workers with retries, checkpointing and no maximum duration. It includes queues, schedules, webhooks, realtime streaming to the frontend and detailed run traces. Billing is per second of compute plus a small per-run charge, and the code is open source under Apache 2.0 for self-hosting. Every plan includes monthly usage credits, starting with $5 a month on the Free plan.",
+    "keyFeatures": [
+      "Durable tasks with no timeouts",
+      "Queues and concurrency controls",
+      "Scheduled tasks (cron)",
+      "Realtime updates to your frontend",
+      "Run tracing and observability"
+    ]
+  },
   "turso": {
     "name": "Turso",
     "website": "https://turso.tech",
@@ -2458,6 +3223,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Global edge network",
       "Serverless and edge functions",
       "Next.js integration"
+    ]
+  },
+  "wave-invoicing": {
+    "name": "Wave",
+    "website": "https://www.waveapps.com",
+    "pricingUrl": "https://www.waveapps.com/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Wave is invoicing and accounting software for small businesses, with a free Starter plan and a paid Pro plan.",
+    "description": "Wave is invoicing and accounting software for small businesses, with a free Starter plan and a paid Pro plan.",
+    "longDescription": "Wave gives freelancers and small businesses invoicing, estimates, bills and bookkeeping in one account, with a mobile app for invoicing on the go. The free Starter plan covers unlimited invoices and records, while Pro adds automatic bank imports, transaction categorisation, receipt capture, late-payment reminders and lower card fees on the first transactions each month. Payroll and other services are sold separately. Pro costs less when billed annually, and new monthly subscribers can get an introductory price for 3 months.",
+    "keyFeatures": [
+      "Unlimited invoices and estimates",
+      "Bookkeeping records and dashboards",
+      "Online card and bank payments",
+      "Bank transaction import (Pro)",
+      "Receipt capture and late-payment reminders (Pro)"
     ]
   },
   "webflow": {
@@ -2579,6 +3361,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Shared workspaces"
     ]
   },
+  "youcanbookme": {
+    "name": "YouCanBookMe",
+    "website": "https://youcanbook.me",
+    "pricingUrl": "https://youcanbook.me/pricing",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "YouCanBookMe is an online scheduling tool that connects to your calendars and gives clients a customisable booking page.",
+    "description": "YouCanBookMe is an online scheduling tool that connects to your calendars and gives clients a customisable booking page.",
+    "longDescription": "YouCanBookMe lets individuals and teams publish booking pages that check their calendars for availability, collect booking-form answers and send confirmations and reminders. It connects to Zoom, Microsoft Teams and Google Meet, and can take payments through Stripe before a meeting is confirmed. A free plan covers one calendar connection and one booking page, with paid plans adding calendars, branding and team features. Educators at qualifying institutions can get 30% off Professional and Team, and yearly or two-year billing saves 10% or 20%.",
+    "keyFeatures": [
+      "Customisable booking pages",
+      "Google, Apple and Microsoft calendar sync",
+      "Zoom, Teams and Meet links",
+      "Stripe payments for bookings",
+      "Reminder emails and SMS"
+    ]
+  },
   "zapier": {
     "name": "Zapier",
     "website": "https://zapier.com",
@@ -2611,6 +3410,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI agents and Copilot",
       "Workflow automation",
       "Reporting"
+    ]
+  },
+  "zeplin": {
+    "name": "Zeplin",
+    "website": "https://zeplin.io",
+    "pricingUrl": "https://zeplin.io/pricing/",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Zeplin is a design handoff tool that turns designs into specs, assets and code snippets for developers.",
+    "description": "Zeplin is a design handoff tool that turns designs into specs, assets and code snippets for developers.",
+    "longDescription": "Zeplin sits between design tools and development, publishing screens with measurements, assets, styleguides and component references that developers can inspect. Basic is priced per project with unlimited users, while Advanced is priced per designer and developer seat with a team workspace and role-based permissions. AI features for design review and organisation are in beta. Zeplin's pricing page says annual billing saves up to 2 months.",
+    "keyFeatures": [
+      "Design specs for developers",
+      "Asset export and code snippets",
+      "Styleguides and components",
+      "Flow Boards",
+      "AI design review (beta)"
+    ]
+  },
+  "zoho-crm": {
+    "name": "Zoho CRM",
+    "website": "https://www.zoho.com",
+    "pricingUrl": "https://www.zoho.com/crm/zohocrm-pricing.html",
+    "updatedAt": "2026-12-22T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Zoho CRM is a customer relationship management platform with pipelines, email and calling, forecasting, automation and AI agents across several editions.",
+    "description": "Zoho CRM is a customer relationship management platform with pipelines, email and calling, forecasting, automation and AI agents across several editions.",
+    "longDescription": "Zoho CRM manages leads, contacts, deals and sales pipelines, with built-in email and calling, web forms, forecasting and custom modules. Editions range from Standard for smaller teams to Enterprise and Ultimate for complex sales operations, with a broader CX Platform tier. Prices are per user per month and are lower on yearly plans. Zoho runs a separate Zoho for Startups credit program.",
+    "keyFeatures": [
+      "Multiple sales pipelines",
+      "Email integration and built-in calling",
+      "Sales forecasting",
+      "Custom modules and automation",
+      "AI agents"
     ]
   },
   "zoom": {

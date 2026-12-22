@@ -2871,7 +2871,7 @@
   },
   {
     "slug": "plain-com",
-    "name": "Plain com",
+    "name": "Plain",
     "url": "https://plain.com",
     "categorySlug": "support",
     "description": "Plain com: Community & Support software built for modern teams"
@@ -3368,7 +3368,7 @@
   },
   {
     "slug": "teamwork-pm",
-    "name": "Teamwork PM",
+    "name": "Teamwork.com",
     "url": "https://teamwork.com",
     "categorySlug": "productivity",
     "description": "Teamwork PM: Productivity software built for modern teams"
