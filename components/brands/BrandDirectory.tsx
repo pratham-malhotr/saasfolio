@@ -6,7 +6,7 @@ import { ArrowUpRight, Search } from "lucide-react";
 import type { BrandDirectoryEntry } from "@/lib/brand-directory";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { CATEGORIES } from "@/lib/catalog-categories";
-import { LISTING_BATCH, listingFromRow, matchesBrand, type ListingRow } from "@/lib/brand-directory-filter";
+import { LISTING_BATCH, byBrandName, listingFromRow, matchesBrand, type ListingRow } from "@/lib/brand-directory-filter";
 
 const alphabet = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
 
@@ -22,7 +22,7 @@ function loadListings() {
     .catch(error => { pendingListings = null; throw error; });
   return pendingListings;
 }
-const byName = (left: BrandDirectoryEntry, right: BrandDirectoryEntry) => left.name.localeCompare(right.name, "en", { sensitivity: "base" });
+const byName = (left: BrandDirectoryEntry, right: BrandDirectoryEntry) => byBrandName.compare(left.name, right.name);
 
 function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
   const profile = brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`;
