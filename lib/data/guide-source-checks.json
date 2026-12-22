@@ -1836,6 +1836,30 @@
       "https://help.lemlist.com/en/articles/4941590-lemlist-free-trial-what-s-included-and-how-it-works"
     ]
   },
+  "liite": {
+    "verifiedAt": "2026-12-15T04:41:05.591Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-15T04:41:05.591Z",
+    "tokens": [
+      "$1",
+      "$144",
+      "$28.80",
+      "$57.60",
+      "$72",
+      "14day",
+      "25%",
+      "2year",
+      "60%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://liite.co/education",
+      "https://liite.co/nonprofits",
+      "https://liite.co/startups",
+      "https://liite.co/"
+    ]
+  },
   "linear": {
     "verifiedAt": "2026-12-15T09:38:37.881Z",
     "status": "verified",

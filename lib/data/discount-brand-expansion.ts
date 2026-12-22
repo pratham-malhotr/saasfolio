@@ -19,6 +19,7 @@ import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_3 } from "@/lib/data/verified-decemb
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_4 } from "@/lib/data/verified-december-discount-guides-4";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_5 } from "@/lib/data/verified-december-discount-guides-5";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_6 } from "@/lib/data/verified-december-discount-guides-6";
+import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_7 } from "@/lib/data/verified-december-discount-guides-7";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_8 } from "@/lib/data/verified-december-discount-guides-8";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_9 } from "@/lib/data/verified-december-discount-guides-9";
 import { VERIFIED_DECEMBER_DISCOUNT_ENTRIES_10 } from "@/lib/data/verified-december-discount-guides-10";
@@ -48,6 +49,7 @@ export const DISCOUNT_EXPANSION_ENTRIES = [
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_4,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_5,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_6,
+  ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_7,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_8,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_9,
   ...VERIFIED_DECEMBER_DISCOUNT_ENTRIES_10,
