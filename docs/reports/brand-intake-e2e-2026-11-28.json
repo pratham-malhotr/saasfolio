@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-11-28T06:02:20.576Z",
+  "scope": "Real browser form to real API with isolated development-only persistence; no production writes or email",
+  "savedRecords": 1,
+  "status": "pending",
+  "receiptMatchesStoredId": true,
+  "survivesReload": true,
+  "retryReturnsSameReceipt": true,
+  "conflictingReuseRejected": true,
+  "draftDownloadPreservesContact": true,
+  "receiptDownloadMatchesSavedRecord": true,
+  "runtimeErrors": []
+}
