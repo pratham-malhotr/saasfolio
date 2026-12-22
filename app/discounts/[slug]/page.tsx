@@ -184,7 +184,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
 
       <div className="market-shell discount-guide-content">
         <nav aria-label="On this page" className="discount-category-nav">
-          <a href="#current-offers">Offers & codes</a>{guide && <a href="#plan-fit">Choose your workflow</a>}<a href="#saving-guide">Ways to save</a>
+          <a href="#current-offers">Offers & codes</a>{guide && <a href="#plan-fit">Pricing & plans</a>}<a href="#saving-guide">Ways to save</a>
           <a href="#offer-sources">Compare sources</a>{guide?.billingModel !== "usage" && <a href="#compare-costs">Compare annual costs</a>}
           {purchaseChecks && <a href="#eligibility">Eligibility</a>}
           <a href="#redemption">How to redeem</a>{purchaseChecks && <a href="#coupon-help">Code not working?</a>}<a href="#questions">Questions</a>
@@ -265,7 +265,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
       </section>}
 
       {guide && <section id="plan-fit" className="space-y-5 scroll-mt-28">
-        <h2 className="font-display text-2xl font-bold text-white">Which {tool.name} option fits your workflow?</h2>
+        <h2 className="font-display text-2xl font-bold text-white">{tool.name} pricing & plans: which option fits?</h2>
         <p className="max-w-3xl text-zinc-300 leading-relaxed">{guide.summary}</p>
         <div className="overflow-x-auto rounded-2xl border border-white/10" tabIndex={0} role="region" aria-label={`${tool.name} buying considerations`}>
           <table className="w-full min-w-[600px] text-left text-sm">
