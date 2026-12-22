@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/hosting-cost-calculator"), lastModified: isoDate("2026-11-22") },
     { url: absoluteUrl(FIRECRAWL_CALCULATOR_PATH), lastModified: isoDate("2026-11-25") },
     { url: absoluteUrl("/savings-calculator"), changeFrequency: "monthly", priority: 0.6 },
+    { url: absoluteUrl("/saas-discount-statistics"), lastModified: discountsChangedAt, changeFrequency: "weekly", priority: 0.8 },
     {
       url: absoluteUrl("/"),
       lastModified: latest([offersChangedAt, discountsChangedAt, articlesChangedAt]),
