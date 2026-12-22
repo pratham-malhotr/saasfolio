@@ -172,62 +172,6 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
   },
   {
-    slug: "chatgpt", name: "ChatGPT", url: "https://chatgpt.com/pricing",
-    searchTitle: "ChatGPT Discounts: Nonprofit 75% Off, Business Annual Pricing & Teacher Plan",
-    meta: "ChatGPT pricing checked on OpenAI's pages: up to 75% off Business for nonprofits, annual Business pricing, the free teacher plan and Plus billing.",
-    intro: "OpenAI offers nonprofits up to a 75% discount on ChatGPT Business or Enterprise, and verified US K-12 teachers can use ChatGPT for Teachers free through June 2027. ChatGPT Business costs less billed annually.",
-    summary: "Individuals choose between the free plan, Plus and Pro, which are billed monthly only. Teams should compare Business billed annually; nonprofits should contact OpenAI's sales team about the nonprofit discount.",
-    best: "The largest published discount is OpenAI for Nonprofits: up to 75% off ChatGPT Business or Enterprise for nonprofits, arranged through OpenAI's sales team. Teams save with annual Business billing: a standard seat is $20 a month billed annually versus $25 monthly. Verified US K-12 educators can use ChatGPT for Teachers free through June 2027. Plus ($20 a month) and Pro are monthly only, and no student discount was found.",
-    related: ["claude-ai", "notion", "typingmind", "jenni-ai"],
-    profile: { isNew: false, categorySlug: "ai-tools", pricingModel: "Freemium", description: "ChatGPT is OpenAI's AI assistant for writing, analysis, coding and research, available free and on paid individual, team and enterprise plans.", features: ["Conversational AI assistant", "File and data analysis", "Image generation", "Custom GPTs", "Team workspaces on Business"] },
-    sources: [
-      { label: "ChatGPT Business pricing", url: "https://help.openai.com/en/articles/8792828" },
-      { label: "ChatGPT Plus billing", url: "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus" },
-    ],
-    savings: [
-      { type: "Nonprofit discount", saving: "Up to 75% off ChatGPT Business or Enterprise for nonprofits", terms: "ChatGPT's pricing FAQ states that through OpenAI for Nonprofits, nonprofits can access up to a 75% discount on ChatGPT Business or ChatGPT Enterprise by contacting OpenAI's sales team. Eligibility criteria were not published on the pages reviewed.", sourceUrl: "https://chatgpt.com/pricing" },
-      { type: "Annual billing", saving: "$20 instead of $25 per standard seat with annual Business billing", terms: "OpenAI's help center lists ChatGPT Business standard seats at $25 per user a month billed monthly or $20 billed annually, and premium seats at $125 monthly or $100 annually. Pricing may vary by country and currency.", sourceUrl: "https://help.openai.com/en/articles/8792828" },
-    ],
-    options: [
-      ["Free", "Everyday personal use", "No cost; limited access to advanced features"],
-      ["Plus or Pro", "Individuals needing more capacity", "Plus $20 a month; both billed monthly only"],
-      ["Business, billed annually", "Teams and organizations", "$20 per standard seat a month annually, versus $25 monthly"],
-    ],
-    sections: [
-      ["Start with the free plan", "ChatGPT is free to use, and for many everyday tasks the free plan is enough. Use it for a couple of weeks and note where you hit limits, such as access to more capable models or heavier file analysis, before paying. Upgrading only when a specific limit blocks your work is the simplest saving."],
-      ["Plus and Pro are monthly only", "ChatGPT Plus costs $20 a month, and OpenAI's help center states it does not support annual billing or paying for multiple months in advance. Pro is offered in monthly tiers and is also billed monthly only. There is no annual discount for individuals, so the way to save is to cancel in months you do not need it and resubscribe later."],
-      ["Teams should pay annually for Business", "ChatGPT Business, formerly Team, lists standard seats at $25 per user a month billed monthly or $20 billed annually, and premium seats at $125 monthly or $100 annually. A workspace can start with one paid seat. Count the people who will use it regularly and choose annual billing once headcount is stable; pricing may vary by country and currency."],
-      ["Nonprofits can get up to 75% off", "ChatGPT's pricing FAQ states that through OpenAI for Nonprofits, nonprofits can access up to a 75% discount on ChatGPT Business or Enterprise, and should contact OpenAI's sales team to get started. Eligibility details were not published on the pages reviewed, so have your registration documents ready when you contact sales."],
-      ["Teachers and students", "OpenAI offers ChatGPT for Teachers, a free plan for verified US K-12 educators through June 2027. No student discount was found on OpenAI's pages; the college students page offers the free plan. Universities can deploy ChatGPT Edu, priced through sales rather than publicly."],
-      ["Avoid paying twice for the same capability", "Many teams pay for ChatGPT seats while also paying for AI features bundled into other tools they use, such as writing assistants or help desks. List the AI subscriptions across the team before adding seats, and consolidate where one tool covers the work. Review seat usage each quarter and remove people who rarely use their seat."],
-    ],
-    redeem: [
-      "Use the free plan and note which limits actually affect your work.",
-      "Individuals: subscribe to Plus monthly and cancel in months you do not need it.",
-      "Teams: choose ChatGPT Business with annual billing once seat count is stable.",
-      "Nonprofits: contact OpenAI's sales team about the OpenAI for Nonprofits discount; before renewal, check the renewal price and whether the plan still fits.",
-    ],
-    eligibility: [
-      ["Nonprofits", "Up to 75% off Business or Enterprise through OpenAI for Nonprofits, via sales."],
-      ["Teachers", "ChatGPT for Teachers is free for verified US K-12 educators through June 2027."],
-      ["Individuals", "Plus and Pro are billed monthly only; no annual option."],
-    ],
-    troubleshooting: [
-      ["You cannot find annual billing for Plus", "OpenAI does not offer annual billing or multi-month prepayment for Plus or Pro."],
-      ["There is no student discount at checkout", "No ChatGPT student discount was found on OpenAI's pages."],
-    ],
-    notes: [
-      "ChatGPT's pricing FAQ (reviewed 2026-12-01) states nonprofits can access up to a 75% discount on Business or Enterprise.",
-      "Business standard seats are $25 per user a month billed monthly or $20 billed annually.",
-      "ChatGPT Plus is $20 a month and does not support annual billing.",
-    ],
-    faqs: [
-      ["Is there a ChatGPT Plus annual discount?", "No. OpenAI states it does not support annual billing or paying multiple months in advance for ChatGPT Plus."],
-      ["Does ChatGPT have a nonprofit discount?", "Yes. Through OpenAI for Nonprofits, nonprofits can access up to 75% off ChatGPT Business or Enterprise by contacting OpenAI's sales team."],
-      ["Is there a ChatGPT student discount?", "No student discount was found on OpenAI's pages. Verified US K-12 teachers can use ChatGPT for Teachers free through June 2027."],
-    ],
-  },
-  {
     slug: "claude-ai", name: "Claude", url: "https://claude.com/pricing",
     searchTitle: "Claude Discounts: Pro Annual Pricing, Team Seats & Nonprofit Plans",
     meta: "Claude pricing checked on Anthropic's pages: Pro at $17 a month billed annually, Team annual seats, and nonprofit Team pricing from $8 per user.",

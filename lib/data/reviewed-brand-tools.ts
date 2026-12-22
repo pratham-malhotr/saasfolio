@@ -35,12 +35,6 @@ export const REVIEWED_BRAND_COPY: Record<string, Pick<DetailedTool, "description
     longDescription: "Figma supports collaborative design, prototypes and product handoff. Map each collaborator's editing, development or review requirements to the current seat choices before estimating a team invoice. Check how new paid seats and role changes are billed during the selected term. Verified education access is a separate program, and the savings guide distinguishes that entitlement from commercial licensing and public coupon availability.",
     keyFeatures: ["Collaborative interface design", "Prototyping", "Design systems", "Development handoff", "Role-based seat capabilities", "Verified education access"],
   },
-  clickup: {
-    pricingUrl: "https://clickup.com/pricing", updatedAt: "2026-10-23T00:00:00.000Z",
-    description: "ClickUp combines tasks, project views and team workflows. Compare the complete Workspace package, paid members, additional capabilities and approved organization pricing.",
-    longDescription: "ClickUp provides a Workspace for managing tasks and project delivery. Evaluate the views, automation and collaboration needed for a complete project before comparing subscriptions. Count the actual paid users and any separately purchased capabilities. Annual billing and customized nonprofit or educator pricing have different eligibility; the brand guide explains how to compare an approved quote without assuming a universal percentage or stacking rule.",
-    keyFeatures: ["Tasks and project views", "Documents", "Team collaboration", "Workflow automation", "Project reporting", "Plan-dependent additional capabilities"],
-  },
   slack: {
     pricingUrl: "https://slack.com/pricing", updatedAt: "2026-10-23T00:00:00.000Z",
     description: "Slack supports team messaging and shared workspaces. Compare the capabilities and members you need, including Workspace-specific approval for nonprofit programs.",
@@ -53,27 +47,12 @@ export const REVIEWED_BRAND_COPY: Record<string, Pick<DetailedTool, "description
     longDescription: "Loom supports recording and sharing video explanations with colleagues and other viewers. Test the recording, editing and sharing experience before comparing a team purchase. Count the people requiring paid creation access and confirm the package containing any required AI capabilities. Current Atlassian education guidance describes verified discounts rather than the former completely free education entitlement; the brand guide links to those current terms.",
     keyFeatures: ["Video recording", "Video sharing", "Comments and collaboration", "Transcripts", "Plan-dependent AI capabilities", "Verified education discounts"],
   },
-  miro: {
-    pricingUrl: "https://miro.com/pricing/", updatedAt: "2026-10-23T00:00:00.000Z",
-    description: "Miro provides collaborative boards and workshop tools. Compare paid team requirements, verified education access and the specific combination rules for nonprofit pricing.",
-    longDescription: "Miro supports shared boards, visual planning and workshops. Evaluate the contribution, ownership and retrieval workflow with the people who will use the team. Education and nonprofit access require their own eligibility checks. The nonprofit help describes a specific annual-price combination on eligible plans; the savings guide distinguishes that rule from a general ability to stack promotions or add percentages together.",
-    keyFeatures: ["Collaborative boards", "Visual planning", "Workshop collaboration", "Diagramming", "Team sharing", "Separate education and nonprofit programs"],
-  },
   mailerlite: {
     pricingUrl: "https://www.mailerlite.com/pricing",
     updatedAt: "2026-10-23T00:00:00.000Z",
     description: "MailerLite combines email campaigns, automations, signup forms and websites. Compare subscriber and sending allowances, yearly billing and nonprofit eligibility.",
     longDescription: "MailerLite is an email marketing platform for newsletters, automations, forms and landing pages. Compare the current package for your audience and sending schedule rather than relying on an older plan name. Evaluate a complete signup and campaign workflow, then check team access, applicable taxes and the terms of annual or approved nonprofit pricing in the savings guide.",
     keyFeatures: ["Email campaigns and automations", "Signup forms and landing pages", "Subscriber management", "Plan-dependent sending and user capacity", "Website and digital product tools", "API and integrations"],
-  },
-  convertkit: {
-    name: "Kit (ConvertKit)",
-    website: "https://kit.com",
-    pricingUrl: "https://kit.com/pricing",
-    updatedAt: "2026-10-23T00:00:00.000Z",
-    description: "Kit, formerly ConvertKit, provides creator email marketing, forms and automations. Compare current subscriber tiers, paid features and annual billing options.",
-    longDescription: "Kit is the current brand for the creator email platform formerly called ConvertKit. Its tools support forms, broadcasts, email automations and creator monetization workflows. Compare the current package at your subscriber count and test migration and launch sequences before committing. Historical ConvertKit prices or coupon descriptions should be checked against the current Kit account and billing terms.",
-    keyFeatures: ["Email broadcasts", "Forms and landing pages", "Visual automations", "Subscriber tagging and segmentation", "Creator commerce and newsletter tools", "Plan-dependent reporting and integrations"],
   },
   notion: {
     website: "https://www.notion.com",
