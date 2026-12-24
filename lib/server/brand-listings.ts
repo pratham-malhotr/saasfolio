@@ -3,6 +3,7 @@ import { Resolver } from "node:dns/promises";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import { BRAND_PRICING_MODELS, brandDraftFromSubmission } from "@/lib/brand-submission";
 import type { BrandDirectoryEntry } from "@/lib/brand-directory";
+import { byBrandName } from "@/lib/brand-directory-filter";
 import { getPublishedTools } from "@/lib/published-catalog";
 import { normalizePublicHttpsUrl } from "@/lib/public-url.mjs";
 import { HttpError, email, text } from "@/lib/server/http";
@@ -59,30 +60,50 @@ export async function getClaimListing(claim: Claim) {
 
 const comparable = (value: string) => value.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
-async function checkBrandPages(website: string, source: string, name: string) {
+/** Returns the readable text of both pages when they pass, otherwise null. */
+async function checkBrandPages(website: string, source: string, name: string): Promise<string | null> {
   const signal = AbortSignal.timeout(10000);
   const pages = [new URL(website), new URL(source)];
-  if (pages[0].pathname === pages[1].pathname && brandHost(website) === brandHost(source)) return false;
+  if (pages[0].pathname === pages[1].pathname && brandHost(website) === brandHost(source)) return null;
   const origins = [...new Set(pages.map(page => page.origin))];
   const policies = await Promise.all(origins.map(origin => pinnedPublicPage(`${origin}/robots.txt`, { signal })));
   if (pages.some(page => {
     const policy = policies[origins.indexOf(page.origin)];
     return policy.status !== 200 ? ![404, 410].includes(policy.status) : !robotsAllows(policy.html, page.pathname + page.search);
-  })) return false;
+  })) return null;
   const [home, details] = await Promise.all(pages.map(page => pinnedPublicPage(page.href, { signal })));
-  if (home.status !== 200 || details.status !== 200 || !home.html || !details.html || home.url === details.url) return false;
-  if (/just a moment|verify you are human|cf-chl-|captcha challenge|domain (?:is |for )?(?:parked|for sale)|coming soon/i.test(home.html + details.html)) return false;
+  if (home.status !== 200 || details.status !== 200 || !home.html || !details.html || home.url === details.url) return null;
+  if (/just a moment|verify you are human|cf-chl-|captcha challenge|domain (?:is |for )?(?:parked|for sale)|coming soon/i.test(home.html + details.html)) return null;
   const title = plainText(home.html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "");
   const brand = comparable(name);
   const homepageText = plainText(home.html);
   const detailText = plainText(details.html);
-  return brand.length >= 3 && ` ${comparable(title)} `.includes(` ${brand} `) && homepageText.length >= 150 &&
+  const passes = brand.length >= 3 && ` ${comparable(title)} `.includes(` ${brand} `) && homepageText.length >= 150 &&
     detailText.length >= 250 && comparable(homepageText) !== comparable(detailText) &&
     /\b(?:software|app|workspace|platform|dashboard|integration|api)\b/i.test(homepageText) &&
     /\b(?:pricing|subscription|plans?|documentation|docs|guides?|features|usage|install)\b/i.test(detailText);
+  return passes ? `${homepageText} ${detailText}` : null;
 }
 
-export async function approveVerifiedBrand(claim: Claim) {
+// Without DNS proof, a listing can still go live automatically, but only for
+// low-risk products whose submitted copy is confirmed by the official site.
+// Regulated or abuse-prone markets always wait for an editor.
+const HIGH_RISK = /\b(?:casinos?|gambling|betting|sportsbooks?|porn\w*|escorts?|crypto|cryptocurrenc(?:y|ies)|bitcoin|blockchain|defi|forex|binary options|perpetual futures|payday)\b/i;
+const LINK_OR_ADDRESS = /https?:\/\/|www\.|[\w.+-]+@[\w-]+\.[a-z]{2,}/i;
+
+/** At least half of the tagline's distinctive words must appear on the official pages. */
+export function siteConfirmsTagline(tagline: string, siteText: string) {
+  const words = [...new Set(comparable(tagline).split(" ").filter(word => word.length >= 5))];
+  if (words.length < 3) return false;
+  const site = ` ${comparable(siteText)} `;
+  return words.filter(word => site.includes(` ${word} `)).length / words.length >= 0.5;
+}
+
+/**
+ * domainProven: the brand's DNS carries the submission's TXT proof. When it
+ * does not, the extra site-confirmation and risk checks must also pass.
+ */
+export async function approveVerifiedBrand(claim: Claim, { domainProven = true } = {}) {
   const { payload, host, website, inquiry } = claim;
   const { slug } = brandDraftFromSubmission(payload);
   const source = normalizePublicHttpsUrl(payload.pricingUrl);
@@ -95,8 +116,13 @@ export async function approveVerifiedBrand(claim: Claim) {
   const matched = official.find(tool => comparable(tool.name) === comparable(payload.toolName));
   if ((!matched && official.length) || catalog.some(tool => tool.slug === slug && tool.slug !== matched?.slug)) return false;
 
-  try { if (!await checkBrandPages(website, source, payload.toolName)) return false; }
+  const submittedCopy = `${payload.toolName} ${payload.tagline} ${payload.differentiator}`;
+  if (!domainProven && (HIGH_RISK.test(submittedCopy) || LINK_OR_ADDRESS.test(String(payload.tagline)))) return false;
+  let siteText: string | null;
+  try { siteText = await checkBrandPages(website, source, payload.toolName); }
   catch { return false; }
+  if (!siteText) return false;
+  if (!domainProven && (HIGH_RISK.test(siteText) || !siteConfirmsTagline(String(payload.tagline), siteText))) return false;
 
   const { data, error } = await claim.db.rpc("approve_brand_listing", {
     receipt: claim.receipt, reviewed_at: inquiry.updated_at, listing_host: host, listing_slug: matched?.slug || slug,
@@ -106,9 +132,19 @@ export async function approveVerifiedBrand(claim: Claim) {
   return typeof data === "string";
 }
 
-/** Approve a domain-verified claim and email the submitter once it is listed. */
-export async function approveAndNotify(claim: Claim) {
-  const approved = await approveVerifiedBrand(claim);
+// /brands is rendered per request (its filters are URL parameters), so keep the
+// approved-brand list for a few minutes instead of querying Supabase on every
+// visit. A failed refresh keeps serving the last good list.
+const APPROVED_BRANDS_TTL = 5 * 60_000;
+// Untyped RPC rows, validated field by field below.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+let approvedBrands: { at: number; rows: any[] } | undefined;
+
+/** Approve a claim that passes review and email the submitter once it is listed. */
+export async function approveAndNotify(claim: Claim, options?: { domainProven?: boolean }) {
+  const approved = await approveVerifiedBrand(claim, options);
+  // The next /brands render in this process should include the brand right away.
+  if (approved) approvedBrands = undefined;
   if (approved) await sendTransactionalEmail(brandApprovedEmail({ to: claim.address, brand: String(claim.payload.toolName), receipt: claim.receipt }));
   return approved;
 }
@@ -116,11 +152,13 @@ export async function approveAndNotify(claim: Claim) {
 export type BrandReviewSummary = { checked: number; approved: number; awaitingDns: number; needsEditor: number };
 
 /**
- * Automated review of pending brand submissions. A submission is approved only
- * when the brand's domain carries the submission's DNS TXT proof AND the
- * homepage and pricing/docs pages pass the identity and content checks in
- * approveVerifiedBrand. Everything else stays pending for an editor: nothing
- * is ever rejected or published on weaker evidence.
+ * Automated review of pending brand submissions. A submission is approved when
+ * the homepage and pricing/docs pages pass the identity and content checks in
+ * approveVerifiedBrand, and either the brand's domain carries the DNS TXT proof
+ * or the official site confirms the submitted tagline and the product is not
+ * in a high-risk market. awaitingDns counts unproven submissions that did not
+ * pass; adding the TXT record can still approve them. Everything else stays
+ * pending for an editor: nothing is ever rejected.
  */
 export async function reviewPendingBrandSubmissions({ maxAgeDays = 45, limit = 40 } = {}): Promise<BrandReviewSummary> {
   const summary: BrandReviewSummary = { checked: 0, approved: 0, awaitingDns: 0, needsEditor: 0 };
@@ -138,18 +176,28 @@ export async function reviewPendingBrandSubmissions({ maxAgeDays = 45, limit = 4
     summary.checked += 1;
     try {
       if (await getClaimListing(claim)) continue;
-      if (!await ownsBrandDomain(claim)) { summary.awaitingDns += 1; continue; }
-      if (await approveAndNotify(claim)) summary.approved += 1; else summary.needsEditor += 1;
+      const domainProven = await ownsBrandDomain(claim);
+      if (await approveAndNotify(claim, { domainProven })) summary.approved += 1;
+      else if (domainProven) summary.needsEditor += 1;
+      else summary.awaitingDns += 1;
     } catch { summary.needsEditor += 1; }
   }
   return summary;
 }
 
-export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
-  if (!brandListingsEnabled()) return catalog;
+async function approvedBrandRows() {
+  if (approvedBrands && Date.now() - approvedBrands.at < APPROVED_BRANDS_TTL) return approvedBrands.rows;
   const { data, error } = await serviceClient().rpc("list_brand_directory")
     .abortSignal(AbortSignal.timeout(2500));
-  if (error || !Array.isArray(data)) return catalog;
+  if (error || !Array.isArray(data)) return approvedBrands?.rows ?? null;
+  approvedBrands = { at: Date.now(), rows: data };
+  return data;
+}
+
+export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
+  if (!brandListingsEnabled()) return catalog;
+  const data = await approvedBrandRows();
+  if (!data) return catalog;
   const brands = new Map(catalog.map(brand => [brand.slug, brand]));
   const hosts = new Set(catalog.flatMap(brand => normalizePublicHttpsUrl(brand.website) ? [brandHost(brand.website)] : []));
   for (const entry of data) {
@@ -168,5 +216,5 @@ export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
       description: entry.description, pricingModel, letter: /^[A-Z]$/.test(initial) ? initial : "#", codeCount: 0,
       hasFreeOption: false, hasOffer: false, hasGuide: false, listed: false, submitted: true, sponsored: entry.sponsored === true });
   }
-  return [...brands.values()].sort((left, right) => left.name.localeCompare(right.name, "en", { sensitivity: "base" }));
+  return [...brands.values()].sort((left, right) => byBrandName.compare(left.name, right.name));
 }

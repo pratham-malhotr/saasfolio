@@ -1,16 +1,28 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Search } from "lucide-react";
 import type { BrandDirectoryEntry } from "@/lib/brand-directory";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { CATEGORIES } from "@/lib/catalog-categories";
+import { LISTING_BATCH, byBrandName, listingFromRow, matchesBrand, type ListingRow } from "@/lib/brand-directory-filter";
 
 const alphabet = ["#", ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
-// Brands with a SaaSFolio page always render; official-website listings render in
-// batches so the page stays light while the full list remains searchable.
-const LISTING_BATCH = 120;
+
+// Brands with a SaaSFolio page arrive with the HTML; the full set of official-website
+// listings is fetched once per page view, the first time a visitor needs it.
+// A failed load is forgotten so the next interaction retries.
+let pendingListings: Promise<BrandDirectoryEntry[]> | null = null;
+function loadListings() {
+  pendingListings ??= fetch("/brand-directory.json").then(response => {
+    if (!response.ok) throw new Error(`Brand directory returned ${response.status}`);
+    return response.json() as Promise<{ listings: ListingRow[] }>;
+  }).then(data => data.listings.map(listingFromRow))
+    .catch(error => { pendingListings = null; throw error; });
+  return pendingListings;
+}
+const byName = (left: BrandDirectoryEntry, right: BrandDirectoryEntry) => byBrandName.compare(left.name, right.name);
 
 function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
   const profile = brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`;
@@ -39,20 +51,29 @@ function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
   );
 }
 
-export function BrandDirectory({ brands, initialQuery = "", initialCategory = "all" }: { brands: BrandDirectoryEntry[]; initialQuery?: string; initialCategory?: string }) {
+export function BrandDirectory({ brands: initialBrands, total, listingCount, initialQuery = "", initialCategory = "all" }: { brands: BrandDirectoryEntry[]; total: number; listingCount: number; initialQuery?: string; initialCategory?: string }) {
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(CATEGORIES.some(item => item.slug === initialCategory) ? initialCategory : "all");
   const [letter, setLetter] = useState("all");
   const [kind, setKind] = useState("all");
   const [listingLimit, setListingLimit] = useState(LISTING_BATCH);
-  const visible = useMemo(() => {
-    const term = query.toLowerCase().trim();
-    return brands.filter(brand =>
-      (category === "all" || brand.categorySlug === category) &&
-      (letter === "all" || brand.letter === letter) &&
-      (!term || `${brand.name} ${brand.slug} ${brand.category} ${brand.description}`.toLowerCase().includes(term)) &&
-      (kind === "all" || kind === "codes" && brand.codeCount > 0 || kind === "free" && brand.hasFreeOption || kind === "guides" && brand.hasGuide));
-  }, [brands, query, category, letter, kind]);
+  const [listings, setListings] = useState<BrandDirectoryEntry[] | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const complete = listings !== null || initialBrands.filter(brand => brand.listed).length >= listingCount;
+  // Listings never carry codes, free plans or guides, so those filters need only the initial brands.
+  const needsListings = !complete && kind === "all" && (query.trim() !== "" || category !== initialCategory || letter !== "all" || listingLimit > LISTING_BATCH || initialQuery !== "" || initialCategory !== "all");
+  useEffect(() => {
+    if (!needsListings || loadFailed) return;
+    let current = true;
+    loadListings().then(rows => { if (current) setListings(rows); }, () => { if (current) setLoadFailed(true); });
+    return () => { current = false; };
+  }, [needsListings, loadFailed]);
+  const brands = useMemo(() => {
+    if (!listings) return initialBrands;
+    const known = new Set(initialBrands.map(brand => brand.slug));
+    return [...initialBrands, ...listings.filter(brand => !known.has(brand.slug))].sort(byName);
+  }, [initialBrands, listings]);
+  const visible = useMemo(() => brands.filter(brand => matchesBrand(brand, { query, category, letter, kind })), [brands, query, category, letter, kind]);
   const { shown, hiddenListings } = useMemo(() => {
     let listed = 0;
     const shown = visible.filter(brand => !brand.listed || brand.sponsored || listed++ < listingLimit);
@@ -92,7 +113,8 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
         {["all", ...alphabet].map(value => <button key={value} type="button" aria-pressed={letter === value} aria-controls="brand-directory-results" onClick={() => setLetter(value)}>{value === "all" ? "All letters" : value}</button>)}
       </div>
       <div className="brand-result-meta">
-        <p role="status">Showing <strong>{shown.length}</strong> of {visible.length === brands.length ? brands.length : `${visible.length} matching`} brands</p>
+        <p role="status">{needsListings && !loadFailed ? <>Showing <strong>{shown.length}</strong> brands, loading the full directory…</> : <>Showing <strong>{shown.length}</strong> of {visible.length === brands.length ? (complete ? brands.length : total) : `${visible.length} matching`} brands</>}</p>
+        {loadFailed && <button type="button" className="brand-text-link" onClick={() => setLoadFailed(false)}>The full directory could not load. Retry</button>}
         {(query || category !== "all" || letter !== "all" || kind !== "all") && <button type="button" className="brand-text-link" onClick={() => { setQuery(""); setCategory("all"); setLetter("all"); setKind("all"); }}>Clear filters</button>}
       </div>
 
@@ -110,8 +132,8 @@ export function BrandDirectory({ brands, initialQuery = "", initialCategory = "a
             <ul className="brand-grid">{group.map(brand => <BrandCard key={brand.slug} brand={brand} />)}</ul>
           </section>;
         })}
-        {hiddenListings > 0 && <button type="button" className="market-button market-button-secondary" onClick={() => setListingLimit(limit => limit + LISTING_BATCH * 3)}>Show {Math.min(hiddenListings, LISTING_BATCH * 3)} more brands</button>}
-        {!visible.length && <p className="brand-empty">No brands match these filters. Try a different keyword, clear the filters, or <Link href="/submit">suggest a brand</Link>.</p>}
+        {(hiddenListings > 0 || !complete && kind === "all") && <button type="button" className="market-button market-button-secondary" onClick={() => setListingLimit(limit => limit + LISTING_BATCH * 3)}>{complete ? `Show ${Math.min(hiddenListings, LISTING_BATCH * 3)} more brands` : "Show more brands"}</button>}
+        {!visible.length && !needsListings && <p className="brand-empty">No brands match these filters. Try a different keyword, clear the filters, or <Link href="/submit">suggest a brand</Link>.</p>}
       </div>
     </div>
   );

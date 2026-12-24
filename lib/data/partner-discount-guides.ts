@@ -5,58 +5,6 @@ import type { DiscountGuideEntry } from "@/lib/data/discount-guide-builder";
 // guide says so instead of filling the gap.
 const entries: DiscountGuideEntry[] = [
   {
-    slug: "julius-ai", name: "Julius AI", url: "https://julius.ai/pricing", reviewedAt: "2026-11-27",
-    searchTitle: "Julius AI Discount Code: 50% Off First Year",
-    meta: "Julius AI discount code PRATHAM50OFFYJ: 50% off your first year via our partner link. Compare Free, Plus, Pro and Business plans and credit-based usage.",
-    intro: "SaaSFolio's Julius AI partner code PRATHAM50OFFYJ gives 50% off your first year, according to Julius AI's partner program. Julius lists Free, Plus, Pro and Business tiers, and usage is now metered in monthly credits rather than message counts.",
-    summary: "Pick the tier by how much analysis you will run each month, not by the headline price. Julius moved from message limits to credits, and the credits a request uses depend on the model and tools it calls.",
-    best: "The lowest Julius AI price available through SaaSFolio is the partner code PRATHAM50OFFYJ, which gives 50% off the first year according to Julius AI's partner program. Enter it at Julius checkout through the partner link; Julius shows the discount before you pay; check the renewal price for year two on the checkout summary. Start on the Free tier to measure how many credits your real analyses use, then choose the paid tier that covers a busy month.",
-    related: ["typingmind", "consensus", "airtable"],
-    profile: { isNew: true, categorySlug: "ai-tools", pricingModel: "Freemium", description: "Julius AI analyzes spreadsheets, CSV files and databases through chat, turning questions into charts, statistics and shareable reports.", features: ["AI data analysis", "Charts and visualizations", "Spreadsheet and CSV analysis", "Database connections", "Reports and notebooks"], longDescription: "Julius AI lets you ask questions of your data in plain language. Upload a spreadsheet or connect a data source, ask for a chart, a statistical test or a summary, and Julius writes and runs the analysis for you. Evaluate it on a dataset you already understand, so you can check its output before relying on it for decisions." },
-    options: [
-      ["Free tier", "Occasional questions about small files", "Monthly credit allowance and which models it includes"],
-      ["Plus or Pro", "Regular analysis of business or research data", "Credits used by your typical request at a busy month's volume"],
-      ["Business", "Teams that share data connections and results", "Seats, shared workspaces and the security terms you need"],
-    ],
-    sections: [
-      ["How the Julius AI partner code works", "PRATHAM50OFFYJ is a partner code supplied to SaaSFolio through Julius AI's affiliate program. Open Julius through the partner link, choose the plan and billing period you want, and enter the code at checkout. Julius displays the discount the code applies before you confirm payment, so you can see the exact saving on your own invoice. If the code is not accepted for the plan you chose, Julius's checkout is the authority: try the plan the code is meant for, or contact Julius support with the code and plan name."],
-      ["Credits replaced message limits", "Julius announced a move from message-based limits to usage credits. A simple question about a small file uses fewer credits than a long multi-step analysis that runs code, builds several charts or calls a more capable model. That makes the cheapest plan the one that fits your real workload. During the first week, run the analyses you will actually repeat, then check the credits consumed in your account before upgrading."],
-      ["Choose a tier by monthly volume", "Julius lists a Free tier and paid Plus, Pro and Business tiers. Plus suits individuals who analyze data a few times a week; Pro raises the monthly allowance for heavier individual use; Business adds the collaboration and administration a team needs. Julius's own pages have listed different credit allowances for the same tier, so read the allowance shown on the live pricing page when you buy rather than relying on a screenshot or comparison table."],
-      ["Check the output before you trust it", "An AI analyst is fast, but its numbers are only as good as the data and the question. Test Julius on a dataset whose answers you already know, check that it reads columns, dates and currencies correctly, and ask it to show the code or method behind a result. For anything you will publish or base a decision on, keep that check in your workflow even after you subscribe."],
-    ],
-    redeem: [
-      "Open Julius AI through SaaSFolio's partner link and create or sign in to your account.",
-      "Choose the Plus, Pro or Business tier and the billing period you want.",
-      "Enter PRATHAM50OFFYJ in the promo code field at checkout and confirm the discount shown.",
-      "Review the first and renewal charges on the checkout summary before paying.",
-    ],
-    eligibility: [
-      ["Partner code", "PRATHAM50OFFYJ is supplied through Julius AI's affiliate program; Julius decides which plans it applies to."],
-      ["Usage", "Paid tiers include monthly credits; heavier analyses and more capable models use more of them."],
-      ["Renewal", "Check whether the code's discount applies to the first payment only or to renewals on the checkout summary."],
-    ],
-    troubleshooting: [
-      ["The code is not accepted", "Check the plan and billing period selected, remove other promotions, and contact Julius support with the code if it still fails."],
-      ["Credits run out early", "Compare the credits used per analysis in your account and move complex work to a tier sized for a busy month."],
-    ],
-    notes: [
-      "Julius's pricing page lists Free, Plus ($20 a month), Pro ($45 a month) and Business ($450 a month) tiers.",
-      "Julius moved usage from message counts to monthly credits; its own pages state different credit allowances for some tiers, so confirm the live allowance at checkout.",
-    ],
-    faqs: [
-      ["What is the Julius AI discount code?", "SaaSFolio's Julius AI partner code is PRATHAM50OFFYJ, which gives 50% off the first year according to Julius AI's partner program. Enter it at Julius checkout after opening Julius through the partner link; Julius shows the discount before payment."],
-      ["Does the Julius AI discount apply after the first year?", "The partner code discount covers the first year. Check the renewal price for the second year on the Julius checkout summary before you pay."],
-      ["Is Julius AI free?", "Julius has a Free tier with a limited monthly credit allowance. Paid Plus, Pro and Business tiers add more credits, models and team features."],
-      ["How much does Julius AI cost?", "Julius lists Plus at $20 a month, Pro at $45 a month and Business at $450 a month. Check the live pricing page for current credit allowances before you buy."],
-      ["Does Julius AI still limit messages?", "Julius moved from message limits to usage credits. How many credits a request uses depends on the model and the tools the analysis runs."],
-    ],
-    sources: [
-      { label: "Julius AI pricing", url: "https://julius.ai/pricing" },
-      { label: "Julius billing update: messages to usage credits", url: "https://julius.ai/content/billing-update-messages-to-usage-credits" },
-      { label: "Julius docs: understanding credits", url: "https://julius.ai/docs/billing/credits-overview" },
-    ],
-  },
-  {
     slug: "cal-com", name: "Cal.com", url: "https://cal.com/pricing", reviewedAt: "2026-11-27",
     searchTitle: "Cal.com Discounts, Free Plan & Teams Pricing",
     meta: "Cal.com pricing and discounts: free plan for individuals, Teams at $12 vs $16 per user on yearly billing, Organizations, and the 14-day trial.",

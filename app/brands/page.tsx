@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight, Layers } from "lucide-react";
 import { BrandDirectory } from "@/components/brands/BrandDirectory";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { getBrandDirectory } from "@/lib/brand-directory";
+import { getBrandDirectory, initialDirectory } from "@/lib/brand-directory";
 import { includeApprovedBrands } from "@/lib/server/brand-listings";
 import { pageMetadata } from "@/lib/seo";
 import { collectionSchema } from "@/lib/structured-data";
@@ -41,7 +41,7 @@ export default async function BrandsPage({ searchParams }: { searchParams: Promi
       </div>
     </header>
     <div className="market-shell brand-results">
-      <BrandDirectory key={`${query}:${category}`} brands={brands} initialQuery={query} initialCategory={category} />
+      <BrandDirectory key={`${query}:${category}`} brands={initialDirectory(brands, { query, category, letter: "all", kind: "all" })} total={brands.length} listingCount={brands.filter(brand => brand.listed).length} initialQuery={query} initialCategory={category} />
       <nav aria-label="More directory options" className="mt-8 flex flex-wrap gap-3">
         <Link href="/tools" className="market-button market-button-secondary">Browse product profiles <ArrowUpRight size={16} aria-hidden="true" /></Link>
         <Link href="/submit" className="market-button market-button-secondary">Add your brand <ArrowUpRight size={16} aria-hidden="true" /></Link>

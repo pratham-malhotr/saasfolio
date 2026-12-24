@@ -57,10 +57,16 @@ const nextConfig = {
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
       {
-        // Pages revalidate on every visit; hashed build assets keep Next.js's
-        // one-year immutable caching (a catch-all here would override it).
+        // Public pages are identical for every visitor, so Hostinger's CDN may
+        // serve them for 5 minutes (s-maxage) and refresh in the background for
+        // 10 more; without s-maxage it fetches every page from the Node server.
+        // Keep this short: after a deploy, cached HTML still names the previous
+        // build's chunks (a one-year TTL once kept stale pages for days).
+        // Browsers always revalidate (max-age=0). Hashed build assets keep
+        // Next.js's one-year immutable caching (a catch-all would override it),
+        // and private routes below override this with no-store.
         source: "/:path((?!_next/static/|_next/image).*)",
-        headers: [{ key: "Cache-Control", value: "public, max-age=0, must-revalidate" }],
+        headers: [{ key: "Cache-Control", value: "public, max-age=0, s-maxage=300, stale-while-revalidate=600" }],
       },
       {
         source: "/:path*",

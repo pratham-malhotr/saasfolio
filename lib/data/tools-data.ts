@@ -41729,9 +41729,9 @@ const LEGACY_TOOLS_DATA: DetailedTool[] = [
   },
   {
     "id": "tool-plain-com",
-    "name": "Plain com",
+    "name": "Plain",
     "slug": "plain-com",
-    "tagline": "Plain com: Community & Support software built for modern teams",
+    "tagline": "B2B customer support platform",
     "description": "Save 20% on Plain com. Verified reviews, full pricing plans breakdown, key features, and top alternatives.",
     "longDescription": "Plain com is a leading Community & Support software platform. Designed to streamline day-to-day operations, Plain com provides enterprise-grade performance, intuitive workflows, and direct integrations for founders and engineering teams.",
     "category": "Community & Support",
@@ -48261,7 +48261,7 @@ const LEGACY_TOOLS_DATA: DetailedTool[] = [
   },
   {
     "id": "tool-teamwork-pm",
-    "name": "Teamwork PM",
+    "name": "Teamwork.com",
     "slug": "teamwork-pm",
     "tagline": "Teamwork PM: Productivity software built for modern teams",
     "description": "Save 25% on Teamwork PM. Verified reviews, full pricing plans breakdown, key features, and top alternatives.",
@@ -49946,13 +49946,23 @@ const COMBINED_TOOLS_DATA: DetailedTool[] = [...MANAGED_BRANDS, ...HOSTING_BRAND
     ...managedBrandsBySlug.get(tool.slug),
   }));
 
-const brandKey = (tool: DetailedTool) => tool.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+// Records merge into one brand by name. A reviewed rename ("Spline 3D" to
+// "Spline") must not split an older slug back out into its own profile.
+const RENAMED_BRANDS: Record<string, string> = { "spline-3d": "spline" };
+const brandKey = (tool: DetailedTool) => RENAMED_BRANDS[tool.slug] || tool.name.toLowerCase().replace(/[^a-z0-9]/g, "");
 export const TOOLS_DATA: DetailedTool[] = COMBINED_TOOLS_DATA.filter((tool, index, all) =>
   all.findIndex(other => brandKey(other) === brandKey(tool)) === index);
 
+// Lookups run thousands of times per render (offers, alternatives, publication
+// checks), so index the static catalog once instead of scanning it each call.
+// First match wins, as with Array.find over the same arrays.
+const TOOL_BY_SLUG = new Map<string, DetailedTool>();
+for (const tool of COMBINED_TOOLS_DATA) if (!TOOL_BY_SLUG.has(tool.slug)) TOOL_BY_SLUG.set(tool.slug, tool);
+const TOOL_BY_BRAND = new Map<string, DetailedTool>();
+for (const tool of TOOLS_DATA) if (!TOOL_BY_BRAND.has(brandKey(tool))) TOOL_BY_BRAND.set(brandKey(tool), tool);
 export function getToolBySlug(slug: string): DetailedTool | undefined {
-  const requested = COMBINED_TOOLS_DATA.find(tool => tool.slug === slug);
-  return requested ? TOOLS_DATA.find(tool => brandKey(tool) === brandKey(requested)) : undefined;
+  const requested = TOOL_BY_SLUG.get(slug);
+  return requested ? TOOL_BY_BRAND.get(brandKey(requested)) : undefined;
 }
 
 export function getAllTools(): DetailedTool[] {

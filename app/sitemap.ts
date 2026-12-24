@@ -12,6 +12,7 @@ import { SAVINGS_COLLECTIONS } from "@/lib/data/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import { brandGuideHref } from "@/lib/canonical-pages";
 import { EDITOR_PATH } from "@/lib/data/authors";
+import logoSlugs from "@/lib/data/brand-logo-slugs.json";
 
 export const revalidate = 3600;
 
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const catalogDeals = getAllDeals();
   const discountBrands = getIndexableDiscountBrands();
+  const brandLogos = new Set<string>(logoSlugs);
   // Hubs change when the content they list changes, not every time a source is re-checked.
   const latest = (dates: (string | undefined)[]) => dates.filter((date): date is string => Boolean(date && Number.isFinite(Date.parse(date)) && Date.parse(date) <= Date.now()))
     .sort((a, b) => Date.parse(b) - Date.parse(a))[0];
@@ -36,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/hosting-cost-calculator"), lastModified: isoDate("2026-11-22") },
     { url: absoluteUrl(FIRECRAWL_CALCULATOR_PATH), lastModified: isoDate("2026-11-25") },
     { url: absoluteUrl("/savings-calculator"), changeFrequency: "monthly", priority: 0.6 },
+    { url: absoluteUrl("/saas-discount-statistics"), lastModified: discountsChangedAt, changeFrequency: "weekly", priority: 0.8 },
     {
       url: absoluteUrl("/"),
       lastModified: latest([offersChangedAt, discountsChangedAt, articlesChangedAt]),
@@ -142,6 +145,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: getBrandDiscountData(tool, catalogDeals).modifiedAt,
       changeFrequency: "daily" as const,
       priority: 0.9,
+      // Image sitemap: the guide's own share card (brand name + headline saving) and the brand's
+      // icon, so both can surface in image results for "<brand> discount" searches.
+      images: [
+        absoluteUrl(`/discounts/${tool.slug}/opengraph-image`),
+        ...(brandLogos.has(tool.slug) ? [absoluteUrl(`/brand-logos/${tool.slug}.webp`)] : []),
+      ],
     })),
     ...getCatalogCategories().map(category => ({ url: absoluteUrl(`/deals/category/${category.slug}`), lastModified: isoDate(CATEGORY_SEARCH_CONTENT[category.slug]?.updatedAt), changeFrequency: "daily" as const, priority: 0.8 })),
     ...dealsRoutes,

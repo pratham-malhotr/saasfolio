@@ -72,6 +72,8 @@ function meta(html, key) {
   }
   return "";
 }
+// A shutdown notice on the official site: the brand is no longer something to list.
+const DISCONTINUED = /\b(?:has been|is being|was|been) discontinued\b|\bis sunsetting\b|\b(?:is|are) shutting down\b|\b(?:has|have) shut down\b|\bend of life\b|\bno longer (?:available|operating|in service)\b/i;
 const PLACEHOLDER = /domain (?:name )?(?:is )?for sale|buy this domain|this domain (?:is|may be)|parked|hugedomains|sedo\.com|dan\.com|godaddy|coming soon|under construction|account (?:has been )?suspended|default web page|index of \/|just another wordpress site|lorem ipsum|page not found|404/i;
 const key = text => text.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
 
@@ -105,6 +107,7 @@ async function check(brand) {
     const description = [meta(html, "description"), meta(html, "og:description"), meta(html, "twitter:description")]
       .find(text => text.length >= 40 && !PLACEHOLDER.test(text) && !/cookie|javascript/i.test(text));
     if (!description) return { rejected: "No usable description on the official home page", permanent: true };
+    if (DISCONTINUED.test(`${title} ${description}`)) return { rejected: `Official site announces a shutdown (${title.slice(0, 60)})`, permanent: true };
     return { listing: { slug: brand.slug, name: brand.name, website: page.url.replace(/[?#].*$/, ""), categorySlug: brand.categorySlug, description: shorten(description), source: brand.source, checkedAt: new Date().toISOString() } };
   } catch (error) {
     // Off-domain redirects mean a rebrand, acquisition or dead domain: do not list.

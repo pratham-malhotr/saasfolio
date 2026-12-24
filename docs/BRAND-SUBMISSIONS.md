@@ -76,13 +76,20 @@ brand-submitted information.
    45 days every hour (`lib/server/brand-review-scheduler.ts`, started from
    `instrumentation.ts`).
 3. **Genuineness checks.** A submission is approved only when all of these hold:
-   the TXT proof is on the brand's own domain; the submitter is the founder,
+   the submitter is the founder,
    owner or a team member (not a community recommendation); the pricing or
    docs URL is on the same domain; the homepage and that page are reachable,
    allowed by robots.txt, not parked, not "coming soon" and not a bot
    challenge; the homepage title contains the brand name; both pages contain
    real product and pricing/docs text; the domain and slug are not already
-   listed.
+   listed. In addition, either the TXT proof is on the brand's own domain, or
+   (since December 5, 2026, no DNS needed) all of these hold: at least half
+   of the tagline's distinctive words (5+ letters) appear on the official
+   homepage or pricing/docs page; the tagline contains no links or email
+   addresses; and neither the submission nor the official pages mention a
+   high-risk market (gambling, adult, crypto/blockchain/DeFi, forex, binary
+   options, perpetual futures, payday lending). High-risk products always wait
+   for an editor, even when the site checks pass.
 4. **Listed and notified.** `approve_brand_listing` publishes the directory
    card and resolves the inquiry in one transaction, then a "your brand is now
    listed" email is sent.

@@ -135,6 +135,51 @@ function offerAudience(offer: SaaSDeal): string {
   return "";
 }
 
+// Who a reviewed provider saving is for. Program offers name their audience in
+// their own wording; annual and team savings map from their type.
+function savingAudience(option: { type: string; saving: string; terms: string }): string {
+  // An education saving for staff only ("for educators") must not read as a student discount.
+  if (option.type === "Education offer" && !/\bstudents?\b/i.test(option.saving) && /\b(educators?|teachers?|faculty)\b/i.test(option.saving)) return "for Educators";
+  if (option.type !== "Organization offer") return SAVING_AUDIENCE[option.type] ?? "";
+  const text = option.saving.toLowerCase();
+  if (/open[- ]source/.test(text)) return "for Open Source";
+  if (/start-?ups?|founders?|early[- ]stage|y combinator/.test(text)) return "for Startups";
+  if (/non-?profits?|charit/.test(text)) return "for Nonprofits";
+  if (/students?|educat|teachers?|universit|schools?/.test(text)) return "for Students";
+  return "";
+}
+
+const WORD_COUNTS: Record<string, string> = { one: "1", two: "2", three: "3", six: "6", twelve: "12", a: "1" };
+const titleCase = (text: string) => text.replace(/\b([a-z])/g, letter => letter.toUpperCase());
+
+// The headline figure of one reviewed saving, or undefined when it states none.
+function savingHeadline(option: { type: string; saving: string; terms: string }): string | undefined {
+  const audience = savingAudience(option);
+  const percent = option.saving.match(/(up to\s+)?(\d+(?:\.\d+)?)\s?%/i);
+  if (percent) return `${percent[1] ? "Up to " : ""}${percent[2]}% Off ${audience}`.trim();
+  const credits = option.saving.match(/(up to\s+)?([$€£][\d,.]+\s?[kKmM]?)\b([^.;]*?)\bcredits?\b/i);
+  if (credits) {
+    const perMonth = /\b(a|per) month\b|\/mo\b/i.test(credits[3]) ? "/Month" : "";
+    return `${credits[1] ? "Up to " : ""}${credits[2].replace(/\s/g, "").replace(/[km]$/, unit => unit.toUpperCase())}${perMonth} in Credits ${audience}`.trim();
+  }
+  const months = option.saving.match(/\b(\w+) months? free\b/i);
+  if (months) return `${titleCase(months[1])} Months Free ${option.type === "Annual billing" ? "on Annual Plans" : audience}`.trim();
+  // A free period or free access is only a headline when the saving names its
+  // audience and is not a limited allowance such as "10 free seats".
+  const free = /\bfree\b/i.test(option.saving) && audience && option.type !== "Annual billing"
+    && !/\b\d+\s+free\b|\bfree or\b|\b(seats?|licen[cs]es?)\b/i.test(option.saving);
+  if (!free) return undefined;
+  // "Up to 1 year of Convex Professional free", "12 months of the Scale plan free", "two free years", "first year free".
+  // "Verified every 12 months" is a renewal rule, not a free period.
+  const period = !/\bevery\s+\d+\s+(years?|months?)\b/i.test(option.saving) && option.saving.match(/(up to\s+)?\b(\d+|one|two|three|six|twelve|a|first)\s+(?:free\s+)?(years?|months?)\b/i);
+  if (period) {
+    const count = WORD_COUNTS[period[2].toLowerCase()] || (period[2].toLowerCase() === "first" ? "1" : period[2]);
+    const unit = Number(count) === 1 ? period[3].replace(/s$/i, "") : period[3].replace(/s?$/i, "s");
+    return `${period[1] ? "Up to " : ""}${count} ${titleCase(unit.toLowerCase())} Free ${audience}`.trim();
+  }
+  return `Free ${audience}`;
+}
+
 // The strongest sourced saving, phrased the way people search for it.
 export function brandHeadlineSaving(tool: DetailedTool, catalogDeals = getAllDeals()): string | undefined {
   const { offers, savingsOptions } = getBrandDiscountData(tool, catalogDeals);
@@ -143,12 +188,59 @@ export function brandHeadlineSaving(tool: DetailedTool, catalogDeals = getAllDea
   const partnerSaving = getAffiliateProgram(tool.slug)?.codeSaving;
   if (partnerSaving) return partnerSaving;
   for (const option of savingsOptions) {
-    const percent = option.saving.match(/(up to\s+)?(\d+(?:\.\d+)?)\s?%/i);
-    if (percent) return `${percent[1] ? "Up to " : ""}${percent[2]}% Off ${SAVING_AUDIENCE[option.type] || ""}`.trim();
-    const months = option.saving.match(/\b(\w+) months? free\b/i);
-    if (months) return `${months[1][0].toUpperCase()}${months[1].slice(1)} Months Free ${option.type === "Annual billing" ? "on Annual Plans" : SAVING_AUDIENCE[option.type] || ""}`.trim();
+    const headline = savingHeadline(option);
+    if (headline) return headline;
   }
   return undefined;
+}
+
+export type SavingsComparisonRow = {
+  slug: string; name: string; category: string;
+  /** The current, officially sourced saving shown on the brand's own guide, if any. */
+  saving?: string;
+  kinds: string[];
+  /** Why the brand is listed: named as an alternative, a related guide, or same category. */
+  reason: "alternative" | "category" | "related";
+};
+
+function savingsRow(tool: DetailedTool, reason: SavingsComparisonRow["reason"], catalogDeals: SaaSDeal[]): SavingsComparisonRow {
+  const { savingsOptions } = getBrandDiscountData(tool, catalogDeals);
+  return {
+    slug: tool.slug, name: tool.name, category: tool.category, reason,
+    saving: brandHeadlineSaving(tool, catalogDeals) || savingsOptions[0]?.saving,
+    kinds: [...new Set(savingsOptions.map(option => option.type))],
+  };
+}
+
+// Brands to price against this one: named alternatives first, then same-category
+// guides that currently show a verified saving (the guide's own related picks
+// ahead of the rest), then related guides from other categories.
+// Only brands with their own indexable guide are listed, so every row links to
+// a page whose figures are inside their freshness window.
+export function getSavingsComparison(tool: DetailedTool, alternativeSlugs: string[], options: { brands?: DetailedTool[]; catalogDeals?: SaaSDeal[]; limit?: number } = {}): SavingsComparisonRow[] {
+  const catalogDeals = options.catalogDeals || getAllDeals();
+  const brands = (options.brands || getIndexableDiscountBrands()).filter(other => other.slug !== tool.slug);
+  const bySlug = new Map(brands.map(other => [other.slug, other]));
+  const limit = options.limit ?? 6;
+  const rows: SavingsComparisonRow[] = [];
+  const add = (other: DetailedTool | undefined, reason: SavingsComparisonRow["reason"], requireSaving: boolean) => {
+    if (!other || rows.length >= limit || rows.some(row => row.slug === other.slug)) return;
+    const row = savingsRow(other, reason, catalogDeals);
+    if (requireSaving && !row.saving) return;
+    rows.push(row);
+  };
+  for (const slug of alternativeSlugs) add(bySlug.get(slug), "alternative", false);
+  const relatedBrands = (BRAND_DISCOUNT_GUIDES[tool.slug]?.relatedSlugs || []).flatMap(slug => bySlug.get(slug) || []);
+  for (const other of relatedBrands) if (other.categorySlug === tool.categorySlug) add(other, "related", true);
+  // Start after this brand's alphabetical position so each guide in a category
+  // lists different neighbours instead of the same first few brands.
+  const sameCategory = brands.filter(other => other.categorySlug === tool.categorySlug);
+  const start = sameCategory.findIndex(other => other.name.localeCompare(tool.name, "en") > 0);
+  const rotated = start > 0 ? [...sameCategory.slice(start), ...sameCategory.slice(0, start)] : sameCategory;
+  for (const other of rotated) add(other, "category", true);
+  // Related guides from other categories only fill a short category.
+  for (const other of relatedBrands) add(other, "related", true);
+  return rows;
 }
 
 // Search title: the sourced value first, then the month the evidence was last
@@ -164,8 +256,9 @@ export function brandSearchTitle(tool: DetailedTool, catalogDeals = getAllDeals(
     saving && `${tool.name} ${kind}: ${saving}${dated}`,
     saving && `${tool.name} ${kind}: ${saving}`,
     `${brandDiscountTitle(tool)}${dated}`,
-    `${tool.name} Discounts & Coupon Codes${dated}`,
     brandDiscountTitle(tool),
+    `${tool.name} Discounts & Coupon Codes${dated}`,
+    `${tool.name} Discounts & Coupon Codes`,
   ].filter((title): title is string => Boolean(title));
   // Leave room for " | SaaSFolio" inside a typical result-title width.
   return candidates.find(title => title.length <= 62) || candidates.at(-1)!;

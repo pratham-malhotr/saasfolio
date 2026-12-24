@@ -30,6 +30,10 @@ for (const path of ["/", "/discounts", "/discounts/hostinger", "/articles", "/pr
   for (const directive of ["base-uri 'self'", "object-src 'none'", "frame-ancestors 'self'", "form-action 'self'"]) assert.ok(csp.includes(directive), `${path}: ${directive}`);
   assert.equal(response.headers.get("x-content-type-options"), "nosniff");
   assert.equal(response.headers.get("x-frame-options"), "SAMEORIGIN");
+  // Public pages are shared through Hostinger's CDN briefly; account pages never are.
+  const cache = response.headers.get("cache-control") || "";
+  if (path === "/login") assert.ok(cache.includes("no-store") && !cache.includes("public"), `${path}: account page is never cached publicly`);
+  else if (response.status === 200) assert.ok(/\bpublic\b/.test(cache) && /\bs-maxage=([1-9]\d{0,2})\b/.test(cache) && Number(cache.match(/s-maxage=(\d+)/)[1]) <= 900, `${path}: short shared CDN cache (${cache})`);
   checkedPages++;
 }
 for (const [path, status] of [["/api/auth/session", 200], ["/api/account", 401], ["/api/admin/inquiries", 401], ["/login", 200]]) {

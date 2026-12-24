@@ -50,3 +50,6 @@ next-env.d.ts
 *.next.config.*
 *.next.config.ts
 *.next.config.mjs
+
+# Playwright MCP browser logs and page snapshots (can contain account details)
+.playwright-mcp/
