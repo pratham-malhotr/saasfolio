@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import { BrandVerifySteps } from "@/components/submit/BrandVerifySteps";
 import { ArrowRight, CheckCircle2, Copy, ExternalLink, Globe2, Loader2 } from "lucide-react";
+import { useServiceAvailability } from "@/lib/use-service-availability";
 import { apiRequest } from "@/lib/api-client";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import { BRAND_PRICING_MODELS, BRAND_RELATIONSHIPS } from "@/lib/brand-submission";
@@ -17,7 +18,10 @@ function hostname(value: string) {
   try { return new URL(value).hostname.toLowerCase().replace(/^www\./, ""); } catch { return ""; }
 }
 
-export function AddBrandForm({ available, existingBrands }: { available: boolean; existingBrands: ExistingBrand[] }) {
+export function AddBrandForm({ available: configured, existingBrands }: { available: boolean; existingBrands: ExistingBrand[] }) {
+  // The prop is fixed at build time; the live check catches a database outage.
+  const { status: serviceStatus } = useServiceAvailability("formsConfigured");
+  const available = configured && serviceStatus !== "unavailable";
   const [name, setName] = useState(""), [url, setUrl] = useState(""), [tagline, setTagline] = useState("");
   const [category, setCategory] = useState(""), [pricing, setPricing] = useState("Paid");
   const [busy, setBusy] = useState(false), [error, setError] = useState("");

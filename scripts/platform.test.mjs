@@ -370,6 +370,20 @@ test("readiness requires live dependency probes and the current schema, and cach
     assert.equal((await app.load("app/api/ready/route.ts").GET()).status, 503);
   } finally { globalThis.fetch = original; }
 });
+test("health reports forms as unavailable while the database rejects requests", async () => {
+  const original = globalThis.fetch;
+  try {
+    for (const [status, expected] of [[200, true], [402, false], [503, false]]) {
+      const app = platform();
+      globalThis.fetch = async url => String(url).includes("platform_readiness")
+        ? new Response(JSON.stringify(status === 200 ? { ready: true, schemaVersion: 4 } : { message: "restricted" }), { status })
+        : new Response("{}", { status: 200 });
+      const response = await app.load("app/api/health/route.ts").GET();
+      assert.equal(response.status, 200, "liveness does not depend on the database");
+      assert.equal((await response.json()).checks.formsConfigured, expected, `database HTTP ${status}`);
+    }
+  } finally { globalThis.fetch = original; }
+});
 test("operational status rejects placeholder, missing and incorrect monitoring credentials", async () => {
   const app = platform(); const { authorizedMonitor } = app.load("lib/server/readiness.ts");
   try {
@@ -683,4 +697,14 @@ test("valid multilingual brand details fit the documented form limits", async ()
   const response = await app.load("app/api/inquiries/route.ts").POST(request("/api/inquiries", { ...brandSubmission, differentiator: "界".repeat(8000) }));
   assert.equal(response.status, 201);
   assert.equal(app.writes[0].value.payload.differentiator.length, 8000);
+});
+
+test("submitted names cannot carry links, addresses or extra lines into emails", () => {
+  const { readBrandSubmission } = platform().load("lib/server/brand-submission.ts");
+  const valid = brandSubmission;
+  for (const toolName of ["Cal.com", "Node.js", "Café & Co – Studio", "Yahoo!"]) assert.equal(readBrandSubmission({ ...valid, toolName }).payload.toolName, toolName);
+  for (const name of ["Win at https://evil.example", "www.evil.example prize", "Mail me@evil.example", "Studio\nYour account is locked", "Studio\r\nBcc: x"]) {
+    assert.throws(() => readBrandSubmission({ ...valid, toolName: name }), /brand name without links/);
+    assert.throws(() => readBrandSubmission({ ...valid, contactName: name }), /contact name without links/);
+  }
 });
