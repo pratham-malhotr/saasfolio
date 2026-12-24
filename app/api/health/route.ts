@@ -1,11 +1,12 @@
 import { NextResponse } from "next/server";
-import { authConfigured, authProviderAvailability, formsConfigured, isSupabaseConfigured } from "@/lib/server/supabase";
+import { authConfigured, authProviderAvailability, isSupabaseConfigured } from "@/lib/server/supabase";
+import { formsAvailable } from "@/lib/server/readiness";
 
 /** Liveness and feature configuration. Dependency readiness is /api/ready. */
 export async function GET() {
   const startTime = Date.now();
   const accountsConfigured = authConfigured();
-  const authProviders = await authProviderAvailability();
+  const [authProviders, formsReady] = await Promise.all([authProviderAvailability(), formsAvailable()]);
 
   const healthPayload = {
     status: "alive",
@@ -19,7 +20,8 @@ export async function GET() {
     checks: {
       catalog: "available",
       accountsConfigured,
-      formsConfigured: formsConfigured(),
+      // Forms switch to their email fallback when this is false.
+      formsConfigured: formsReady,
       newsletterConfigured: Boolean(process.env.RESEND_API_KEY && !process.env.RESEND_API_KEY.includes("your_api") && process.env.NEWSLETTER_FROM_EMAIL),
       responseTimeMs: Math.max(1, Date.now() - startTime),
     },

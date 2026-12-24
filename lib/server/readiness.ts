@@ -3,6 +3,7 @@ import { createHash, timingSafeEqual } from "node:crypto";
 import { supabasePublicConfig } from "@/lib/auth-config";
 import { catalogFreshness } from "@/lib/observability.mjs";
 import snapshot from "@/lib/data/offer-snapshot.json";
+import { formsConfigured, isSupabaseConfigured } from "@/lib/server/supabase";
 import { databaseSchema } from "@/lib/database-schema.mjs";
 
 type Check = "ok" | "unavailable" | "not_configured";
@@ -41,6 +42,18 @@ async function inspect() {
 export async function readiness() {
   if (!cached || cached.until <= Date.now()) cached = { until: Date.now() + 15000, result: inspect() };
   return cached.result;
+}
+
+/**
+ * Whether a form submission could be saved right now. Credentials alone do not
+ * prove that: a paused or restricted Supabase project keeps them and rejects
+ * every request, and visitors then need the email fallback instead of a form.
+ */
+export async function formsAvailable() {
+  if (!formsConfigured()) return false;
+  if (!isSupabaseConfigured()) return true;
+  const { checks } = await readiness();
+  return checks.database === "ok" && checks.schema === "ok";
 }
 
 export function authorizedMonitor(request: Request) {

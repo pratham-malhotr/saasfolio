@@ -64,6 +64,7 @@ function app(options = {}) {
     "next/headers": { cookies: async () => store },
     "@supabase/ssr": options.realSdk ? require("@supabase/ssr") : { createServerClient: (_url, _key, settings) => { calls.clientSettings = settings; return { auth }; } },
     "@supabase/supabase-js": { createClient: () => database },
+    "@/lib/data/offer-snapshot.json": { lastRun: new Date().toISOString(), sources: {} },
     "@/lib/server/local-auth": {
       localAuthConfigured: () => Boolean(options.local),
       verifyLocalCredentials(email, password) { calls.local.push({ action: "verify", email, password }); return password === "old-local-password" ? localUser : null; },
