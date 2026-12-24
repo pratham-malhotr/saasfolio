@@ -240,3 +240,15 @@ test("outbound redirects for deleted known codes use current provider pricing an
     assert.equal(response.headers.get("location"), null);
   }
 });
+
+test("recorded offer identities still resolve to one brand in the current catalog", () => {
+  // The scheduled refresh stops on a conflict, so a brand rename that splits an
+  // older slug back out must fail here, before it reaches main.
+  const { getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
+  const canonicalBrand = slug => getToolBySlug(slug)?.slug;
+  const readData = name => JSON.parse(readFileSync(path.join(root, "lib/data", name), "utf8"));
+  const history = validateOfferUrlHistory(readData("offer-url-history.json"));
+  assert.doesNotThrow(() => rememberOfferIdentifiers(history, Object.entries(readData("legacy-deal-aliases.json")), canonicalBrand));
+  assert.doesNotThrow(() => rememberOfferUrls(history, readData("offer-snapshot.json").offers, canonicalBrand));
+  assert.equal(canonicalBrand("spline-3d"), "spline");
+});

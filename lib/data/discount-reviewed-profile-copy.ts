@@ -2467,7 +2467,7 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
     "name": "Railway",
     "website": "https://railway.com",
     "pricingUrl": "https://railway.com/pricing",
-    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-24T00:00:00.000Z",
     "pricingModel": "Freemium",
     "tagline": "Railway is an application hosting platform for deploying services, databases and workers from a repository, billed by resource usage.",
     "description": "Railway is an application hosting platform for deploying services, databases and workers from a repository, billed by resource usage.",

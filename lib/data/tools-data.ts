@@ -49946,7 +49946,10 @@ const COMBINED_TOOLS_DATA: DetailedTool[] = [...MANAGED_BRANDS, ...HOSTING_BRAND
     ...managedBrandsBySlug.get(tool.slug),
   }));
 
-const brandKey = (tool: DetailedTool) => tool.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+// Records merge into one brand by name. A reviewed rename ("Spline 3D" to
+// "Spline") must not split an older slug back out into its own profile.
+const RENAMED_BRANDS: Record<string, string> = { "spline-3d": "spline" };
+const brandKey = (tool: DetailedTool) => RENAMED_BRANDS[tool.slug] || tool.name.toLowerCase().replace(/[^a-z0-9]/g, "");
 export const TOOLS_DATA: DetailedTool[] = COMBINED_TOOLS_DATA.filter((tool, index, all) =>
   all.findIndex(other => brandKey(other) === brandKey(tool)) === index);
 
