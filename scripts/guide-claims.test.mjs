@@ -19,6 +19,11 @@ test("figures are re-found despite spacing, decimals and plural units", () => {
   assert.deepEqual(missingClaimTokens(["$12", "$1200", "14day", "20%"], page), []);
 });
 
+test("dollar prices written with a USD suffix are the same figure", () => {
+  assert.deepEqual(missingClaimTokens(["$19.99", "$12"], "Pro for only 19.99 USD/yr. Starter 12.00 USD."), []);
+  assert.deepEqual(missingClaimTokens(["$12", "$9.99"], "Now 112 USD or 19.99 USD, or 12 EUR."), ["$12", "$9.99"]);
+});
+
 test("a figure embedded in a different number does not count as evidence", () => {
   assert.deepEqual(missingClaimTokens(["20%", "$12"], "Up to 120% faster. Plans from $12.50 or $120."), ["20%", "$12"]);
 });
