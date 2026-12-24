@@ -24,7 +24,12 @@ chrome.stdio[4].on("data", chunk => {
   while ((boundary = buffer.indexOf("\0")) >= 0) {
     const message = JSON.parse(buffer.slice(0, boundary)); buffer = buffer.slice(boundary + 1);
     if (message.method === "Runtime.exceptionThrown") runtimeErrors.push(message.params.exceptionDetails.exception?.description || message.params.exceptionDetails.text);
-    if (message.method === "Fetch.requestPaused") void intercept(message.params).catch(error => interceptionErrors.push(error.message));
+    if (message.method === "Fetch.requestPaused") void intercept(message.params).catch(error => {
+      // Navigating away cancels reads still in flight, and Chrome then rejects
+      // the late mocked reply. A cancelled write would still be a failure.
+      if (error.message === "Invalid InterceptionId." && message.params.request.method === "GET") return;
+      interceptionErrors.push(`${message.params.request.method} ${message.params.request.url}: ${error.message}`);
+    });
     if (!message.id || !pending.has(message.id)) continue;
     const { resolve, reject, timer } = pending.get(message.id); pending.delete(message.id); clearTimeout(timer);
     if (message.error) reject(new Error(message.error.message)); else resolve(message.result);
