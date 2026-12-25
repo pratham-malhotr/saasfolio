@@ -34,10 +34,10 @@ export async function sendTransactionalEmail(message: { to: string; subject: str
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]!);
 
-function layout(title: string, paragraphs: string[], action?: { label: string; href: string }) {
+function layout(title: string, paragraphs: string[], action?: { label: string; href: string }, purpose = "submit a brand") {
   const body = paragraphs.map(paragraph => `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#27272a">${paragraph}</p>`).join("");
   const button = action ? `<p style="margin:22px 0"><a href="${escapeHtml(action.href)}" style="display:inline-block;padding:12px 20px;border-radius:8px;background:#c6ff3d;color:#0b1102;font-weight:700;text-decoration:none">${escapeHtml(action.label)}</a></p>` : "";
-  return `<!doctype html><html><body style="margin:0;padding:24px;background:#f4f4f5;font-family:Arial,sans-serif"><div style="max-width:560px;margin:0 auto;padding:28px;border-radius:12px;background:#ffffff"><p style="margin:0 0 18px;font-weight:700;font-size:18px">SaaS<span style="color:#5f8a00">Folio</span></p><h1 style="margin:0 0 16px;font-size:21px;color:#09090b">${escapeHtml(title)}</h1>${body}${button}<p style="margin:24px 0 0;font-size:12px;color:#71717a">You received this because this address was used to submit a brand to SaaSFolio. Reply to this email if you did not submit it.</p></div></body></html>`;
+  return `<!doctype html><html><body style="margin:0;padding:24px;background:#f4f4f5;font-family:Arial,sans-serif"><div style="max-width:560px;margin:0 auto;padding:28px;border-radius:12px;background:#ffffff"><p style="margin:0 0 18px;font-weight:700;font-size:18px">SaaS<span style="color:#5f8a00">Folio</span></p><h1 style="margin:0 0 16px;font-size:21px;color:#09090b">${escapeHtml(title)}</h1>${body}${button}<p style="margin:24px 0 0;font-size:12px;color:#71717a">You received this because this address was used to ${escapeHtml(purpose)} to SaaSFolio. Reply to this email if you did not submit it.</p></div></body></html>`;
 }
 
 export function brandReceivedEmail(input: { to: string; brand: string; receipt: string; dnsName: string; dnsValue: string }) {
@@ -77,4 +77,46 @@ export function brandApprovedEmail(input: { to: string; brand: string; receipt: 
     `Want more visibility? You can <a href="${escapeHtml(absoluteUrl("/brands/promote"))}">promote your listing</a> or submit a current offer.`,
   ], { label: "View your listing", href: listingUrl });
   return { to: input.to, subject, text, html, idempotencyKey: `brand-approved:${input.receipt}` };
+}
+
+type CodeEmail = { to: string; brand: string; code: string; receipt: string };
+const CODE_PURPOSE = "submit a discount code";
+const NOT_TESTED = "This is a check of a published page. It is not a checkout test, so the provider may still refuse the code.";
+
+function codeEmail(kind: string, input: CodeEmail, subject: string, title: string, lines: string[], action: { label: string; href: string }) {
+  const reference = `Submission reference: ${input.receipt}`;
+  return {
+    to: input.to, subject, text: [...lines, `${action.label}: ${action.href}`, reference].join("\n\n"),
+    html: layout(title, [...lines, reference].map(escapeHtml), action, CODE_PURPOSE), idempotencyKey: `code-${kind}:${input.receipt}`,
+  };
+}
+
+export function codeReceivedEmail(input: CodeEmail) {
+  return codeEmail("received", input, `We received your ${input.brand} code`, `We are checking ${input.code}`, [
+    `Thanks for submitting ${input.code} for ${input.brand}.`,
+    "The check is automatic. We look for the exact code on the provider's own pages or an established publisher's page, and repeat the check over the next few days if we cannot find it at first.",
+    "We email you when it is approved or declined. You can also look it up with this reference and your email address.",
+  ], { label: "Check your code", href: absoluteUrl("/submit/offer") });
+}
+
+export function codeApprovedEmail(input: CodeEmail & { path: string; evidenceHost: string }) {
+  return codeEmail("approved", input, `Your ${input.brand} code is now on SaaSFolio`, `${input.code} is approved`, [
+    `We found ${input.code} on ${input.evidenceHost} and added it to the ${input.brand} page. It can take up to an hour to appear.`,
+    NOT_TESTED,
+    "We check it again every day and remove it if the source no longer shows it. Links beside the code are SaaSFolio's own and may earn SaaSFolio a commission.",
+  ], { label: `View the ${input.brand} page`, href: absoluteUrl(input.path) });
+}
+
+export function codeDeclinedEmail(input: CodeEmail & { reason: string }) {
+  return codeEmail("declined", input, `Your ${input.brand} code was not added`, `${input.code} was not approved`, [
+    `We could not add ${input.code} for ${input.brand}.`, `Reason: ${input.reason}`,
+    "If the code is published on the provider's own site, you are welcome to submit it again with a link to that page.",
+  ], { label: "Submit another code", href: absoluteUrl("/submit/offer") });
+}
+
+export function codeWithdrawnEmail(input: CodeEmail & { reason: string }) {
+  return codeEmail("withdrawn", input, `Your ${input.brand} code was removed`, `${input.code} is no longer listed`, [
+    `We removed ${input.code} from the ${input.brand} page.`, `Reason: ${input.reason}`,
+    "If the provider publishes it again, you are welcome to resubmit it.",
+  ], { label: "Submit another code", href: absoluteUrl("/submit/offer") });
 }

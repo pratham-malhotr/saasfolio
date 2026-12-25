@@ -1,10 +1,12 @@
+import { after } from "next/server";
 import { email, failure, HttpError, json, readBody, text, website } from "@/lib/server/http";
 import { currentUser, enforceLimit, isSupabaseConfigured, publicUser, serviceClient } from "@/lib/server/supabase";
-import { verifyCodeLocally } from "@/lib/code-verification";
 import { saveLocalInquiry } from "@/lib/server/local-auth";
 import { getDealBySlug, getHistoricOfferToolSlug } from "@/lib/data/deals-data";
 import { getToolBySlug } from "@/lib/data/tools-data";
 import { readBrandSubmission } from "@/lib/server/brand-submission";
+import { publicReview, readCodeSubmission } from "@/lib/server/code-submission";
+import { assertCodeCapacity, reviewNewCode } from "@/lib/server/code-pipeline";
 import { brandDnsInstructions } from "@/lib/server/brand-verification";
 import { brandReceivedEmail, sendTransactionalEmail } from "@/lib/server/transactional-email";
 
@@ -25,6 +27,7 @@ export async function POST(request: Request) {
     let address: string;
     let payload: Record<string, unknown>;
     let submissionKey: string | undefined;
+    let codeSubmission: ReturnType<typeof readCodeSubmission> | undefined;
 
     if (kind === "contact") {
       address = email(data);
@@ -71,72 +74,8 @@ export async function POST(request: Request) {
           if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(submissionKey)) throw new HttpError(400, "The submission reference is invalid. Reload the form and try again.");
         }
       } else if (submissionType === "code") {
-        // Enforce: User MUST be logged in to submit a promo or referral code
-        if (!user) {
-          throw new HttpError(401, "You must be signed in to submit a promo or referral code.");
-        }
-        address = user.email || email(data, "founderEmail");
-
-        const toolName = text(data, "toolName", 2, 100);
-        const websiteUrl = website(data, "websiteUrl");
-        const code = text(data, "code", 1, 60).toUpperCase();
-        const codeTypeRaw = text(data, "codeType", 1, 30);
-        const codeType = ["coupon", "referral", "discount"].includes(codeTypeRaw)
-          ? (codeTypeRaw as "coupon" | "referral" | "discount")
-          : "coupon";
-        const discount = Number(data.discountPercentage || 0);
-        if (!Number.isFinite(discount) || discount < 0 || discount > 100) {
-          throw new HttpError(400, "Enter a discount between 0 and 100.");
-        }
-
-        const expiry = text(data, "expirationDate", 0, 10);
-        if (
-          expiry &&
-          (!/^\d{4}-\d{2}-\d{2}$/.test(expiry) ||
-            !Number.isFinite(Date.parse(expiry)) ||
-            Date.parse(`${expiry}T23:59:59Z`) <= Date.now())
-        ) {
-          throw new HttpError(400, "Choose a future expiry date or leave it blank.");
-        }
-
-        const verificationProof = website(data, "verificationProof");
-        const discountDescription = text(data, "discountDescription", 2, 300);
-        const terms = text(data, "terms", 0, 1000);
-
-        // Input checks inform editorial review; they never establish source or
-        // checkout verification and cannot publish an offer.
-        const verificationReport = verifyCodeLocally({
-          code,
-          codeType,
-          toolName,
-          websiteUrl,
-          discountPercentage: discount,
-          discountDescription,
-          expirationDate: expiry,
-        });
-
-        payload = {
-          submissionType: "code",
-          toolName,
-          websiteUrl,
-          code,
-          codeType,
-          discountPercentage: discount,
-          discountDescription,
-          terms,
-          expirationDate: expiry,
-          verificationProof,
-          verificationScore: verificationReport.score,
-          verificationStatus: verificationReport.status,
-          verificationBadge: verificationReport.recommendedBadge,
-          verificationSummary: verificationReport.summary,
-          preflightValid: verificationReport.valid,
-          reviewStatus: verificationReport.reviewStatus,
-          sourceChecked: verificationReport.sourceChecked,
-          checkoutTested: verificationReport.checkoutTested,
-          submittedBy: publicUser(user),
-          submittedAt: new Date().toISOString(),
-        };
+        codeSubmission = readCodeSubmission(data, user);
+        ({ address, payload } = codeSubmission);
       } else {
         address = user?.email || email(data, "founderEmail");
         payload = {
@@ -177,7 +116,8 @@ export async function POST(request: Request) {
       throw new HttpError(400, "Choose a valid form type.");
     }
 
-    await enforceLimit(request, `inquiry:${kind}`);
+    // Codes have their own bucket so they cannot use up the brand and contact forms' allowance.
+    await enforceLimit(request, codeSubmission ? "inquiry:code" : `inquiry:${kind}`, codeSubmission ? 10 : 5);
     const { submittedAt: submissionTimestamp, ...stablePayload } = payload;
     void submissionTimestamp;
     const fingerprint = submissionKey ? createHash("sha256").update(JSON.stringify({ address, payload: stablePayload })).digest("hex") : undefined;
@@ -195,9 +135,10 @@ export async function POST(request: Request) {
         if (payload.submissionType === "brand") await notifyBrandReceived(savedId, address, payload);
         return json({ id: savedId, message: "Your submission has been saved for review." }, 201);
       }
+      if (codeSubmission) await assertCodeCapacity(service, address, codeSubmission.brand.slug);
       const { data: record, error } = await service
         .from("inquiries")
-        .insert({ kind, email: address, payload })
+        .insert({ kind, email: address, payload, ...(codeSubmission?.review.decision === "declined" ? { status: "rejected" } : {}) })
         .select("id")
         .single();
 
@@ -208,6 +149,10 @@ export async function POST(request: Request) {
         );
       }
       recordId = record.id;
+      if (codeSubmission?.review.decision === "checking") {
+        // The response does not wait for the page checks. If this cannot run, the hourly review does.
+        try { after(() => reviewNewCode(recordId)); } catch { /* no request scope */ }
+      }
     } else {
       if (isSupabaseConfigured() && !process.env.SUPABASE_SERVICE_ROLE_KEY) {
         // A missing private-service key must not redirect cloud data to local storage.
@@ -217,6 +162,10 @@ export async function POST(request: Request) {
       recordId = localRecord.id;
     }
 
+    if (codeSubmission) return json({
+      id: recordId, review: publicReview(codeSubmission.review),
+      message: codeSubmission.review.decision === "declined" ? "Your code was saved but could not be accepted." : "Your code has been saved and is being checked automatically.",
+    }, 201);
     return json({ id: recordId, message: "Your submission has been saved for review." }, 201);
   } catch (error) {
     return failure(error);

@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
             SAASFOLIO PRIVACY POLICY
           </h1>
           <p className="font-mono text-xs text-zinc-500">
-            UPDATED: NOVEMBER 6, 2026
+            UPDATED: DECEMBER 26, 2026
           </p>
         </div>
 
@@ -66,6 +66,9 @@ export default function PrivacyPolicyPage() {
               </li>
               <li>
                 <strong className="text-zinc-200">Messages and Submissions:</strong> Contact and software-submission forms collect the details you enter when the online submission service is configured. Community and article drafts, comments and session feedback are browser-local previews and are not shared publicly by the current implementation.
+              </li>
+              <li>
+                <strong className="text-zinc-200">Discount Code Submissions:</strong> When you submit a discount code we store the code, its details and your email address, and check published web pages for the code automatically. If the check approves it, we publish the code, confirmed terms and the website where it was found. We do not publish your email address, your name or the link you gave us. We use the address to send you the decision and to look up your submission.
               </li>
               <li>
                 <strong className="text-zinc-200">Newsletter Subscription:</strong> If you opt-in to the Tuesday SaaS Brief, we securely store your email address for newsletter dispatch.
@@ -113,7 +116,7 @@ export default function PrivacyPolicyPage() {
               <span>How We Protect and Retain Data</span>
             </h2>
             <p>
-              The production site uses HTTPS. Account session cookies are configured as HttpOnly, SameSite=Lax, and Secure in production. Database access policies restrict saved items to their account owner, and the inquiry inbox requires administrator authorization. Supabase processes account and database information; Resend processes newsletter confirmation delivery. Contact and vendor submissions remain stored for operational review. Hosting and service providers also have their own data handling and retention policies.
+              The production site uses HTTPS. Account session cookies are configured as HttpOnly, SameSite=Lax, and Secure in production. Database access policies restrict saved items to their account owner, and the inquiry inbox requires administrator authorization. Supabase processes account and database information; Resend processes newsletter confirmations and emails about brand and discount code submissions. Contact, vendor and code submissions remain stored for operational review. Hosting and service providers also have their own data handling and retention policies.
             </p>
           </section>
 

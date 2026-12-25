@@ -20,6 +20,8 @@ import { SavingsCalculator } from "@/components/deals/SavingsCalculator";
 import { CouponCode } from "@/components/deals/CouponCode";
 import { OfferEvidenceDetails } from "@/components/deals/OfferEvidenceDetails";
 import { OfferReportLink } from "@/components/deals/OfferReportLink";
+import { CommunityCodes, ShareCodeLink } from "@/components/deals/CommunityCodes";
+import { getCommunityCodes } from "@/lib/server/community-codes";
 import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
@@ -63,7 +65,8 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   ].filter(group => group.offers.length > 0);
   const path = `/discounts/${tool.slug}`;
   const title = brandDiscountTitle(tool);
-  const faqs = getBrandDiscountFaqs(tool, offers);
+  const visitorCodes = await getCommunityCodes(tool.slug);
+  const faqs = getBrandDiscountFaqs(tool, offers, visitorCodes.length);
   const availableBrands = getIndexableDiscountBrands().filter(other => other.slug !== tool.slug);
   const related = [
     ...(guide?.relatedSlugs || []).flatMap(slug => availableBrands.filter(other => other.slug === slug)),
@@ -181,9 +184,10 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
 
             <section aria-labelledby="discount-summary-heading" className="discount-guide-summary">
               <h2 id="discount-summary-heading">Savings at a glance</h2>
-              <p id="discount-answer">{brandDiscountAnswer(tool, offers)}</p>
+              <p id="discount-answer">{brandDiscountAnswer(tool, offers, visitorCodes.length)}</p>
               <dl>
                 <div><dt>Recorded codes</dt><dd>{couponOffers.length}</dd></div>
+                {visitorCodes.length > 0 && <div><dt>Codes shared by visitors</dt><dd>{visitorCodes.length}</dd></div>}
                 <div><dt>Free plans and trials</dt><dd>{freeOptions.length}</dd></div>
                 {latestCheck && <div><dt>Latest source check</dt><dd><time dateTime={latestCheck}>{latestCheck.slice(0, 10)}</time></dd></div>}
               </dl>
@@ -206,7 +210,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         <dl id="discount-availability" aria-label={`${tool.name} discount availability`} className="grid gap-3 sm:grid-cols-3">
           <div className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 space-y-2">
             <dt className="text-xs font-mono uppercase tracking-wide text-zinc-500">Coupon & promo codes</dt>
-            <dd className="space-y-2"><p className="font-semibold text-white">{couponOffers.length ? `${couponOffers.length} sourced ${couponOffers.length === 1 ? "code" : "codes"}` : "No current code recorded"}</p><a href={couponOffers.length ? "#coupon-codes" : "#offer-sources"} className="inline-block text-sm text-[#C6FF3D] underline">{couponOffers.length ? "Read code terms" : "Where to check for codes"}</a></dd>
+            <dd className="space-y-2"><p className="font-semibold text-white">{couponOffers.length ? `${couponOffers.length} sourced ${couponOffers.length === 1 ? "code" : "codes"}` : visitorCodes.length ? `${visitorCodes.length} shared by visitors` : "No current code recorded"}</p><a href={couponOffers.length ? "#coupon-codes" : visitorCodes.length ? "#visitor-codes" : "#offer-sources"} className="inline-block text-sm text-[#C6FF3D] underline">{couponOffers.length || visitorCodes.length ? "Read code terms" : "Where to check for codes"}</a></dd>
           </div>
           <div className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 space-y-2">
             <dt className="text-xs font-mono uppercase tracking-wide text-zinc-500">Provider savings</dt>
@@ -260,6 +264,8 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           ))}
           </div>
         </section>)}
+        <CommunityCodes brand={tool.name} slug={tool.slug} codes={visitorCodes} />
+        <ShareCodeLink brand={tool.name} slug={tool.slug} />
       </section>
 
       <BrandSourcePanel tool={tool} />

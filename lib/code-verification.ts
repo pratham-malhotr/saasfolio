@@ -65,7 +65,7 @@ export const POPULAR_SAAS_BRANDS = [
 // inspect the catalog for duplicates, enqueue work, or attempt checkout.
 export function verifyCodeLocally(input: CodeVerificationInput): CodeVerificationResult {
   const code = typeof input.code === "string" ? input.code.trim() : "";
-  const formatPassed = code.length >= 3 && code.length <= 60 && /^[a-z0-9_-]+$/i.test(code);
+  const formatPassed = /^[a-z0-9][a-z0-9_-]{2,39}$/i.test(code);
   const url = normalizePublicHttpsUrl(input.websiteUrl);
   const name = typeof input.toolName === "string" ? input.toolName.trim() : "";
   const namePassed = name.length >= 2 && name.length <= 100 && !/[\u0000-\u001f]/.test(name);
@@ -78,7 +78,7 @@ export function verifyCodeLocally(input: CodeVerificationInput): CodeVerificatio
   const checks: VerificationCheck[] = [
     { id: "format", label: "Code format", passed: formatPassed, score: 0, detail: formatPassed
       ? "The supplied code uses the supported format. Its acceptance is untested."
-      : "Use 3–60 letters, numbers, hyphens or underscores, or describe a different code format for editorial review." },
+      : "Use 3–40 letters, numbers, hyphens or underscores, starting with a letter or number." },
     { id: "domain", label: "Website URL format", passed: Boolean(url), score: 0, detail: url
       ? `The supplied URL uses a public HTTPS hostname (${new URL(url).hostname}). No connection, ownership or source check was performed.`
       : "Provide a public HTTPS website URL without credentials or a private address." },
@@ -98,7 +98,7 @@ export function verifyCodeLocally(input: CodeVerificationInput): CodeVerificatio
     valid,
     score: 0,
     status: valid ? "pending_review" : "needs_changes",
-    statusLabel: valid ? "Ready for editorial review" : "Submission details need changes",
+    statusLabel: valid ? "Ready for the automatic source check" : "Submission details need changes",
     recommendedBadge: "UNREVIEWED SUBMISSION",
     reviewStatus: "pending",
     sourceChecked: false,
@@ -112,7 +112,7 @@ export function verifyCodeLocally(input: CodeVerificationInput): CodeVerificatio
     checks,
     timestamp: new Date().toISOString(),
     summary: valid
-      ? "Input checks passed. Submit the details for editorial review. The source has not been checked and the code has not been tested at checkout."
+      ? "Input checks passed. Submit the code for its automatic source check. The source has not been checked yet and the code has not been tested at checkout."
       : "Review the highlighted input details before submitting. No source verification or checkout test has been performed.",
   };
 }
