@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { getAffiliateProgram, isPartnerBrand } from "@/lib/data/affiliate-links";
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
 import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, organizationId, editorId } from "@/lib/structured-data";
-import { offerLabel } from "@/lib/offer-links";
+import { offerLabel, cartTestNote } from "@/lib/offer-links";
 import { offerAnchorId } from "@/lib/canonical-pages";
 import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import { getComparisonHref, getToolHref } from "@/lib/catalog-links";
@@ -22,6 +22,7 @@ import { OfferEvidenceDetails } from "@/components/deals/OfferEvidenceDetails";
 import { OfferReportLink } from "@/components/deals/OfferReportLink";
 import { CommunityCodes, ShareCodeLink } from "@/components/deals/CommunityCodes";
 import { getCommunityCodes } from "@/lib/server/community-codes";
+import { codeReports, getCodeFeedback } from "@/lib/server/code-feedback";
 import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
@@ -65,7 +66,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   ].filter(group => group.offers.length > 0);
   const path = `/discounts/${tool.slug}`;
   const title = brandDiscountTitle(tool);
-  const visitorCodes = await getCommunityCodes(tool.slug);
+  const [visitorCodes, feedback] = await Promise.all([getCommunityCodes(tool.slug), getCodeFeedback(tool.slug)]);
   const faqs = getBrandDiscountFaqs(tool, offers, visitorCodes.length);
   const availableBrands = getIndexableDiscountBrands().filter(other => other.slug !== tool.slug);
   const related = [
@@ -169,7 +170,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               {partner ? <>
                 {partnerCode && <div className="discount-partner-code" data-partner-code="">
                   <p>SaaSFolio partner code for {tool.name}</p>
-                  <CouponCode code={partnerCode} note={`Partner code supplied through ${tool.name}'s affiliate program. Enter it at ${tool.name} checkout; the provider confirms the discount before you pay.`} />
+                  <CouponCode code={partnerCode} toolSlug={tool.slug} reports={codeReports(feedback, partnerCode)} note={`Partner code supplied through ${tool.name}'s affiliate program. Enter it at ${tool.name} checkout; the provider confirms the discount before you pay.`} />
                 </div>}
                 <div className="discount-guide-actions">
                   <a href={pricingHref} target="_blank" rel={pricingRel} className="market-button market-button-primary" data-partner-link="">Get {tool.name} via our partner link <ArrowUpRight size={16} aria-hidden="true" /></a>
@@ -252,7 +253,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               <h4 className="font-display text-xl font-bold text-white">{offer.title}</h4>
               {offer.code && <div className="space-y-3 rounded-xl border border-white/10 bg-black/30 p-4">
                 <p className="text-xs font-mono text-zinc-400">Reported coupon code</p>
-                <CouponCode key={`${offer.slug}:${offer.code}`} code={offer.code} />
+                <CouponCode key={`${offer.slug}:${offer.code}`} code={offer.code} toolSlug={tool.slug} reports={codeReports(feedback, offer.code)} note={cartTestNote(offer)} />
               </div>}
               <p className="text-sm text-zinc-300 leading-relaxed">{offer.terms}</p>
               <OfferEvidenceDetails deal={offer} />
@@ -264,7 +265,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
           ))}
           </div>
         </section>)}
-        <CommunityCodes brand={tool.name} slug={tool.slug} codes={visitorCodes} />
+        <CommunityCodes brand={tool.name} slug={tool.slug} codes={visitorCodes} feedback={feedback} />
         <ShareCodeLink brand={tool.name} slug={tool.slug} />
       </section>
 
@@ -371,7 +372,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
       </section>
 
       <aside className="border-t border-white/10 pt-6 text-sm text-zinc-400 space-y-3">
-        <p>Sources are attributed on each listing. Offers leave the current catalog when their source check becomes older than 14 days or a published expiry passes. Coupon acceptance is not checkout tested.</p>
+        <p>Sources are attributed on each listing. Offers leave the current catalog when their source check becomes older than 14 days or a published expiry passes. Unless a listing shows a dated cart test, its coupon is not checkout tested.</p>
         <p>SaaSFolio is independent of {tool.name}. Some provider links may earn a commission; a referral does not by itself establish a discount. <Link href="/affiliate-disclosure" className="underline">Affiliate disclosure</Link> · <Link href="/contact" className="underline">Report an incorrect offer</Link></p>
       </aside>
 

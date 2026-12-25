@@ -53,6 +53,19 @@ Each review reads at most eight pages, plus robots.txt, one second apart per hos
 
 When Supabase is unavailable, submissions return 503, `getCommunityCodes` returns the last good list or an empty one, and pages render normally.
 
+## "Did this code work?" reports
+
+Every displayed code has "Worked" and "Didn't work" buttons (`components/deals/CodeFeedback.tsx`, inside `CouponCode`). `POST /api/codes/feedback` accepts a vote only for a code currently listed for that brand; anything else gets one 404. Server code: `lib/server/code-feedback.ts`.
+
+- **Storage:** private `inquiries` rows with `payload.submissionType = code-feedback`, `status = resolved` and a fixed placeholder email. There is one row per brand, code and UTC day, holding two totals, written by compare-and-set. The row id is derived from brand, code and day, so simultaneous first votes cannot create two rows. No visitor detail is stored.
+- **Inbox:** these rows have a fixed `created_at` in 2000, so they sort after every real inquiry, and `/api/admin/inquiries` leaves them out.
+- **Display:** totals for the last 30 UTC days, from 3 reports. From 5 reports with more failures than successes, a caution line is added. Votes never remove, reorder or approve a code and never enter structured data, because they are anonymous and can be abused. Do not add success rates.
+- **Where totals show:** `/discounts/<brand>` and `/tools/<brand>`, updated at the hourly revalidation. Other places that show a code (offer pages, collections, search, articles) offer the buttons only.
+- **Limits:** 30 votes per 10 minutes per client. One vote per code per browser is a local storage courtesy, not a security control. Without `TRUSTED_CLIENT_IP_HEADER`, all visitors share one bucket.
+- **Discarding abuse:** set that day's row to `rejected` in Supabase; it is then ignored, including later votes that day.
+- **Outage:** voting returns 503 and the buttons say so. Pages show no totals and render normally.
+- **Retention:** rows older than 30 days are unused. The optional inquiry retention in `platform_maintenance` removes them.
+
 ## Limits
 
 - Pages that render codes only with JavaScript, or only in a copy button's attribute, cannot confirm a code.
@@ -60,7 +73,7 @@ When Supabase is unavailable, submissions return 503, `getCommunityCodes` return
 - The lists of publisher and customer-page hosts need review when brands are added.
 - The scheduler cannot refresh a page on demand, so changes it makes appear at the page's hourly revalidation.
 
-Tests: `node --test scripts/code-review.test.mjs scripts/community-codes.test.mjs`.
+Tests: `node --test scripts/code-review.test.mjs scripts/community-codes.test.mjs scripts/code-feedback.test.mjs`.
 
 ## Search
 

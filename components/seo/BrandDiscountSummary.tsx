@@ -1,3 +1,4 @@
+import { codeTestingSummary } from "@/lib/offer-links";
 import Link from "next/link";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import { brandSavingsSummary, getBrandDiscountData, visitorCodesNote } from "@/lib/brand-discounts";
@@ -11,7 +12,7 @@ export function BrandDiscountSummary({ tool, deals, visitorCodes = 0 }: { tool: 
     <h2 className="font-display text-xl font-bold text-white">{tool.name} discounts & coupon availability</h2>
     {guidePath && <p className="text-sm font-semibold text-[#C6FF3D]">{brandSavingsSummary(tool, deals)}</p>}
     <p className="text-sm text-zinc-400 leading-relaxed">{codes.length
-      ? `${codes.length} sourced ${tool.name} ${codes.length === 1 ? "coupon is" : "coupons are"} recorded. Review each source, eligible plan, and renewal terms. Codes have not been checkout tested.`
+      ? `${codes.length} sourced ${tool.name} ${codes.length === 1 ? "coupon is" : "coupons are"} recorded. Review each source, eligible plan, and renewal terms. ${codeTestingSummary(codes)}`
       : `${visitorCodes ? visitorCodesNote(tool, visitorCodes) : `No current ${tool.name} discount code is recorded.`} ${offers.length ? "Listed promotions, free plans or trials are separate from a coupon code." : "Use the official pricing link for available plans and promotions."} An affiliate link alone does not apply a discount.`}</p>
     {guidePath && <>
       <Link href={guidePath} className="inline-block text-sm font-semibold text-[#C6FF3D] underline">{tool.name} discounts, offer terms & savings guide →</Link>

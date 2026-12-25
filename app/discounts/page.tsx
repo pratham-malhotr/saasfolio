@@ -78,7 +78,7 @@ export default function BrandDiscountsPage() {
       <h2 className="font-display text-2xl font-bold text-white">SaaS discount questions</h2>
       {[
         { question: "Can I save on SaaS without a promo code?", answer: "Some providers offer annual billing savings, team pricing or eligible bundles without a coupon. Compare these with the plan and commitment you need. The brand guide lists sourced options and links to the provider’s terms." },
-        { question: "Are the coupon codes checkout tested?", answer: "Current listings identify their sources and check dates. Codes have not been checkout tested, and the provider decides whether your account, plan and billing period qualify. Confirm the total before paying." },
+        { question: "Are the coupon codes checkout tested?", answer: "Current listings identify their sources and check dates. Some codes were applied in a guest cart, and those listings show the plan, totals and date. The others have not been checkout tested. The provider decides whether your account, plan and billing period qualify. Confirm the total before paying." },
         { question: "How do I find the best discount for a software brand?", answer: "Open the matching brand guide and compare eligible options for the same plan, usage and billing period. Include add-ons, any access fee and the renewal cost. The biggest advertised percentage may not produce the lowest total for your account." },
       ].map(faq => <details key={faq.question} className="rounded-2xl border border-white/10 bg-[#09090C] p-5">
         <summary className="cursor-pointer font-semibold text-white">{faq.question}</summary>

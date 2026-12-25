@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
+import { CodeFeedback, type CodeReports } from "@/components/deals/CodeFeedback";
 import { trackProductEvent } from "@/lib/client-analytics";
 
-export function CouponCode({ code, note = "This code is source-reported; acceptance has not been tested at checkout." }: { code: string; note?: string }) {
+export function CouponCode({ code, toolSlug, reports, note = "This code is source-reported; acceptance has not been tested at checkout." }: { code: string; toolSlug: string; reports?: CodeReports; note?: string }) {
   const [status, setStatus] = useState<"idle" | "copied" | "manual">("idle");
   async function copy() {
     try {
@@ -22,5 +23,6 @@ export function CouponCode({ code, note = "This code is source-reported; accepta
       </button>
     </div>
     <p role="status" className="text-sm text-zinc-400"><span key={status} className={status === "idle" ? undefined : "market-copy-feedback"}>{status === "copied" ? "Code copied. Paste it at the provider’s checkout and confirm the final price." : status === "manual" ? "Clipboard access is unavailable. Select the code above and copy it manually." : note}</span></p>
+    <CodeFeedback toolSlug={toolSlug} code={code} reports={reports} />
   </div>;
 }

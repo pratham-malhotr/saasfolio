@@ -31,8 +31,29 @@ export function offerLabel(deal: Pick<SaaSDeal, "discountPercentage" | "discount
   return "VIEW OFFER";
 }
 
-export function offerStatus(deal: Pick<SaaSDeal, "checkedAt" | "sourceKind" | "dealType">): string {
+const CART_TEST_DAYS = 60;
+/** The recorded cart test while it is recent enough to mention. */
+export function currentCartTest(deal: Pick<SaaSDeal, "cartTest">, now = Date.now()) {
+  const age = deal.cartTest ? now - Date.parse(`${deal.cartTest.date}T00:00:00Z`) : NaN;
+  return age >= 0 && age <= CART_TEST_DAYS * 86_400_000 ? deal.cartTest : undefined;
+}
+
+export function cartTestNote(deal: Pick<SaaSDeal, "cartTest">): string | undefined {
+  const test = currentCartTest(deal);
+  return test && `Tested in a guest cart on ${test.date}: ${test.plan} went from ${test.before} to ${test.after}. ${test.note ? `${test.note} ` : ""}We did not complete a purchase.`;
+}
+
+/** One honest sentence about testing for a group of codes. */
+export function codeTestingSummary(deals: Pick<SaaSDeal, "cartTest">[]): string {
+  const tested = deals.filter(deal => currentCartTest(deal)).length;
+  if (!tested) return "Acceptance has not been tested at checkout.";
+  if (tested === deals.length) return `${tested === 1 ? "It was" : "They were"} accepted in our guest-cart test; the purchase itself was not tested at checkout.`;
+  return `${tested} of them ${tested === 1 ? "was" : "were"} accepted in our guest-cart test; the others have not been tested at checkout.`;
+}
+
+export function offerStatus(deal: Pick<SaaSDeal, "checkedAt" | "sourceKind" | "dealType" | "cartTest">): string {
   if (!deal.checkedAt || deal.dealType === "pricing") return "Check current vendor terms";
+  if (currentCartTest(deal)) return `${deal.sourceKind === "coupon-site" ? "Reported by coupon source" : "Vendor source checked"}; accepted in our cart test`;
   if (deal.sourceKind === "coupon-site") return "Reported by coupon source; not checkout tested";
   return deal.sourceKind === "vendor" ? "Vendor source checked; not checkout tested" : "Recorded source check; not checkout tested";
 }

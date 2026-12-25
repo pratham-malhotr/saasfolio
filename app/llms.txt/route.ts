@@ -22,7 +22,7 @@ export function GET() {
     "",
     `> ${SITE_DESCRIPTION}`,
     "",
-    "SaaSFolio lists software discounts, coupon codes, free trials and startup, student and nonprofit programs. Every offer names its source (the provider's own page or a coupon publisher) and the date the source was last checked. Offers older than 14 days, or past a published expiry, are removed automatically. Offers are source-checked, not tested at checkout: always confirm the final price with the provider.",
+    "SaaSFolio lists software discounts, coupon codes, free trials and startup, student and nonprofit programs. Every offer names its source (the provider's own page or a coupon publisher) and the date the source was last checked. Offers older than 14 days, or past a published expiry, are removed automatically. Offers are source-checked. Codes with a dated cart test were accepted in a guest cart; the rest are not tested at checkout. Always confirm the final price with the provider.",
     "",
     `Guides are written and edited by ${EDITOR.name}, ${EDITOR.role} (${absoluteUrl(EDITOR_PATH)}). Editorial policy: ${absoluteUrl("/editorial-policy")}. Corrections: ${absoluteUrl("/contact")}.`,
     "",

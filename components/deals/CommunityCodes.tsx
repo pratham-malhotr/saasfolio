@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { CouponCode } from "@/components/deals/CouponCode";
+import { codeReports, type CodeFeedbackCounts } from "@/lib/server/code-feedback";
 import { communityCodeHref, type CommunityCode } from "@/lib/community-codes";
 
 const readableDate = (value: string) => {
@@ -9,7 +10,7 @@ const readableDate = (value: string) => {
 };
 
 /** Visitor-submitted codes listed by the automated review. */
-export function CommunityCodes({ brand, slug, codes, heading: Heading = "h3" }: { brand: string; slug: string; codes: CommunityCode[]; heading?: "h2" | "h3" }) {
+export function CommunityCodes({ brand, slug, codes, feedback, heading: Heading = "h3" }: { brand: string; slug: string; codes: CommunityCode[]; feedback: CodeFeedbackCounts; heading?: "h2" | "h3" }) {
   if (!codes.length) return null;
   const CardHeading = Heading === "h2" ? "h3" : "h4";
   return <section id="visitor-codes" className="space-y-4 scroll-mt-28" aria-labelledby="visitor-codes-heading">
@@ -19,7 +20,7 @@ export function CommunityCodes({ brand, slug, codes, heading: Heading = "h3" }: 
       {codes.map(item => <div key={item.id} data-visitor-code="" className="min-w-0 space-y-4 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-6">
         <CardHeading className="break-words font-display text-lg font-bold text-white">{item.summary}</CardHeading>
         <div className="rounded-xl border border-white/10 bg-black/30 p-4">
-          <CouponCode code={item.code} note={`Confirm the final price at ${brand} checkout before you pay.`} />
+          <CouponCode code={item.code} toolSlug={item.toolSlug} reports={codeReports(feedback, item.code)} note={`Confirm the final price at ${brand} checkout before you pay.`} />
         </div>
         {item.terms && <p className="break-words text-sm leading-relaxed text-zinc-300">{item.terms}</p>}
         <p className="text-sm text-zinc-400">{item.expirationDate ? <>Expires <time dateTime={item.expirationDate}>{readableDate(item.expirationDate)}</time></> : "No expiry date given"}</p>

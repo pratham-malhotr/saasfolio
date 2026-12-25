@@ -106,7 +106,14 @@
       "TECHRADAR",
       "10%"
     ],
-    "terms": "TechRadar reports this code; SaaSFolio has not tested it at checkout. Product, term, and regional restrictions may apply. Confirm the discount at the vendor before purchasing."
+    "terms": "TechRadar reports this code. Product, term, and regional restrictions may apply. Confirm the discount at the vendor before purchasing.",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Premium, 48 months",
+      "before": "$169.35",
+      "after": "$152.42",
+      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+    }
   },
   {
     "slug": "hostinger-couponspage-code",
@@ -122,7 +129,14 @@
       "COUPONSPAGE",
       "coupon applied"
     ],
-    "terms": "Vendor-published code for selected hosting plans. Displayed monthly prices may require a 48-month upfront payment. Eligibility, regional prices, and renewal rates differ by plan. Not checkout tested."
+    "terms": "Vendor-published code for selected hosting plans. Displayed monthly prices may require a 48-month upfront payment. Eligibility, regional prices, and renewal rates differ by plan.",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Premium, 48 months",
+      "before": "$169.35",
+      "after": "$160.88",
+      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+    }
   },
   {
     "slug": "namecheap-october-email-code",
@@ -740,8 +754,15 @@
       "50% off a new license",
       "brand new license"
     ],
-    "terms": "Applies to a brand-new WPForms license. Compare the same plan with introductory pricing already displayed; stacking is not assumed. Website limits and paid features depend on the license. Pricing states renewals are at full price. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-    "code": "SAVE50"
+    "terms": "Applies to a brand-new WPForms license. Compare the same plan with introductory pricing already displayed; stacking is not assumed. Website limits and paid features depend on the license. Pricing states renewals are at full price. Confirm the accepted invoice and current terms before purchasing.",
+    "code": "SAVE50",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Plus, annual",
+      "before": "$199.00",
+      "after": "$99.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
   },
   {
     "slug": "monsterinsights-official-intro-code",
@@ -760,22 +781,6 @@
     "code": "INTRO50"
   },
   {
-    "slug": "seedprod-official-intro-code",
-    "toolSlug": "seedprod",
-    "title": "SeedProd: official 50% license code",
-    "dealType": "coupon",
-    "discountPercentage": 50,
-    "sourceKind": "vendor",
-    "sourceUrl": "https://www.seedprod.com/seedprod-coupon-code/",
-    "destinationUrl": "https://www.seedprod.com/pricing/",
-    "evidence": [
-      "SAVE50",
-      "50% off any of our plans"
-    ],
-    "terms": "Compare the eligible license with the displayed introductory offer. Theme building, integrations and website allowances depend on the package. The reviewed pricing states renewals are at full price; no stacking is assumed. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-    "code": "SAVE50"
-  },
-  {
     "slug": "duplicator-official-license-code",
     "toolSlug": "duplicator",
     "title": "Duplicator: official 50% license code",
@@ -788,8 +793,15 @@
       "SAVE50",
       "50% off any of our plans"
     ],
-    "terms": "Official license coupon. Match the package, supported storage destinations and site allowance. Separate cloud products and storage-provider charges may apply. Do not assume eligibility for personalized recovery promotions or stacked savings. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-    "code": "SAVE50"
+    "terms": "Official license coupon. Match the package, supported storage destinations and site allowance. Separate cloud products and storage-provider charges may apply. Do not assume eligibility for personalized recovery promotions or stacked savings. Confirm the accepted invoice and current terms before purchasing.",
+    "code": "SAVE50",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Basic, annual",
+      "before": "$99.00",
+      "after": "$49.50",
+      "note": "The pricing button for Basic gave only 30% off, so type the code there. Plus, Pro and Elite buttons already include it."
+    }
   },
   {
     "slug": "wp-mail-smtp-official-dollar-code",
@@ -804,8 +816,15 @@
       "SAVE50",
       "$50 off any of our plans"
     ],
-    "terms": "The coupon body describes a fixed US$50 reduction, not 50% off. Confirm the selected package, introductory invoice and normal renewal. Sending-provider charges and setup scope remain separate; stacking is not assumed. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-    "code": "SAVE50"
+    "terms": "The coupon body describes a fixed US$50 reduction, not 50% off. Confirm the selected package, introductory invoice and normal renewal. Sending-provider charges and setup scope remain separate; stacking is not assumed. Confirm the accepted invoice and current terms before purchasing.",
+    "code": "SAVE50",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Annual license",
+      "before": "$149.00",
+      "after": "$99.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
   },
   {
     "slug": "aioseo-first-year-published-offer",
@@ -1021,8 +1040,14 @@
       "PERFMATTERS",
       "10% off"
     ],
-    "terms": "Check the selected license and current accepted offer. The direct collector was blocked during research; no current card is published unless this source can actually be checked. Renewal and stacking require their own terms. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-    "code": "PERFMATTERS"
+    "terms": "Check the selected license and current accepted offer. Renewal and stacking require their own terms. Confirm the accepted invoice and current terms before purchasing.",
+    "code": "PERFMATTERS",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "1 site, annual",
+      "before": "$24.95",
+      "after": "$22.45"
+    }
   },
   {
     "slug": "typingmind-client-license-offer",
@@ -1227,5 +1252,89 @@
       "December 4"
     ],
     "terms": "Snov.io's pricing page lists the code BLACKFRIDAY for 50% off during its Black Friday sale, which it says ends December 4. Apply it at checkout on an eligible plan and billing period and confirm the discounted total and renewal price. Source reviewed; checkout has not been tested."
+  },
+  {
+    "slug": "fluent-forms-official-surprise-code",
+    "toolSlug": "fluent-forms",
+    "title": "Fluent Forms: official 30% coupon code",
+    "dealType": "coupon",
+    "code": "FLUENTSURPRISE30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://fluentforms.com/coupons/",
+    "destinationUrl": "https://fluentforms.com/coupons/",
+    "evidence": [
+      "FLUENTSURPRISE30",
+      "30% off"
+    ],
+    "terms": "Published on the Fluent Forms coupon page as a flat 30% off. On annual licenses it reduced the first year only. Confirm the renewal price before paying.",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "5 sites, annual",
+      "before": "$159.00",
+      "after": "$111.30"
+    }
+  },
+  {
+    "slug": "hostinger-gizmodo-reported-code",
+    "toolSlug": "hostinger",
+    "title": "Gizmodo's reported Hostinger discount code",
+    "dealType": "coupon",
+    "code": "GIZMODO",
+    "discountPercentage": 0,
+    "sourceKind": "coupon-site",
+    "sourceUrl": "https://gizmodo.com/best-web-hosting/hostinger/coupon",
+    "destinationUrl": "https://www.hostinger.com/pricing",
+    "evidence": [
+      "GIZMODO",
+      "10% off any Hostinger plan"
+    ],
+    "terms": "Gizmodo reports 10% off any plan. Our cart showed about 15% off 48-month Premium and Unlimited, so check your own total. Hosting renews at a higher price after the first term.",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Premium, 48 months",
+      "before": "$169.35",
+      "after": "$143.95",
+      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+    }
+  },
+  {
+    "slug": "aioseo-official-license-code",
+    "toolSlug": "aioseo",
+    "title": "All in One SEO: official 50% license code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://aioseo.com/aioseo-coupon-code/",
+    "destinationUrl": "https://aioseo.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "50% off any of our plans"
+    ],
+    "terms": "The official coupon page gives 50% off any plan. Confirm the site allowance and the full renewal price before paying.",
+    "cartTest": {
+      "date": "2026-12-25",
+      "plan": "Pro, annual",
+      "before": "₹24,000",
+      "after": "₹12,000",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "squarespace-official-annual-code",
+    "toolSlug": "squarespace",
+    "title": "Squarespace: official 10% code for annual website plans",
+    "dealType": "coupon",
+    "code": "GIMME10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.squarespace.com/coupons",
+    "destinationUrl": "https://www.squarespace.com/coupons",
+    "evidence": [
+      "GIMME10",
+      "10% off an annual website plan"
+    ],
+    "terms": "Squarespace publishes this code for 10% off an annual website plan, on a first purchase only. Checkout has not been tested. Confirm the renewal price before paying."
   }
 ]
