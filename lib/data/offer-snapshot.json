@@ -1,18 +1,5 @@
 {
   "sources": {
-    "discovered:pabbly-connect-code-savebig": {
-      "toolSlug": "pabbly-connect",
-      "url": "https://www.pabbly.com",
-      "kind": "vendor",
-      "status": "ok",
-      "checkedAt": "2026-12-25T19:17:01.299Z",
-      "failureCount": 0,
-      "nextAttemptAt": null,
-      "httpStatus": 200,
-      "changedAt": "2026-12-25T19:17:01.299Z",
-      "contentHash": "79e57f56a1760972d2282c97f020ae897275b20fe66bbe36a02abc1ad20bcb5b",
-      "error": null
-    },
     "discovered:reclaim-ai-code-meetings": {
       "toolSlug": "reclaim-ai",
       "url": "https://reclaim.ai",
@@ -16345,22 +16332,6 @@
       "checkedAt": "2026-12-25T11:34:12.862Z",
       "updatedAt": "2026-12-16T00:25:20.656Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
-    },
-    {
-      "slug": "pabbly-connect-code-savebig",
-      "toolSlug": "pabbly-connect",
-      "code": "SAVEBIG",
-      "dealType": "coupon",
-      "discountPercentage": 0,
-      "title": "Pabbly Connect: discount code from its official site",
-      "sourceKind": "vendor",
-      "sourceUrl": "https://www.pabbly.com/",
-      "destinationUrl": "https://www.pabbly.com/",
-      "sourceKey": "discovered:pabbly-connect-code-savebig",
-      "evidence": "🎉 DON'T MISS OUT - Save Big with 5% Discount on Pabbly Plus! Code: SAVEBIG",
-      "checkedAt": "2026-12-25T19:17:01.299Z",
-      "updatedAt": "2026-12-25T19:17:01.299Z",
-      "terms": "Pabbly Connect publishes this code on its own site: “🎉 DON'T MISS OUT - Save Big with 5% Discount on Pabbly Plus! Code: SAVEBIG” Eligible plans, billing periods, new-customer limits and renewal prices are set by Pabbly Connect. The page was checked automatically; the code has not been tested at checkout."
     },
     {
       "slug": "pabbly-connect-free-plan",

@@ -35,6 +35,7 @@ for (const offer of read("reviewed-offers.json")) {
 // Codes found automatically: official page, no partner brand, no editorial duplicate.
 const discovered = read("discovered-codes.json");
 const { TOOLS_DATA } = loadCatalogModule("lib/data/tools-data.ts");
+const { hasPublishedToolProfile } = loadCatalogModule("lib/published-catalog.ts");
 const availableTools = new Map(TOOLS_DATA.filter(tool => tool.providerStatus !== "unavailable").map(tool => [tool.slug, tool]));
 const partners = new Set(Object.keys(loadCatalogModule("lib/data/affiliate-links.ts").AFFILIATE_PROGRAMS));
 const excluded = read("excluded-codes.json");
@@ -43,6 +44,7 @@ assert.equal(discovered.version, 1, "Discovered codes: known file version");
 assert.equal(new Set(discovered.offers.map(offer => offer.slug)).size, discovered.offers.length, "Discovered offer slugs are unique");
 for (const offer of discovered.offers) {
   const tool = availableTools.get(offer.toolSlug);
+  assert.ok(hasPublishedToolProfile(offer.toolSlug), `${offer.slug}: brand has a public page`);
   assert.ok(tool && !partners.has(offer.toolSlug), `${offer.slug}: available brand without a referral program`);
   assert.equal(offer.slug, discoveredSlug(offer.toolSlug, offer.code), `${offer.slug}: stable slug`);
   assert.equal(rejectedToken(offer.code), undefined, `${offer.slug}: a real code, not a word or placeholder`);

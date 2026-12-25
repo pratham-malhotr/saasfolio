@@ -27,7 +27,9 @@ const started = Date.now();
 const { TOOLS_DATA, getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
 const { AFFILIATE_PROGRAMS } = loadCatalogModule("lib/data/affiliate-links.ts");
 const partners = new Set(Object.keys(AFFILIATE_PROGRAMS));
-const available = TOOLS_DATA.filter(tool => tool.providerStatus !== "unavailable");
+// Only brands with a public SaaSFolio page: elsewhere a code would have nowhere to be read.
+const { hasPublishedToolProfile } = loadCatalogModule("lib/published-catalog.ts");
+const available = TOOLS_DATA.filter(tool => tool.providerStatus !== "unavailable" && hasPublishedToolProfile(tool.slug));
 const reviewed = await read("reviewed-offers.json");
 const managedOffers = validateManagedCatalog(await read("managed-catalog.json")).entries.filter(entry => entry.kind === "offer");
 const rules = { reviewed, managedOffers, excluded: await read("excluded-codes.json"), partners, available: new Set(available.map(tool => tool.slug)) };

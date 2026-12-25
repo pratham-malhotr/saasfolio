@@ -78,8 +78,7 @@ for (const card of renderedListings) {
 }
 const { getAllDeals } = loadCatalogModule("lib/data/deals-data.ts");
 const offers = getAllDeals();
-// Listings have no SaaSFolio page to read a code on, so their cards state none.
-for (const brand of profiles) assert.equal(brand.codeCount, offers.filter(offer => offer.toolSlug === brand.slug && offer.code).length);
+for (const brand of brands) assert.equal(brand.codeCount, offers.filter(offer => offer.toolSlug === brand.slug && offer.code).length);
 
 const reported = offers.find(offer => offer.code) || offers[0];
 const report = await page(`/contact?offer=${reported.slug}`);

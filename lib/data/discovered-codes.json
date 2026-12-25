@@ -1,7 +1,6 @@
 {
   "version": 1,
   "offers": [
-    {"slug":"pabbly-connect-code-savebig","toolSlug":"pabbly-connect","code":"SAVEBIG","discountPercentage":0,"sourceUrl":"https://www.pabbly.com","evidence":"🎉 DON'T MISS OUT - Save Big with 5% Discount on Pabbly Plus! Code: SAVEBIG","foundAt":"2026-12-25"},
     {"slug":"reclaim-ai-code-meetings","toolSlug":"reclaim-ai","code":"MEETINGS","discountPercentage":20,"sourceUrl":"https://reclaim.ai","evidence":"20% off with code MEETINGS","foundAt":"2026-12-25"}
   ],
   "scans": {
