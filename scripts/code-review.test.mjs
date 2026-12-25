@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { candidatePages, classifySource, confirmedTerms, decideApproved, decidePending, definiteFailure, findCode, hasDisallowedText, readPage, reviewSources, validCodeFormat, DAY, HOUR, MAX_PAGES } from "../lib/server/code-review.mjs";
+import { candidatePages, classifySource, codeShaped, confirmedTerms, decideApproved, decidePending, definiteFailure, findCode, hasDisallowedText, readPage, reviewSources, validCodeFormat, DAY, HOUR, MAX_PAGES } from "../lib/server/code-review.mjs";
 
 const now = Date.parse("2026-12-26T12:00:00Z");
 const brand = { brand: "Example Studio", website: "https://www.example.com/", pricingUrl: "https://www.example.com/pricing" };
@@ -222,4 +222,13 @@ test("a partner-brand code nobody confirms is listed as unconfirmed, then confir
   assert.equal(decideApproved(live, { outcome: "expired" }, { brand: "Example Studio", now: now + DAY }).decision, "withdrawn");
   const found = { outcome: "found", evidence: "provider-page", evidenceHost: "example.com", evidenceUrl: "https://example.com/", discountPercentage: 20, expirationDate: "", pageText: "" };
   assert.equal(decideApproved(live, found, { brand: "Example Studio", now: now + DAY }).evidence, "provider-page");
+});
+
+test("unconfirmed listing stays closed to phrases, disguised words and codes once seen expired", () => {
+  assert.ok(codeShaped("FRIEND-20")); assert.ok(!codeShaped("this-site-is-bad")); assert.ok(!codeShaped("X".repeat(21)));
+  const input = { brand: "Example Studio", listedCodes: [], now };
+  assert.match(definiteFailure({ ...input, code: "5h1t-20" }), /cannot be published/); assert.equal(definiteFailure({ ...input, code: "SCRAPE20" }), undefined);
+  const partner = { brand: "Example Studio", listUnconfirmed: true, now };
+  const seen = decidePending({ attempts: 1 }, { outcome: "expired" }, partner);
+  assert.equal(decidePending({ ...seen, attempts: 2 }, { outcome: "blocked" }, partner).decision, "checking");
 });

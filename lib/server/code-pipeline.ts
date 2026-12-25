@@ -3,7 +3,7 @@ import { revalidatePath } from "next/cache";
 import type { CodeReviewStatus } from "@/lib/community-codes";
 import { hasBrandDiscountPage } from "@/lib/brand-discounts";
 import { getAllTools } from "@/lib/data/tools-data";
-import { DAY, MAX_ATTEMPTS, MAX_UNCONFIRMED, decideApproved, decidePending, definiteFailure, reviewSources, sameCode } from "@/lib/server/code-review.mjs";
+import { DAY, MAX_ATTEMPTS, MAX_UNCONFIRMED, MAX_UNCONFIRMED_PER_PERSON, codeShaped, decideApproved, decidePending, definiteFailure, reviewSources, sameCode } from "@/lib/server/code-review.mjs";
 import { codeBrand, isCodePartner, listedCodes, publicReview, type StoredReview } from "@/lib/server/code-submission";
 import { clearCommunityCodes } from "@/lib/server/community-codes";
 import { HttpError } from "@/lib/server/http";
@@ -64,11 +64,21 @@ async function saveReview(db: Database, row: Row, review: StoredReview, status: 
 }
 
 async function listedForBrand(db: Database, row: Row, toolSlug: string, code: string) {
-  const { data, error } = await db.from("inquiries").select("id,payload").eq("kind", "submission").eq("status", "resolved")
+  const { data, error } = await db.from("inquiries").select("id,email,payload").eq("kind", "submission").eq("status", "resolved")
     .contains("payload", { submissionType: "code", toolSlug, review: { decision: "approved" } }).limit(200);
   if (error || !Array.isArray(data)) throw new HttpError(503, "Existing codes could not be read.");
   const others = data.filter(other => other.id !== row.id);
-  return { duplicate: others.some(other => sameCode(other.payload?.code, code)), unconfirmed: others.filter(other => other.payload?.review?.evidence === "unconfirmed").length };
+  const unconfirmed = others.filter(other => other.payload?.review?.evidence === "unconfirmed");
+  return { duplicate: others.some(other => sameCode(other.payload?.code, code)), unconfirmed: unconfirmed.length, own: unconfirmed.filter(other => other.email === row.email).length };
+}
+
+/** A code an owner closed, or that a page called expired, needs page evidence to return. */
+async function closedBefore(db: Database, row: Row, toolSlug: string, code: string) {
+  const { data, error } = await db.from("inquiries").select("id,payload").eq("kind", "submission").eq("status", "rejected")
+    .contains("payload", { submissionType: "code", toolSlug }).order("updated_at", { ascending: false }).limit(1000);
+  if (error || !Array.isArray(data)) throw new HttpError(503, "Earlier codes could not be read.");
+  return data.some(other => other.id !== row.id && sameCode(other.payload?.code, code) &&
+    (["approved", "checking"].includes(other.payload?.review?.decision) || other.payload?.review?.expiredSeen || other.payload?.review?.lastOutcome === "expired"));
 }
 
 function refreshPages(slug: string) {
@@ -127,7 +137,8 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
     previousUrl: live ? review.evidenceUrl : undefined,
     sharedHost: getAllTools().some(tool => tool.slug !== brand.slug && URL.canParse(tool.website) && hostKey(tool.website) === hostKey(brand.website)),
   }, { getPage: pinnedPublicPage });
-  const listUnconfirmed = Boolean(listed && listed.unconfirmed < MAX_UNCONFIRMED && isCodePartner(brand.slug));
+  const listUnconfirmed = Boolean(result.outcome !== "found" && listed && listed.unconfirmed < MAX_UNCONFIRMED && listed.own < MAX_UNCONFIRMED_PER_PERSON &&
+    codeShaped(code) && isCodePartner(brand.slug)) && !await closedBefore(db, held, brand.slug, code);
   const context = { brand: name, terms: asText(payload.terms), expirationDate: submittedExpiry, listUnconfirmed };
   return finish(held, (live ? decideApproved : decidePending)(claimed, result, context) as StoredReview);
 }

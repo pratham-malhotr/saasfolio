@@ -27,6 +27,8 @@ export interface StoredReview extends CodeReviewStatus {
   lastCheckedAt?: string;
   decidedAt?: string;
   lastOutcome?: string;
+  /** A page once described the code as finished, so it is never listed unconfirmed. */
+  expiredSeen?: boolean;
 }
 
 /** The brand as recorded in the catalog. Submitted names and websites are never used. */

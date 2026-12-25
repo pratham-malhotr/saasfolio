@@ -151,6 +151,15 @@ test("partner-brand codes, personal referral codes included, are listed as uncon
   assert.equal(app.rows.at(-1).status, "reviewing", "past the cap the normal retries apply");
 });
 
+test("one address lists two unconfirmed codes per brand, and an owner's removal sticks", async () => {
+  const app = harness();
+  for (const code of ["MINE1", "MINE2", "MINE3"]) { await app.submit({ toolSlug: partner, code }); await app.settle(); }
+  assert.deepEqual(app.rows.map(row => row.status), ["resolved", "resolved", "reviewing"]);
+  app.rows[0].status = "rejected";
+  await app.submit({ toolSlug: partner, code: "mine1", founderEmail: "second@example.org" }); await app.settle();
+  assert.equal(app.rows.at(-1).status, "reviewing");
+});
+
 test("hosting partners list unconfirmed codes too", async () => {
   process.env.HOSTING_AFFILIATE_URLS = JSON.stringify({ hostinger: "https://hostinger.com/partner" });
   try {

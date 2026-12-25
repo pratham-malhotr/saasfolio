@@ -27,7 +27,7 @@ No migration is needed. Rows are private `inquiries` with `kind = submission`, `
 | Exact code beside discount wording on the provider's site or a listed publisher | Approved |
 | Pages readable, code absent; or a page calls it expired | Checked again after 6, 24 and 72 hours, then declined |
 | Pages blocked or unreadable | Same schedule, then declined as "could not be verified" |
-| Partner brand (affiliate program or hosting partner): code not found or pages unreadable, personal referral codes included | Listed at once with a "Not confirmed" label, no percentage or terms, behind SaaSFolio's own link. Checked daily: confirmed if found, removed if a page calls it expired or after 30 days. At most 10 per brand; beyond that the normal retries apply |
+| Partner brand (affiliate program or hosting partner): code not found or pages unreadable, personal referral codes included | Listed at once with a "Not confirmed" label, no percentage or terms, behind SaaSFolio's own link. Checked daily: confirmed if found, removed if a page calls it expired or after 30 days. At most 10 per brand and 2 per address; the code must be 20 characters or fewer with at most one separator, and must not have been closed by an owner or described as expired before. Otherwise the normal retries apply |
 | Published code found in its daily check | Stays, with a new check date |
 | Published code absent from two readable daily checks, or expired | Withdrawn |
 | Published code unreadable for more than 14 days | Withdrawn |
