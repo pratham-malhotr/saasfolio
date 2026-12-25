@@ -63,6 +63,14 @@ async function loadCodes(previous?: Cache): Promise<CommunityCode[]> {
   return codes;
 }
 
+/** Confirmed visitor codes of every brand, newest first, for the coupon-code page. Never throws. */
+export async function getConfirmedCommunityCodes(): Promise<CommunityCode[]> {
+  await getCommunityCodes("hostinger"); // fills the shared cache
+  const brands = [...new Set((scope[key]?.codes || []).filter(item => item.evidence !== "unconfirmed").map(item => item.toolSlug))];
+  const lists = await Promise.all(brands.map(getCommunityCodes));
+  return lists.flat().filter(item => item.evidence !== "unconfirmed").sort((left, right) => right.approvedAt.localeCompare(left.approvedAt)).slice(0, 60);
+}
+
 /** Listed visitor codes for one brand, confirmed ones first. Never throws. */
 export async function getCommunityCodes(toolSlug: string): Promise<CommunityCode[]> {
   try {

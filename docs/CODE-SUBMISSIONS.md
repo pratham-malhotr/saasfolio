@@ -61,3 +61,7 @@ When Supabase is unavailable, submissions return 503, `getCommunityCodes` return
 - The scheduler cannot refresh a page on demand, so changes it makes appear at the page's hourly revalidation.
 
 Tests: `node --test scripts/code-review.test.mjs scripts/community-codes.test.mjs`.
+
+## Search
+
+Confirmed visitor codes also appear on `/coupon-codes`. When one is published or withdrawn, the server tells IndexNow engines about the brand guide and that page (`lib/server/indexnow.ts`; `INDEXNOW_AUTO=false` stops it). `.github/workflows/indexnow.yml` sends every page changed in the last two days once a day. Google does not use IndexNow; it reads the sitemap.

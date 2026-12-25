@@ -10,16 +10,21 @@ import { getCollectionOffers, getCollectionPrograms } from "@/lib/savings-collec
 import { getArticleBySlug } from "@/lib/data/articles-data";
 import { collectionSchema } from "@/lib/structured-data";
 import { isoDate, pageMetadata } from "@/lib/seo";
+import { getConfirmedCommunityCodes } from "@/lib/server/community-codes";
+import { communityCodeHref } from "@/lib/community-codes";
+import { getToolBySlug } from "@/lib/data/tools-data";
+import { hasBrandDiscountPage } from "@/lib/brand-discounts";
 
 export function savingsCollectionMetadata(slug: SavingsCollectionSlug) {
   const collection = getSavingsCollection(slug)!;
   return pageMetadata({ title: collection.title, description: collection.description, path: `/${slug}`, image: `/${slug}/opengraph-image` });
 }
 
-export function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug }) {
+export async function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug }) {
   const collection = getSavingsCollection(slug)!;
   const offers = getCollectionOffers(slug);
   const programs = getCollectionPrograms(slug);
+  const visitorCodes = slug === "coupon-codes" ? await getConfirmedCommunityCodes() : [];
   const articles = collection.articleSlugs.flatMap(articleSlug => { const article = getArticleBySlug(articleSlug); return article ? [article] : []; });
   const items = [...offers.map(deal => ({ name: deal.title, path: offerHref(deal) })), ...programs.map(program => ({ name: program.name, path: program.path }))];
   const schema = collectionSchema(collection.title, collection.description, `/${slug}`, items);
@@ -51,6 +56,17 @@ export function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug })
         <p className="text-sm text-zinc-400">The provider may still have a program or a pricing option. Check its official terms through the routes below or <Link href="/discounts" className="text-[#C6FF3D] underline">find your brand discount guide</Link>. An empty list does not establish that a guessed code works.</p>
       </div>}
     </section>
+    {visitorCodes.length > 0 && <section id="visitor-codes" className="scroll-mt-28 space-y-5">
+      <h2 className="font-display text-2xl font-bold text-white">Codes shared by visitors</h2>
+      <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">An automatic check found each of these codes on the page named beside it and looks again every day. They are not checkout tested. Buttons use SaaSFolio&apos;s own link, which may earn us a commission.</p>
+      <ul className="grid gap-4 md:grid-cols-2">{visitorCodes.map(item => <li key={item.id} className="min-w-0 space-y-2 rounded-2xl border border-white/10 p-5 text-sm">
+        <p className="break-words font-semibold text-white"><Link prefetch={false} href={`/${hasBrandDiscountPage(item.toolSlug) ? "discounts" : "tools"}/${item.toolSlug}#visitor-codes`} className="underline">{item.summary}</Link></p>
+        <p><code className="break-all text-base text-[#C6FF3D]">{item.code}</code></p>
+        <p className="text-xs text-zinc-400">Found on {item.evidenceHost} · checked <time dateTime={item.lastCheckedAt}>{item.lastCheckedAt.slice(0, 10)}</time></p>
+        <a href={communityCodeHref(item.toolSlug)} target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-block text-[#C6FF3D] underline">Use code at {getToolBySlug(item.toolSlug)?.name}</a>
+      </li>)}</ul>
+    </section>}
+    {slug === "coupon-codes" && <p className="text-sm text-zinc-400"><Link prefetch={false} href="/submit/offer" className="text-[#C6FF3D] underline">Share a software discount code</Link>. No account needed; it is checked automatically.</p>}
     <p className="max-w-4xl text-sm leading-relaxed text-zinc-400">{collection.intro}</p>
     {programs.length > 0 && <section id="program-directory" className="scroll-mt-28 space-y-5">
       <h2 className="font-display text-2xl font-bold text-white">Official program routes and eligibility checks</h2>

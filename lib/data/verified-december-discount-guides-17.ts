@@ -53,7 +53,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     faqs: [
       ["Does Stytch have a startup discount?", "Yes, one was announced in November 2024: free until Series A or three years of incorporation, whichever comes first. The current pricing page does not mention it, so confirm by emailing startups@stytch.com."],
-      ["Is Stytch free to use?", "Yes, up to a point. Stytch's pay-as-you-go plan includes 10,000 monthly active users, unlimited organizations and 5 SSO or SCIM connections at $0 a month."],
+      ["Is Stytch free to use?", "Yes, up to a point. Stytch's pay-as-you-go plan includes 10,000 monthly active users, unlimited organizations and 5 SSO or SCIM connections at $0 a month. The ongoing cost starts when you pass an allowance, for example $125 for each further connection."],
       ["Is there a Stytch coupon code?", "No public coupon code appears on the Stytch pages we read. The savings come from the free allowance, the startup program and negotiated enterprise rates."],
     ],
     sources: [{ label: "Stytch pricing", url: "https://stytch.com/pricing" }, { label: "Stytch November 2024 pricing announcement", url: "https://changelog.stytch.com/announcements/2024-11-22-updated-self-serve-pricing" }],
@@ -427,7 +427,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     faqs: [
       ["Does Tinybird have an open source discount?", "Yes. Accepted projects get 80% off any Developer plan for 6 months, then 20% off while they remain eligible. You need an active public repository with at least 25 GitHub stars."],
       ["Does Tinybird have a startup program?", "We did not find one. Tinybird's /startups address redirects to the Open Source Program, so a closed-source startup should use the free plan or ask sales."],
-      ["Is Tinybird free?", "Yes, for small workloads. The free plan needs no credit card and lists 1,000 requests a day with 10 GB of storage. Developer plans start at $25 a month."],
+      ["Is Tinybird free?", "Yes, for small workloads. The free plan needs no credit card and lists 1,000 requests a day with 10 GB of storage. Developer plans start at $25 a month, and the ongoing bill can also include extra storage and burst compute."],
     ],
     sources: [{ label: "Tinybird Open Source Program", url: "https://www.tinybird.co/open-source-program" }, { label: "Tinybird pricing", url: "https://www.tinybird.co/pricing" }],
   },

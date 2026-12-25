@@ -92,7 +92,7 @@ test("a signed-out visitor's code is saved, checked after the response, publishe
   await app.settle();
   assert.equal(row.status, "resolved"); assert.equal(row.payload.review.decision, "approved");
   assert.equal(row.payload.review.discountPercentage, 50, "the page's figure replaces the submitted 90%");
-  assert.deepEqual(app.revalidated, [`/discounts/${ordinary}`, `/tools/${ordinary}`]);
+  assert.deepEqual(app.revalidated, [`/discounts/${ordinary}`, `/tools/${ordinary}`, "/coupon-codes"]);
   assert.deepEqual(app.emails.map(message => message.idempotencyKey), [`code-approved:${row.id}`]);
   assert.match(app.emails[0].text, /not a checkout test/); assert.match(app.emails[0].html, /used to submit a discount code to SaaSFolio/);
   const codes = await app.getCommunityCodes(ordinary);

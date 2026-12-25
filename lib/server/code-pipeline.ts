@@ -7,6 +7,7 @@ import { DAY, MAX_ATTEMPTS, MAX_UNCONFIRMED, MAX_UNCONFIRMED_PER_PERSON, codeSha
 import { codeBrand, isCodePartner, listedCodes, publicReview, type StoredReview } from "@/lib/server/code-submission";
 import { clearCommunityCodes } from "@/lib/server/community-codes";
 import { HttpError } from "@/lib/server/http";
+import { notifyIndexNow } from "@/lib/server/indexnow";
 import { pinnedPublicPage } from "@/lib/server/source-fetch.mjs";
 import { isSupabaseConfigured, serviceClient } from "@/lib/server/supabase";
 import { codeApprovedEmail, codeDeclinedEmail, codeReceivedEmail, codeWithdrawnEmail, sendTransactionalEmail } from "@/lib/server/transactional-email";
@@ -77,7 +78,8 @@ async function closedBefore(db: Database, row: Row, toolSlug: string, code: stri
   const { data, error } = await db.from("inquiries").select("id,payload").eq("kind", "submission").eq("status", "rejected")
     .contains("payload", { submissionType: "code", toolSlug }).order("updated_at", { ascending: false }).limit(1000);
   if (error || !Array.isArray(data)) throw new HttpError(503, "Earlier codes could not be read.");
-  return data.some(other => other.id !== row.id && sameCode(other.payload?.code, code) &&
+  // Older records may be out of view, so a full result counts as closed.
+  return data.length === 1000 || data.some(other => other.id !== row.id && sameCode(other.payload?.code, code) &&
     (["approved", "checking"].includes(other.payload?.review?.decision) || other.payload?.review?.expiredSeen || other.payload?.review?.lastOutcome === "expired"));
 }
 
@@ -85,13 +87,25 @@ function refreshPages(slug: string) {
   clearCommunityCodes();
   // Works after a request. The scheduler has no request store, so there the
   // page picks the change up at its own hourly revalidation.
-  for (const path of [`/discounts/${slug}`, `/tools/${slug}`]) {
+  for (const path of [`/discounts/${slug}`, `/tools/${slug}`, "/coupon-codes"]) {
     try { revalidatePath(path); } catch { /* hourly revalidation applies */ }
   }
 }
 
 const asText = (value: unknown) => typeof value === "string" ? value : "";
 const hostKey = (website: string) => new URL(website).hostname.replace(/^www\./, "");
+
+let turn: Promise<unknown> = Promise.resolve();
+function inTurn<T>(task: () => Promise<T>): Promise<T> {
+  const next = turn.then(task, task);
+  turn = next.catch(() => undefined);
+  return next;
+}
+
+/** Search engines hear about confirmed codes only, on pages they may index. */
+async function announce(slug: string, evidence?: string) {
+  if (evidence && evidence !== "unconfirmed" && hasBrandDiscountPage(slug)) await notifyIndexNow([`/discounts/${slug}`, "/coupon-codes"]);
+}
 
 async function reviewRow(db: Database, row: Row): Promise<Outcome> {
   const review = storedReview(row), payload = row.payload;
@@ -106,9 +120,9 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
   const finish = async (from: Row, next: StoredReview): Promise<Outcome> => {
     const status = next.decision === "approved" ? "resolved" : next.decision === "checking" ? "reviewing" : "rejected";
     if (!await saveReview(db, from, next, status)) return "conflict";
-    if (next.decision === "approved" && !live) { refreshPages(page); await sendTransactionalEmail(codeApprovedEmail({ ...mail, path: hasBrandDiscountPage(page) ? `/discounts/${page}` : `/tools/${page}`, evidenceHost: next.evidenceHost || "" })); return "approved"; }
+    if (next.decision === "approved" && !live) { refreshPages(page); await announce(page, next.evidence); await sendTransactionalEmail(codeApprovedEmail({ ...mail, path: hasBrandDiscountPage(page) ? `/discounts/${page}` : `/tools/${page}`, evidenceHost: next.evidenceHost || "" })); return "approved"; }
     if (next.decision === "declined") { await sendTransactionalEmail(codeDeclinedEmail({ ...mail, reason: next.reason })); return "declined"; }
-    if (next.decision === "withdrawn") { refreshPages(page); await sendTransactionalEmail(codeWithdrawnEmail({ ...mail, reason: next.reason })); return "withdrawn"; }
+    if (next.decision === "withdrawn") { refreshPages(page); await announce(page, review.evidence); await sendTransactionalEmail(codeWithdrawnEmail({ ...mail, reason: next.reason })); return "withdrawn"; }
     return live ? "refreshed" : "retry";
   };
   const stop = (reason: string) => finish(row, { ...review, decision: live ? "withdrawn" : "declined", reason, decidedAt: new Date().toISOString(), nextCheckAt: undefined });
@@ -121,8 +135,7 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
     text: `${asText(payload.discountDescription)}\n${asText(payload.terms)}`.split(name).join(" "),
   });
   if (failure) return stop(failure);
-  const listed = live ? undefined : await listedForBrand(db, row, brand.slug, code);
-  if (listed?.duplicate) return stop(`This code is already listed for ${name}.`);
+  if (!live && (await listedForBrand(db, row, brand.slug, code)).duplicate) return stop(`This code is already listed for ${name}.`);
   // Reached only if earlier claims were interrupted before they could decide.
   if (!live && review.attempts >= MAX_ATTEMPTS) return stop(`We could not complete the checks for this ${name} code, so it could not be verified.`);
 
@@ -137,10 +150,14 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
     previousUrl: live ? review.evidenceUrl : undefined,
     sharedHost: getAllTools().some(tool => tool.slug !== brand.slug && URL.canParse(tool.website) && hostKey(tool.website) === hostKey(brand.website)),
   }, { getPage: pinnedPublicPage });
-  const listUnconfirmed = Boolean(result.outcome !== "found" && listed && listed.unconfirmed < MAX_UNCONFIRMED && listed.own < MAX_UNCONFIRMED_PER_PERSON &&
-    codeShaped(code) && isCodePartner(brand.slug)) && !await closedBefore(db, held, brand.slug, code);
-  const context = { brand: name, terms: asText(payload.terms), expirationDate: submittedExpiry, listUnconfirmed };
-  return finish(held, (live ? decideApproved : decidePending)(claimed, result, context) as StoredReview);
+  const context = { brand: name, terms: asText(payload.terms), expirationDate: submittedExpiry };
+  const decide = (listUnconfirmed: boolean) => finish(held, (live ? decideApproved : decidePending)(claimed, result, { ...context, listUnconfirmed }) as StoredReview);
+  if (live || result.outcome === "found" || !codeShaped(code) || !isCodePartner(brand.slug)) return decide(false);
+  // One at a time, with a fresh count, so simultaneous checks cannot pass the caps together.
+  return inTurn(async () => {
+    const current = await listedForBrand(db, held, brand.slug, code);
+    return decide(!current.duplicate && current.unconfirmed < MAX_UNCONFIRMED && current.own < MAX_UNCONFIRMED_PER_PERSON && !await closedBefore(db, held, brand.slug, code));
+  });
 }
 
 let background = 0;
