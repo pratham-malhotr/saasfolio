@@ -694,9 +694,15 @@ test("valid multilingual brand details fit the documented form limits", async ()
 test("submitted names cannot carry links, addresses or extra lines into emails", () => {
   const { readBrandSubmission } = platform().load("lib/server/brand-submission.ts");
   const valid = brandSubmission;
-  for (const toolName of ["Cal.com", "Node.js", "Café & Co – Studio", "Yahoo!"]) assert.equal(readBrandSubmission({ ...valid, toolName }).payload.toolName, toolName);
-  for (const name of ["Win at https://evil.example", "www.evil.example prize", "Mail me@evil.example", "Studio\nYour account is locked", "Studio\r\nBcc: x"]) {
+  for (const toolName of ["Cal.com", "Node.js", "Node.js Studio", "Example.com Teams", "Café & Co – Studio", "Yahoo!", "St. Louis Apps"]) assert.equal(readBrandSubmission({ ...valid, toolName }).payload.toolName, toolName);
+  for (const name of ["Win at https://evil.example", "Pay at evil.com now", "Pay at evil.com/login", "Pay at evil。com now", "Pay at evil．com now", "evil.com/login", "Prize:evil.com", "www.evil.example prize", "Mail me@evil.example", "Studio\nYour account is locked", "Studio\r\nBcc: x"]) {
     assert.throws(() => readBrandSubmission({ ...valid, toolName: name }), /brand name without links/);
     assert.throws(() => readBrandSubmission({ ...valid, contactName: name }), /contact name without links/);
+  }
+  // Names saved before this check are still unlinked when an email is written.
+  const { brandReceivedEmail, brandApprovedEmail } = platform().load("lib/server/transactional-email.ts");
+  const input = { to: "a@example.com", brand: "Pay at evil.com/login", receipt: "r", dnsName: "_saasfolio.example.com", dnsValue: "saasfolio=x" };
+  for (const message of [brandReceivedEmail(input), brandApprovedEmail(input)]) {
+    for (const part of [message.subject, message.text, message.html]) assert.equal(part.includes("evil.com"), part !== message.subject && message.subject.includes("now listed") && /q=[^"\s]*evil\.com/.test(part));
   }
 });
