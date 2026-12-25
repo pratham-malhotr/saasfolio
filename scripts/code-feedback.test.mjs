@@ -48,6 +48,7 @@ function harness({ databaseError, limited, visitorCodes = [visitor], inbox } = {
     "server-only": {}, ...catalog, "next/server": { NextResponse: Response },
     "@/lib/server/supabase": {
       isSupabaseConfigured: () => true, serviceClient: () => ({ from }), publicUser: user => user,
+      canTellVisitorsApart: request => Boolean(request.headers.get("x-real-ip")),
       enforceLimit: async (_request, action, max) => { state.limits.push([action, max]); if (limited) throw new shared["@/lib/server/http"].HttpError(429, "Too many attempts."); },
     },
     "@/lib/server/community-codes": { getCommunityCodes: async slug => visitorCodes.filter(item => item.toolSlug === slug) },
@@ -57,7 +58,7 @@ function harness({ databaseError, limited, visitorCodes = [visitor], inbox } = {
   shared["@/lib/server/code-feedback"] = loadCatalogModule("lib/server/code-feedback.ts", shared);
   const route = loadCatalogModule("app/api/codes/feedback/route.ts", shared);
   return Object.assign(state, shared["@/lib/server/code-feedback"], {
-    vote: (body, origin = "https://saasfolio.tech") => route.POST(new Request("https://saasfolio.tech/api/codes/feedback", { method: "POST", headers: { "Content-Type": "application/json", Origin: origin }, body: JSON.stringify(body) })),
+    vote: (body, origin = "https://saasfolio.tech", address = "") => route.POST(new Request("https://saasfolio.tech/api/codes/feedback", { method: "POST", headers: { "Content-Type": "application/json", Origin: origin, ...(address ? { "X-Real-IP": address } : {}) }, body: JSON.stringify(body) })),
     inbox: () => loadCatalogModule("app/api/admin/inquiries/route.ts", shared).GET(new Request("https://saasfolio.tech/api/admin/inquiries")),
   });
 }
@@ -150,4 +151,12 @@ test("counts appear from three reports and the caution from five, without percen
   assert.doesNotMatch(html({ worked: 9, failed: 90 }), /%/);
   assert.match(html(), /role="group" aria-label="Did code Friend10 work\?"/); assert.match(html(), /role="status" aria-live="polite"/);
   assert.equal(html().match(/<button type="button"/g).length, 2);
+});
+
+test("a visitor the server can recognise gets one report per code and day; a shared bucket does not", async () => {
+  const app = harness();
+  await app.vote({ ...visitor, worked: true }, undefined, "203.0.113.9");
+  assert.deepEqual(app.limits.map(([action, max]) => [action, max]), [["code-feedback", 30], [`code-feedback:${visitor.toolSlug}:${visitor.code.toLowerCase()}`, 1]]);
+  const shared = harness(); await shared.vote({ ...visitor, worked: true });
+  assert.equal(shared.limits.length, 1);
 });
