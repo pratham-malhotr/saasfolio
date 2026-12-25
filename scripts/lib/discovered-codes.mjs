@@ -223,7 +223,9 @@ export function discoveredSlug(toolSlug, code) {
 
 /** The public offer for a code confirmed on its page at `checkedAt`. */
 export function publishedOffer(definition, { name, checkedAt, updatedAt }) {
-  const { slug, toolSlug, code, discountPercentage, expiryDate, sourceUrl, evidence } = definition;
+  const { slug, toolSlug, code, discountPercentage, expiryDate, evidence } = definition;
+  // One spelling of the address, as browsers and the offer cards write it.
+  const sourceUrl = new URL(definition.sourceUrl).href;
   return {
     slug, toolSlug, code, dealType: "coupon", discountPercentage,
     title: discountPercentage ? `${name}: ${discountPercentage}% off code from its official site` : `${name}: discount code from its official site`,

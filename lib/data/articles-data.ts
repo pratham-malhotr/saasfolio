@@ -16,7 +16,7 @@ export interface ArticleSection {
 export type ArticlePreview = Pick<DetailedArticle, "id" | "slug" | "title" | "summary" | "category" | "readTime" | "author" | "tags" | "featured" | "coverImage">;
 
 export interface DetailedArticle {
-  coverImage?: { src: string; alt: string; credit?: PhotoCredit };
+  coverImage?: { src: string; alt: string; credit?: PhotoCredit; /** The picture without product tags, for sharing cards. */ photo?: string };
   providerSlugs?: string[];
   toolSlug?: string;
   id: string;

@@ -1,3 +1,4 @@
+import { guideCovers } from "@/lib/data/guide-photography";
 import type { DetailedArticle } from "./articles-data";
 
 const taplioPricing = { title: "Taplio pricing and feature comparison", url: "https://taplio.com/pricing" };
@@ -28,7 +29,7 @@ const guides: CreatorGuide[] = [
     brandSlugs: ["taplio"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/creator/taplio-pricing.webp", alt: "Three software plan cards ascending in tiers with the middle plan highlighted" },
+    coverImage: guideCovers["taplio-pricing"],
     sections: [
       {
         id: "which-taplio-plan",
@@ -96,7 +97,7 @@ const guides: CreatorGuide[] = [
     tags: ["Taplio", "AuthoredUp", "LinkedIn publishing"],
     brandSlugs: ["taplio", "authoredup"],
     coverAccent: "#82c7ff",
-    coverImage: { src: "/images/creator/taplio-vs-authoredup.webp", alt: "Two publishing workflows side by side, with a posting queue and a formatted draft preview" },
+    coverImage: guideCovers["taplio-vs-authoredup"],
     sections: [
       {
         id: "quick-pick",
@@ -165,7 +166,7 @@ const guides: CreatorGuide[] = [
     brandSlugs: ["beehiiv", "convertkit"],
     featured: true,
     coverAccent: "#b3a2ff",
-    coverImage: { src: "/images/creator/beehiiv-vs-kit.webp", alt: "Newsletter issue and signup form branching into an email sequence and a paid subscription" },
+    coverImage: guideCovers["beehiiv-vs-kit"],
     sections: [
       {
         id: "quick-pick",
@@ -239,7 +240,7 @@ const guides: CreatorGuide[] = [
     publishedAt: "2026-11-22",
     featured: true,
     coverAccent: "#c6ff3d",
-    coverImage: { src: "/images/creator/systeme-io-free-plan-limits.webp", alt: "A signup and confirmation flow branches into email and course access" },
+    coverImage: guideCovers["systeme-io-free-plan-limits"],
     sections: [
       {
         id: "free-plan-answer",
@@ -319,7 +320,7 @@ const guides: CreatorGuide[] = [
     publishedAt: "2026-11-22",
     featured: true,
     coverAccent: "#9ec8ff",
-    coverImage: { src: "/images/creator/streamyard-vs-riverside.webp", alt: "A two-guest studio feed beside separate participant audio tracks" },
+    coverImage: guideCovers["streamyard-vs-riverside"],
     sections: [
       {
         id: "choose-by-deliverable",

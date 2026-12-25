@@ -17,6 +17,6 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const { slug } = await params;
   const article = DETAILED_ARTICLES.find((item) => item.slug === slug);
   if (!article) notFound();
-  const backgroundImage = article.coverImage ? `data:image/webp;base64,${(await readFile(path.join(process.cwd(), "public", article.coverImage.src))).toString("base64")}` : undefined;
+  const backgroundImage = article.coverImage ? `data:image/webp;base64,${(await readFile(path.join(process.cwd(), "public", article.coverImage.photo || article.coverImage.src))).toString("base64")}` : undefined;
   return new ImageResponse(<SocialImage title={article.title} label={article.category.toUpperCase()} backgroundImage={backgroundImage} />, size);
 }
