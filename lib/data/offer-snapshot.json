@@ -1,5 +1,31 @@
 {
   "sources": {
+    "discovered:pabbly-connect-code-savebig": {
+      "toolSlug": "pabbly-connect",
+      "url": "https://www.pabbly.com",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:01.299Z",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:17:01.299Z",
+      "contentHash": "79e57f56a1760972d2282c97f020ae897275b20fe66bbe36a02abc1ad20bcb5b",
+      "error": null
+    },
+    "discovered:reclaim-ai-code-meetings": {
+      "toolSlug": "reclaim-ai",
+      "url": "https://reclaim.ai",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:01.299Z",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:15:41.522Z",
+      "contentHash": "a0471b4054c58fb1eae632d072d5ed16a0a4d1372e39024fccf202a8173db61f",
+      "error": null
+    },
     "reviewed:adobe-creative-cloud-education-offer": {
       "toolSlug": "adobe-creative-cloud",
       "url": "https://helpx.adobe.com/creative-cloud/faq/students-teachers.html",
@@ -22,7 +48,7 @@
       "url": "https://aioseo.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:12.145Z",
+      "checkedAt": "2026-12-25T19:17:54.458Z",
       "definitionHash": "2ed37bfeaca57e05c321ee6419f73be6d3370dd3ca229277e61c38cbe4042dfd",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -31,6 +57,22 @@
       "contentHash": "534b1cf41ce5116bad4ef6c373d8e432462c697e80d9e0e5da2089049956f9d4",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "reviewed:aioseo-official-license-code": {
+      "toolSlug": "aioseo",
+      "url": "https://aioseo.com/aioseo-coupon-code/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:56.305Z",
+      "definitionHash": "8366354ca0c2ffbd0aaa5a079b30f17733ea7ac8fca6b596a111b879f7f26dca",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:17:56.305Z",
+      "contentHash": "21c3e44c34ffd18ef4a9ee90669aad9d67c25d3bd2c45abe260371c90cc402d1",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 18:51:03 GMT",
       "error": null
     },
     "reviewed:airtable-nonprofit-team": {
@@ -213,8 +255,8 @@
       "url": "https://duplicator.com/duplicator-coupon/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:11.806Z",
-      "definitionHash": "ce0493c328b779ea02ef790ac7f11693274da813c6e4ca4dbd43ad8b58d9fbad",
+      "checkedAt": "2026-12-25T19:17:53.212Z",
+      "definitionHash": "b93c827a86ff1fd04b04a97638cb1e520012bd302b6572feb638e87e473ea90f",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
@@ -261,7 +303,7 @@
       "url": "https://fluentforms.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:12.813Z",
+      "checkedAt": "2026-12-25T19:17:54.469Z",
       "definitionHash": "7e991e1faf5924092d2e327f7ae7e3878cae72b851f6b7f2c44ce1b011e691d7",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -269,7 +311,23 @@
       "changedAt": "2026-12-25T11:37:12.813Z",
       "contentHash": "4a7105922e56f57207cd6f3138c2a83fb4ac02ad2a4adb32c88b772c7325f4e1",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:36:50 GMT",
+      "lastModified": "Fri, 25 Dec 2026 19:17:51 GMT",
+      "error": null
+    },
+    "reviewed:fluent-forms-official-surprise-code": {
+      "toolSlug": "fluent-forms",
+      "url": "https://fluentforms.com/coupons/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:55.578Z",
+      "definitionHash": "d4ae980edb79d6c1eb34d960d05a1d246a6ac490cfb4a229e79cd8f1456b3bf7",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:17:55.578Z",
+      "contentHash": "c943be7e4bda0628eef790220bd885469bf59a711f8a5280f3b60b2ffaf153b0",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 19:17:55 GMT",
       "error": null
     },
     "reviewed:fluentcrm-first-year-offer": {
@@ -373,8 +431,8 @@
       "url": "https://www.hostinger.com/coupons",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:03.696Z",
-      "definitionHash": "a2df24caf8d568254ff4541be03547bd0f2b47eb523e5521c836c1ae50d1396c",
+      "checkedAt": "2026-12-25T19:17:52.901Z",
+      "definitionHash": "7e67ead498731e58b38d92dcbddb2a1e6eb61ff3eeec41d6eadc76e966017c30",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
@@ -384,12 +442,28 @@
       "lastModified": null,
       "error": null
     },
+    "reviewed:hostinger-gizmodo-reported-code": {
+      "toolSlug": "hostinger",
+      "url": "https://gizmodo.com/best-web-hosting/hostinger/coupon",
+      "kind": "coupon-site",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:55.738Z",
+      "definitionHash": "dded797b7115807f7e71555654266088e20c86c84ab1ee0ec75ada2cfbc19892",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:17:55.738Z",
+      "contentHash": "e57b53e7b5f89c99758dd8a5329af7436d950e952d8b443399073f3e4b8dc9ca",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 18:00:05 GMT",
+      "error": null
+    },
     "reviewed:hostinger-official-coupon": {
       "toolSlug": "hostinger",
       "url": "https://www.hostinger.com/coupons",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:02.770Z",
+      "checkedAt": "2026-12-25T19:17:51.988Z",
       "definitionHash": "205c5a055e185e30ccd4cc776821cf569be9c1a49e9df4401c45a2c8339691d3",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -405,11 +479,11 @@
       "url": "https://www.techradar.com/pro/website-building/building-a-business-in-2026-launch-your-website-for-less-with-this-huge-hostinger-discount-exclusive-to-techradar",
       "kind": "coupon-site",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:02.823Z",
-      "definitionHash": "3d1db5abc39bb9a7866aa5b8fcbbfceb71edc9d392387d7e96cfd8413a6a3d7d",
+      "checkedAt": "2026-12-25T19:17:52.688Z",
+      "definitionHash": "5983a7299d92ab1cbff08e6da0d2879cfebbfadd4c9f6b7de14a4a5241087632",
       "failureCount": 0,
       "nextAttemptAt": null,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "changedAt": "2026-12-24T06:43:28.338Z",
       "contentHash": "c7fa565e72f285247ef8e86207e8e99d34b4c99b86b5fe228379fb00e4b3202f",
       "etag": null,
@@ -421,7 +495,7 @@
       "url": "https://www.hostinger.com/vps-hosting",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:17.413Z",
+      "checkedAt": "2026-12-25T19:17:55.564Z",
       "definitionHash": "3f8f061eceabd620635375a306926dfc926568ef7519461eb9f7ef22535e72f8",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -773,15 +847,15 @@
       "url": "https://perfmatters.io/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:16.367Z",
-      "definitionHash": "6e7246285fdff823b70f66b56a5abe5175474559f0fbb2b95cfba38ffbdfaf7d",
+      "checkedAt": "2026-12-25T19:17:55.315Z",
+      "definitionHash": "03964eae528f5eb3c851657858bac244b612bad749ee2b4f8235475f5e9e46a8",
       "failureCount": 0,
       "nextAttemptAt": null,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "changedAt": "2026-12-16T15:29:28.742Z",
       "contentHash": "cc191fc3055be288044cbcb8af46468d47d3a7ae47ef93228f4998123d1d631e",
       "etag": null,
-      "lastModified": "Sat, 19 Dec 2026 18:38:55 GMT",
+      "lastModified": "Sat, 05 Dec 2026 14:20:42 GMT",
       "error": null
     },
     "reviewed:plutio-yearly-billing": {
@@ -854,22 +928,6 @@
       "contentHash": "a53ccbfdd43e0ad8231c64bf07006305ae668df4c6932157f48cf2366686ec35",
       "etag": null,
       "lastModified": null,
-      "error": null
-    },
-    "reviewed:seedprod-official-intro-code": {
-      "toolSlug": "seedprod",
-      "url": "https://www.seedprod.com/seedprod-coupon-code/",
-      "kind": "vendor",
-      "status": "ok",
-      "checkedAt": "2026-12-25T11:37:11.225Z",
-      "definitionHash": "febc2f8cf31187695996e3c76bd0c5e61b339a23e2d5017358060feef2e01f60",
-      "failureCount": 0,
-      "nextAttemptAt": null,
-      "httpStatus": 200,
-      "changedAt": "2026-10-28T18:13:19.876Z",
-      "contentHash": "1d80485d75f160053704ab7f73bc5f855e0fcf4cf0616cd45ae443b79fe22ac6",
-      "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:37:11 GMT",
       "error": null
     },
     "reviewed:sendible-yearly-plan-offer": {
@@ -1001,6 +1059,22 @@
       "lastModified": "Wed, 23 Dec 2026 15:52:52 GMT",
       "error": null
     },
+    "reviewed:squarespace-official-annual-code": {
+      "toolSlug": "squarespace",
+      "url": "https://www.squarespace.com/coupons",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-25T19:17:56.363Z",
+      "definitionHash": "780eb71f1b570c1ffae7299068872dffb52f43d8193ec573ac65fd95e993b6d5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-25T19:17:56.363Z",
+      "contentHash": "2f8ad670b5aed5c340756ee4fd5995b225aab50b96e68a1e47661b9d987e9a60",
+      "etag": "W/\"a8fe92526b5a5af918a92ac8850cff9a\"",
+      "lastModified": null,
+      "error": null
+    },
     "reviewed:streamyard-yearly-individual": {
       "toolSlug": "streamyard",
       "url": "https://streamyard.com/pricing",
@@ -1092,15 +1166,15 @@
       "url": "https://wpmailsmtp.com/wp-mail-smtp-coupon/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:11.981Z",
-      "definitionHash": "e1c752172339d7e440dfc5b53efb5da17f78045c4fe80466699cc002b281fa1a",
+      "checkedAt": "2026-12-25T19:17:54.376Z",
+      "definitionHash": "e74579d17e5a3142ea262b136729ae0ac4d639254479572f0f5c2eac9a039f10",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
       "changedAt": "2026-10-28T18:13:20.476Z",
       "contentHash": "1a4ad24d0348d14c1d95a6f9768a52a1e51d70457e1f370f907f1f1c73dacf82",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:37:12 GMT",
+      "lastModified": "Fri, 25 Dec 2026 19:17:54 GMT",
       "error": null
     },
     "reviewed:wp-rocket-halloween-first-purchase-2026": {
@@ -1124,7 +1198,7 @@
       "url": "https://wpforms.com/wpforms-coupon-code/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:16.044Z",
+      "checkedAt": "2026-12-25T19:17:55.138Z",
       "definitionHash": "a607232e592718723871a6885b7e3496d1f51c6df828ba2881a74913683a78e6",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -1132,7 +1206,7 @@
       "changedAt": "2026-12-25T11:37:16.044Z",
       "contentHash": "445fd4826815de769a6ed4d7d53527d740236d7bcc3c6895374790a2cc8b39fb",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:37:10 GMT",
+      "lastModified": "Fri, 25 Dec 2026 18:37:27 GMT",
       "error": null
     },
     "reviewed:wpforms-official-new-license-code": {
@@ -1140,15 +1214,15 @@
       "url": "https://wpforms.com/wpforms-coupon-code/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:37:10.897Z",
-      "definitionHash": "8f069829a6cb31891ae0d40607981e8fc2c4c173b93bc70a3d69547bc37fb9d8",
+      "checkedAt": "2026-12-25T19:17:52.914Z",
+      "definitionHash": "59644fea911a020de3662305297155012a407dae23944362ef1d2050bb4cdc65",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
       "changedAt": "2026-12-25T11:37:10.897Z",
       "contentHash": "445fd4826815de769a6ed4d7d53527d740236d7bcc3c6895374790a2cc8b39fb",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:37:10 GMT",
+      "lastModified": "Fri, 25 Dec 2026 18:37:27 GMT",
       "error": null
     },
     "reviewed:xtiles-education-year": {
@@ -1554,7 +1628,7 @@
       "url": "https://aioseo.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:47.931Z",
+      "checkedAt": "2026-12-25T19:17:48.827Z",
       "definitionHash": "37523a568627ad85de6b61404914687fc8ca6bbbe9f46b5aaa7681410402333a",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -4168,7 +4242,7 @@
       "url": "https://duplicator.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:48.822Z",
+      "checkedAt": "2026-12-25T19:17:48.827Z",
       "definitionHash": "10cb9426b5bf458538af9cebd38ff445837bd6f760e2a83c8c7f11a242f6809f",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -4822,15 +4896,15 @@
       "url": "https://fluentforms.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:50.767Z",
+      "checkedAt": "2026-12-25T19:17:50.330Z",
       "definitionHash": "757cf8308a83fde3e6380c9ebb66e253d86a53756ae0cc86531d49b89f6d82b7",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-12-17T20:38:26.540Z",
-      "contentHash": "1674526a07e3b671eceed6adcbbc31ecc52f0a7fab4a2cfc3fb11a92a866e321",
+      "changedAt": "2026-12-25T19:17:50.330Z",
+      "contentHash": "4a7105922e56f57207cd6f3138c2a83fb4ac02ad2a4adb32c88b772c7325f4e1",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 06:08:10 GMT",
+      "lastModified": "Fri, 25 Dec 2026 19:17:51 GMT",
       "error": null
     },
     "vendor:fluentcrm": {
@@ -5856,7 +5930,7 @@
       "url": "https://www.hostinger.com/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:34:09.980Z",
+      "checkedAt": "2026-12-25T19:17:48.825Z",
       "definitionHash": "e2042ce5642ad1632579428d1f40541ac7aad2c21ea01c28fc9df55ca87d666c",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -8744,7 +8818,7 @@
       "url": "https://perfmatters.io/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:52.025Z",
+      "checkedAt": "2026-12-25T19:17:50.475Z",
       "definitionHash": "4a4f69d7db90c7098f614499e4c77af15568a6803711a4f7f5bdb8ed296237a9",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -9733,15 +9807,15 @@
       "url": "https://reclaim.ai/pricing",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:34.389Z",
+      "checkedAt": "2026-12-25T19:15:58.537Z",
       "definitionHash": "26af9e84cfce3f22089d59432e8b2723246b81b3603cc6e164c6d617e09a7119",
       "failureCount": 0,
       "nextAttemptAt": null,
-      "httpStatus": 304,
+      "httpStatus": 200,
       "changedAt": "2026-10-28T21:10:04.444Z",
       "contentHash": "6757b3fa1da3f9af38f7a20e22c8a90b081f70b4a9b9cb42090eb5cf7dcadefc",
       "etag": null,
-      "lastModified": "Tue, 22 Dec 2026 20:13:45 GMT",
+      "lastModified": "Wed, 23 Dec 2026 12:09:09 GMT",
       "error": null
     },
     "vendor:recraft": {
@@ -10561,7 +10635,7 @@
       "url": "https://www.seedprod.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:48.592Z",
+      "checkedAt": "2026-12-25T19:17:48.827Z",
       "definitionHash": "b9dad3c491ebf628c53e91785db051627cc0e095c82b4d9e6ee8bb26db7d45d7",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -10569,7 +10643,7 @@
       "changedAt": "2026-10-28T18:13:10.654Z",
       "contentHash": "555c0e7551effec7428aff993982334ec8737a52dafe004efe914c97cea4b495",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 11:36:49 GMT",
+      "lastModified": "Fri, 25 Dec 2026 19:03:13 GMT",
       "error": null
     },
     "vendor:segment-cdp": {
@@ -11481,13 +11555,13 @@
       "url": "https://www.squarespace.com/pricing",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:57.255Z",
+      "checkedAt": "2026-12-25T19:17:51.936Z",
       "definitionHash": "f755428947917204211a2996ff57636d6960a3a642bd2b613b1dee0eb0329cdc",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-12-24T07:02:30.158Z",
-      "contentHash": "c90abdcded3a068f20b41b28c63a226de710a23fcf5bc0d034f4aeda803d7030",
+      "changedAt": "2026-12-25T19:17:51.936Z",
+      "contentHash": "75e6cfe83d20f2440b023824d9547c50e7917575e75061b49238c254d8c0e632",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -13661,7 +13735,7 @@
       "url": "https://wpmailsmtp.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:49.127Z",
+      "checkedAt": "2026-12-25T19:17:48.827Z",
       "definitionHash": "4d1be37aec3b34ff4b89e47dea08f791f31da06ad30200e95888849b68a3aebe",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -13693,13 +13767,13 @@
       "url": "https://wpforms.com/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-25T11:36:47.553Z",
+      "checkedAt": "2026-12-25T19:17:48.827Z",
       "definitionHash": "1fb82c430004e1b052112e9539572fc1bfa7b2271d380a74da0a883d81838032",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-12-25T11:36:47.553Z",
-      "contentHash": "27d293844b575f571fb372e7559b7bb0478a2266fee9d170de5706963c546bb7",
+      "changedAt": "2026-12-25T19:17:48.827Z",
+      "contentHash": "b23ab51a880860ae3665dc6dd06c99e87e680b67c139f25645711f6244275e44",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -14111,8 +14185,31 @@
       "terms": "The public headline describes a first-year offer; actual package pricing can vary. Compare the selected SEO license, sites, credits and regular renewal. Separate Broken Link Checker and other products have their own scope. No ranking gain is implied. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
       "sourceKey": "reviewed:aioseo-first-year-published-offer",
       "evidence": "50% off your first year; renewals are at full price",
-      "checkedAt": "2026-12-25T11:37:12.145Z",
+      "checkedAt": "2026-12-25T19:17:54.458Z",
       "updatedAt": "2026-12-20T10:13:55.354Z"
+    },
+    {
+      "slug": "aioseo-official-license-code",
+      "toolSlug": "aioseo",
+      "title": "All in One SEO: official 50% license code",
+      "dealType": "coupon",
+      "code": "SAVE50",
+      "discountPercentage": 50,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://aioseo.com/aioseo-coupon-code/",
+      "destinationUrl": "https://aioseo.com/pricing/",
+      "terms": "The official coupon page gives 50% off any plan. Confirm the site allowance and the full renewal price before paying.",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Pro, annual",
+        "before": "₹24,000",
+        "after": "₹12,000",
+        "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:aioseo-official-license-code",
+      "evidence": "SAVE50; 50% off any of our plans",
+      "checkedAt": "2026-12-25T19:17:56.305Z",
+      "updatedAt": "2026-12-25T19:17:56.305Z"
     },
     {
       "slug": "akiflow-free-trial",
@@ -14918,11 +15015,18 @@
       "sourceKind": "vendor",
       "sourceUrl": "https://duplicator.com/duplicator-coupon/",
       "destinationUrl": "https://duplicator.com/pricing/",
-      "terms": "Official license coupon. Match the package, supported storage destinations and site allowance. Separate cloud products and storage-provider charges may apply. Do not assume eligibility for personalized recovery promotions or stacked savings. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
+      "terms": "Official license coupon. Match the package, supported storage destinations and site allowance. Separate cloud products and storage-provider charges may apply. Do not assume eligibility for personalized recovery promotions or stacked savings. Confirm the accepted invoice and current terms before purchasing.",
       "code": "SAVE50",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Basic, annual",
+        "before": "$99.00",
+        "after": "$49.50",
+        "note": "The pricing button for Basic gave only 30% off, so type the code there. Plus, Pro and Elite buttons already include it."
+      },
       "sourceKey": "reviewed:duplicator-official-license-code",
       "evidence": "SAVE50; 50% off any of our plans",
-      "checkedAt": "2026-12-25T11:37:11.806Z",
+      "checkedAt": "2026-12-25T19:17:53.212Z",
       "updatedAt": "2026-12-15T08:59:50.196Z"
     },
     {
@@ -15152,6 +15256,28 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "fluent-forms-official-surprise-code",
+      "toolSlug": "fluent-forms",
+      "title": "Fluent Forms: official 30% coupon code",
+      "dealType": "coupon",
+      "code": "FLUENTSURPRISE30",
+      "discountPercentage": 30,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://fluentforms.com/coupons/",
+      "destinationUrl": "https://fluentforms.com/coupons/",
+      "terms": "Published on the Fluent Forms coupon page as a flat 30% off. On annual licenses it reduced the first year only. Confirm the renewal price before paying.",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "5 sites, annual",
+        "before": "$159.00",
+        "after": "$111.30"
+      },
+      "sourceKey": "reviewed:fluent-forms-official-surprise-code",
+      "evidence": "FLUENTSURPRISE30; 30% off",
+      "checkedAt": "2026-12-25T19:17:55.578Z",
+      "updatedAt": "2026-12-25T19:17:55.578Z"
+    },
+    {
       "slug": "fluentcrm-first-year-offer",
       "toolSlug": "fluentcrm",
       "title": "FluentCRM: 30% first-year website-license offer",
@@ -15341,11 +15467,41 @@
       "sourceKind": "vendor",
       "sourceUrl": "https://www.hostinger.com/coupons",
       "destinationUrl": "https://www.hostinger.com/coupons",
-      "terms": "Vendor-published code for selected hosting plans. Displayed monthly prices may require a 48-month upfront payment. Eligibility, regional prices, and renewal rates differ by plan. Not checkout tested.",
+      "terms": "Vendor-published code for selected hosting plans. Displayed monthly prices may require a 48-month upfront payment. Eligibility, regional prices, and renewal rates differ by plan.",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Premium, 48 months",
+        "before": "$169.35",
+        "after": "$160.88",
+        "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      },
       "sourceKey": "reviewed:hostinger-couponspage-code",
       "evidence": "COUPONSPAGE; coupon applied",
-      "checkedAt": "2026-12-25T11:37:03.696Z",
+      "checkedAt": "2026-12-25T19:17:52.901Z",
       "updatedAt": "2026-12-17T11:02:37.519Z"
+    },
+    {
+      "slug": "hostinger-gizmodo-reported-code",
+      "toolSlug": "hostinger",
+      "title": "Gizmodo's reported Hostinger discount code",
+      "dealType": "coupon",
+      "code": "GIZMODO",
+      "discountPercentage": 0,
+      "sourceKind": "coupon-site",
+      "sourceUrl": "https://gizmodo.com/best-web-hosting/hostinger/coupon",
+      "destinationUrl": "https://www.hostinger.com/pricing",
+      "terms": "Gizmodo reports 10% off any plan. Our cart showed about 15% off 48-month Premium and Unlimited, so check your own total. Hosting renews at a higher price after the first term.",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Premium, 48 months",
+        "before": "$169.35",
+        "after": "$143.95",
+        "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      },
+      "sourceKey": "reviewed:hostinger-gizmodo-reported-code",
+      "evidence": "GIZMODO; 10% off any Hostinger plan",
+      "checkedAt": "2026-12-25T19:17:55.738Z",
+      "updatedAt": "2026-12-25T19:17:55.738Z"
     },
     {
       "slug": "hostinger-official-coupon",
@@ -15359,7 +15515,7 @@
       "terms": "Discounts depend on the selected product, country, and subscription term. Review initial charges and renewal rates on Hostinger before paying.",
       "sourceKey": "reviewed:hostinger-official-coupon",
       "evidence": "coupon; hosting",
-      "checkedAt": "2026-12-25T11:37:02.770Z",
+      "checkedAt": "2026-12-25T19:17:51.988Z",
       "updatedAt": "2026-12-17T11:02:37.096Z"
     },
     {
@@ -15372,10 +15528,17 @@
       "sourceKind": "coupon-site",
       "sourceUrl": "https://www.techradar.com/pro/website-building/building-a-business-in-2026-launch-your-website-for-less-with-this-huge-hostinger-discount-exclusive-to-techradar",
       "destinationUrl": "https://www.hostinger.com/pricing",
-      "terms": "TechRadar reports this code; SaaSFolio has not tested it at checkout. Product, term, and regional restrictions may apply. Confirm the discount at the vendor before purchasing.",
+      "terms": "TechRadar reports this code. Product, term, and regional restrictions may apply. Confirm the discount at the vendor before purchasing.",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Premium, 48 months",
+        "before": "$169.35",
+        "after": "$152.42",
+        "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      },
       "sourceKey": "reviewed:hostinger-techradar-reported-code",
       "evidence": "TECHRADAR; 10%",
-      "checkedAt": "2026-12-25T11:37:02.823Z",
+      "checkedAt": "2026-12-25T19:17:52.688Z",
       "updatedAt": "2026-12-24T06:43:28.338Z"
     },
     {
@@ -15391,7 +15554,7 @@
       "terms": "Introductory VPS promotion; discount varies by plan. The observed KVM 4 quote required 24 months prepaid and displayed a higher renewal. Currency, tax, location, eligibility and account conditions may change the quote. No public coupon is asserted. Check the full payment and current renewal at checkout; not checkout tested.",
       "sourceKey": "reviewed:hostinger-vps-introductory-offer",
       "evidence": "Up to 70% off; 24 months",
-      "checkedAt": "2026-12-25T11:37:17.413Z",
+      "checkedAt": "2026-12-25T19:17:55.564Z",
       "updatedAt": "2026-12-24T06:43:47.563Z"
     },
     {
@@ -16184,6 +16347,22 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "pabbly-connect-code-savebig",
+      "toolSlug": "pabbly-connect",
+      "code": "SAVEBIG",
+      "dealType": "coupon",
+      "discountPercentage": 0,
+      "title": "Pabbly Connect: discount code from its official site",
+      "sourceKind": "vendor",
+      "sourceUrl": "https://www.pabbly.com",
+      "destinationUrl": "https://www.pabbly.com",
+      "sourceKey": "discovered:pabbly-connect-code-savebig",
+      "evidence": "🎉 DON'T MISS OUT - Save Big with 5% Discount on Pabbly Plus! Code: SAVEBIG",
+      "checkedAt": "2026-12-25T19:17:01.299Z",
+      "updatedAt": "2026-12-25T19:17:01.299Z",
+      "terms": "Pabbly Connect publishes this code on its own site: “🎉 DON'T MISS OUT - Save Big with 5% Discount on Pabbly Plus! Code: SAVEBIG” Eligible plans, billing periods, new-customer limits and renewal prices are set by Pabbly Connect. The page was checked automatically; the code has not been tested at checkout."
+    },
+    {
       "slug": "pabbly-connect-free-plan",
       "toolSlug": "pabbly-connect",
       "title": "Pabbly Connect free plan",
@@ -16237,11 +16416,17 @@
       "sourceKind": "vendor",
       "sourceUrl": "https://perfmatters.io/pricing/",
       "destinationUrl": "https://perfmatters.io/pricing/",
-      "terms": "Check the selected license and current accepted offer. The direct collector was blocked during research; no current card is published unless this source can actually be checked. Renewal and stacking require their own terms. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
+      "terms": "Check the selected license and current accepted offer. Renewal and stacking require their own terms. Confirm the accepted invoice and current terms before purchasing.",
       "code": "PERFMATTERS",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "1 site, annual",
+        "before": "$24.95",
+        "after": "$22.45"
+      },
       "sourceKey": "reviewed:perfmatters-official-code",
       "evidence": "PERFMATTERS; 10% off",
-      "checkedAt": "2026-12-25T11:37:16.367Z",
+      "checkedAt": "2026-12-25T19:17:55.315Z",
       "updatedAt": "2026-12-16T15:29:28.742Z"
     },
     {
@@ -16410,6 +16595,22 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "reclaim-ai-code-meetings",
+      "toolSlug": "reclaim-ai",
+      "code": "MEETINGS",
+      "dealType": "coupon",
+      "discountPercentage": 20,
+      "title": "Reclaim.ai: 20% off code from its official site",
+      "sourceKind": "vendor",
+      "sourceUrl": "https://reclaim.ai",
+      "destinationUrl": "https://reclaim.ai",
+      "sourceKey": "discovered:reclaim-ai-code-meetings",
+      "evidence": "20% off with code MEETINGS",
+      "checkedAt": "2026-12-25T19:17:01.299Z",
+      "updatedAt": "2026-12-25T19:15:41.522Z",
+      "terms": "Reclaim.ai publishes this code on its own site: “20% off with code MEETINGS” Eligible plans, billing periods, new-customer limits and renewal prices are set by Reclaim.ai. The page was checked automatically; the code has not been tested at checkout."
+    },
+    {
       "slug": "reclaim-ai-free-plan",
       "toolSlug": "reclaim-ai",
       "title": "Reclaim.ai free plan",
@@ -16420,7 +16621,7 @@
       "sourceKind": "vendor",
       "sourceKey": "vendor:reclaim-ai",
       "evidence": "discounts 🚀 Yearly - SAVE 20% Monthly Lite For calendar basics. Free Free forever Get Started Free features 5 AI Agents i Create specialized agents to continuously optimize your schedule across Focus Time, Habits, Buffer Time, Smar",
-      "checkedAt": "2026-12-25T11:36:34.389Z",
+      "checkedAt": "2026-12-25T19:15:58.537Z",
       "updatedAt": "2026-10-28T21:10:04.444Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
@@ -16544,22 +16745,6 @@
       "checkedAt": "2026-12-25T11:34:27.511Z",
       "updatedAt": "2026-12-24T07:00:04.623Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
-    },
-    {
-      "slug": "seedprod-official-intro-code",
-      "toolSlug": "seedprod",
-      "title": "SeedProd: official 50% license code",
-      "dealType": "coupon",
-      "discountPercentage": 50,
-      "sourceKind": "vendor",
-      "sourceUrl": "https://www.seedprod.com/seedprod-coupon-code/",
-      "destinationUrl": "https://www.seedprod.com/pricing/",
-      "terms": "Compare the eligible license with the displayed introductory offer. Theme building, integrations and website allowances depend on the package. The reviewed pricing states renewals are at full price; no stacking is assumed. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
-      "code": "SAVE50",
-      "sourceKey": "reviewed:seedprod-official-intro-code",
-      "evidence": "SAVE50; 50% off any of our plans",
-      "checkedAt": "2026-12-25T11:37:11.225Z",
-      "updatedAt": "2026-10-28T18:13:19.876Z"
     },
     {
       "slug": "sellfy-free-trial",
@@ -16875,6 +17060,22 @@
       "checkedAt": "2026-12-25T11:35:23.074Z",
       "updatedAt": "2026-12-16T23:06:06.858Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "squarespace-official-annual-code",
+      "toolSlug": "squarespace",
+      "title": "Squarespace: official 10% code for annual website plans",
+      "dealType": "coupon",
+      "code": "GIMME10",
+      "discountPercentage": 10,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://www.squarespace.com/coupons",
+      "destinationUrl": "https://www.squarespace.com/coupons",
+      "terms": "Squarespace publishes this code for 10% off an annual website plan, on a first purchase only. Checkout has not been tested. Confirm the renewal price before paying.",
+      "sourceKey": "reviewed:squarespace-official-annual-code",
+      "evidence": "GIMME10; 10% off an annual website plan",
+      "checkedAt": "2026-12-25T19:17:56.363Z",
+      "updatedAt": "2026-12-25T19:17:56.363Z"
     },
     {
       "slug": "storylane-free-trial",
@@ -17397,11 +17598,18 @@
       "sourceKind": "vendor",
       "sourceUrl": "https://wpmailsmtp.com/wp-mail-smtp-coupon/",
       "destinationUrl": "https://wpmailsmtp.com/pricing/",
-      "terms": "The coupon body describes a fixed US$50 reduction, not 50% off. Confirm the selected package, introductory invoice and normal renewal. Sending-provider charges and setup scope remain separate; stacking is not assumed. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
+      "terms": "The coupon body describes a fixed US$50 reduction, not 50% off. Confirm the selected package, introductory invoice and normal renewal. Sending-provider charges and setup scope remain separate; stacking is not assumed. Confirm the accepted invoice and current terms before purchasing.",
       "code": "SAVE50",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Annual license",
+        "before": "$149.00",
+        "after": "$99.00",
+        "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
       "sourceKey": "reviewed:wp-mail-smtp-official-dollar-code",
       "evidence": "SAVE50; $50 off any of our plans",
-      "checkedAt": "2026-12-25T11:37:11.981Z",
+      "checkedAt": "2026-12-25T19:17:54.376Z",
       "updatedAt": "2026-10-28T18:13:20.476Z"
     },
     {
@@ -17431,7 +17639,7 @@
       "terms": "Separate application-based nonprofit route described on the official coupon page. Confirm organization eligibility, approved license, term and renewal. Approval is not assumed, and the benefit is not added to the public new-license coupon. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
       "sourceKey": "reviewed:wpforms-nonprofit-application",
       "evidence": "75%; qualifying nonprofits; application",
-      "checkedAt": "2026-12-25T11:37:16.044Z",
+      "checkedAt": "2026-12-25T19:17:55.138Z",
       "updatedAt": "2026-12-25T11:37:16.044Z"
     },
     {
@@ -17443,11 +17651,18 @@
       "sourceKind": "vendor",
       "sourceUrl": "https://wpforms.com/wpforms-coupon-code/",
       "destinationUrl": "https://wpforms.com/pricing/",
-      "terms": "Applies to a brand-new WPForms license. Compare the same plan with introductory pricing already displayed; stacking is not assumed. Website limits and paid features depend on the license. Pricing states renewals are at full price. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing.",
+      "terms": "Applies to a brand-new WPForms license. Compare the same plan with introductory pricing already displayed; stacking is not assumed. Website limits and paid features depend on the license. Pricing states renewals are at full price. Confirm the accepted invoice and current terms before purchasing.",
       "code": "SAVE50",
+      "cartTest": {
+        "date": "2026-12-25",
+        "plan": "Plus, annual",
+        "before": "$199.00",
+        "after": "$99.50",
+        "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
       "sourceKey": "reviewed:wpforms-official-new-license-code",
       "evidence": "SAVE50; 50% off a new license; brand new license",
-      "checkedAt": "2026-12-25T11:37:10.897Z",
+      "checkedAt": "2026-12-25T19:17:52.914Z",
       "updatedAt": "2026-12-25T11:37:10.897Z"
     },
     {
@@ -17558,7 +17773,7 @@
       "toolSlug": "fluent-forms",
       "sourceUrl": "https://fluentforms.com/pricing/",
       "status": "evidence-changed",
-      "observedAt": "2026-12-25T11:37:12.813Z"
+      "observedAt": "2026-12-25T19:17:54.469Z"
     },
     {
       "toolSlug": "fluentcrm",
@@ -17639,5 +17854,5 @@
       "observedAt": "2026-12-25T11:37:14.055Z"
     }
   ],
-  "lastRun": "2026-12-25T11:37:33.245Z"
+  "lastRun": "2026-12-25T19:17:57.512Z"
 }

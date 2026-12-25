@@ -184,6 +184,7 @@ test("reviewed brand savings age out of summaries and FAQs without losing the gu
   clock.now = Math.max(...reviewDates);
   const tool = { slug: "beehiiv", name: "Beehiiv" };
   const catalog = loadTs("lib/brand-discounts.ts", {
+    "@/lib/offer-links": loadTs("lib/offer-links.ts"),
     "@/lib/data/tools-data": { getAllTools: () => [tool] },
     "@/lib/data/deals-data": { getAllDeals: () => [] },
     "@/lib/data/offer-snapshot.json": { offers: [] },

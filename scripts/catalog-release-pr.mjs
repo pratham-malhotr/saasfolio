@@ -20,7 +20,7 @@ if (process.argv.includes("--prepare")) {
       // copy instead of failing every scheduled run until someone merges by hand.
       // Any other conflict still stops the run for review.
       const conflicted = (await run("git", ["diff", "--name-only", "--diff-filter=U"])).split("\n").filter(Boolean);
-      const generated = ["lib/data/offer-snapshot.json", "lib/data/offer-url-history.json", "lib/data/guide-source-checks.json", "lib/data/managed-catalog.json", "lib/data/managed-public-index.json"];
+      const generated = ["lib/data/offer-snapshot.json", "lib/data/offer-url-history.json", "lib/data/discovered-codes.json", "lib/data/guide-source-checks.json", "lib/data/managed-catalog.json", "lib/data/managed-public-index.json"];
       if (!conflicted.length || conflicted.some(file => !generated.includes(file))) throw error;
       await run("git", ["checkout", "origin/main", "--", ...conflicted]);
       await run("git", ["add", "--", ...conflicted]);
@@ -31,7 +31,7 @@ if (process.argv.includes("--prepare")) {
   console.log(`Prepared ${branch}. Existing release conflicts require review; branches are never force-pushed.`);
 } else {
   const managed = branch.endsWith("managed-catalog");
-  const files = managed ? ["lib/data/managed-catalog.json", "lib/data/managed-public-index.json"] : ["lib/data/offer-snapshot.json", "lib/data/offer-url-history.json", "lib/data/guide-source-checks.json"];
+  const files = managed ? ["lib/data/managed-catalog.json", "lib/data/managed-public-index.json"] : ["lib/data/offer-snapshot.json", "lib/data/offer-url-history.json", "lib/data/discovered-codes.json", "lib/data/guide-source-checks.json"];
   await run("git", ["add", "--", ...files]);
   let changed = false;
   try { await run("git", ["diff", "--cached", "--quiet"]); } catch (error) { if (error.code === 1) changed = true; else throw error; }

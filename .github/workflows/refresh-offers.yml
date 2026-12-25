@@ -13,7 +13,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
       CATALOG_BRANCH: automation/offer-refresh
@@ -34,6 +34,11 @@ jobs:
           node scripts/catalog-release-pr.mjs --prepare
       - run: npm run test:unit
       - run: npm run catalog:refresh -- --discovery
+      # Scan about a week's share of brands' own pages for newly published codes.
+      # A failed scan writes nothing, so it must not hold back the refresh above.
+      - run: npm run catalog:discover-codes -- --limit=150
+        timeout-minutes: 12
+        continue-on-error: true
       # Re-establish brand guides whose stated figures are still on the official pages.
       - run: npm run seo:verify-guides
       - run: npm run validate:catalog

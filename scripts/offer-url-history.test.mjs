@@ -56,7 +56,14 @@ test("the actual refresh script preserves URL identity after successful offer re
     await fs.copyFile(path.join(root, "lib/managed-catalog.mjs"), path.join(fixture, "lib/managed-catalog.mjs"));
     await fs.copyFile(path.join(root, "lib/public-url.mjs"), path.join(fixture, "lib/public-url.mjs"));
     await fs.copyFile(path.join(root, "scripts/lib/offer-url-history.mjs"), path.join(fixture, "scripts/lib/offer-url-history.mjs"));
-    await fs.writeFile(path.join(fixture, "scripts/lib/load-catalog.mjs"), 'export const loadCatalogModule = () => ({ getToolBySlug: slug => ({ slug }) });');
+    await fs.mkdir(path.join(fixture, "lib/server"), { recursive: true });
+    await fs.copyFile(path.join(root, "scripts/lib/discovered-codes.mjs"), path.join(fixture, "scripts/lib/discovered-codes.mjs"));
+    await fs.copyFile(path.join(root, "lib/server/code-review.mjs"), path.join(fixture, "lib/server/code-review.mjs"));
+    await fs.symlink(path.join(root, "node_modules"), path.join(fixture, "node_modules"));
+    await fs.writeFile(path.join(fixture, "scripts/lib/load-catalog.mjs"), `
+      const TOOLS_DATA = ["changed", "missing", "keeper", "dropper", "partner"].map(slug => ({ slug, name: slug, website: "https://" + slug + ".example" }));
+      export const loadCatalogModule = () => ({ TOOLS_DATA, AFFILIATE_PROGRAMS: { partner: {} }, getToolBySlug: slug => TOOLS_DATA.find(tool => tool.slug === slug) });
+    `);
     await fs.writeFile(path.join(fixture, "scripts/lib/source-backoff.mjs"), 'export const shouldAttemptSource = () => true; export const sourceBackoff = (_previous, error) => ({ httpStatus: error.status, failureCount: 1 });');
     await fs.writeFile(path.join(fixture, "scripts/lib/simplycodes.mjs"), 'export const parseSimplyCodes = () => ({}); export const compareDiscoveryCandidates = () => 0;');
     await fs.writeFile(path.join(fixture, "scripts/lib/offer-sources.mjs"), `
@@ -68,6 +75,7 @@ test("the actual refresh script preserves URL identity after successful offer re
       export async function fetchPublicPage(url) {
         if (url.endsWith('/robots.txt')) return { html: '' };
         if (url.includes('missing.example')) { const error = new Error('HTTP 404'); error.status = 404; throw error; }
+        if (url.includes('keeper.example')) return { url, html: '<p>Use code KEEP25 for 25% off any plan.</p>' + '<p>Plans for every team. </p>'.repeat(8) };
         return { url, html: 'The provider now offers paid subscriptions only. '.repeat(8) };
       }
     `);
@@ -82,15 +90,29 @@ test("the actual refresh script preserves URL identity after successful offer re
     await writeJson("provider-links.json", {});
     await writeJson("legacy-deal-aliases.json", {});
     await writeJson("offer-url-history.json", emptyOfferUrlHistory());
+    const found = (toolSlug, code) => ({ slug: `${toolSlug}-code-${code.toLowerCase()}`, toolSlug, code, discountPercentage: 20, sourceUrl: `https://${toolSlug}.example/coupon`, evidence: `Use code ${code}` });
+    const published = offer => ({ slug: offer.slug, toolSlug: offer.toolSlug, sourceKey: `discovered:${offer.slug}` });
+    const definitions = [found("keeper", "KEEP25"), found("dropper", "DROP20"), found("partner", "PART20")];
+    await writeJson("discovered-codes.json", { version: 1, offers: definitions, scans: {} });
+    await writeJson("excluded-codes.json", []);
     await writeJson("offer-snapshot.json", { sources: {}, candidates: [], offers: [
+      ...definitions.map(published),
+      { slug: "removed-review", toolSlug: "changed", sourceKey: "reviewed:removed-review" },
       { slug: "changed-free-plan", toolSlug: "changed", sourceKey: "vendor:changed" },
       { slug: "missing-free-trial", toolSlug: "missing", sourceKey: "vendor:missing" },
     ] });
     await run(process.execPath, [path.join(fixture, "scripts/refresh-offers.mjs")], { cwd: fixture });
     const history = JSON.parse(await fs.readFile(path.join(fixture, "lib/data/offer-url-history.json"), "utf8"));
     const snapshot = JSON.parse(await fs.readFile(path.join(fixture, "lib/data/offer-snapshot.json"), "utf8"));
-    assert.deepEqual(snapshot.offers, []);
+    // Only the code that its page still shows survives, with today's figure.
+    assert.deepEqual(snapshot.offers.map(offer => [offer.slug, offer.code, offer.discountPercentage]), [["keeper-code-keep25", "KEEP25", 25]]);
+    assert.match(snapshot.offers[0].evidence, /KEEP25 for 25% off/);
+    assert.match(snapshot.offers[0].terms, /not been tested at checkout/);
     assert.equal(snapshot.sources["vendor:missing"].httpStatus, 404);
+    for (const slug of ["keeper-code-keep25", "dropper-code-drop20", "partner-code-part20", "removed-review"]) {
+      assert.ok(history.offers[slug] && history.offers[`deal-${slug}`], `${slug}: URL identity is kept`);
+      delete history.offers[slug]; delete history.offers[`deal-${slug}`];
+    }
     assert.deepEqual(history.offers, {
       "changed-free-plan": "changed", "deal-changed-free-plan": "changed",
       "deal-missing-free-trial": "missing", "missing-free-trial": "missing",
