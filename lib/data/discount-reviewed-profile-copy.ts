@@ -241,6 +241,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Global networking"
     ]
   },
+  "axiom": {
+    "name": "Axiom",
+    "website": "https://axiom.co",
+    "pricingUrl": "https://axiom.co/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Axiom is a log, trace and event data platform with usage-based pricing for storing and querying machine data.",
+    "description": "Axiom is a log, trace and event data platform with usage-based pricing for storing and querying machine data.",
+    "longDescription": "Axiom is a log, trace and event data platform with usage-based pricing for storing and querying machine data.\n\nCompare log and event storage, opentelemetry traces, apl query language, dashboards and monitors, spending limits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Log and event storage",
+      "OpenTelemetry traces",
+      "APL query language",
+      "Dashboards and monitors",
+      "Spending limits"
+    ]
+  },
   "basecamp": {
     "name": "Basecamp",
     "website": "https://basecamp.com",
@@ -598,6 +615,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Developer review surfaces"
     ]
   },
+  "configcat": {
+    "name": "ConfigCat",
+    "website": "https://configcat.com",
+    "pricingUrl": "https://configcat.com/startup-program/",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ConfigCat is a feature flag and remote configuration service with unlimited team members on every plan.",
+    "description": "ConfigCat is a feature flag and remote configuration service with unlimited team members on every plan.",
+    "longDescription": "ConfigCat is a feature flag and remote configuration service with unlimited team members on every plan.\n\nCompare feature flags, user targeting and segments, percentage rollouts, remote configuration, sdks for web, mobile and server against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Feature flags",
+      "User targeting and segments",
+      "Percentage rollouts",
+      "Remote configuration",
+      "SDKs for web, mobile and server"
+    ]
+  },
   "confluence": {
     "name": "Confluence",
     "website": "https://www.atlassian.com",
@@ -766,6 +800,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Log management",
       "Real user monitoring",
       "Security monitoring"
+    ]
+  },
+  "datocms": {
+    "name": "DatoCMS",
+    "website": "https://www.datocms.com",
+    "pricingUrl": "https://www.datocms.com/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "DatoCMS is a headless content management system with a GraphQL API, visual editing and built-in image and video delivery.",
+    "description": "DatoCMS is a headless content management system with a GraphQL API, visual editing and built-in image and video delivery.",
+    "longDescription": "DatoCMS is a headless content management system with a GraphQL API, visual editing and built-in image and video delivery.\n\nCompare graphql content api, structured content models, sandbox environments, image and video delivery, multilingual content against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "GraphQL content API",
+      "Structured content models",
+      "Sandbox environments",
+      "Image and video delivery",
+      "Multilingual content"
     ]
   },
   "deadline-funnel": {
@@ -1377,6 +1428,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Analytics and customer portal"
     ]
   },
+  "hookdeck": {
+    "name": "Hookdeck",
+    "website": "https://hookdeck.com",
+    "pricingUrl": "https://hookdeck.com/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Hookdeck is an event gateway for receiving, queueing, filtering and delivering webhooks, with an open-source companion for sending them.",
+    "description": "Hookdeck is an event gateway for receiving, queueing, filtering and delivering webhooks, with an open-source companion for sending them.",
+    "longDescription": "Hookdeck is an event gateway for receiving, queueing, filtering and delivering webhooks, with an open-source companion for sending them.\n\nCompare inbound webhook gateway, queueing and rate limiting, event filters and transformations, localhost webhook testing, issue alerts and metrics against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Inbound webhook gateway",
+      "Queueing and rate limiting",
+      "Event filters and transformations",
+      "Localhost webhook testing",
+      "Issue alerts and metrics"
+    ]
+  },
   "hootsuite": {
     "name": "Hootsuite",
     "website": "https://www.hootsuite.com",
@@ -1494,6 +1562,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Concurrency and throttling controls",
       "Scheduled and delayed runs",
       "Observability for every run"
+    ]
+  },
+  "instatus": {
+    "name": "Instatus",
+    "website": "https://instatus.com",
+    "pricingUrl": "https://instatus.com/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Instatus is a status page tool with uptime monitoring, on-call alerts and incident updates for software teams.",
+    "description": "Instatus is a status page tool with uptime monitoring, on-call alerts and incident updates for software teams.",
+    "longDescription": "Instatus is a status page tool with uptime monitoring, on-call alerts and incident updates for software teams.\n\nCompare hosted status pages, uptime monitoring, on-call schedules and escalations, subscriber notifications, custom domains against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Hosted status pages",
+      "Uptime monitoring",
+      "On-call schedules and escalations",
+      "Subscriber notifications",
+      "Custom domains"
     ]
   },
   "intercom": {
@@ -1749,6 +1834,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Rewriting assistance",
       "Typing shortcuts",
       "Supported writing integrations"
+    ]
+  },
+  "liveblocks": {
+    "name": "Liveblocks",
+    "website": "https://liveblocks.io",
+    "pricingUrl": "https://liveblocks.io/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Liveblocks is realtime infrastructure for adding multiplayer editing, comments and notifications to web apps.",
+    "description": "Liveblocks is realtime infrastructure for adding multiplayer editing, comments and notifications to web apps.",
+    "longDescription": "Liveblocks is realtime infrastructure for adding multiplayer editing, comments and notifications to web apps.\n\nCompare realtime document sync, live cursors and presence, contextual comments, in-app notifications, prebuilt react components against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Realtime document sync",
+      "Live cursors and presence",
+      "Contextual comments",
+      "In-app notifications",
+      "Prebuilt React components"
     ]
   },
   "livekit-cloud": {
@@ -2615,6 +2717,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AppExchange integrations"
     ]
   },
+  "savvycal": {
+    "name": "SavvyCal",
+    "website": "https://savvycal.com",
+    "pricingUrl": "https://savvycal.com/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "SavvyCal is a scheduling tool that lets invitees overlay their own calendar on your booking link to find a time that suits both people.",
+    "description": "SavvyCal is a scheduling tool that lets invitees overlay their own calendar on your booking link to find a time that suits both people.",
+    "longDescription": "SavvyCal is a scheduling tool that lets invitees overlay their own calendar on your booking link to find a time that suits both people.\n\nCompare calendar overlay for invitees, unlimited scheduling links, round robin and collective links, meeting polls, custom booking domains against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Calendar overlay for invitees",
+      "Unlimited scheduling links",
+      "Round robin and collective links",
+      "Meeting polls",
+      "Custom booking domains"
+    ]
+  },
   "scholarcy": {
     "name": "Scholarcy",
     "website": "https://www.scholarcy.com",
@@ -2647,6 +2766,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Research Agent",
       "Data extraction",
       "Research writing tools"
+    ]
+  },
+  "screen-studio": {
+    "name": "Screen Studio",
+    "website": "https://screen.studio",
+    "pricingUrl": "https://screen.studio/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Screen Studio is a Mac screen recorder that adds automatic zoom, smooth cursor movement and captions for demos and tutorials.",
+    "description": "Screen Studio is a Mac screen recorder that adds automatic zoom, smooth cursor movement and captions for demos and tutorials.",
+    "longDescription": "Screen Studio is a Mac screen recorder that adds automatic zoom, smooth cursor movement and captions for demos and tutorials.\n\nCompare automatic zoom on actions, smooth cursor motion, 4k export at 60 fps, shareable links, cloud transcripts against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic zoom on actions",
+      "Smooth cursor motion",
+      "4K export at 60 fps",
+      "Shareable links",
+      "Cloud transcripts"
     ]
   },
   "scribe": {
@@ -3039,6 +3175,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Backups and multiple environments"
     ]
   },
+  "stytch": {
+    "name": "Stytch",
+    "website": "https://stytch.com",
+    "pricingUrl": "https://stytch.com/pricing",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Stytch is an authentication platform for consumer and B2B apps, with SSO, SCIM, multi-factor login and optional fraud prevention.",
+    "description": "Stytch is an authentication platform for consumer and B2B apps, with SSO, SCIM, multi-factor login and optional fraud prevention.",
+    "longDescription": "Stytch is an authentication platform for consumer and B2B apps, with SSO, SCIM, multi-factor login and optional fraud prevention.\n\nCompare b2b and consumer authentication, sso and scim connections, role-based access control, machine-to-machine tokens, device fingerprinting against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "B2B and consumer authentication",
+      "SSO and SCIM connections",
+      "Role-based access control",
+      "Machine-to-machine tokens",
+      "Device fingerprinting"
+    ]
+  },
   "submagic": {
     "name": "Submagic",
     "website": "https://www.submagic.co",
@@ -3107,6 +3260,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI search visibility tracking"
     ]
   },
+  "svix": {
+    "name": "Svix",
+    "website": "https://www.svix.com",
+    "pricingUrl": "https://www.svix.com/startups/",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Svix is a webhook service that lets products send, receive and manage webhooks through an API and an embeddable customer portal.",
+    "description": "Svix is a webhook service that lets products send, receive and manage webhooks through an API and an embeddable customer portal.",
+    "longDescription": "Svix is a webhook service that lets products send, receive and manage webhooks through an API and an embeddable customer portal.\n\nCompare webhook sending api, embeddable consumer portal, automatic retries, payload transformations, webhook receiving and streaming against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Webhook sending API",
+      "Embeddable consumer portal",
+      "Automatic retries",
+      "Payload transformations",
+      "Webhook receiving and streaming"
+    ]
+  },
   "synthesia": {
     "name": "Synthesia",
     "website": "https://www.synthesia.io",
@@ -3173,6 +3343,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Form fields",
       "Shared snippets",
       "Plan-dependent team management"
+    ]
+  },
+  "tinybird": {
+    "name": "Tinybird",
+    "website": "https://www.tinybird.co",
+    "pricingUrl": "https://www.tinybird.co/open-source-program",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Tinybird is a managed ClickHouse platform for ingesting data and publishing real-time analytics APIs from SQL.",
+    "description": "Tinybird is a managed ClickHouse platform for ingesting data and publishing real-time analytics APIs from SQL.",
+    "longDescription": "Tinybird is a managed ClickHouse platform for ingesting data and publishing real-time analytics APIs from SQL.\n\nCompare managed clickhouse, sql-based api endpoints, kafka and cloud storage connectors, data branches, local development environment against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed ClickHouse",
+      "SQL-based API endpoints",
+      "Kafka and cloud storage connectors",
+      "Data branches",
+      "Local development environment"
     ]
   },
   "tldv": {
@@ -3342,6 +3529,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Unity Cloud version control",
       "Asset Store",
       "Unity AI tools"
+    ]
+  },
+  "unkey": {
+    "name": "Unkey",
+    "website": "https://www.unkey.com",
+    "pricingUrl": "https://www.unkey.com/startups",
+    "updatedAt": "2026-12-25T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Unkey is a developer platform for API key management, rate limiting and deploying apps, billed by plan and usage.",
+    "description": "Unkey is a developer platform for API key management, rate limiting and deploying apps, billed by plan and usage.",
+    "longDescription": "Unkey is a developer platform for API key management, rate limiting and deploying apps, billed by plan and usage.\n\nCompare api key management, rate limiting, app deployment from git, audit logs, monthly spend budgets against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "API key management",
+      "Rate limiting",
+      "App deployment from Git",
+      "Audit logs",
+      "Monthly spend budgets"
     ]
   },
   "vercel": {
