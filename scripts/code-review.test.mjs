@@ -193,3 +193,19 @@ test("published codes survive one miss or an outage, but not two misses or 14 un
   assert.equal(decideApproved(approved, { outcome: "blocked" }, { ...context, now: now + 14 * DAY }).decision, "approved");
   assert.equal(decideApproved(approved, { outcome: "blocked" }, { ...context, now: now + 15 * DAY }).decision, "withdrawn");
 });
+
+test("an address that cannot be decoded one way only is never evidence", () => {
+  for (const path of ["/%63ommunity/x/%ff", "/%53AVE50/%ff", "/%2563ommunity/post", "/blog;x/community", "/blog%5Ccommunity%5Cpost"]) {
+    assert.equal(classifySource(`https://www.example.com${path}`, { ...brand, code: "SAVE50" }), undefined, path);
+  }
+  assert.equal(classifySource("https://www.example.com/%63ommunity/post", { ...brand, code: "SAVE50" }), undefined);
+  assert.equal(classifySource("https://www.example.com/summer%20offer", { ...brand, code: "SAVE50" }), "provider-page");
+});
+
+test("terms cannot be assembled from scattered words or carry an address", () => {
+  const text = "The company offers new plans. Never pay twice. Valid on annual billing for new customers.";
+  assert.equal(confirmedTerms("never pay the company", text), "");
+  assert.equal(confirmedTerms("Valid on annual billing", text), "Valid on annual billing");
+  assert.equal(confirmedTerms("new customers to go", text), "");
+  for (const value of ["visit evil.zone", "evil.zone/new plans"]) assert.equal(confirmedTerms(value, `${text} visit evil zone new plans`), "");
+});

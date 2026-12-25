@@ -38,7 +38,7 @@ No migration is needed. Rows are private `inquiries` with `kind = submission`, `
 - **Publisher page:** a host in `PUBLISHER_HOSTS`. The brand must be named in the title or address and beside the code. Never add open-submission coupon sites.
 - Comment threads, reviews, hidden text and scripts are removed before matching. Query strings are dropped, because a page may echo them.
 - A percentage is published only when the page states one consistent figure for the code. The submitted percentage is never published.
-- Terms are published only when the source page uses the same words and figures. The submitted description stays private.
+- Terms are published only when they appear as one unbroken phrase on the source page. The submitted description stays private.
 
 Each review reads at most eight pages, plus robots.txt, one second apart per host, within 60 seconds. Requests go through `pinnedPublicPage`, which blocks private addresses.
 
@@ -49,7 +49,7 @@ Each review reads at most eight pages, plus robots.txt, one second apart per hos
 - The hourly run logs one line of counts: `[code-review] checked=… approved=…`. It contains no codes or addresses.
 - To remove a published code by hand, reject its inquiry in `/admin`, or set its `status` to `rejected` in Supabase. Pages drop it within about an hour.
 - Emails need the same Resend settings as brand emails. Without them the flow works silently.
-- Rate limits: 10 submissions and 60 status requests per 10 minutes per client; 10 codes per address per day; 3 waiting codes per address and brand; 25 waiting codes per brand. Without `TRUSTED_CLIENT_IP_HEADER`, all visitors share one client bucket.
+- Rate limits: 10 submissions and 60 status requests per 10 minutes per client; 10 codes per address per day; 3 waiting codes per address and brand; 25 not-yet-checked codes per brand. Without `TRUSTED_CLIENT_IP_HEADER`, all visitors share one client bucket.
 
 When Supabase is unavailable, submissions return 503, `getCommunityCodes` returns the last good list or an empty one, and pages render normally.
 

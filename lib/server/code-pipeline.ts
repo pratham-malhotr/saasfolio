@@ -31,10 +31,12 @@ export function codeReviewsEnabled() {
 /** Per-brand and per-address caps, in addition to the request limit. */
 export async function assertCodeCapacity(db: Database, address: string, toolSlug: string) {
   const base = () => db.from("inquiries").select("id").eq("kind", "submission").eq("email", address);
+  // The brand cap counts only codes that have had no check yet. Those clear within
+  // the hour, so junk waiting for its retries cannot lock other visitors out.
   const [recent, waiting, brandWaiting] = await Promise.all([
     base().contains("payload", { submissionType: "code" }).gt("created_at", new Date(Date.now() - DAY).toISOString()).limit(10),
     base().contains("payload", { submissionType: "code", toolSlug }).in("status", OPEN).limit(3),
-    db.from("inquiries").select("id").eq("kind", "submission").contains("payload", { submissionType: "code", toolSlug }).in("status", OPEN).limit(25),
+    db.from("inquiries").select("id").eq("kind", "submission").contains("payload", { submissionType: "code", toolSlug, review: { attempts: 0 } }).in("status", OPEN).limit(25),
   ]);
   if (recent.error || waiting.error || brandWaiting.error) throw new HttpError(503, "Your submission could not be saved. Please try again or contact us by email.");
   if ((recent.data?.length || 0) >= 10) throw new HttpError(429, "You have reached today's limit for code submissions. Please try again tomorrow.");
@@ -156,7 +158,7 @@ export async function reviewDueCodes({ limit = 25 } = {}): Promise<CodeReviewSum
   const started = Date.now(), due = new Date(started).toISOString(), db = serviceClient();
   const queue = (statuses: string[], decision: string) => db.from("inquiries").select(COLUMNS)
     .eq("kind", "submission").in("status", statuses).contains("payload", { submissionType: "code", review: { decision } })
-    .lte("payload->review->>nextCheckAt", due).order("created_at", { ascending: true }).limit(limit);
+    .lte("payload->review->>nextCheckAt", due).order("payload->review->>nextCheckAt", { ascending: true }).limit(limit);
   for (const [statuses, decision] of [[OPEN, "checking"], [["resolved"], "approved"]] as [string[], string][]) {
     const { data, error } = await queue(statuses, decision);
     if (error || !Array.isArray(data)) { summary.unavailable = true; continue; }
