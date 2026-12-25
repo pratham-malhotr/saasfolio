@@ -275,7 +275,7 @@ export function brandBestDiscountAnswer(tool: DetailedTool, catalogDeals = getAl
 
 // States visitor codes without vouching for them. Values stay out of answers and structured data.
 export function visitorCodesNote(tool: DetailedTool, count: number): string {
-  return `${count} ${tool.name} ${count === 1 ? "code shared by a visitor is" : "codes shared by visitors are"} listed separately on this page, found on a published web page by an automatic check and not tested at checkout.`;
+  return `${count} ${tool.name} ${count === 1 ? "code shared by a visitor is" : "codes shared by visitors are"} listed separately on this page. Each one says whether an automatic check found it on a published web page. None were tested at checkout.`;
 }
 
 export function brandDiscountAnswer(tool: DetailedTool, catalogDeals = getAllDeals(), visitorCodes = 0): string {

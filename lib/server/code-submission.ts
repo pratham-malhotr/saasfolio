@@ -37,7 +37,7 @@ export function codeBrand(slug: string) {
   return { slug: tool.slug, name: tool.name, website: site, pricingUrl: normalizePublicHttpsUrl(tool.pricingUrl) };
 }
 
-/** Brands where a submitter's personal code would replace SaaSFolio's own attribution. */
+/** Brands SaaSFolio partners with. Their codes are listed even when no page confirms them, always behind SaaSFolio's link. */
 export function isCodePartner(slug: string) {
   return isPartnerBrand(slug) || Boolean(getHostingAffiliateUrl(slug, undefined, true));
 }
@@ -80,7 +80,7 @@ export function readCodeSubmission(data: Record<string, unknown>, user: User | n
   }
   if (data.consent !== true) throw new HttpError(400, "Confirm that you agree to the submission terms.");
 
-  const failure = definiteFailure({ code, codeType, brand: brand.name, partner: isCodePartner(brand.slug), listedCodes: listedCodes(brand.slug), expirationDate, text: words, now });
+  const failure = definiteFailure({ code, brand: brand.name, listedCodes: listedCodes(brand.slug), expirationDate, text: words, now });
   const at = new Date(now).toISOString();
   const usableSource = sourceUrl && classifySource(sourceUrl, { ...brand, code });
   const review: StoredReview = failure

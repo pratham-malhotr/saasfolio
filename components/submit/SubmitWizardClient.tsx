@@ -33,7 +33,7 @@ interface AuthUser {
   isAdmin: boolean;
 }
 
-export function SubmitWizardClient({ brands, partnerSlugs, initialBrand }: { brands: BrandOption[]; partnerSlugs: string[]; initialBrand?: BrandOption }) {
+export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOption[]; initialBrand?: BrandOption }) {
   const { status: serviceStatus } = useServiceAvailability("formsConfigured");
   // Accounts can be switched off in production; offers then go through the stored contact form.
   const { status: accountStatus } = useServiceAvailability("accountsConfigured");
@@ -303,7 +303,7 @@ export function SubmitWizardClient({ brands, partnerSlugs, initialBrand }: { bra
 
       {/* Codes need no account; deals and tools keep the sign-in gate */}
       {submissionMode === "code" ? (
-        <CodeSubmissionForm brands={brands} partnerSlugs={partnerSlugs} initialBrand={initialBrand} serviceStatus={serviceStatus} />
+        <CodeSubmissionForm brands={brands} initialBrand={initialBrand} serviceStatus={serviceStatus} />
       ) : authLoading ? (
         <p role="status" className="rounded-2xl border border-white/10 p-6 text-sm text-zinc-400">Checking your account…</p>
       ) : !currentUser && !isSubmitted ? (

@@ -23,21 +23,22 @@ export function publicCode(row: unknown, now = Date.now()): CommunityCode | unde
   const review = payload?.review as Record<string, unknown> | undefined;
   if (typeof id !== "string" || !payload || payload.redacted || payload.submissionType !== "code" || review?.decision !== "approved") return undefined;
   const tool = typeof payload.toolSlug === "string" ? getToolBySlug(payload.toolSlug) : undefined;
-  const evidence = (["provider-page", "publisher-page"] as CodeEvidence[]).find(item => item === review.evidence);
+  const evidence = (["provider-page", "publisher-page", "unconfirmed"] as CodeEvidence[]).find(item => item === review.evidence);
   const approvedAt = isoTime(review.approvedAt), lastCheckedAt = isoTime(review.lastCheckedAt);
-  const evidenceHost = typeof review.evidenceHost === "string" && /^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(review.evidenceHost) ? review.evidenceHost : undefined;
-  if (!tool || tool.providerStatus === "unavailable" || !validCodeFormat(payload.code) || !evidence || !evidenceHost || !approvedAt || !lastCheckedAt) return undefined;
+  const evidenceHost = typeof review.evidenceHost === "string" && /^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(review.evidenceHost) ? review.evidenceHost : evidence === "unconfirmed" ? "" : undefined;
+  if (!tool || tool.providerStatus === "unavailable" || !validCodeFormat(payload.code) || !evidence || evidenceHost === undefined || !approvedAt || !lastCheckedAt) return undefined;
   const checked = Date.parse(lastCheckedAt);
   if (checked > now + 60_000 || now - checked > MAX_AGE_MS) return undefined;
   const expirationDate = review.expirationDate || "";
   if (expirationDate && !validDate(expirationDate) || pastDate(expirationDate as string, now)) return undefined;
-  const percentage = Number.isInteger(review.discountPercentage) ? Number(review.discountPercentage) : 0;
+  // A visitor's claimed figure is never shown, so an unconfirmed code has none.
+  const percentage = evidence !== "unconfirmed" && Number.isInteger(review.discountPercentage) ? Number(review.discountPercentage) : 0;
   const discountPercentage = percentage > 0 && percentage <= 100 ? percentage : 0;
-  const terms = typeof review.terms === "string" ? confirmedTerms(review.terms, review.terms) : "";
+  const terms = evidence !== "unconfirmed" && typeof review.terms === "string" ? confirmedTerms(review.terms, review.terms) : "";
   return {
     id, toolSlug: tool.slug, code: String(payload.code),
     // Built from what the source page states, never from the submitter's description.
-    summary: discountPercentage ? `${discountPercentage}% off ${tool.name}` : `${tool.name} discount code`,
+    summary: discountPercentage ? `${discountPercentage}% off ${tool.name}` : evidence === "unconfirmed" ? `${tool.name} code from a visitor` : `${tool.name} discount code`,
     discountPercentage, terms, expirationDate: expirationDate as string, evidence, evidenceHost, approvedAt, lastCheckedAt,
   };
 }
@@ -62,7 +63,7 @@ async function loadCodes(previous?: Cache): Promise<CommunityCode[]> {
   return codes;
 }
 
-/** Approved visitor codes for one brand, oldest approval first. Never throws. */
+/** Listed visitor codes for one brand, confirmed ones first. Never throws. */
 export async function getCommunityCodes(toolSlug: string): Promise<CommunityCode[]> {
   try {
     const slug = getToolBySlug(toolSlug)?.slug;
@@ -79,6 +80,7 @@ export async function getCommunityCodes(toolSlug: string): Promise<CommunityCode
     const now = Date.now(), listed = codes.some(item => item.toolSlug === slug) ? listedCodes(slug) : [];
     return codes.filter((item, index) => item.toolSlug === slug && !pastDate(item.expirationDate, now) && now - Date.parse(item.lastCheckedAt) <= MAX_AGE_MS &&
       !listed.some(code => sameCode(code, item.code)) &&
-      codes.findIndex(other => other.toolSlug === slug && sameCode(other.code, item.code)) === index);
+      codes.findIndex(other => other.toolSlug === slug && sameCode(other.code, item.code)) === index)
+      .sort((left, right) => Number(left.evidence === "unconfirmed") - Number(right.evidence === "unconfirmed"));
   } catch { return []; }
 }

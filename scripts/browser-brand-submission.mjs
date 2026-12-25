@@ -92,7 +92,7 @@ try {
     assert.match(await evaluate("document.querySelector('meta[name=robots]').content"), /noindex/);
     assert.match(await evaluate("document.querySelector('link[rel=canonical]').href"), /\/submit\/offer$/, "Brand links share one canonical");
     assert.ok(await evaluate("!document.querySelector('main a[href^=\"/login\"]')"), "Codes need no account");
-    assert.match(await evaluate("document.querySelector('[data-code-disclosure]').textContent"), /may be declined[\s\S]*commission[\s\S]*referral codes are not accepted/);
+    assert.match(await evaluate("document.querySelector('[data-code-disclosure]').textContent"), /may be declined[\s\S]*commission[\s\S]*Not confirmed/);
     assert.ok(await evaluate("[...document.querySelectorAll('main form :is(input,select,textarea):not([name=companyWebsite])')].every(field => field.labels.length > 0)"), "Every field has a label");
     await fits(width, "code form"); await shot(`code-form-${width}`);
 
@@ -110,11 +110,8 @@ try {
     await press("Escape", 27);
     assert.equal(await evaluate("document.querySelector('#code-brand').value"), "Beehiiv", "Escape keeps the chosen brand");
 
-    // beehiiv is a partner brand, so personal referral codes stop in the form.
     await type("code-value", "Friend-20"); await type("code-description", "20% off the first year"); await type("code-email", "visitor@example.test");
     await evaluate("document.querySelector('input[name=consent]').click()");
-    await type("code-type", "referral"); await submitCode();
-    await until(() => evaluate("document.querySelector('#code-form-error')?.textContent.includes('not accepted for Beehiiv') && document.activeElement.id === 'code-type'"), "partner referral codes are refused");
     assert.equal(await evaluate("window.codeRequests.length"), 0);
     await type("code-type", "coupon"); await type("code-value", "OUTAGE1"); await submitCode();
     await until(() => evaluate("decodeURIComponent(document.querySelector('#code-form-error a[href^=mailto]')?.href || '').includes('OUTAGE1')"), "a storage outage offers the typed details by email");
@@ -140,7 +137,7 @@ try {
     await until(() => evaluate("!!document.querySelector('main a[href=\"/contact?topic=offer#contact-form\"]') && !document.querySelector('#code-value')"), "deal mode keeps its own route");
     await visit("/submit/offer?brand=notion#offline");
     await until(() => evaluate("!!document.querySelector('[data-inquiry-email-draft=submission]') && !document.querySelector('#code-value')"), "email fallback when storage is unavailable");
-    visits.push({ path: "/submit/offer", width, interaction: "picker, partner referral refusal, outage email, receipt, polling, lookup, deal mode and email fallback" });
+    visits.push({ path: "/submit/offer", width, interaction: "picker, outage email, receipt, polling, lookup, deal mode and email fallback" });
   }
   await page("Page.removeScriptToEvaluateOnNewDocument", { identifier });
   await visit("/discounts/notion");

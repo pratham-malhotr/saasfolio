@@ -3,7 +3,7 @@ import { revalidatePath } from "next/cache";
 import type { CodeReviewStatus } from "@/lib/community-codes";
 import { hasBrandDiscountPage } from "@/lib/brand-discounts";
 import { getAllTools } from "@/lib/data/tools-data";
-import { DAY, MAX_ATTEMPTS, decideApproved, decidePending, definiteFailure, reviewSources, sameCode } from "@/lib/server/code-review.mjs";
+import { DAY, MAX_ATTEMPTS, MAX_UNCONFIRMED, decideApproved, decidePending, definiteFailure, reviewSources, sameCode } from "@/lib/server/code-review.mjs";
 import { codeBrand, isCodePartner, listedCodes, publicReview, type StoredReview } from "@/lib/server/code-submission";
 import { clearCommunityCodes } from "@/lib/server/community-codes";
 import { HttpError } from "@/lib/server/http";
@@ -21,6 +21,8 @@ const COLUMNS = "id,email,status,updated_at,payload";
 const CLAIM_MS = 10 * 60_000;
 const RUN_BUDGET_MS = 40 * 60_000;
 const MAX_BACKGROUND = 3;
+/** Overall bound on undecided codes; each one is decided within about four days. */
+const MAX_OPEN = 1000;
 const OPEN = ["pending", "reviewing"];
 
 export function codeReviewsEnabled() {
@@ -33,12 +35,14 @@ export async function assertCodeCapacity(db: Database, address: string, toolSlug
   const base = () => db.from("inquiries").select("id").eq("kind", "submission").eq("email", address);
   // The brand cap counts only codes that have had no check yet. Those clear within
   // the hour, so junk waiting for its retries cannot lock other visitors out.
-  const [recent, waiting, brandWaiting] = await Promise.all([
+  const [recent, waiting, brandWaiting, open] = await Promise.all([
     base().contains("payload", { submissionType: "code" }).gt("created_at", new Date(Date.now() - DAY).toISOString()).limit(10),
     base().contains("payload", { submissionType: "code", toolSlug }).in("status", OPEN).limit(3),
     db.from("inquiries").select("id").eq("kind", "submission").contains("payload", { submissionType: "code", toolSlug, review: { attempts: 0 } }).in("status", OPEN).limit(25),
+    db.from("inquiries").select("id").eq("kind", "submission").contains("payload", { submissionType: "code" }).in("status", OPEN).limit(MAX_OPEN),
   ]);
-  if (recent.error || waiting.error || brandWaiting.error) throw new HttpError(503, "Your submission could not be saved. Please try again or contact us by email.");
+  if (recent.error || waiting.error || brandWaiting.error || open.error) throw new HttpError(503, "Your submission could not be saved. Please try again or contact us by email.");
+  if ((open.data?.length || 0) >= MAX_OPEN) throw new HttpError(429, "Many codes are being checked right now. Please try again tomorrow.");
   if ((recent.data?.length || 0) >= 10) throw new HttpError(429, "You have reached today's limit for code submissions. Please try again tomorrow.");
   if ((waiting.data?.length || 0) >= 3 || (brandWaiting.data?.length || 0) >= 25) throw new HttpError(429, "Several codes for this brand are still being checked. Please try again once they are decided.");
 }
@@ -59,11 +63,12 @@ async function saveReview(db: Database, row: Row, review: StoredReview, status: 
   return Array.isArray(data) && data.length === 1 ? { ...row, status, payload, updated_at: String(data[0].updated_at) } : undefined;
 }
 
-async function approvedElsewhere(db: Database, row: Row, toolSlug: string, code: string) {
+async function listedForBrand(db: Database, row: Row, toolSlug: string, code: string) {
   const { data, error } = await db.from("inquiries").select("id,payload").eq("kind", "submission").eq("status", "resolved")
     .contains("payload", { submissionType: "code", toolSlug, review: { decision: "approved" } }).limit(200);
   if (error || !Array.isArray(data)) throw new HttpError(503, "Existing codes could not be read.");
-  return data.some(other => other.id !== row.id && sameCode(other.payload?.code, code));
+  const others = data.filter(other => other.id !== row.id);
+  return { duplicate: others.some(other => sameCode(other.payload?.code, code)), unconfirmed: others.filter(other => other.payload?.review?.evidence === "unconfirmed").length };
 }
 
 function refreshPages(slug: string) {
@@ -101,12 +106,13 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
   if (!brand) return stop("This brand is no longer available in the SaaSFolio directory.");
   const submittedExpiry = asText(payload.expirationDate);
   const failure = definiteFailure({
-    code, codeType: asText(payload.codeType), brand: name, partner: isCodePartner(brand.slug), listedCodes: listedCodes(brand.slug),
+    code, brand: name, listedCodes: listedCodes(brand.slug),
     expirationDate: live ? asText(review.expirationDate) || submittedExpiry : submittedExpiry,
     text: `${asText(payload.discountDescription)}\n${asText(payload.terms)}`.split(name).join(" "),
   });
   if (failure) return stop(failure);
-  if (!live && await approvedElsewhere(db, row, brand.slug, code)) return stop(`This code is already listed for ${name}.`);
+  const listed = live ? undefined : await listedForBrand(db, row, brand.slug, code);
+  if (listed?.duplicate) return stop(`This code is already listed for ${name}.`);
   // Reached only if earlier claims were interrupted before they could decide.
   if (!live && review.attempts >= MAX_ATTEMPTS) return stop(`We could not complete the checks for this ${name} code, so it could not be verified.`);
 
@@ -121,7 +127,8 @@ async function reviewRow(db: Database, row: Row): Promise<Outcome> {
     previousUrl: live ? review.evidenceUrl : undefined,
     sharedHost: getAllTools().some(tool => tool.slug !== brand.slug && URL.canParse(tool.website) && hostKey(tool.website) === hostKey(brand.website)),
   }, { getPage: pinnedPublicPage });
-  const context = { brand: name, terms: asText(payload.terms), expirationDate: submittedExpiry };
+  const listUnconfirmed = Boolean(listed && listed.unconfirmed < MAX_UNCONFIRMED && isCodePartner(brand.slug));
+  const context = { brand: name, terms: asText(payload.terms), expirationDate: submittedExpiry, listUnconfirmed };
   return finish(held, (live ? decideApproved : decidePending)(claimed, result, context) as StoredReview);
 }
 
@@ -156,11 +163,14 @@ export async function reviewDueCodes({ limit = 25 } = {}): Promise<CodeReviewSum
   const summary: CodeReviewSummary = { checked: 0, unavailable: false, approved: 0, declined: 0, retry: 0, refreshed: 0, withdrawn: 0, conflict: 0, skipped: 0 };
   if (!codeReviewsEnabled()) return summary;
   const started = Date.now(), due = new Date(started).toISOString(), db = serviceClient();
-  const queue = (statuses: string[], decision: string) => db.from("inquiries").select(COLUMNS)
-    .eq("kind", "submission").in("status", statuses).contains("payload", { submissionType: "code", review: { decision } })
+  const queue = (statuses: string[], review: Record<string, unknown>) => db.from("inquiries").select(COLUMNS)
+    .eq("kind", "submission").in("status", statuses).contains("payload", { submissionType: "code", review })
     .lte("payload->review->>nextCheckAt", due).order("payload->review->>nextCheckAt", { ascending: true }).limit(limit);
-  for (const [statuses, decision] of [[OPEN, "checking"], [["resolved"], "approved"]] as [string[], string][]) {
-    const { data, error } = await queue(statuses, decision);
+  // First checks have their own share of the run, so a backlog of retries cannot
+  // delay them. A row handled in one pass is no longer due in the next.
+  const passes: [string[], Record<string, unknown>][] = [[OPEN, { decision: "checking", attempts: 0 }], [["resolved"], { decision: "approved" }], [OPEN, { decision: "checking" }]];
+  for (const [statuses, review] of passes) {
+    const { data, error } = await queue(statuses, review);
     if (error || !Array.isArray(data)) { summary.unavailable = true; continue; }
     for (const row of data as Row[]) {
       if (Date.now() - started > RUN_BUDGET_MS) return summary;

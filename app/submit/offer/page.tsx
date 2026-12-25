@@ -3,7 +3,7 @@ import { SubmitWizardClient } from "@/components/submit/SubmitWizardClient";
 import type { BrandOption } from "@/components/submit/BrandPicker";
 import { getAllTools, getToolBySlug } from "@/lib/data/tools-data";
 import { DISCOUNT_BRAND_ALIASES } from "@/lib/data/brand-discount-aliases.mjs";
-import { codeBrand, isCodePartner } from "@/lib/server/code-submission";
+import { codeBrand } from "@/lib/server/code-submission";
 
 // The canonical stays /submit/offer for every ?brand= link.
 export const metadata = pageMetadata({ title: "Submit a software offer or coupon", description: "Share a software discount code for an automatic source check, or suggest a sourced offer.", path: "/submit/offer", noIndex: true });
@@ -19,6 +19,5 @@ export default async function OfferSubmissionPage({ searchParams }: { searchPara
   const { brand } = await searchParams;
   const slug = typeof brand === "string" && brand.length <= 120 ? getToolBySlug(brand)?.slug : undefined;
   const initialBrand = brands.find(option => option.slug === slug);
-  const partnerSlugs = brands.filter(option => isCodePartner(option.slug)).map(option => option.slug);
-  return <SubmitWizardClient key={initialBrand?.slug || ""} brands={brands} partnerSlugs={partnerSlugs} initialBrand={initialBrand} />;
+  return <SubmitWizardClient key={initialBrand?.slug || ""} brands={brands} initialBrand={initialBrand} />;
 }

@@ -124,10 +124,10 @@ test("a signed-in visitor's account address is used", async () => {
   assert.equal(app.rows[0].email, "member@example.org");
 });
 
-test("partner referrals and codes SaaSFolio already lists are declined at once without a fetch or email", async () => {
+test("codes SaaSFolio already lists are declined at once without a fetch or email", async () => {
   const app = harness();
   const listed = catalog["@/lib/data/deals-data"].DEALS_DATA.find(deal => deal.code);
-  const cases = [[{ toolSlug: partner, codeType: "referral" }, /personal referral codes are not accepted/], [{ toolSlug: "julius-ai", code: "pratham50offyj" }, /already listed/]];
+  const cases = [[{ toolSlug: "julius-ai", code: "pratham50offyj" }, /already listed/]];
   if (listed) cases.push([{ toolSlug: listed.toolSlug, code: listed.code.toLowerCase() }, /already listed/]);
   for (const [fields, reason] of cases) {
     const response = await app.submit(fields), body = await response.json();
@@ -139,10 +139,24 @@ test("partner referrals and codes SaaSFolio already lists are declined at once w
   assert.equal((await (await app.submit({ codeType: "referral" })).json()).review.decision, "checking", "other brands treat a referral code like any code");
 });
 
-test("hosting partners also refuse personal referral codes", async () => {
+test("partner-brand codes, personal referral codes included, are listed as unconfirmed and capped", async () => {
+  const app = harness();
+  for (let index = 0; index < 11; index++) {
+    const response = await app.submit({ toolSlug: partner, codeType: "referral", code: `FRIEND${index}`, founderEmail: `person${index}@example.org` });
+    assert.equal((await response.json()).review.decision, "checking"); await app.settle();
+  }
+  const codes = await app.getCommunityCodes(partner);
+  assert.equal(codes.length, 10);
+  assert.ok(codes.every(item => item.evidence === "unconfirmed" && item.evidenceHost === "" && item.discountPercentage === 0 && item.terms === "" && !JSON.stringify(item).includes("example.org")));
+  assert.equal(app.rows.at(-1).status, "reviewing", "past the cap the normal retries apply");
+});
+
+test("hosting partners list unconfirmed codes too", async () => {
   process.env.HOSTING_AFFILIATE_URLS = JSON.stringify({ hostinger: "https://hostinger.com/partner" });
-  try { assert.equal((await (await harness().submit({ toolSlug: "hostinger", codeType: "referral" })).json()).review.decision, "declined"); }
-  finally { delete process.env.HOSTING_AFFILIATE_URLS; }
+  try {
+    const app = harness(); await app.submit({ toolSlug: "hostinger", codeType: "referral" }); await app.settle();
+    assert.equal(app.rows[0].payload.review.evidence, "unconfirmed");
+  } finally { delete process.env.HOSTING_AFFILIATE_URLS; }
 });
 
 test("pending codes are capped per address and brand", async () => {

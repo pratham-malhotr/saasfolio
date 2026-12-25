@@ -107,9 +107,10 @@ export function codeReceivedEmail(input: CodeEmail) {
 
 export function codeApprovedEmail(input: CodeEmail & { path: string; evidenceHost: string }) {
   return codeEmail("approved", input, `Your ${input.brand} code is now on SaaSFolio`, `${input.code} is approved`, [
-    `We found ${input.code} on ${input.evidenceHost} and added it to the ${input.brand} page. It can take up to an hour to appear.`,
-    NOT_TESTED,
-    "We check it again every day and remove it if the source no longer shows it. Links beside the code are SaaSFolio's own and may earn SaaSFolio a commission.",
+    ...input.evidenceHost
+      ? [`We found ${input.code} on ${input.evidenceHost} and added it to the ${input.brand} page. It can take up to an hour to appear.`, NOT_TESTED, "We check it again every day and remove it if the source no longer shows it."]
+      : [`We added ${input.code} to the ${input.brand} page, labelled as not confirmed because we did not find it on a published page. It can take up to an hour to appear.`, "We keep checking every day. If a published page confirms it the label changes, and otherwise the listing ends after 30 days."],
+    "Links beside the code are SaaSFolio's own and may earn SaaSFolio a commission.",
   ], { label: `View the ${input.brand} page`, href: absoluteUrl(input.path) });
 }
 

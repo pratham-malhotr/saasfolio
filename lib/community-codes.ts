@@ -1,10 +1,14 @@
 // Visitor-submitted discount codes: types and copy shared by the server
 // pipeline (lib/server/community-codes.ts) and the interface. Client-safe.
 
-/** Where the automated review found the exact code. Neither value means a checkout test. */
-export type CodeEvidence = "provider-page" | "publisher-page";
+/**
+ * Where the automated review found the exact code. No value means a checkout
+ * test. "unconfirmed" codes are listed for partner brands only, with a label
+ * saying that no published page was found.
+ */
+export type CodeEvidence = "provider-page" | "publisher-page" | "unconfirmed";
 
-/** A code that passed the automated review. Contains no submitter details and no submitter link. */
+/** A code listed by the automated review. Contains no submitter details and no submitter link. */
 export interface CommunityCode {
   id: string;
   toolSlug: string;
@@ -16,7 +20,7 @@ export interface CommunityCode {
   /** ISO date (YYYY-MM-DD) or empty. */
   expirationDate: string;
   evidence: CodeEvidence;
-  /** Hostname only. Outbound clicks always use communityCodeHref. */
+  /** Hostname only, empty when unconfirmed. Outbound clicks always use communityCodeHref. */
   evidenceHost: string;
   approvedAt: string;
   lastCheckedAt: string;

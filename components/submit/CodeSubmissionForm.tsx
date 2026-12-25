@@ -14,8 +14,8 @@ type Receipt = { id: string; email: string; code: string; brand: BrandOption; re
 
 const today = () => new Date().toISOString().slice(0, 10);
 
-export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, serviceStatus }: {
-  brands: BrandOption[]; partnerSlugs: string[]; initialBrand?: BrandOption; serviceStatus: "loading" | "available";
+export function CodeSubmissionForm({ brands, initialBrand, serviceStatus }: {
+  brands: BrandOption[]; initialBrand?: BrandOption; serviceStatus: "loading" | "available";
 }) {
   const [brand, setBrand] = useState(initialBrand);
   const [codeType, setCodeType] = useState("coupon");
@@ -24,8 +24,6 @@ export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, service
   const [receipt, setReceipt] = useState<Receipt>();
   const [copyStatus, setCopyStatus] = useState("");
   const heading = useRef<HTMLHeadingElement>(null);
-  const partner = Boolean(brand && partnerSlugs.includes(brand.slug));
-  const referralBlocked = partner && codeType === "referral";
   const ready = serviceStatus === "available";
 
   // Move keyboard and screen-reader users to the receipt that replaced the form.
@@ -42,7 +40,6 @@ export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, service
     const data = new FormData(event.currentTarget);
     const value = (name: string) => String(data.get(name) || "").trim();
     if (!brand) return fail("Choose a brand from the list.", "code-brand");
-    if (referralBlocked) return fail(`Personal referral codes are not accepted for ${brand.name}.`, "code-type");
     if (value("expirationDate") && value("expirationDate") < today()) return fail("Choose an expiry date that has not passed, or leave it blank.", "code-expiry");
     const email = value("founderEmail");
     const payload = {
@@ -101,7 +98,7 @@ export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, service
           <label className="min-w-0 text-sm text-zinc-300" htmlFor="code-value">Discount code <span aria-hidden="true">*</span>
             <input id="code-value" name="code" required minLength={3} maxLength={40} pattern="[A-Za-z0-9_\-]+" title="Use 3 to 40 letters, numbers, hyphens or underscores" autoComplete="off" autoCapitalize="off" spellCheck={false} placeholder="e.g. SAVE20" className={`${fieldClass} font-mono`} /></label>
           <label className="min-w-0 text-sm text-zinc-300" htmlFor="code-type">Type of code
-            <select id="code-type" value={codeType} onChange={event => { setCodeType(event.target.value); setError(undefined); }} aria-invalid={referralBlocked || undefined} aria-describedby={described("code-type", referralBlocked ? "code-type-note" : undefined)} className={fieldClass}>
+            <select id="code-type" value={codeType} onChange={event => { setCodeType(event.target.value); setError(undefined); }} aria-describedby={described("code-type")} className={fieldClass}>
               <option value="coupon">Coupon or promo code</option>
               <option value="discount">Other discount code</option>
               <option value="referral">Personal referral code</option>
@@ -110,7 +107,6 @@ export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, service
             <input id="code-percent" name="discountPercentage" type="number" inputMode="numeric" min={0} max={100} step={1} aria-describedby="code-percent-hint" className={fieldClass} />
             <span id="code-percent-hint" className="mt-2 block text-xs text-zinc-400">Leave blank if the offer states no percentage.</span></label>
         </div>
-        <p id="code-type-note" role="status" className={referralBlocked ? "text-sm text-rose-300" : "sr-only"}>{referralBlocked ? `SaaSFolio is a ${brand!.name} partner, so personal referral codes are not accepted for it. Public coupon and promo codes are welcome.` : ""}</p>
         <label className="block text-sm text-zinc-300" htmlFor="code-description">What does the code give? <span aria-hidden="true">*</span>
           <input id="code-description" name="discountDescription" required minLength={5} maxLength={300} placeholder="e.g. 20% off the first year of an annual plan" className={fieldClass} /></label>
         <label className="block text-sm text-zinc-300" htmlFor="code-terms">Terms and restrictions (optional)
@@ -133,7 +129,7 @@ export function CodeSubmissionForm({ brands, partnerSlugs, initialBrand, service
         <ul className="list-disc space-y-1 pl-5 text-zinc-400">
           <li>Your code is checked automatically and may be declined. Approval means it was found on a published page; it does not verify that it works at checkout.</li>
           <li>Any link to the brand is replaced by SaaSFolio&apos;s own link, which may earn SaaSFolio a commission. You are not paid for sharing a code.</li>
-          <li>Personal referral codes are not accepted for brands SaaSFolio partners with.</li>
+          <li>For brands SaaSFolio partners with, a code we cannot find on a published page is listed with a &quot;Not confirmed&quot; label for up to 30 days.</li>
         </ul>
       </div>
       {error && <div id="code-form-error" role="alert" className="rounded-xl border border-rose-400/30 p-4 text-sm text-rose-300"><p>{error.message}</p>{error.emailHref && <p className="mt-2 text-zinc-300">You can also <a href={error.emailHref} className="text-[#C6FF3D] underline">send these details by email</a>.</p>}</div>}

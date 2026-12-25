@@ -95,11 +95,9 @@ test("public terms are kept only when the source page confirms them", () => {
 });
 
 test("definite failures are declined without fetching anything", () => {
-  const input = { code: "SAVE50", codeType: "coupon", brand: "Example Studio", partner: false, listedCodes: [], now };
+  const input = { code: "SAVE50", brand: "Example Studio", listedCodes: [], now };
   assert.equal(definiteFailure(input), undefined);
-  assert.equal(definiteFailure({ ...input, codeType: "referral" }), undefined);
-  assert.match(definiteFailure({ ...input, codeType: "referral", partner: true }), /personal referral codes are not accepted/);
-  assert.match(definiteFailure({ ...input, text: "Use my referral code please", partner: true }), /personal referral/);
+  assert.equal(definiteFailure({ ...input, text: "Use my referral code please" }), undefined, "personal referral codes are not a reason to decline");
   assert.match(definiteFailure({ ...input, listedCodes: ["save50"] }), /already listed/);
   assert.match(definiteFailure({ ...input, expirationDate: "2026-12-25" }), /expiry date/);
   assert.equal(definiteFailure({ ...input, expirationDate: "2026-12-26" }), undefined);
@@ -208,4 +206,20 @@ test("terms cannot be assembled from scattered words or carry an address", () =>
   assert.equal(confirmedTerms("Valid on annual billing", text), "Valid on annual billing");
   assert.equal(confirmedTerms("new customers to go", text), "");
   for (const value of ["visit evil.zone", "evil.zone/new plans"]) assert.equal(confirmedTerms(value, `${text} visit evil zone new plans`), "");
+});
+
+test("a partner-brand code nobody confirms is listed as unconfirmed, then confirmed, expired or aged out", () => {
+  const partner = { brand: "Example Studio", listUnconfirmed: true, now };
+  for (const outcome of ["absent", "blocked"]) {
+    const listed = decidePending({ attempts: 1 }, { outcome }, partner);
+    assert.equal(listed.decision, "approved"); assert.equal(listed.evidence, "unconfirmed"); assert.equal(listed.discountPercentage, 0); assert.match(listed.reason, /not confirmed/);
+  }
+  assert.equal(decidePending({ attempts: 1 }, { outcome: "expired" }, partner).decision, "checking");
+  assert.equal(decidePending({ attempts: 1 }, { outcome: "absent" }, { brand: "Example Studio", now }).decision, "checking");
+  const live = decidePending({ attempts: 1 }, { outcome: "absent" }, partner);
+  assert.equal(decideApproved(live, { outcome: "absent" }, { brand: "Example Studio", now: now + 20 * DAY }).decision, "approved");
+  assert.equal(decideApproved(live, { outcome: "blocked" }, { brand: "Example Studio", now: now + 31 * DAY }).decision, "withdrawn");
+  assert.equal(decideApproved(live, { outcome: "expired" }, { brand: "Example Studio", now: now + DAY }).decision, "withdrawn");
+  const found = { outcome: "found", evidence: "provider-page", evidenceHost: "example.com", evidenceUrl: "https://example.com/", discountPercentage: 20, expirationDate: "", pageText: "" };
+  assert.equal(decideApproved(live, found, { brand: "Example Studio", now: now + DAY }).evidence, "provider-page");
 });
