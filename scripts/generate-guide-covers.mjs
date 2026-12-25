@@ -53,7 +53,7 @@ await Promise.all(Object.entries(covers).map(async ([name, [file, focus, brands]
     await source.extract({ left: 0, top: Math.round((height - cropped) * focus), width, height: cropped }).resize(W, H).webp({ quality: 80 }).toFile(photo);
   }
   const layers = [{ input: Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#050505" stop-opacity="0"/><stop offset="1" stop-color="#050505" stop-opacity=".78"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#g)"/></svg>`), left: 0, top: 0 }];
-  const PAD = 24, TAG = 120, GAP = 92, top = H - TAG - 64;
+  const PAD = 24, TAG = 120, GAP = 92, top = H - TAG - 116; // the featured card crops 80px off the bottom
   const widths = await Promise.all(brands.map(async ([, label]) => label ? PAD + 84 + 20 + await textWidth(label) + PAD + 8 : PAD + WORDMARK + PAD));
   let x = Math.round((W - widths.reduce((sum, width) => sum + width, 0) - GAP * (brands.length - 1)) / 2);
   if (x < 24) throw new Error(`${name}: product tags do not fit`);
