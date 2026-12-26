@@ -245,9 +245,9 @@ export function AuthClient({ initialMode = "login" }: { initialMode?: "login" | 
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div className="text-xs">
-                    <span className="font-bold text-[#C6FF3D] block">Sign In To Submit A Deal Or Tool</span>
+                    <span className="font-bold text-[#C6FF3D] block">You Can Submit Without An Account</span>
                     <span className="text-zinc-300">
-                      Discount codes can be shared without an account.
+                      Codes, deals and tools can all be sent from the submission page.
                     </span>
                   </div>
                 </div>

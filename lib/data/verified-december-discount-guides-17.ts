@@ -17,7 +17,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     billingModel: "usage",
     profile: { isNew: false, categorySlug: "dev-tools", pricingModel: "Freemium", description: "Stytch is an authentication platform for consumer and B2B apps, with SSO, SCIM, multi-factor login and optional fraud prevention.", features: ["B2B and consumer authentication", "SSO and SCIM connections", "Role-based access control", "Machine-to-machine tokens", "Device fingerprinting"] },
     savings: [
-      { type: "Organization offer", saving: "Startup program: free until Series A or three years of incorporation", terms: "Announced in Stytch's pricing update of 22 November 2024, whichever limit comes first. The current pricing page does not mention it, so ask startups@stytch.com whether it is open and what it covers.", sourceUrl: "https://changelog.stytch.com/announcements/2024-11-22-updated-self-serve-pricing" },
+      { type: "Organization offer", saving: "Startup program announced in 2024; current terms by email", terms: "Free until Series A or three years of incorporation, whichever comes first, when it was announced in Stytch's pricing update of 22 November 2024. The current pricing page does not mention it, so ask startups@stytch.com whether it is open and what it covers.", sourceUrl: "https://changelog.stytch.com/announcements/2024-11-22-updated-self-serve-pricing" },
     ],
     options: [
       ["Pay as you go", "Most new apps", "$0 a month up to 10,000 monthly active users and 5 SSO or SCIM connections"],

@@ -134,7 +134,15 @@ try {
     await until(() => evaluate("document.querySelector('#code-received')?.textContent.includes('not accepted') && document.querySelector('[data-review-decision=declined]').textContent.includes('already listed')"), "an immediate decline is shown as the result");
 
     await evaluate("[...document.querySelectorAll('main button[aria-pressed]')].find(button => button.textContent.includes('Vendor Deal')).click()");
-    await until(() => evaluate("!!document.querySelector('main a[href=\"/contact?topic=offer#contact-form\"]') && !document.querySelector('#code-value')"), "deal mode keeps its own route");
+    await until(() => evaluate("!!document.querySelector('#submit-founderEmail') && !document.querySelector('#code-value')"), "deals need no account");
+    assert.ok(await evaluate("[...document.querySelectorAll('main form :is(input,select,textarea):not([name=companyWebsite])')].every(field => field.labels.length > 0)"), "Every deal field has a label");
+    for (const [field, value] of [["submit-toolName", "Example App"], ["submit-websiteUrl", "https://example.com"], ["submit-code", "TEAM30"], ["submit-discountPercentage", "30"], ["submit-discountDescription", "30% off team plans"], ["submit-founderEmail", "visitor@example.test"], ["submit-verificationProof", "https://example.com/pricing"]]) await type(field, value);
+    await fits(width, "deal form"); await shot(`deal-form-${width}`);
+    await evaluate("document.querySelector('#submit-toolName').form.requestSubmit()");
+    await until(() => evaluate("document.querySelector('main').textContent.includes('SUBMISSION RECEIVED')"), "deal receipt");
+    const deal = await evaluate("window.codeRequests.at(-1).body");
+    assert.equal(deal.submissionType, "deal"); assert.equal(deal.couponCode, "TEAM30", "the coupon code is kept"); assert.equal(deal.founderEmail, "visitor@example.test");
+    assert.ok(deal.tagline.length >= 5 && deal.differentiator.length >= 10, "the fields the API requires are sent");
     await visit("/submit/offer?brand=notion#offline");
     await until(() => evaluate("!!document.querySelector('[data-inquiry-email-draft=submission]') && !document.querySelector('#code-value')"), "email fallback when storage is unavailable");
     visits.push({ path: "/submit/offer", width, interaction: "picker, outage email, receipt, polling, lookup, deal mode and email fallback" });

@@ -37,6 +37,8 @@ The graph rebuilds itself when a file changes. `.brain/` is not committed.
 
 Warnings never stop a release: settings missing from `.env.example`, files nothing uses, loops between files, addresses without a test, and write addresses without visible protection. A warning that a person has reviewed goes in `REVIEWED` in `scripts/brain/checks.mjs`, with the reason.
 
+`scripts/audit-every-address.mjs` then opens every page and calls every API address the brain knows, as part of the production checks. A new page or API is covered as soon as it exists. To test the live site without sending anything: `node scripts/audit-every-address.mjs https://saasfolio.tech --read-only`.
+
 ## AI tools
 
 `.mcp.json` offers the same questions to Claude Code as `brain_*` tools. Claude Code asks once whether to allow it. The tools only read.
