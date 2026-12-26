@@ -15,6 +15,8 @@ One graph of the whole project: every file, function, page, API address, databas
 | Is anything broken? | `npm run brain -- check` |
 | Show me everything | `npm run brain -- map`, then open `.brain/map.html` |
 
+The map draws every part as a point in a 3D brain and every connection as a fibre, with nothing written on it. Colours are areas: pages at the front, the database at the lower back, automation in the stem. Drag or use the arrow keys to turn it, scroll to zoom. Click a point to light up what a change there can affect (orange) and what it needs (blue); press Escape to clear, or Space to stop the turning. To learn what a part is called, ask with `find`, `context` or `impact`.
+
 The graph rebuilds itself when a file changes. `.brain/` is not committed.
 
 ## Automatic checks

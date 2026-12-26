@@ -2,8 +2,8 @@
 import { execFileSync } from "node:child_process";
 import { ROOT, areaOf } from "./graph.mjs";
 
-const DEPENDS = new Set(["calls", "uses", "renders", "reads", "queries", "requests", "starts", "loads", "runs", "contacts", "imports"]);
-const FLOW = new Set(["starts", "calls", "uses", "renders", "requests", "queries", "contacts", "reads", "runs", "loads"]);
+export const DEPENDS = new Set(["calls", "uses", "renders", "reads", "queries", "requests", "starts", "loads", "runs", "contacts", "imports"]);
+export const FLOW = new Set(["starts", "calls", "uses", "renders", "requests", "queries", "contacts", "reads", "runs", "loads"]);
 const ENTRY = new Set(["page", "endpoint", "scheduled job", "command"]);
 
 export function indexGraph(graph) {
@@ -71,14 +71,6 @@ export function affected(brain, ids, depth = 12) {
       reach(edge.from, distance + 1);
     }
   }
-  for (const id of ids) found.delete(id);
-  return found;
-}
-
-/** Everything this needs to work, followed part by part. */
-export function needed(brain, ids) {
-  const found = new Set(ids), queue = [...ids];
-  while (queue.length) for (const edge of brain.out(queue.shift())) if ((FLOW.has(edge.kind) || edge.kind === "contains" && ids.includes(edge.from)) && !found.has(edge.to)) { found.add(edge.to); queue.push(edge.to); }
   for (const id of ids) found.delete(id);
   return found;
 }

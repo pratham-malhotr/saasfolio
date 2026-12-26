@@ -4,7 +4,7 @@ import { spawn } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { buildGraph, routeMatches, ROOT } from "./brain/graph.mjs";
 import { runChecks } from "./brain/checks.mjs";
-import { mapData } from "./brain/map.mjs";
+import { mapData, writeMap } from "./brain/map.mjs";
 import { context, find, flow, impact, indexGraph, search, trace } from "./brain/query.mjs";
 
 const graph = buildGraph(), brain = indexGraph(graph);
@@ -51,8 +51,16 @@ test("planted faults are caught", () => {
 
 test("the map stays consistent with the graph", () => {
   const map = mapData(brain);
-  assert.equal(map.spots.length, map.nodes.length); assert.ok(map.nodes.every(node => node.a >= 0));
-  assert.ok([...map.edges.flatMap(edge => edge.slice(0, 2)), ...map.up.flat(), ...map.down.flat()].every(position => position >= 0 && position < map.nodes.length));
+  assert.equal(map.nodes.length, graph.nodes.length); assert.ok(map.nodes.every(node => node.a >= 0));
+  assert.ok(map.spots.length === map.nodes.length && map.spots.flat().every(value => Math.abs(value) < 2));
+  assert.ok(map.edges.every(([from, to]) => map.nodes[from] && map.nodes[to]));
+});
+
+test("the map shows only parts and connections, with nothing written on it", () => {
+  const page = readFileSync(writeMap(brain), "utf8");
+  assert.equal(page.replace(/<(script|style|title)\b[\s\S]*?<\/\1>/g, "").replace(/<[^>]+>/g, "").trim(), "");
+  assert.doesNotMatch(page, /fillText|strokeText|innerHTML|textContent|createElement\(/);
+  assert.ok(!page.includes("lib/server"), "no project names inside the file");
 });
 
 test("AI tools can ask over the project connection", async () => {
