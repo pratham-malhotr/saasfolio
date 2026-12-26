@@ -16,7 +16,6 @@ import {
   CheckCircle2,
   Copy,
   Sparkles,
-  Lock,
   Gift,
   AlertCircle,
   UserCheck
@@ -35,14 +34,11 @@ interface AuthUser {
 
 export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOption[]; initialBrand?: BrandOption }) {
   const { status: serviceStatus } = useServiceAvailability("formsConfigured");
-  // Accounts can be switched off in production; offers then go through the stored contact form.
-  const { status: accountStatus } = useServiceAvailability("accountsConfigured");
-  const accountsOff = accountStatus === "unavailable";
 
   const [submissionMode, setSubmissionMode] = useState<SubmissionMode>("code");
   const needsAccount = submissionMode !== "code";
 
-  // Deals and tools are submitted from an account; codes never need one.
+  // Nothing needs an account. A signed-in visitor just does not have to type an address.
   const [currentUser, setCurrentUser] = useState<AuthUser | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
 
@@ -75,9 +71,9 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
     code: "",
     codeType: "coupon" as "coupon" | "referral" | "discount",
     dealType: "Reported Promo Code",
-    discountPercentage: "20",
+    discountPercentage: "",
     discountDescription: "",
-    terms: "Applies to all plans at checkout.",
+    terms: "",
     expirationDate: "",
     verificationProof: "",
     // Fallback tool fields
@@ -134,11 +130,6 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
     e.preventDefault();
     if (busy) return;
 
-    if (!currentUser) {
-      setError("Please sign in to submit a deal or tool.");
-      return;
-    }
-
     if (!formData.websiteUrl.startsWith("https://")) {
       setError("Store website URL must start with https://");
       return;
@@ -161,7 +152,11 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
         discountDescription:
           formData.discountDescription ||
           `${formData.discountPercentage}% off ${formData.toolName} plans`,
-        founderEmail: currentUser.email,
+        founderEmail: currentUser?.email || formData.founderEmail,
+        // The review needs a short line, the details and any code under these names.
+        tagline: `${formData.toolName}: ${formData.discountDescription}`.slice(0, 300),
+        differentiator: [`${formData.toolName}: ${formData.discountDescription}`, formData.terms].filter(Boolean).join("\n"),
+        couponCode: formData.code,
         companyWebsite: new FormData(e.currentTarget).get("companyWebsite"),
       };
 
@@ -230,7 +225,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
         SUBMIT A CODE OR SAAS DEAL
       </h1>
       <p className="text-zinc-400 text-sm leading-relaxed mb-8 max-w-3xl">
-        Found a discount code or vendor promotion? Share it with other buyers, no account needed for codes.
+        Found a discount code or vendor promotion? Share it with other buyers, no account needed.
         Codes are checked automatically against published pages. Submitting a code does not verify that it works at checkout.
       </p>
 
@@ -306,74 +301,6 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
         <CodeSubmissionForm brands={brands} initialBrand={initialBrand} serviceStatus={serviceStatus} />
       ) : authLoading ? (
         <p role="status" className="rounded-2xl border border-white/10 p-6 text-sm text-zinc-400">Checking your account…</p>
-      ) : !currentUser && !isSubmitted ? (
-        <div className="p-8 sm:p-12 rounded-3xl bg-[#0A0A0D] border border-[#C6FF3D]/30 shadow-[0_0_50px_rgba(198,255,61,0.1)] text-center space-y-6 relative overflow-hidden">
-          <div className="w-16 h-16 rounded-2xl bg-[#C6FF3D]/10 border border-[#C6FF3D]/40 text-[#C6FF3D] flex items-center justify-center mx-auto shadow-[0_0_30px_rgba(198,255,61,0.2)]">
-            <Lock className="w-8 h-8" />
-          </div>
-
-          <div className="max-w-xl mx-auto space-y-2">
-            <span className="px-3 py-1 rounded-full bg-[#C6FF3D]/10 border border-[#C6FF3D]/30 font-mono text-[11px] text-[#C6FF3D] font-bold uppercase tracking-wider">
-              {accountsOff ? "EDITORIAL REVIEW" : "AUTHENTICATION REQUIRED"}
-            </span>
-            <h2 className="font-display font-black text-2xl sm:text-3xl text-white">
-              {accountsOff ? "Send Your Offer for Review" : "Sign In To Submit a Deal or Tool"}
-            </h2>
-            <p className="text-zinc-400 text-sm leading-relaxed">
-              {accountsOff
-                ? "Contributor accounts are not open right now. Send the offer, its official source and its conditions through our partnerships form. It is saved for editorial review; sending it does not establish that an offer works."
-                : "Sign in to attach your submission to your account and send its source and conditions for review. Account access does not establish that an offer works."}
-            </p>
-          </div>
-
-          {/* Value props */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto pt-2 text-left">
-            <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-1">
-              <span className="font-mono text-xs font-bold text-[#C6FF3D] block">1. Account attribution</span>
-              <p className="text-xs text-zinc-400">Keep your submission associated with your contributor account.</p>
-            </div>
-            <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-1">
-              <span className="font-mono text-xs font-bold text-[#C6FF3D] block">2. Input checks</span>
-              <p className="text-xs text-zinc-400">Review the offer details, source URL and reported expiry before submitting.</p>
-            </div>
-            <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-1">
-              <span className="font-mono text-xs font-bold text-[#C6FF3D] block">3. Source context</span>
-              <p className="text-xs text-zinc-400">Include eligibility and a source so the offer can be reviewed.</p>
-            </div>
-          </div>
-
-          {/* Action CTAs */}
-          {accountsOff ? (
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 border-t border-white/10">
-            <Link
-              href="/contact?topic=offer#contact-form"
-              className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-[#C6FF3D] hover:bg-[#D6FF66] text-black font-display font-bold text-xs uppercase tracking-wider transition-all shadow-[0_0_25px_rgba(198,255,61,0.3)] flex items-center justify-center gap-2"
-            >
-              <span>Send Offer for Review</span>
-              <ArrowRight className="w-4 h-4 stroke-[2.5]" />
-            </Link>
-            <Link href="/submit" className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 text-white text-xs uppercase tracking-wider transition-colors border border-white/10 text-center">
-              Add Your Brand Instead
-            </Link>
-          </div>
-          ) : (
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 border-t border-white/10">
-            <Link
-              href="/login?redirect=/submit/offer"
-              className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-[#C6FF3D] hover:bg-[#D6FF66] text-black font-display font-bold text-xs uppercase tracking-wider transition-all shadow-[0_0_25px_rgba(198,255,61,0.3)] hover:shadow-[0_0_35px_rgba(198,255,61,0.5)] flex items-center justify-center gap-2"
-            >
-              <span>Sign In to Continue</span>
-              <ArrowRight className="w-4 h-4 stroke-[2.5]" />
-            </Link>
-            <Link
-              href="/signup?redirect=/submit/offer"
-              className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-mono text-xs uppercase tracking-wider transition-colors border border-white/10"
-            >
-              Create Free Account
-            </Link>
-          </div>
-          )}
-        </div>
       ) : isSubmitted ? (
         /* Success Screen */
         <div className="p-8 sm:p-12 rounded-3xl bg-[#09090C] border border-[#C6FF3D]/40 text-center space-y-6 shadow-[0_0_50px_rgba(198,255,61,0.15)] animate-in fade-in">
@@ -400,7 +327,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
                 <span className="text-zinc-400">Review status:</span>
                 <span className="font-bold text-amber-300">Pending editorial review</span>
               </div>
-              <p className="text-[11px] text-zinc-400">{verificationReport.summary}</p>
+              <p className="text-[11px] text-zinc-400">Deals and tools are read by an editor. Only discount codes are checked automatically.</p>
             </div>
           )}
 
@@ -606,6 +533,24 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
                 </div>
               </div>
 
+              {!currentUser && <div>
+                <label htmlFor="submit-founderEmail" className="block text-xs font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
+                  Your email *
+                </label>
+                <input
+                  id="submit-founderEmail"
+                  type="email"
+                  required
+                  maxLength={254}
+                  autoComplete="email"
+                  value={formData.founderEmail}
+                  onChange={(e) => setFormData({ ...formData, founderEmail: e.target.value })}
+                  aria-describedby="submit-founderEmail-note"
+                  className="w-full px-4 py-3 rounded-xl bg-black border border-white/10 text-white focus:outline-none focus:border-[#C6FF3D] font-sans text-sm"
+                />
+                <p id="submit-founderEmail-note" className="mt-1.5 text-xs text-zinc-400">Only used to answer you about this submission. It is never shown publicly.</p>
+              </div>}
+
               <div>
                 <label htmlFor="submit-verificationProof" className="block text-xs font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
                   Offer source link *
@@ -640,7 +585,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
                           : "bg-rose-500/15 text-rose-300 border border-rose-500/30"
                       }`}
                     >
-                      {verificationReport.statusLabel}
+                      {verificationReport.valid ? "Ready to send for review" : verificationReport.statusLabel}
                     </span>
                   </div>
                 </div>

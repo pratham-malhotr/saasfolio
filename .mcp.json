@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saasfolio-brain": {
+      "command": "node",
+      "args": ["scripts/brain/mcp.mjs"]
+    }
+  }
+}

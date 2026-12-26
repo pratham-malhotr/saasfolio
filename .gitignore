@@ -53,3 +53,6 @@ next-env.d.ts
 
 # Playwright MCP browser logs and page snapshots (can contain account details)
 .playwright-mcp/
+
+# code brain (rebuilt from the source by npm run brain)
+/.brain/
