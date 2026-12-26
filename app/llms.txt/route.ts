@@ -1,5 +1,5 @@
 import { getAllDeals } from "@/lib/data/deals-data";
-import { getIndexableDiscountBrands, brandHeadlineSaving, brandSavingsSummary } from "@/lib/brand-discounts";
+import { codeList, getBrandDiscountData, getIndexableDiscountBrands, brandHeadlineSaving, brandSavingsSummary } from "@/lib/brand-discounts";
 import { DETAILED_ARTICLES } from "@/lib/data/articles-data";
 import { SAVINGS_COLLECTIONS } from "@/lib/data/savings-collections";
 import { POPULAR_COMPARISONS } from "@/lib/data/comparisons-data";
@@ -16,6 +16,8 @@ const line = (title: string, path: string, note?: string) => `- [${title}](${abs
 export function GET() {
   const deals = getAllDeals();
   const brands = getIndexableDiscountBrands().sort((a, b) => a.name.localeCompare(b.name));
+  const coded = brands.map(tool => ({ tool, codes: getBrandDiscountData(tool, deals).coupons })).filter(({ codes }) => codes.length);
+  const codeCount = coded.reduce((sum, { codes }) => sum + codes.length, 0);
   const articles = [...DETAILED_ARTICLES].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
   const body = [
     "# SaaSFolio",
@@ -29,6 +31,12 @@ export function GET() {
     "## Original research",
     "",
     line("SaaS discount statistics", "/saas-discount-statistics", "How often SaaS brands discount annual billing (and by how much), plus student, nonprofit and startup program rates, computed from officially sourced savings; CSV at /saas-discount-statistics/data.csv"),
+    "",
+    "## Coupon codes by brand",
+    "",
+    `${codeCount} codes for ${coded.length} brands. "Cart-tested" means that the vendor's own cart accepted the code in a guest checkout and the price fell; the test date and prices are on the linked page.`,
+    "",
+    ...coded.map(({ tool, codes }) => line(`${tool.name} coupon codes`, `/discounts/${tool.slug}`, codeList(codes, 10))),
     "",
     "## Brand discount guides",
     "",

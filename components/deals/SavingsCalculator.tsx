@@ -16,7 +16,7 @@ export function SavingsCalculator({ brand }: { brand?: string }) {
     <div className="max-w-3xl space-y-3">
       <p className="font-mono text-xs uppercase tracking-widest text-[#C6FF3D]">Compare the full commitment</p>
       <h2 id={`${id}-title`} className="font-display text-2xl font-bold text-white">{brand ? `Is ${brand} annual billing worth it?` : "Compare monthly and annual software costs"}</h2>
-      <p className="text-sm leading-relaxed text-zinc-400">Enter the provider’s current quotes for the same plan and usage. Add any membership or access fee needed for the annual offer. No prices or discounts are assumed.</p>
+      <p className="text-sm leading-relaxed text-zinc-400">{brand ? "Enter the two prices you were quoted for the same plan." : "Enter the provider’s current quotes for the same plan and usage. Add any membership or access fee needed for the annual offer. No prices or discounts are assumed."}</p>
     </div>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {[{ key: "monthly", label: "Monthly plan price", value: monthly, change: setMonthly }, { key: "annual", label: "Annual plan total", value: annual, change: setAnnual }, { key: "fee", label: "Annual offer access fee (optional)", value: fee, change: setFee }].map(field => <div key={field.key} className="space-y-2">
@@ -31,6 +31,6 @@ export function SavingsCalculator({ brand }: { brand?: string }) {
         <p className="text-base font-semibold text-[#C6FF3D]">{Math.abs(result.saving) < 0.005 ? "Both options cost the same over 12 months." : result.saving > 0 ? `Annual billing saves ${money(result.saving)} (${result.savingPercent.toFixed(1)}%) over 12 months after the access fee.` : `The annual option costs ${money(Math.abs(result.saving))} more over 12 months after the access fee.`}</p>
       </div> : <p className="text-sm text-zinc-400">{filled ? "Enter a monthly price above zero and non-negative annual and fee amounts." : "Add both quoted prices to see the 12-month comparison."}</p>}
     </div>
-    <p className="text-xs leading-relaxed text-zinc-500">This compares 12 months at unchanged prices. Annual billing is paid upfront. Check renewal prices, cancellation terms, taxes, add-ons and usage limits separately. The currency selector formats your quotes; it does not convert currencies. This calculation does not apply or validate a coupon.</p>
+    <p className="text-xs leading-relaxed text-zinc-500">{brand ? "Annual billing is paid upfront. Renewal prices and taxes are not included." : <>This compares 12 months at unchanged prices. Annual billing is paid upfront. Check renewal prices, cancellation terms, taxes, add-ons and usage limits separately. The currency selector formats your quotes; it does not convert currencies. This calculation does not apply or validate a coupon.</>}</p>
   </section>;
 }
