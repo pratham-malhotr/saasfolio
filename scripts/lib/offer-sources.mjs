@@ -105,3 +105,25 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
   }
   throw new Error("Too many redirects");
 }
+
+/**
+ * True when one of the page's own links carries exactly this parameter, such as
+ * "discount=INTROPRO". Vendors often publish plan codes only in their buy links.
+ * Links to other sites do not count, and a longer code is not a match.
+ */
+export function linkCarriesCode(html, pageUrl, parameter) {
+  const site = value => new URL(value).hostname.split(".").slice(-2).join(".");
+  const [name, code] = parameter.split("=");
+  let found = false;
+  const visit = node => {
+    const href = node.tagName === "a" && node.attrs.find(attr => attr.name === "href")?.value;
+    if (href && URL.canParse(href, pageUrl)) {
+      const url = new URL(href, pageUrl);
+      // Some themes append "#" or a second query to the code; compare the clean value.
+      if (url.protocol === "https:" && site(url.href) === site(pageUrl) && url.searchParams.get(name)?.toLowerCase() === code.toLowerCase()) found = true;
+    }
+    (node.childNodes || []).forEach(visit);
+  };
+  visit(parse(html));
+  return found;
+}

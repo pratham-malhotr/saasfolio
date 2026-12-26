@@ -38,3 +38,12 @@ test("the server search index contains only canonical indexable guides and compa
   assert.ok(index.every(entry => !Object.hasOwn(entry, "sections") && !Object.hasOwn(entry, "offers") && !Object.hasOwn(entry, "sources")));
   assert.equal(searchDiscountBrands(index, "best discount for Predis")[0].slug, "predis-ai");
 });
+
+test("search titles take the audience from the offer, not from the brand's name", () => {
+  const { brandSearchTitle } = loadCatalogModule("lib/brand-discounts.ts");
+  const { getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
+  const deal = (slug, name, title) => ({ slug: `${slug}-code`, toolSlug: slug, toolName: name, title, code: "X10", dealType: "coupon", discountPercentage: 50, checkedAt: new Date().toISOString() });
+  assert.doesNotMatch(brandSearchTitle(getToolBySlug("charitable"), [deal("charitable", "Charitable", "Charitable: 50% code for a new license")]), /Nonprofits/);
+  assert.match(brandSearchTitle(getToolBySlug("wpx-hosting"), [deal("wpx-hosting", "WPX Hosting", "WPX Hosting: 50% off the first month")]), /First Month/);
+  assert.match(brandSearchTitle(getToolBySlug("smartscout"), [deal("smartscout", "SmartScout", "SmartScout: 50% off the first 3 months")]), /First 3 Months/);
+});

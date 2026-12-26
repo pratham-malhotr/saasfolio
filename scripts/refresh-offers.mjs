@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { randomUUID } from "node:crypto";
-import { discoverVendorOffer, extractCouponCandidates, fetchPublicPage, plainText, robotsAllows, hash } from "./lib/offer-sources.mjs";
+import { discoverVendorOffer, extractCouponCandidates, fetchPublicPage, plainText, robotsAllows, hash, linkCarriesCode } from "./lib/offer-sources.mjs";
 import { parseSimplyCodes, compareDiscoveryCandidates } from "./lib/simplycodes.mjs";
 import { sourceBackoff, shouldAttemptSource } from "./lib/source-backoff.mjs";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
@@ -149,10 +149,11 @@ async function run(job) {
       else state.candidates.push({ toolSlug: job.slug, sourceUrl: job.url, status: "evidence-changed", observedAt: now });
     }
     if (job.key.startsWith("reviewed:")) {
-      const evidenceFound = job.evidence.every(fragment => text.toLowerCase().includes(fragment.toLowerCase()));
+      const evidenceFound = job.evidence.every(fragment => text.toLowerCase().includes(fragment.toLowerCase())) &&
+        (!job.linkEvidence || linkCarriesCode(page.html, page.url, job.linkEvidence));
       if (evidenceFound && (!job.expiryDate || Date.parse(job.expiryDate) > Date.now())) {
-        const { key, url, kind, evidence, offerSlug, ...offer } = job;
-        void key; void url; void kind;
+        const { key, url, kind, evidence, linkEvidence, offerSlug, ...offer } = job;
+        void key; void url; void kind; void linkEvidence;
         state.offers.push({ ...offer, slug: offerSlug, sourceKey: job.key, evidence: evidence.join("; "), checkedAt: now, updatedAt: state.sources[job.key].changedAt });
       } else state.candidates.push({ toolSlug: job.slug, sourceUrl: job.url, status: "evidence-changed", observedAt: now });
     }

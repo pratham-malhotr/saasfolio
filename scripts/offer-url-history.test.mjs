@@ -72,6 +72,7 @@ test("the actual refresh script preserves URL identity after successful offer re
       export const plainText = html => html;
       export const robotsAllows = () => true;
       export const hash = () => 'mock-content-hash';
+      export const linkCarriesCode = () => true;
       export async function fetchPublicPage(url) {
         if (url.endsWith('/robots.txt')) return { html: '' };
         if (url.includes('missing.example')) { const error = new Error('HTTP 404'); error.status = 404; throw error; }

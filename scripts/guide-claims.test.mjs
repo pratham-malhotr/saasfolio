@@ -24,6 +24,11 @@ test("dollar prices written with a USD suffix are the same figure", () => {
   assert.deepEqual(missingClaimTokens(["$12", "$9.99"], "Now 112 USD or 19.99 USD, or 12 EUR."), ["$12", "$9.99"]);
 });
 
+test("cents set apart from the price are part of the figure", () => {
+  assert.deepEqual(missingClaimTokens(["$119.40"], "normally $199.00 $119 .40 /year"), []);
+  assert.deepEqual(missingClaimTokens(["$119"], "normally $199.00 $119 .40 /year"), ["$119"]);
+});
+
 test("a figure embedded in a different number does not count as evidence", () => {
   assert.deepEqual(missingClaimTokens(["20%", "$12"], "Up to 120% faster. Plans from $12.50 or $120."), ["20%", "$12"]);
 });
