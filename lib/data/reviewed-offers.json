@@ -842,22 +842,6 @@
     "terms": "The public headline describes a first-year offer; actual package pricing can vary. Compare the selected SEO license, sites, credits and regular renewal. Separate Broken Link Checker and other products have their own scope. No ranking gain is implied. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing."
   },
   {
-    "slug": "formidable-forms-intro-license-offers",
-    "toolSlug": "formidable-forms",
-    "title": "Formidable Forms: plan-specific introductory offers",
-    "dealType": "offer",
-    "discountPercentage": 0,
-    "sourceKind": "vendor",
-    "sourceUrl": "https://formidableforms.com/pricing/",
-    "destinationUrl": "https://formidableforms.com/pricing/",
-    "evidence": [
-      "60%",
-      "introductory pricing",
-      "renewals are at full price"
-    ],
-    "terms": "Displayed introductory reductions depend on license. The largest percentage is not universal. Match Views, integrations and site allowance; compare one accepted offer and the full-price renewal, plus payment-provider charges. Source checked for public evidence only; signup, payment and checkout have not been tested. Confirm the accepted invoice and current terms before purchasing."
-  },
-  {
     "slug": "fluent-forms-first-year-offer",
     "toolSlug": "fluent-forms",
     "title": "Fluent Forms: up to 30% on first-year annual licenses",
@@ -1336,5 +1320,1240 @@
       "10% off an annual website plan"
     ],
     "terms": "Squarespace publishes this code for 10% off an annual website plan, on a first purchase only. Checkout has not been tested. Confirm the renewal price before paying."
+  },
+  {
+    "slug": "affiliatewp-save50-code",
+    "toolSlug": "affiliatewp",
+    "title": "AffiliateWP: official 50% license code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://affiliatewp.com/affiliatewp-coupon-code/",
+    "destinationUrl": "https://affiliatewp.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "50% off any of our plans"
+    ],
+    "terms": "Published on AffiliateWP's official coupon page for 50% off any plan. The saving covers the first year only and the license renews at the normal price.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Personal, annual",
+      "before": "$299.00",
+      "after": "$149.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wpcode-save50-code",
+    "toolSlug": "wpcode",
+    "title": "WPCode: official $50 off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpcode.com/wpcode-coupon-code/",
+    "destinationUrl": "https://wpcode.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "$50 off any of our plans"
+    ],
+    "terms": "A fixed $50 reduction on any WPCode plan, not 50%. Check the renewal price at checkout before paying.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$249.00",
+      "after": "$199.00"
+    }
+  },
+  {
+    "slug": "wp-simple-pay-save50-code",
+    "toolSlug": "wp-simple-pay",
+    "title": "WP Simple Pay: official 50% code for any plan",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpsimplepay.com/wp-simple-pay-coupon-code/",
+    "destinationUrl": "https://wpsimplepay.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "50% off any of our plans"
+    ],
+    "terms": "Published on the official coupon page for 50% off any plan. The saving covers the first year only and the license renews at the normal price.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Personal, annual",
+      "before": "$99.00",
+      "after": "$49.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-simple-pay-save50personal-code",
+    "toolSlug": "wp-simple-pay",
+    "title": "WP Simple Pay Personal: 50% first-year code",
+    "dealType": "coupon",
+    "code": "SAVE50PERSONAL",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpsimplepay.com/pricing/",
+    "destinationUrl": "https://wpsimplepay.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "49"
+    ],
+    "terms": "Used in WP Simple Pay's own button for the Personal license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=SAVE50PERSONAL",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Personal, annual",
+      "before": "$99.00",
+      "after": "$49.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-simple-pay-save50plus-code",
+    "toolSlug": "wp-simple-pay",
+    "title": "WP Simple Pay Plus: 50% first-year code",
+    "dealType": "coupon",
+    "code": "SAVE50PLUS",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpsimplepay.com/pricing/",
+    "destinationUrl": "https://wpsimplepay.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "99"
+    ],
+    "terms": "Used in WP Simple Pay's own button for the Plus license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=SAVE50PLUS",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Plus, annual",
+      "before": "$199.00",
+      "after": "$99.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-simple-pay-save50pro-code",
+    "toolSlug": "wp-simple-pay",
+    "title": "WP Simple Pay Professional: 50% first-year code",
+    "dealType": "coupon",
+    "code": "SAVE50PRO",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpsimplepay.com/pricing/",
+    "destinationUrl": "https://wpsimplepay.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "199"
+    ],
+    "terms": "Used in WP Simple Pay's own button for the Professional license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=SAVE50PRO",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Professional, annual",
+      "before": "$399.00",
+      "after": "$199.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-simple-pay-save50elite-code",
+    "toolSlug": "wp-simple-pay",
+    "title": "WP Simple Pay Elite: 50% first-year code",
+    "dealType": "coupon",
+    "code": "SAVE50ELITE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpsimplepay.com/pricing/",
+    "destinationUrl": "https://wpsimplepay.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "299"
+    ],
+    "terms": "Used in WP Simple Pay's own button for the Elite license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=SAVE50ELITE",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Elite, annual",
+      "before": "$599.00",
+      "after": "$299.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "novashare-novashare-code",
+    "toolSlug": "novashare",
+    "title": "Novashare: official 10% code",
+    "dealType": "coupon",
+    "code": "NOVASHARE",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://novashare.io/pricing/",
+    "destinationUrl": "https://novashare.io/pricing/",
+    "evidence": [
+      "NOVASHARE",
+      "10% off"
+    ],
+    "terms": "Shown on Novashare's own site for an extra 10% off. Enter it at checkout. Renewals have a separate automatic 15% discount.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Personal, annual",
+      "before": "$19.95",
+      "after": "$17.95"
+    }
+  },
+  {
+    "slug": "mainwp-mainwp10save-code",
+    "toolSlug": "mainwp",
+    "title": "MainWP Pro: official 10% code, renewals included",
+    "dealType": "coupon",
+    "code": "MAINWP10SAVE",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://mainwp.com/mainwp-coupon/",
+    "destinationUrl": "https://mainwp.com/signup/",
+    "evidence": [
+      "MAINWP10SAVE",
+      "10% OFF"
+    ],
+    "terms": "For monthly and yearly Pro subscriptions. It cannot be used on sale items, so compare it with any sale price already on the signup page.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro Yearly",
+      "before": "$199.00",
+      "after": "$179.10",
+      "note": "The recurring total was reduced to $179.10 a year as well."
+    }
+  },
+  {
+    "slug": "charitable-save50-code",
+    "toolSlug": "charitable",
+    "title": "Charitable: official 50% code for a new license",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpcharitable.com/charitable-coupon/",
+    "destinationUrl": "https://www.wpcharitable.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "50% off a new license"
+    ],
+    "terms": "Valid for any brand new Charitable license. The saving covers the first year only and the license renews at the normal price.",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$399.00",
+      "after": "$199.50"
+    }
+  },
+  {
+    "slug": "charitable-cmintrobasic2023-code",
+    "toolSlug": "charitable",
+    "title": "Charitable Basic: introductory plan code",
+    "dealType": "coupon",
+    "code": "CMINTROBASIC2023",
+    "discountPercentage": 53,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpcharitable.com/pricing/",
+    "destinationUrl": "https://www.wpcharitable.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "$149.00"
+    ],
+    "terms": "Used in Charitable's own button for the Basic plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=CMINTROBASIC2023",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Basic, annual",
+      "before": "$149.00",
+      "after": "$69.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "charitable-cmintrogrowth2023-code",
+    "toolSlug": "charitable",
+    "title": "Charitable Plus: introductory plan code",
+    "dealType": "coupon",
+    "code": "CMINTROGROWTH2023",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpcharitable.com/pricing/",
+    "destinationUrl": "https://www.wpcharitable.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "$199.00"
+    ],
+    "terms": "Used in Charitable's own button for the Plus plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=CMINTROGROWTH2023",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Plus, annual",
+      "before": "$199.00",
+      "after": "$99.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "charitable-cmintropro2023-code",
+    "toolSlug": "charitable",
+    "title": "Charitable Pro: introductory plan code",
+    "dealType": "coupon",
+    "code": "CMINTROPRO2023",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpcharitable.com/pricing/",
+    "destinationUrl": "https://www.wpcharitable.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "$399.00"
+    ],
+    "terms": "Used in Charitable's own button for the Pro plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=CMINTROPRO2023",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$399.00",
+      "after": "$199.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "charitable-cmintroelite2023-code",
+    "toolSlug": "charitable",
+    "title": "Charitable Elite: introductory plan code",
+    "dealType": "coupon",
+    "code": "CMINTROELITE2023",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpcharitable.com/pricing/",
+    "destinationUrl": "https://www.wpcharitable.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "$599.00"
+    ],
+    "terms": "Used in Charitable's own button for the Elite plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=CMINTROELITE2023",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Elite, annual",
+      "before": "$599.00",
+      "after": "$299.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "searchwp-introstandard-code",
+    "toolSlug": "searchwp",
+    "title": "SearchWP Standard: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROSTANDARD",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://searchwp.com/buy/",
+    "destinationUrl": "https://searchwp.com/buy/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally"
+    ],
+    "terms": "Used in SearchWP's own button for Standard, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROSTANDARD",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Standard, annual",
+      "before": "$199.00",
+      "after": "$99.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "searchwp-intropro-code",
+    "toolSlug": "searchwp",
+    "title": "SearchWP Pro: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROPRO",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://searchwp.com/buy/",
+    "destinationUrl": "https://searchwp.com/buy/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally"
+    ],
+    "terms": "Used in SearchWP's own button for Pro, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROPRO",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$399.00",
+      "after": "$199.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "searchwp-allaccessintro-code",
+    "toolSlug": "searchwp",
+    "title": "SearchWP All Access: introductory plan code",
+    "dealType": "coupon",
+    "code": "ALLACCESSINTRO",
+    "discountPercentage": 42,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://searchwp.com/buy/",
+    "destinationUrl": "https://searchwp.com/buy/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally"
+    ],
+    "terms": "Used in SearchWP's own button for All Access, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=ALLACCESSINTRO",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "All Access, annual",
+      "before": "$699.00",
+      "after": "$399.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "soliloquy-personal50save-code",
+    "toolSlug": "soliloquy",
+    "title": "Soliloquy Personal: 50% license code",
+    "dealType": "coupon",
+    "code": "PERSONAL50SAVE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://soliloquywp.com/pricing/",
+    "destinationUrl": "https://soliloquywp.com/pricing/",
+    "evidence": [
+      "(50%)",
+      "Soliloquy"
+    ],
+    "terms": "Used in Soliloquy's own button for the Personal license, and only for that license. Licenses renew automatically, so check the renewal price.",
+    "linkEvidence": "discount=PERSONAL50SAVE",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Personal, annual",
+      "before": "$39.00",
+      "after": "$19.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "soliloquy-multi50save-code",
+    "toolSlug": "soliloquy",
+    "title": "Soliloquy Multi: 50% license code",
+    "dealType": "coupon",
+    "code": "MULTI50SAVE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://soliloquywp.com/pricing/",
+    "destinationUrl": "https://soliloquywp.com/pricing/",
+    "evidence": [
+      "(50%)",
+      "Soliloquy"
+    ],
+    "terms": "Used in Soliloquy's own button for the Multi license, and only for that license. Licenses renew automatically, so check the renewal price.",
+    "linkEvidence": "discount=MULTI50SAVE",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Multi, annual",
+      "before": "$99.00",
+      "after": "$49.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "soliloquy-developer50save-code",
+    "toolSlug": "soliloquy",
+    "title": "Soliloquy Developer: 50% license code",
+    "dealType": "coupon",
+    "code": "DEVELOPER50SAVE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://soliloquywp.com/pricing/",
+    "destinationUrl": "https://soliloquywp.com/pricing/",
+    "evidence": [
+      "(50%)",
+      "Soliloquy"
+    ],
+    "terms": "Used in Soliloquy's own button for the Developer license, and only for that license. Licenses renew automatically, so check the renewal price.",
+    "linkEvidence": "discount=DEVELOPER50SAVE",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Developer, annual",
+      "before": "$199.00",
+      "after": "$99.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "soliloquy-ultra50save-code",
+    "toolSlug": "soliloquy",
+    "title": "Soliloquy Ultra: 50% license code",
+    "dealType": "coupon",
+    "code": "ULTRA50SAVE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://soliloquywp.com/pricing/",
+    "destinationUrl": "https://soliloquywp.com/pricing/",
+    "evidence": [
+      "(50%)",
+      "Soliloquy"
+    ],
+    "terms": "Used in Soliloquy's own button for the Ultra license, and only for that license. Licenses renew automatically, so check the renewal price.",
+    "linkEvidence": "discount=ULTRA50SAVE",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Ultra, annual",
+      "before": "$399.00",
+      "after": "$199.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "trustpulse-introbasic-code",
+    "toolSlug": "trustpulse",
+    "title": "TrustPulse Basic: introductory annual code",
+    "dealType": "coupon",
+    "code": "INTROBASIC",
+    "discountPercentage": 44,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://trustpulse.com/pricing/",
+    "destinationUrl": "https://trustpulse.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Annual purchases only"
+    ],
+    "terms": "Used in TrustPulse's own button for Basic. Annual purchases only. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "coupon=INTROBASIC",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Basic, annual",
+      "before": "$108.00",
+      "after": "$60.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "trustpulse-intropro-code",
+    "toolSlug": "trustpulse",
+    "title": "TrustPulse Pro: introductory annual code",
+    "dealType": "coupon",
+    "code": "INTROPRO",
+    "discountPercentage": 44,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://trustpulse.com/pricing/",
+    "destinationUrl": "https://trustpulse.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Annual purchases only"
+    ],
+    "terms": "Used in TrustPulse's own button for Pro. Annual purchases only. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "coupon=INTROPRO",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$408.00",
+      "after": "$228.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "easy-digital-downloads-intro50-code",
+    "toolSlug": "easy-digital-downloads",
+    "title": "Easy Digital Downloads: 50% first-year code",
+    "dealType": "coupon",
+    "code": "INTRO50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://easydigitaldownloads.com/pricing/",
+    "destinationUrl": "https://easydigitaldownloads.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally"
+    ],
+    "terms": "Used in the vendor's own pricing button. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTRO50",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "All Access Pass, annual",
+      "before": "$999.00",
+      "after": "$499.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "smash-balloon-50off-code",
+    "toolSlug": "smash-balloon",
+    "title": "Smash Balloon All Access: 50% first-year code",
+    "dealType": "coupon",
+    "code": "50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://smashballoon.com/pricing/",
+    "destinationUrl": "https://smashballoon.com/pricing/",
+    "evidence": [
+      "50% Off",
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Smash Balloon's own pricing buttons. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=50OFF",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "All Access Bundle, annual",
+      "before": "$598.00",
+      "after": "$299.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "thrive-themes-suite-yearly-50off-code",
+    "toolSlug": "thrive-themes",
+    "title": "Thrive Suite yearly: $300 off code",
+    "dealType": "coupon",
+    "code": "SUITE-YEARLY-50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://thrivethemes.com/pricing/",
+    "destinationUrl": "https://thrivethemes.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Thrive Suite"
+    ],
+    "terms": "Used in Thrive's own button for the yearly suite. It takes a fixed $300 off the first year. Annual renewals are at full price.",
+    "linkEvidence": "discount=SUITE-YEARLY-50OFF",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Thrive Suite, yearly",
+      "before": "$599.00",
+      "after": "$299.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "lifterlms-firstyear50-code",
+    "toolSlug": "lifterlms",
+    "title": "LifterLMS bundles: 50% first-year code",
+    "dealType": "coupon",
+    "code": "FIRSTYEAR50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://lifterlms.com/pricing/",
+    "destinationUrl": "https://lifterlms.com/pricing/",
+    "evidence": [
+      "1st year at 50% off",
+      "normally"
+    ],
+    "terms": "Used in the vendor's own bundle buttons. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "coupon=FIRSTYEAR50",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Infinity Bundle, annual",
+      "before": "$1,598",
+      "after": "$799",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-all-import-welcome-199-code",
+    "toolSlug": "wp-all-import",
+    "title": "WP All Import Import Pro Package: welcome code",
+    "dealType": "coupon",
+    "code": "welcome-199",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpallimport.com/pricing/",
+    "destinationUrl": "https://www.wpallimport.com/pricing/",
+    "evidence": [
+      "WP All Import",
+      "90 Day Money Back Guarantee"
+    ],
+    "terms": "Used in the vendor's own button for the Import Pro Package. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=welcome-199",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Import Pro Package, annual",
+      "before": "$399",
+      "after": "$199",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-all-import-welcome-299-code",
+    "toolSlug": "wp-all-import",
+    "title": "WP All Import Import and Export Pro Package: welcome code",
+    "dealType": "coupon",
+    "code": "welcome-299",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpallimport.com/pricing/",
+    "destinationUrl": "https://www.wpallimport.com/pricing/",
+    "evidence": [
+      "WP All Import",
+      "90 Day Money Back Guarantee"
+    ],
+    "terms": "Used in the vendor's own button for the Import and Export Pro Package. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=welcome-299",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Import and Export Pro Package, annual",
+      "before": "$599",
+      "after": "$299",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-all-import-welcome-169-code",
+    "toolSlug": "wp-all-import",
+    "title": "WP All Import WooCommerce Import Package: welcome code",
+    "dealType": "coupon",
+    "code": "welcome-169",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.wpallimport.com/pricing/",
+    "destinationUrl": "https://www.wpallimport.com/pricing/",
+    "evidence": [
+      "WP All Import",
+      "90 Day Money Back Guarantee"
+    ],
+    "terms": "Used in the vendor's own button for the WooCommerce Import Package. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=welcome-169",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "WooCommerce Import Package, annual",
+      "before": "$339",
+      "after": "$169",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "optinmonster-introbasic-code",
+    "toolSlug": "optinmonster",
+    "title": "OptinMonster Basic: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROBASIC",
+    "discountPercentage": 48,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://optinmonster.com/pricing/",
+    "destinationUrl": "https://optinmonster.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Renews at normal"
+    ],
+    "terms": "Used in OptinMonster's own button for Basic, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROBASIC",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Basic, annual",
+      "before": "$210.00",
+      "after": "$108.00",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "optinmonster-introplus-code",
+    "toolSlug": "optinmonster",
+    "title": "OptinMonster Plus: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROPLUS",
+    "discountPercentage": 43,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://optinmonster.com/pricing/",
+    "destinationUrl": "https://optinmonster.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Renews at normal"
+    ],
+    "terms": "Used in OptinMonster's own button for Plus, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROPLUS",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Plus, annual",
+      "before": "$570.00",
+      "after": "$323.99",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "optinmonster-intropro-code",
+    "toolSlug": "optinmonster",
+    "title": "OptinMonster Pro: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROPRO",
+    "discountPercentage": 48,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://optinmonster.com/pricing/",
+    "destinationUrl": "https://optinmonster.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Renews at normal"
+    ],
+    "terms": "Used in OptinMonster's own button for Pro, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROPRO",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Pro, annual",
+      "before": "$870.00",
+      "after": "$443.96",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "optinmonster-introgrowth-code",
+    "toolSlug": "optinmonster",
+    "title": "OptinMonster Growth: introductory plan code",
+    "dealType": "coupon",
+    "code": "INTROGROWTH",
+    "discountPercentage": 45,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://optinmonster.com/pricing/",
+    "destinationUrl": "https://optinmonster.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "Renews at normal"
+    ],
+    "terms": "Used in OptinMonster's own button for Growth, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=INTROGROWTH",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Growth, annual",
+      "before": "$1,470.00",
+      "after": "$803.94",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "sugar-calendar-save50-code",
+    "toolSlug": "sugar-calendar",
+    "title": "Sugar Calendar: 50% first-year code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://sugarcalendar.com/pricing/",
+    "destinationUrl": "https://sugarcalendar.com/pricing/",
+    "evidence": [
+      "50% Off",
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Sugar Calendar's own pricing buttons. The cart applied 50% automatically, so typing the code was not tested. The saving covers the first year only and the license renews at the normal price.",
+    "linkEvidence": "discount=SAVE50"
+  },
+  {
+    "slug": "cap-student50-code",
+    "toolSlug": "cap",
+    "title": "Cap: 30% student code",
+    "dealType": "coupon",
+    "code": "STUDENT50",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://cap.so/student-discount",
+    "destinationUrl": "https://cap.so/pricing",
+    "evidence": [
+      "STUDENT50",
+      "30%"
+    ],
+    "terms": "For students, on any premium plan. The code takes 30% off, not 50%. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "cap-migrate20-code",
+    "toolSlug": "cap",
+    "title": "Cap Pro: 20% code",
+    "dealType": "coupon",
+    "code": "MIGRATE20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://cap.so/",
+    "destinationUrl": "https://cap.so/pricing",
+    "evidence": [
+      "MIGRATE20",
+      "20% off Cap Pro"
+    ],
+    "terms": "Shown on Cap's homepage for 20% off Cap Pro. Compare it with annual billing, which saves more. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "decktopus-supporteducation-code",
+    "toolSlug": "decktopus",
+    "title": "Decktopus AI: 50% student code",
+    "dealType": "coupon",
+    "code": "SUPPORTEDUCATION",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.decktopus.com/pricing",
+    "destinationUrl": "https://www.decktopus.com/pricing",
+    "evidence": [
+      "SUPPORTEDUCATION",
+      "50% off all plans"
+    ],
+    "terms": "For students, on all plans. Decktopus says no verification is required. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "deleteme-dm20-code",
+    "toolSlug": "deleteme",
+    "title": "DeleteMe: 20% code for new members",
+    "dealType": "coupon",
+    "code": "DM20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://joindeleteme.com/offers/couponco/",
+    "destinationUrl": "https://joindeleteme.com/offers/couponco/",
+    "evidence": [
+      "DM20",
+      "new members only"
+    ],
+    "terms": "For new members only, on USA consumer plans. Plans renew automatically unless canceled. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "smartscout-smartscout25-code",
+    "toolSlug": "smartscout",
+    "title": "SmartScout: 25% off the first 3 months",
+    "dealType": "coupon",
+    "code": "SMARTSCOUT25",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.smartscout.com/coupons",
+    "destinationUrl": "https://www.smartscout.com/coupons",
+    "evidence": [
+      "SMARTSCOUT25",
+      "25% off"
+    ],
+    "terms": "For the first three months of any subscription. The normal monthly price applies afterwards. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "scraperapi-start10-code",
+    "toolSlug": "scraperapi",
+    "title": "ScraperAPI: 10% off the first month",
+    "dealType": "coupon",
+    "code": "START10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.scraperapi.com/coupon/",
+    "destinationUrl": "https://www.scraperapi.com/pricing/",
+    "evidence": [
+      "START10",
+      "10% off your first month"
+    ],
+    "terms": "For the first month only. Annual billing takes 10% off every month instead. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "scrapingdog-welcome2027-code",
+    "toolSlug": "scrapingdog",
+    "title": "Scrapingdog: 10% code for any plan",
+    "dealType": "coupon",
+    "code": "WELCOME2027",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.scrapingdog.com/pricing",
+    "destinationUrl": "https://www.scrapingdog.com/pricing",
+    "evidence": [
+      "WELCOME2027",
+      "10% off any Scrapingdog plan"
+    ],
+    "terms": "Shown on Scrapingdog's own banner for any plan. No end date is given, and the name suggests a New Year promotion. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "decodo-take5-code",
+    "toolSlug": "decodo",
+    "title": "Decodo: 5% off the first month",
+    "dealType": "coupon",
+    "code": "TAKE5",
+    "discountPercentage": 5,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://decodo.com/coupons",
+    "destinationUrl": "https://decodo.com/coupons",
+    "evidence": [
+      "TAKE5",
+      "first month"
+    ],
+    "terms": "For the first month of a new subscription to the listed proxy products, Site Unblocker or the Web Data API. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "pixpa-joyful-code",
+    "toolSlug": "pixpa",
+    "title": "Pixpa: 40% off yearly, 55% off 2-year plans",
+    "dealType": "coupon",
+    "code": "JOYFUL",
+    "discountPercentage": 55,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.pixpa.com/coupons",
+    "destinationUrl": "https://www.pixpa.com/pricing",
+    "evidence": [
+      "JOYFUL",
+      "new subscriptions only"
+    ],
+    "terms": "For new subscriptions only: 40% off yearly plans and 55% off two-year plans, according to Pixpa's coupon page. SaaSFolio has not tested the code at checkout.",
+    "discountKind": "up-to"
+  },
+  {
+    "slug": "teachable-magic10-code",
+    "toolSlug": "teachable",
+    "title": "Teachable Growth: 10% code for new creators",
+    "dealType": "coupon",
+    "code": "MAGIC10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.teachable.com/coupons",
+    "destinationUrl": "https://www.teachable.com/coupons",
+    "evidence": [
+      "MAGIC10",
+      "first year only"
+    ],
+    "terms": "For new creators, on the Growth plan, for the first year only. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "jimdo-10jimdo-code",
+    "toolSlug": "jimdo",
+    "title": "Jimdo: 10% off the first contract period",
+    "dealType": "coupon",
+    "code": "10JIMDO",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.jimdo.com/website/coupon/",
+    "destinationUrl": "https://www.jimdo.com/website/coupon/",
+    "evidence": [
+      "10JIMDO",
+      "first contract period"
+    ],
+    "terms": "For a new paid plan. It cannot be combined with other offers or used on renewals. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "istock-save10-code",
+    "toolSlug": "istock",
+    "title": "iStock: 10% off credit packs",
+    "dealType": "coupon",
+    "code": "SAVE10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.istockphoto.com/promo-code",
+    "destinationUrl": "https://www.istockphoto.com/promo-code",
+    "evidence": [
+      "SAVE10",
+      "credit pack purchases only"
+    ],
+    "terms": "For credit packs only, not subscriptions. It cannot be combined with other discounts. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "monarch-money-welcome-code",
+    "toolSlug": "monarch-money",
+    "title": "Monarch Money Core: 30% off one year",
+    "dealType": "coupon",
+    "code": "WELCOME",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.monarch.com/pricing",
+    "destinationUrl": "https://www.monarch.com/pricing",
+    "evidence": [
+      "code WELCOME",
+      "30% OFF Core"
+    ],
+    "terms": "For new users, on Core for one year. It cannot be combined with other offers. Subscribe on the website. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "cyberpanel-lmt25-code",
+    "toolSlug": "cyberpanel",
+    "title": "CyberPanel lifetime add-ons: 25% code",
+    "dealType": "coupon",
+    "code": "LMT25",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://cyberpanel.net/pricing",
+    "destinationUrl": "https://cyberpanel.net/pricing",
+    "evidence": [
+      "LMT25",
+      "25% off"
+    ],
+    "terms": "For the lifetime add-on license, reducing $169 to $126.75. Described as a limited-time offer with no end date. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "hostwinds-welcome15-code",
+    "toolSlug": "hostwinds",
+    "title": "Hostwinds: 15% off VPS and dedicated servers",
+    "dealType": "coupon",
+    "code": "WELCOME15",
+    "discountPercentage": 15,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.hostwinds.com/special-offers",
+    "destinationUrl": "https://www.hostwinds.com/special-offers",
+    "evidence": [
+      "WELCOME15",
+      "15% off"
+    ],
+    "terms": "For servers on Hostwinds' special offers page. The page does not say how many billing periods are included. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "racknerd-15offdedi-code",
+    "toolSlug": "racknerd",
+    "title": "RackNerd: 15% off dedicated servers for life",
+    "dealType": "coupon",
+    "code": "15OFFDEDI",
+    "discountPercentage": 15,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.racknerd.com/dedicated-servers",
+    "destinationUrl": "https://www.racknerd.com/dedicated-servers",
+    "evidence": [
+      "15OFFDEDI",
+      "15% off for life"
+    ],
+    "terms": "For dedicated servers only. Check that the recurring total is reduced as well. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "wpx-hosting-save79-code",
+    "toolSlug": "wpx-hosting",
+    "title": "WPX Hosting: 79% off the first month",
+    "dealType": "coupon",
+    "code": "SAVE79",
+    "discountPercentage": 79,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpx.net/",
+    "destinationUrl": "https://wpx.net/",
+    "evidence": [
+      "SAVE79",
+      "1st month"
+    ],
+    "terms": "For the first month of monthly WordPress hosting plans. The normal monthly price applies from month two. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "autods-cp-20-code",
+    "toolSlug": "autods",
+    "title": "AutoDS: 20% off the first monthly plan",
+    "dealType": "coupon",
+    "code": "cp_20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.autods.com/coupons/",
+    "destinationUrl": "https://www.autods.com/pricing/",
+    "evidence": [
+      "cp_20",
+      "20% off"
+    ],
+    "terms": "For your first monthly plan. The code is case-sensitive as published. Annual billing has its own 25% saving. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "hyperwrite-tryhyperwrite-code",
+    "toolSlug": "hyperwrite",
+    "title": "HyperWrite: 50% off the first month",
+    "dealType": "coupon",
+    "code": "TRYHYPERWRITE",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.hyperwriteai.com/pricing",
+    "destinationUrl": "https://www.hyperwriteai.com/pricing",
+    "evidence": [
+      "TRYHYPERWRITE",
+      "50% off your first month"
+    ],
+    "terms": "For the first month. The normal monthly price applies afterwards unless you cancel. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "formidable-forms-50off-code",
+    "toolSlug": "formidable-forms",
+    "title": "Formidable Forms: 50% first-year license code",
+    "dealType": "coupon",
+    "code": "50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://formidableforms.com/pricing/",
+    "destinationUrl": "https://formidableforms.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "(50%)"
+    ],
+    "terms": "Used in Formidable's own pricing buttons for all four licenses. The saving covers the first year only and renewals are at full price.",
+    "linkEvidence": "discount=50OFF",
+    "cartTest": {
+      "date": "2026-12-26",
+      "plan": "Elite, annual",
+      "before": "$599.00",
+      "after": "$299.50",
+      "note": "The vendor's own pricing buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ninja-forms-firstyear40-code",
+    "toolSlug": "ninja-forms",
+    "title": "Ninja Forms: 40% first-year code",
+    "dealType": "coupon",
+    "code": "FIRSTYEAR40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ninjaforms.com/pricing/",
+    "destinationUrl": "https://ninjaforms.com/pricing/",
+    "evidence": [
+      "First-Year Savings",
+      "normally"
+    ],
+    "terms": "Used in Ninja Forms' own pricing buttons. The first year only; subscriptions then renew at the full price. SaaSFolio has not tested the code at checkout.",
+    "linkEvidence": "discount=FIRSTYEAR40"
+  },
+  {
+    "slug": "simplified-app-save40-code",
+    "toolSlug": "simplified-app",
+    "title": "Simplified: 40% off yearly plans",
+    "dealType": "coupon",
+    "code": "SAVE40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://simplified.com/promo",
+    "destinationUrl": "https://simplified.com/promo",
+    "evidence": [
+      "SAVE40",
+      "40% off yearly plans"
+    ],
+    "terms": "For the first year of a yearly plan. The page does not say whether it is added to the normal yearly saving. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "pabbly-connect-savebig-code",
+    "toolSlug": "pabbly-connect",
+    "title": "Pabbly Plus: 5% code",
+    "dealType": "coupon",
+    "code": "SAVEBIG",
+    "discountPercentage": 5,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.pabbly.com/",
+    "destinationUrl": "https://www.pabbly.com/",
+    "evidence": [
+      "SAVEBIG",
+      "5% Discount on Pabbly Plus"
+    ],
+    "terms": "For Pabbly Plus, which includes Pabbly Connect. Longer terms save more than the code. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "heartbeat-chat-claim10-code",
+    "toolSlug": "heartbeat-chat",
+    "title": "Heartbeat Chat: 10% off the first 3 months",
+    "dealType": "coupon",
+    "code": "CLAIM10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.heartbeat.chat/pricing",
+    "destinationUrl": "https://www.heartbeat.chat/pricing",
+    "evidence": [
+      "Heartbeat",
+      "14-day free trial"
+    ],
+    "terms": "Offered in Heartbeat's own pricing page link for 10% off the first three months. The normal price applies afterwards. SaaSFolio has not tested the code at checkout.",
+    "linkEvidence": "promoCode=CLAIM10"
+  },
+  {
+    "slug": "mailpoet-mailpoet2026-code",
+    "toolSlug": "mailpoet",
+    "title": "MailPoet: official 10% first-year code",
+    "dealType": "coupon",
+    "code": "mailpoet2026",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.mailpoet.com/coupon/",
+    "destinationUrl": "https://www.mailpoet.com/coupon/",
+    "evidence": [
+      "mailpoet2026",
+      "first purchase only"
+    ],
+    "terms": "For any plan for the first year, on a first purchase only. The code names 2026, so it may be replaced. SaaSFolio has not tested the code at checkout."
   }
 ]
