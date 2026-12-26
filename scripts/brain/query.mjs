@@ -15,6 +15,9 @@ export function indexGraph(graph) {
   return { graph, nodes, out: id => out.get(id) || [], into: id => into.get(id) || [] };
 }
 
+/** Links between content, such as a brand and its category. They never mean that code breaks. */
+export const CONTENT = new Set(["belongs to", "shown on", "written in", "earns through", "compared with", "covers", "next to"]);
+
 export const label = node => node.type === "file" ? node.file : ["function", "component", "value", "class"].includes(node.type) ? `${node.name} (${node.file}:${node.line})` : `${node.type} ${node.name}`;
 
 const words = value => value.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
@@ -51,7 +54,7 @@ const grouped = (edges, other, brain) => {
 
 export function context(brain, text) {
   const node = find(brain, text), inside = brain.out(node.id).filter(edge => edge.kind === "contains").map(edge => label(brain.nodes.get(edge.to)));
-  const facts = [node.type, node.area, node.exported && "exported", node.client && "runs in the browser", node.serverOnly && "server only", node.schedule && `schedule ${node.schedule.join(", ")} (UTC)`].filter(Boolean).join(" · ");
+  const facts = [node.type, node.area, node.exported && "exported", node.client && "runs in the browser", node.serverOnly && "server only", node.partner && "affiliate partner", node.codes && `codes ${node.codes.join(", ")}`, node.schedule && `schedule ${node.schedule.join(", ")} (UTC)`].filter(Boolean).join(" · ");
   return [`${label(node)}\n${facts}`, list("Contains", inside), `Depends on\n${grouped(brain.out(node.id), "to", brain) || "  nothing in this project"}`, `Used by\n${grouped(brain.into(node.id), "from", brain) || "  nothing in this project"}`].filter(Boolean).join("\n\n");
 }
 
@@ -152,6 +155,6 @@ export function changes(brain, base) {
 
 export function overview(brain) {
   const count = (items, key) => Object.entries(items.reduce((sum, item) => ({ ...sum, [item[key]]: (sum[item[key]] || 0) + 1 }), {})).sort((a, b) => b[1] - a[1]).map(([name, total]) => `${name} ${total}`).join(" · ");
-  const hubs = [...brain.nodes.values()].filter(node => !["file", "setting"].includes(node.type) && node.area !== "tests").map(node => ({ node, uses: brain.into(node.id).filter(edge => edge.kind !== "contains" && areaOf(brain.nodes.get(edge.from).file || "") !== "tests").length })).sort((a, b) => b.uses - a.uses).slice(0, 12);
+  const hubs = [...brain.nodes.values()].filter(node => !["file", "setting"].includes(node.type) && node.area !== "tests").map(node => ({ node, uses: brain.into(node.id).filter(edge => edge.kind !== "contains" && !CONTENT.has(edge.kind) && areaOf(brain.nodes.get(edge.from).file || "") !== "tests").length })).sort((a, b) => b.uses - a.uses).slice(0, 12);
   return [`${brain.graph.nodes.length} parts, ${brain.graph.edges.length} connections (built ${brain.graph.builtAt.slice(0, 16).replace("T", " ")} UTC in ${brain.graph.seconds}s)`, `Parts: ${count(brain.graph.nodes, "type")}`, `Areas: ${count(brain.graph.nodes, "area")}`, list("Most connected parts: change these with care", hubs.map(({ node, uses }) => `${uses}× ${label(node)}`))].join("\n\n");
 }

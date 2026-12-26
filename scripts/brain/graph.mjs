@@ -7,10 +7,11 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ts from "typescript";
+import { addContent } from "./content.mjs";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const OUTPUT = path.join(ROOT, ".brain");
-const VERSION = 6;
+const VERSION = 7;
 const CODE = /\.(?:tsx?|mjs|js)$/;
 const IGNORED = /^(?:\.brain\/|docs\/|marketing\/|public\/|next-env\.d\.ts)/;
 const METHODS = new Set(["GET", "POST", "PUT", "PATCH", "DELETE", "HEAD", "OPTIONS"]);
@@ -198,6 +199,9 @@ export function buildGraph() {
 
   if (nodes.has(".mcp.json")) for (const [, target] of readFileSync(path.join(ROOT, ".mcp.json"), "utf8").matchAll(/"((?:scripts)\/[^"]+)"/g)) if (nodes.has(target)) link(".mcp.json", target, "runs");
 
+  // Brands, categories and articles, from the live catalog.
+  const missingContent = addContent({ node, link, has: id => nodes.has(id), dataFiles: files.filter(file => /^lib\/data\/.*\.ts$/.test(file)).map(file => [file, readFileSync(path.join(ROOT, file), "utf8")]) });
+
   // Commands and scheduled jobs.
   const manifest = JSON.parse(readFileSync(path.join(ROOT, "package.json"), "utf8")), commandFindings = [];
   const connectCommand = (from, command, where) => {
@@ -227,7 +231,7 @@ export function buildGraph() {
   const graph = {
     version: VERSION, builtAt: new Date().toISOString(), fingerprint: fingerprint(files), seconds: Math.round((Date.now() - started) / 100) / 10,
     nodes: [...nodes.values()], edges: [...edges.values()].filter(edge => nodes.has(edge.from) && nodes.has(edge.to)),
-    raw: { unresolved, broken, commandFindings, entryFiles: files.filter(file => FRAMEWORK.test(file)) },
+    raw: { missingContent, unresolved, broken, commandFindings, entryFiles: files.filter(file => FRAMEWORK.test(file)) },
   };
   mkdirSync(OUTPUT, { recursive: true });
   writeFileSync(path.join(OUTPUT, "graph.json"), JSON.stringify(graph));

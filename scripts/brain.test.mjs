@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { readFileSync } from "node:fs";
+import { loadCatalogModule } from "./lib/load-catalog.mjs";
 import { buildGraph, routeMatches, ROOT } from "./brain/graph.mjs";
 import { runChecks } from "./brain/checks.mjs";
 import { mapData, writeMap } from "./brain/map.mjs";
@@ -25,6 +26,16 @@ test("impact lists the addresses, pages and tests behind a shared function", () 
   const answer = impact(brain, "enforceLimit");
   assert.match(answer, /Risk: HIGH/); assert.match(answer, /POST \/api\/codes\/status/); assert.match(answer, /\/submit\/offer/); assert.match(answer, /community-codes\.test\.mjs/);
   assert.match(context(brain, "enforceLimit"), /Used by[\s\S]*app\/api\/newsletter\/route\.ts/);
+});
+
+test("every brand and article on the site is in the brain, and joins by itself when added", () => {
+  const { TOOLS_DATA } = loadCatalogModule("lib/data/tools-data.ts"), { DETAILED_ARTICLES } = loadCatalogModule("lib/data/articles-data.ts");
+  for (const tool of TOOLS_DATA) assert.ok(brain.nodes.has(`brand ${tool.slug}`), tool.slug);
+  for (const article of DETAILED_ARTICLES) assert.ok(brain.nodes.has(`article ${article.slug}`), article.slug);
+  assert.equal(graph.nodes.filter(node => node.type === "brand").length, TOOLS_DATA.length);
+  const answer = context(brain, "brand beehiiv");
+  for (const part of ["affiliate partner", "category Growth & Marketing", "page /discounts/[slug]", "AFFILIATE_PROGRAMS"]) assert.ok(answer.includes(part), part);
+  assert.doesNotMatch(impact(brain, "lib/data/affiliate-links.ts"), /brand Beehiiv/, "content links never count as code that breaks");
 });
 
 test("scheduled jobs lead to the scripts they run", () => {

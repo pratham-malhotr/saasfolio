@@ -17,6 +17,7 @@ export function runChecks(brain) {
   const error = (check, message) => errors.push({ check, message }), warn = (check, message) => warnings.push({ check, message });
   for (const item of graph.raw.unresolved) error("imports", `${item.file}:${item.line} imports "${item.specifier}", which does not exist`);
   for (const item of graph.raw.broken) error(item.request ? "api requests" : "internal links", `${item.file}:${item.line} points to ${item.address}, which has no page or API`);
+  for (const item of graph.raw.missingContent) error("brands", item);
   for (const item of graph.raw.commandFindings) error("commands and jobs", `${item.where} ${item.problem}`);
   for (const node of nodes.values()) if (node.missing && !node.file) for (const edge of brain.into(node.id)) error("database", `${label(nodes.get(edge.from))} uses ${node.type} "${node.name}", which no migration creates`);
 
@@ -35,6 +36,9 @@ export function runChecks(brain) {
     const users = brain.into(node.id).map(edge => nodes.get(edge.from)).filter(user => user.area !== "tests");
     if (users.length) warn("settings", `${node.name} is read by ${users[0].file} but is not in an .env.example file`);
   }
+
+  // A partner brand without its own guide earns less than it could.
+  for (const node of nodes.values()) if (node.partner && !brain.out(node.id).some(edge => edge.to === "page /discounts/[slug]")) warn("partner brands", `${node.name} has an affiliate link but no discount guide`);
 
   const entries = new Set(graph.raw.entryFiles);
   for (const node of nodes.values()) if (node.type === "file" && node.area !== "tests" && !node.manual && !entries.has(node.file) && !/^(?:package(?:-lock)?|tsconfig)\.json$|^\.mcp\.json$|^supabase\/|^\.github\/|\.txt$|\.d\.ts$/.test(node.file)) {

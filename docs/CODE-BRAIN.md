@@ -1,6 +1,6 @@
 # Code brain
 
-One graph of the whole project: every file, function, page, API address, database table, setting, scheduled job and outside service, and how they connect. It is built from the source with the TypeScript compiler in about four seconds. Nothing leaves your computer, no package was added, and it is not part of the website.
+One graph of the whole project: every file, function, page, API address, database table, setting, scheduled job and outside service, every brand, category and article on the site, and how they connect. It is built from the source with the TypeScript compiler in about four seconds. Nothing leaves your computer, no package was added, and it is not part of the website.
 
 ## Ask it something
 
@@ -29,7 +29,7 @@ The map draws every part as a point in a 3D brain and every connection as a fibr
 
 An inside view shows the busiest parts first: at most 64, 72 and 48 in its three layers. `impact` gives the complete list.
 
-The graph rebuilds itself when a file changes. `.brain/` is not committed.
+The graph rebuilds itself when a file changes, so a new brand, guide, article, page or API joins it without any setup. Partner brands link to the affiliate list; brands gather by category on the surface of the map. `.brain/` is not committed.
 
 ## Automatic checks
 
