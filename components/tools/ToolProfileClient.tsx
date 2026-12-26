@@ -24,9 +24,10 @@ interface ToolProfileClientProps {
   comparisonLinks: Record<string, string>;
   discountSummary: React.ReactNode;
   buyingNotes?: React.ReactNode;
+  visitorCodes?: React.ReactNode;
 }
 
-export function ToolProfileClient({ tool, deals, comparisonLinks, discountSummary, buyingNotes }: ToolProfileClientProps) {
+export function ToolProfileClient({ tool, deals, comparisonLinks, discountSummary, buyingNotes, visitorCodes }: ToolProfileClientProps) {
   const [billingCycle, setBillingCycle] = useState<"monthly" | "yearly">("yearly");
   const [selectedDeal, setSelectedDeal] = useState<SaaSDeal | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -159,6 +160,8 @@ export function ToolProfileClient({ tool, deals, comparisonLinks, discountSummar
           </div>
         </div>
       )}
+
+      {visitorCodes && <div className="mb-12">{visitorCodes}</div>}
 
       {/* 2-Column Content Layout: Left Details (8 cols) + Right Sidebar (4 cols) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16">

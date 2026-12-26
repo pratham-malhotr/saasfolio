@@ -27,7 +27,7 @@ const byName = (left: BrandDirectoryEntry, right: BrandDirectoryEntry) => byBran
 function BrandCard({ brand }: { brand: BrandDirectoryEntry }) {
   const profile = brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`;
   const offerStatus = brand.codeCount
-    ? `${brand.codeCount} recorded coupon ${brand.codeCount === 1 ? "code" : "codes"} · not checkout tested`
+    ? `${brand.codeCount} recorded coupon ${brand.codeCount === 1 ? "code" : "codes"}`
     : brand.hasFreeOption ? "Free plan or trial recorded · check terms"
       : brand.hasOffer ? "Sourced offer recorded · check eligibility" : "No current coupon recorded";
   return (

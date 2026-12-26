@@ -137,10 +137,17 @@ export function publicUser(user: User) {
 
 const processLimits = new Map<string, { attempts: number; expiresAt: number }>();
 
-export async function enforceLimit(request: Request, action: string, max = 5, seconds = 600) {
+function trustedAddress(request: Request) {
   const header = process.env.TRUSTED_CLIENT_IP_HEADER || (process.env.VERCEL === "1" ? "x-vercel-forwarded-for" : "");
   const trusted = ["cf-connecting-ip", "x-vercel-forwarded-for", "x-real-ip", "x-forwarded-for"].includes(header);
-  const address = (trusted ? request.headers.get(header)?.split(",")[0].trim().slice(0, 64) : undefined) || "anonymous";
+  return (trusted ? request.headers.get(header)?.split(",")[0].trim().slice(0, 64) : undefined) || undefined;
+}
+
+/** False when every visitor shares one bucket, so a strict per-visitor limit would block everyone. */
+export function canTellVisitorsApart(request: Request) { return Boolean(trustedAddress(request)); }
+
+export async function enforceLimit(request: Request, action: string, max = 5, seconds = 600) {
+  const address = trustedAddress(request) || "anonymous";
   const material = `${action}:${address}`;
   if (!isSupabaseConfigured() || !process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY.includes("your-service")) {
     const now = Date.now();

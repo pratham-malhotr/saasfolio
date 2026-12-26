@@ -31,6 +31,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
   const filteredBrands = useMemo(() => searchDiscountBrands(discountBrands, query), [discountBrands, query]);
   const [revealedNotice, setRevealedNotice] = useState<{
     code: string;
+    toolSlug: string;
     toolName: string;
     url: string;
   } | null>(null);
@@ -95,7 +96,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
 
   // Showing a code does not open a popup or claim it was copied successfully.
   const handleRevealAndRedirect = (deal: SaaSDeal) => {
-    if (deal.code) setRevealedNotice({ code: deal.code, toolName: deal.toolName, url: getOfferHref(deal) });
+    if (deal.code) setRevealedNotice({ code: deal.code, toolSlug: deal.toolSlug, toolName: deal.toolName, url: getOfferHref(deal) });
   };
 
   const handleInputKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
@@ -184,7 +185,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
 
           {revealedNotice && <div className="mx-4 my-3 space-y-3 rounded-xl border border-[#C6FF3D]/30 bg-black/50 p-4">
             <p className="text-sm text-white">Reported {revealedNotice.toolName} coupon</p>
-            <CouponCode key={revealedNotice.code} code={revealedNotice.code} />
+            <CouponCode key={revealedNotice.code} code={revealedNotice.code} toolSlug={revealedNotice.toolSlug} />
             <a href={revealedNotice.url} target="_blank" rel="sponsored nofollow noopener noreferrer" className="inline-block text-sm text-[#C6FF3D] underline">Visit {revealedNotice.toolName} and check eligibility ↗</a>
           </div>}
 

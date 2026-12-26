@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { Sparkles, ArrowRight, ShieldCheck } from "lucide-react";
 import type { SaaSDeal } from "@/lib/types";
-import { offerStatus } from "@/lib/offer-links";
+import { offerStatus, cartTestNote } from "@/lib/offer-links";
 import { CouponRevealModal } from "@/components/modals/CouponRevealModal";
 import { CouponCode } from "@/components/deals/CouponCode";
 import { OfferAction } from "@/components/deals/OfferAction";
@@ -50,7 +50,7 @@ export function DealCallout({ deal }: DealCalloutProps) {
 
           <div className="flex flex-wrap items-center gap-3">
             <OfferAction deal={deal} onReveal={() => setModalOpen(true)} className="px-5 py-2.5 rounded-xl bg-[#C6FF3D] text-black font-display font-bold text-xs uppercase tracking-wider hover:bg-[#D6FF66] transition-all flex items-center gap-2" />
-            {deal.code && <CouponCode code={deal.code} />}
+            {deal.code && <CouponCode code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} />}
 
             <Link
               href={deal.detailHref ?? `/deals/${deal.slug}`}

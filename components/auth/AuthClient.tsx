@@ -28,7 +28,7 @@ export function AuthClient({ initialMode = "login" }: { initialMode?: "login" | 
   const params = useSearchParams();
   const destination = safeAuthRedirect(params.get("redirect"));
   const backHref = safeAuthRedirect(params.get("redirect"), "/");
-  const isFromSubmit = destination.split(/[?#]/)[0] === "/submit";
+  const isFromSubmit = destination.split(/[?#]/)[0] === "/submit/offer";
 
   const [mode, setMode] = useState<"login" | "signup" | "reset" | "password">(initialMode);
   const [name, setName] = useState("");
@@ -147,12 +147,12 @@ export function AuthClient({ initialMode = "login" }: { initialMode?: "login" | 
 
   const subtitle =
     mode === "signup"
-      ? "Save software offers to your account and submit sourced discounts for review."
+      ? "Save software offers to your account and return to their current terms."
       : mode === "reset"
       ? "Enter your email address to request a password reset link."
       : mode === "password"
       ? `Choose a new password with at least ${minimumPasswordLength} characters.`
-      : "Sign in to manage saved offers and submit discounts for review.";
+      : "Sign in to manage your saved offers.";
   const unavailableProviders = [!providers.google && "Google", !providers.apple && "Apple"].filter(Boolean);
   const providerNotice = serviceStatus === "loading"
     ? "Checking sign-in options…"
@@ -200,9 +200,9 @@ export function AuthClient({ initialMode = "login" }: { initialMode?: "login" | 
                   <Tag className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="font-display font-bold text-sm text-white">Submit Promo & Referral Codes</h3>
+                  <h3 className="font-display font-bold text-sm text-white">Share Codes Without an Account</h3>
                   <p className="text-xs text-zinc-400 mt-0.5 leading-relaxed">
-                    Share an offer with its source and conditions so it can be reviewed.
+                    Anyone can <Link href="/submit/offer" className="text-[#C6FF3D] underline">share a discount code</Link>. Signing in is only needed to submit vendor deals and tools.
                   </p>
                 </div>
               </div>
@@ -238,16 +238,16 @@ export function AuthClient({ initialMode = "login" }: { initialMode?: "login" | 
           {/* Right Form Card */}
           <div className="lg:col-span-7">
             <div className="rounded-3xl p-6 sm:p-10 border border-white/10 bg-[#0A0A0D]/90 backdrop-blur-2xl shadow-[0_20px_70px_rgba(0,0,0,0.8)] space-y-6 relative">
-              {/* Context banner when redirected from /submit */}
+              {/* Context banner when redirected from the deal and tool form */}
               {isFromSubmit && (
                 <div className="p-3.5 rounded-2xl bg-[#C6FF3D]/10 border border-[#C6FF3D]/30 flex items-center gap-3">
                   <div className="w-8 h-8 rounded-xl bg-[#C6FF3D] text-black flex items-center justify-center shrink-0 font-bold">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div className="text-xs">
-                    <span className="font-bold text-[#C6FF3D] block">Sign In Required To Submit Codes</span>
+                    <span className="font-bold text-[#C6FF3D] block">You Can Submit Without An Account</span>
                     <span className="text-zinc-300">
-                      Sign in or register to attach a sourced offer submission to your account for review.
+                      Codes, deals and tools can all be sent from the submission page.
                     </span>
                   </div>
                 </div>

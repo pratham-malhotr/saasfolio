@@ -136,3 +136,36 @@ collector tests cover robots exclusions, challenges, unsafe URLs, exact offer
 destinations, stale-offer fallback, and legacy aliases. Submit the deployed
 sitemap in Search Console using the steps in `docs/SEO.md`; search ranking and
 indexing are controlled by the search engines.
+
+## Automatic discovery of official codes
+
+`npm run catalog:discover-codes` looks for discount codes that brands publish on
+their own sites. The refresh workflow runs it after `catalog:refresh`, for the
+brands that are due (about once a week each, up to 150 per run).
+
+```sh
+npm run catalog:discover-codes -- --only=wpforms,perfmatters --dry-run --verbose
+npm run catalog:discover-codes -- --limit=900 --shard=1/4   # one of four parallel processes
+```
+
+- **Pages:** homepage, pricing page, offer pages they link to, and `/coupon`,
+  `/coupons`, `/<slug>-coupon`, `/<slug>-coupon-code`. At most seven per brand, one
+  request per second per host, robots.txt respected, no way around a block.
+- **Accepted:** text that explicitly introduces a code beside a stated saving, and
+  that the visitor-code engine (`lib/server/code-review.mjs`) confirms on the page.
+- **Rejected:** docs, help, blog, feature and tutorial pages; example wording and
+  placeholders; seasonal, expired and past-year codes; codes beside another
+  product's name; codes already in reviewed or managed offers.
+- **Never scanned:** brands in `AFFILIATE_PROGRAMS`.
+
+`discovered-codes.json` holds the found codes and each brand's next scan date.
+It is generated; do not edit it. A found code is published in
+`offer-snapshot.json` with a `discovered:` source key, "not tested at checkout"
+terms and the normal 14-day limit. Every `catalog:refresh` judges the page again
+with the same rules and removes the offer when the code is gone. A percentage is
+shown only when the page states one clear figure.
+
+To take a code down for good, add its brand, code and reason to
+`lib/data/excluded-codes.json`. To replace it with better terms, add a reviewed
+offer for the same code; the reviewed record wins. Codes that a site draws only
+with JavaScript, shows only in an image or hides behind a button are not found.

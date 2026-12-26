@@ -218,6 +218,26 @@
       "https://aws.amazon.com/startups/credits/"
     ]
   },
+  "axiom": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$0",
+      "$10000",
+      "$25",
+      "12month",
+      "30%",
+      "40%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://axiom.co/pricing",
+      "https://axiom.co/docs/legal/axiom-for-startups",
+      "https://axiom.co/axiom-for-startups"
+    ]
+  },
   "baremetrics": {
     "verifiedAt": "2026-12-25T21:25:41.398Z",
     "status": "verified",
@@ -682,6 +702,29 @@
       "https://www.colossyan.com/pricing/"
     ]
   },
+  "configcat": {
+    "verifiedAt": "2026-12-25T18:33:10.422Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:10.422Z",
+    "tokens": [
+      "$110",
+      "$325",
+      "$5",
+      "10%",
+      "12month",
+      "25%",
+      "50%",
+      "5year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://configcat.com/startup-program/",
+      "https://configcat.com/student/",
+      "https://configcat.com/pricing",
+      "https://configcat.com/teacher/"
+    ]
+  },
   "confluence": {
     "verifiedAt": "2026-12-25T21:25:17.096Z",
     "status": "verified",
@@ -860,6 +903,22 @@
       "https://www.datadoghq.com/pricing/",
       "https://www.datadoghq.com/partner/datadog-for-startups/",
       "https://studentpack.datadoghq.com/"
+    ]
+  },
+  "datocms": {
+    "verifiedAt": "2026-12-25T18:33:10.403Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:10.403Z",
+    "tokens": [
+      "30%",
+      "50%",
+      "€149",
+      "€199"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.datocms.com/pricing"
     ]
   },
   "deadline-funnel": {
@@ -1526,6 +1585,21 @@
       "https://hiverhq.com/pricing/hiver-in-gmail"
     ]
   },
+  "hookdeck": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$39",
+      "$499",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://hookdeck.com/pricing"
+    ]
+  },
   "hootsuite": {
     "verifiedAt": "2026-12-25T21:24:49.774Z",
     "status": "verified",
@@ -1645,6 +1719,23 @@
     "sources": [
       "https://www.inngest.com/startups",
       "https://www.inngest.com/pricing"
+    ]
+  },
+  "instatus": {
+    "verifiedAt": "2026-12-25T18:33:10.123Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:10.123Z",
+    "tokens": [
+      "$15",
+      "$20",
+      "$225",
+      "25%",
+      "3month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://instatus.com/pricing"
     ]
   },
   "intercom": {
@@ -1891,6 +1982,27 @@
     "missing": [],
     "sources": [
       "https://linguix.com/pricing"
+    ]
+  },
+  "liveblocks": {
+    "verifiedAt": "2026-12-25T18:33:10.675Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:10.675Z",
+    "tokens": [
+      "$1",
+      "$2",
+      "$25",
+      "$30",
+      "$500",
+      "$600",
+      "17%",
+      "2month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://liveblocks.io/pricing",
+      "https://liveblocks.io/startups"
     ]
   },
   "livekit-cloud": {
@@ -2854,6 +2966,25 @@
       "https://www.salesforce.com/nonprofit/pricing/"
     ]
   },
+  "savvycal": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$12",
+      "$120",
+      "$20",
+      "$200",
+      "25%",
+      "2month",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://savvycal.com/pricing"
+    ]
+  },
   "scholarcy": {
     "status": "error",
     "method": "savings-terms",
@@ -2874,6 +3005,22 @@
       "https://scispace.com/pricing: HTTP 403",
       "https://scispace.com/help/en/articles/14686913-discounts-on-scispace-plans: HTTP 403",
       "https://scispace.com/guides/credits-pricing-guide: HTTP 403"
+    ]
+  },
+  "screen-studio": {
+    "verifiedAt": "2026-12-25T18:33:08.043Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:08.043Z",
+    "tokens": [
+      "$29",
+      "$9",
+      "40%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://screen.studio/pricing",
+      "https://screen.studio/license/request-educational-discount"
     ]
   },
   "scribe": {
@@ -3265,6 +3412,23 @@
       "https://streamyard.com/pricing"
     ]
   },
+  "stytch": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$0",
+      "$125",
+      "$99",
+      "3year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://stytch.com/pricing",
+      "https://changelog.stytch.com/announcements/2024-11-22-updated-self-serve-pricing"
+    ]
+  },
   "submagic": {
     "verifiedAt": "2026-12-25T21:25:15.122Z",
     "status": "verified",
@@ -3339,6 +3503,27 @@
       "https://surfer.ai/pricing/",
       "https://docs.surferseo.com/en/articles/7545943-pricing-faq",
       "https://docs.surferseo.com/en/articles/12944181-how-does-the-surfer-trial-work"
+    ]
+  },
+  "svix": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$12000",
+      "$20",
+      "$490",
+      "$50000",
+      "$7",
+      "12month",
+      "30day",
+      "3year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.svix.com/startups/",
+      "https://www.svix.com/pricing/"
     ]
   },
   "synthesia": {
@@ -3445,6 +3630,24 @@
     "missing": [],
     "sources": [
       "https://blaze.today/plans/"
+    ]
+  },
+  "tinybird": {
+    "verifiedAt": "2026-12-25T18:33:09.072Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:09.072Z",
+    "tokens": [
+      "$25",
+      "20%",
+      "30day",
+      "6month",
+      "80%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.tinybird.co/open-source-program",
+      "https://www.tinybird.co/pricing"
     ]
   },
   "tldv": {
@@ -3644,6 +3847,26 @@
       "https://unity.com/products/unity-student",
       "https://unity.com/products/unity-educator",
       "https://unity.com/products/unity-pro"
+    ]
+  },
+  "unkey": {
+    "verifiedAt": "2026-12-25T18:33:06.708Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-25T18:33:06.708Z",
+    "tokens": [
+      "$1000",
+      "$25",
+      "$5",
+      "$50",
+      "12month",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.unkey.com/startups",
+      "https://www.unkey.com/docs/platform/billing/plans",
+      "https://www.unkey.com/pricing"
     ]
   },
   "vercel": {

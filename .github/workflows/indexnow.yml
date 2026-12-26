@@ -1,0 +1,19 @@
+name: Notify search engines
+# Sends pages whose sitemap date changed in the last two days to IndexNow (Bing,
+# Yandex, Naver, Seznam). Uses only the public sitemap and key file, no secrets.
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - run: node scripts/submit-indexnow.mjs --changed-since="$(date -u -d '2 days ago' +%F)"

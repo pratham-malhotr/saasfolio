@@ -11,6 +11,7 @@ import { editorialGuideIssues } from "@/lib/editorial-quality.mjs";
 import { evergreenPurchaseChecks } from "@/lib/brand-purchase-guidance";
 import guideSourceChecks from "@/lib/data/guide-source-checks.json";
 import { getAffiliateProgram } from "@/lib/data/affiliate-links";
+import { codeTestingSummary } from "@/lib/offer-links";
 import { GUIDE_FRESHNESS_DAYS, guideEvidenceDate } from "@/lib/guide-claims.mjs";
 
 type GuideSourceCheck = { status: string; verifiedAt?: string; method?: string };
@@ -273,13 +274,18 @@ export function brandBestDiscountAnswer(tool: DetailedTool, catalogDeals = getAl
   return `${options} for the ${tool.name} package you need. Match the account, usage and billing period, include any access fee or add-ons, and compare the full payable and renewal amounts. The largest advertised percentage is not necessarily the lowest eligible total.`;
 }
 
-export function brandDiscountAnswer(tool: DetailedTool, catalogDeals = getAllDeals()): string {
+// States visitor codes without vouching for them. Values stay out of answers and structured data.
+export function visitorCodesNote(tool: DetailedTool, count: number): string {
+  return `${count} ${tool.name} ${count === 1 ? "code shared by a visitor is" : "codes shared by visitors are"} listed separately on this page. Each one says whether an automatic check found it on a published web page. None were tested at checkout.`;
+}
+
+export function brandDiscountAnswer(tool: DetailedTool, catalogDeals = getAllDeals(), visitorCodes = 0): string {
   const { coupons, savingsOptions, offers } = getBrandDiscountData(tool, catalogDeals);
-  if (coupons.length) return `${coupons.length} sourced ${tool.name} ${coupons.length === 1 ? "coupon code is" : "coupon codes are"} listed below. Match each code to the eligible product, account and billing period. Acceptance has not been tested at checkout.`;
+  if (coupons.length) return `${coupons.length} sourced ${tool.name} ${coupons.length === 1 ? "coupon code is" : "coupon codes are"} listed below. Match each code to the eligible product, account and billing period. ${codeTestingSummary(coupons)}`;
   const partnerCode = getAffiliateProgram(tool.slug)?.code;
-  if (partnerCode) return `SaaSFolio's ${tool.name} partner code is ${partnerCode}${getAffiliateProgram(tool.slug)?.codeSaving ? `, which gives ${getAffiliateProgram(tool.slug)!.codeSaving!.toLowerCase()} according to ${tool.name}'s partner program` : ""}. Open ${tool.name} through the partner link and enter the code at checkout; ${tool.name} shows the discount it applies before you pay. No separate public ${tool.name} coupon is recorded in our sourced catalog. ${savingsOptions.length ? `Published savings options also include: ${savingsOptions.map(option => option.saving).join("; ")}.` : ""}`.trim();
-  if (savingsOptions.length) return `${tool.name} savings options published by the provider include: ${savingsOptions.map(option => option.saving).join("; ")}. No separate public coupon code is recorded in our current catalog. Review eligibility and the full renewal cost before paying.`;
-  return `No current ${tool.name} coupon code is recorded. ${offers.length ? "Any sourced free plans or trials below are separate from a discount on a paid subscription." : "Check official pricing for current plans and available promotions."} A referral link alone does not establish a saving.`;
+  if (partnerCode) return `SaaSFolio's ${tool.name} partner code is ${partnerCode}${getAffiliateProgram(tool.slug)?.codeSaving ? `, which gives ${getAffiliateProgram(tool.slug)!.codeSaving!.toLowerCase()} according to ${tool.name}'s partner program` : ""}. Open ${tool.name} through the partner link and enter the code at checkout; ${tool.name} shows the discount it applies before you pay. ${visitorCodes ? visitorCodesNote(tool, visitorCodes) : `No separate public ${tool.name} coupon is recorded in our sourced catalog.`} ${savingsOptions.length ? `Published savings options also include: ${savingsOptions.map(option => option.saving).join("; ")}.` : ""}`.trim();
+  if (savingsOptions.length) return `${tool.name} savings options published by the provider include: ${savingsOptions.map(option => option.saving).join("; ")}. ${visitorCodes ? visitorCodesNote(tool, visitorCodes) : "No separate public coupon code is recorded in our current catalog."} Review eligibility and the full renewal cost before paying.`;
+  return `${visitorCodes ? visitorCodesNote(tool, visitorCodes) : `No current ${tool.name} coupon code is recorded.`} ${offers.length ? "Any sourced free plans or trials below are separate from a discount on a paid subscription." : "Check official pricing for current plans and available promotions."} A referral link alone does not establish a saving.`;
 }
 
 export function brandDiscountDescription(tool: DetailedTool, offers: SaaSDeal[]): string {
@@ -291,15 +297,15 @@ export function brandDiscountDescription(tool: DetailedTool, offers: SaaSDeal[])
   return summarize(`${tool.name} discounts: ${status}, billing choices and how to claim. Compare sources and eligibility before you pay.`, 155);
 }
 
-export function getBrandDiscountFaqs(tool: DetailedTool, offers: SaaSDeal[]) {
+export function getBrandDiscountFaqs(tool: DetailedTool, offers: SaaSDeal[], visitorCodes = 0) {
   const codes = offers.filter(offer => offer.code);
   const { guide, savingsOptions, sourceNotesCurrent } = getBrandDiscountData(tool, offers);
   return [
     { question: `Is there a ${tool.name} discount code available?`, answer: !codes.length && getAffiliateProgram(tool.slug)?.code
       ? `Yes. SaaSFolio's ${tool.name} partner code is ${getAffiliateProgram(tool.slug)!.code}${getAffiliateProgram(tool.slug)?.codeSaving ? ` (${getAffiliateProgram(tool.slug)!.codeSaving!.toLowerCase()})` : ""}, supplied through ${tool.name}'s affiliate program. Enter it at ${tool.name} checkout; the provider confirms the discount before payment. It has not been checkout tested by SaaSFolio.`
       : codes.length
-      ? `${codes.length} sourced ${codes.length === 1 ? "code is" : "codes are"} recorded above. Each listing identifies the publisher, source check date, and terms. Acceptance has not been tested at checkout; the provider determines eligibility.`
-      : `No current ${tool.name} coupon code is recorded in our catalog. ${offers.length ? "The offers above are separately labeled, including any free plans or trials." : "Check the official provider for current pricing and promotions."} A referral link alone does not guarantee a discount.` },
+      ? `${codes.length} sourced ${codes.length === 1 ? "code is" : "codes are"} recorded above. Each listing identifies the publisher, source check date, and terms. ${codeTestingSummary(codes)} The provider determines eligibility.`
+      : `${visitorCodes ? visitorCodesNote(tool, visitorCodes) : `No current ${tool.name} coupon code is recorded in our catalog.`} ${offers.length ? "The offers above are separately labeled, including any free plans or trials." : "Check the official provider for current pricing and promotions."} A referral link alone does not guarantee a discount.` },
     ...(savingsOptions.length ? [{
       question: `What ${tool.name} savings options does the provider publish?`,
       answer: `The reviewed provider sources describe these options: ${savingsOptions.map(option => `${option.saving}. ${option.terms}`).join(" ")} Each option has its own billing, code or eligibility requirements. Follow the linked provider terms and any application or redemption process.`,

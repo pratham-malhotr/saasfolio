@@ -70,7 +70,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
   {
     slug: "seedprod", name: "SeedProd", url: "https://www.seedprod.com/pricing/",
     meta: "Compare SeedProd coupons, landing-page and theme-builder licenses, site limits, required integrations and the full renewal price before buying.",
-    intro: "SeedProd has an official coupon page alongside its WordPress builder pricing. Choose between the landing-page and complete-site requirements before comparing introductory offers.",
+    intro: "SeedProd has an official coupon page alongside its WordPress builder pricing. Choose between the landing-page and complete-site requirements before comparing introductory offers. In our guest-cart test on 25 December 2026, the coupon-page code took 50% off a Pro license while the pricing-page button already gave 60%, so check the button price before typing a code.",
     summary: "The right license depends on what you need to publish: a temporary campaign page, a site theme, commerce pages or a maintained client portfolio.",
     best: "For a SeedProd discount, compare the official coupon with the displayed offer for the license that includes your required builder and integrations. Keep the website allowance fixed and check the full renewal price. A larger template library or promotional percentage is useful only when the actual publishing workflow needs that package.",
     related: ["wpforms", "aioseo", "duplicator"],

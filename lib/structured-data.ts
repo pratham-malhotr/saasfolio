@@ -1,3 +1,4 @@
+import { cartTestNote } from "@/lib/offer-links";
 import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import { brandGuideHref } from "@/lib/canonical-pages";
@@ -96,7 +97,7 @@ export function howToRedeemSchema(toolName: string, code?: string) {
 export function getDealFaqs(deal: SaaSDeal, tool?: DetailedTool) {
   return [
     { question: `How do I claim this ${deal.toolName} offer?`, answer: deal.code ? `The recorded code is ${deal.code}. Open the offer link, select an eligible plan, and try the code at checkout. ${deal.terms}` : `Open the provider link and follow its signup or application process. ${deal.terms}` },
-    { question: `Has this ${deal.toolName} offer been checkout tested?`, answer: `No. ${deal.checkedAt ? `The source page was checked on ${deal.checkedAt.slice(0, 10)}.` : "No current source verification is recorded."} ${deal.sourceKind === "coupon-site" ? "This is a third party reported offer." : "The provider determines availability and eligibility."} Always confirm the price before paying.` },
+    { question: `Has this ${deal.toolName} offer been checkout tested?`, answer: `${cartTestNote(deal) || "No."} ${deal.checkedAt ? `The source page was checked on ${deal.checkedAt.slice(0, 10)}.` : "No current source verification is recorded."} ${deal.sourceKind === "coupon-site" ? "This is a third party reported offer." : "The provider determines availability and eligibility."} Always confirm the price before paying.` },
     { question: `Can I combine this offer with other ${deal.toolName} discounts?`, answer: "Stacking is not assumed. Check the provider's current promotion terms for billing restrictions, eligibility, and whether another code can be used." },
     { question: `Where can I check ${deal.toolName} pricing and alternatives?`, answer: `Use the official provider link for current prices and plan limits.${tool ? ` The ${tool.name} profile also lists product features and related software.` : ""} Prices can differ by region, billing period, and usage.` },
   ];

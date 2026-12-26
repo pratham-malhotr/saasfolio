@@ -4,6 +4,7 @@ import { safePublicUrl } from "./lib/offer-sources.mjs";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
 import { managedPublicIndex } from "../lib/managed-catalog.mjs";
 import { checkedManagedRelease } from "./lib/managed-release.mjs";
+import { DISCOVERED_KEY, discoveredSlug, eligibleDefinitions, officialBrand, rejectedToken, sellingPage } from "./lib/discovered-codes.mjs";
 
 const read = name => JSON.parse(fs.readFileSync(new URL(`../lib/data/${name}`, import.meta.url), "utf8"));
 const seeds = read("catalog-seeds.json");
@@ -31,6 +32,29 @@ for (const tool of tools) {
 for (const offer of read("reviewed-offers.json")) {
   assert.ok(offer.evidence.join("; ").length >= 8 && offer.terms.length > 40, `${offer.slug}: reviewed evidence and eligibility`);
 }
+// Codes found automatically: official page, no partner brand, no editorial duplicate.
+const discovered = read("discovered-codes.json");
+const { TOOLS_DATA } = loadCatalogModule("lib/data/tools-data.ts");
+const { hasPublishedToolProfile } = loadCatalogModule("lib/published-catalog.ts");
+const availableTools = new Map(TOOLS_DATA.filter(tool => tool.providerStatus !== "unavailable").map(tool => [tool.slug, tool]));
+const partners = new Set(Object.keys(loadCatalogModule("lib/data/affiliate-links.ts").AFFILIATE_PROGRAMS));
+const excluded = read("excluded-codes.json");
+for (const item of excluded) assert.ok(slugs.has(item.toolSlug) && item.code && item.reason?.length > 20, `${item.toolSlug} ${item.code}: excluded code needs a brand and a reason`);
+assert.equal(discovered.version, 1, "Discovered codes: known file version");
+assert.equal(new Set(discovered.offers.map(offer => offer.slug)).size, discovered.offers.length, "Discovered offer slugs are unique");
+for (const offer of discovered.offers) {
+  const tool = availableTools.get(offer.toolSlug);
+  assert.ok(hasPublishedToolProfile(offer.toolSlug), `${offer.slug}: brand has a public page`);
+  assert.ok(tool && !partners.has(offer.toolSlug), `${offer.slug}: available brand without a referral program`);
+  assert.equal(offer.slug, discoveredSlug(offer.toolSlug, offer.code), `${offer.slug}: stable slug`);
+  assert.equal(rejectedToken(offer.code), undefined, `${offer.slug}: a real code, not a word or placeholder`);
+  assert.ok(sellingPage(offer.sourceUrl, officialBrand(tool, [...availableTools.values()])), `${offer.slug}: official selling page`);
+  assert.ok(offer.evidence.toLowerCase().includes(offer.code.toLowerCase()), `${offer.slug}: quote contains the code`);
+  assert.ok(Number.isInteger(offer.discountPercentage) && offer.discountPercentage >= 0 && offer.discountPercentage <= 100, `${offer.slug}: percentage`);
+}
+assert.equal(eligibleDefinitions(discovered.offers, { reviewed, managedOffers: managed.entries.filter(entry => entry.kind === "offer"), excluded, partners, available: new Set(availableTools.keys()) }).length,
+  discovered.offers.length, "Discovered codes must not repeat a reviewed, managed or excluded code; run catalog:refresh and catalog:discover-codes");
+for (const [slug, scan] of Object.entries(discovered.scans)) assert.ok(slugs.has(slug) && Number.isFinite(Date.parse(scan.next)), `${slug}: discovery scan state`);
 assert.equal(new Set(snapshot.offers.map(o => o.slug)).size, snapshot.offers.length, "Offer slugs are unique");
 for (const offer of snapshot.offers) {
   assert.ok(slugs.has(offer.toolSlug), `Unknown brand: ${offer.toolSlug}`);
@@ -39,7 +63,9 @@ for (const offer of snapshot.offers) {
   assert.ok(Date.parse(offer.checkedAt) <= Date.now(), `${offer.slug}: actual source check date`);
   assert.ok(snapshot.sources[offer.sourceKey]?.contentHash, `${offer.slug}: source evidence fingerprint`);
   assert.ok(offer.discountPercentage >= 0 && offer.discountPercentage <= 100);
-  if (offer.code || offer.discountPercentage > 0) assert.ok(reviewed.some(o => o.slug === offer.slug) || managed.entries.some(entry => entry.kind === "offer" && entry.slug === offer.slug), `${offer.slug}: monetary claims require an explicit reviewed source`);
+  const found = offer.sourceKey.startsWith(DISCOVERED_KEY);
+  if (found) assert.ok(discovered.offers.some(o => o.slug === offer.slug && o.code === offer.code) && offer.sourceKind === "vendor" && offer.terms.includes("not been tested at checkout"), `${offer.slug}: published from a current discovery record`);
+  if (!found && (offer.code || offer.discountPercentage > 0)) assert.ok(reviewed.some(o => o.slug === offer.slug) || managed.entries.some(entry => entry.kind === "offer" && entry.slug === offer.slug), `${offer.slug}: monetary claims require an explicit reviewed source`);
   if (offer.expiryDate) assert.ok(Number.isFinite(Date.parse(offer.expiryDate)));
 }
 for (const [key, source] of Object.entries(snapshot.sources)) {

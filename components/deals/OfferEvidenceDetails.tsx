@@ -1,7 +1,7 @@
 import type { SaaSDeal } from "@/lib/types";
 import { offerStatus, publicHttpsUrl } from "@/lib/offer-links";
 
-type OfferEvidence = Pick<SaaSDeal, "slug" | "dealType" | "sourceUrl" | "sourceKind" | "checkedAt" | "expiryDate">;
+type OfferEvidence = Pick<SaaSDeal, "slug" | "dealType" | "sourceUrl" | "sourceKind" | "checkedAt" | "expiryDate" | "cartTest">;
 
 function recordedDate(value?: string) {
   if (!value || !/^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(value)) return undefined;

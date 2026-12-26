@@ -5,7 +5,7 @@ import { X, ExternalLink } from "lucide-react";
 import type { SaaSDeal } from "@/lib/types";
 import { useDialog } from "@/components/modals/useDialog";
 import { CouponCode } from "@/components/deals/CouponCode";
-import { getOfferHref, offerActionLabel, offerLabel } from "@/lib/offer-links";
+import { getOfferHref, offerActionLabel, offerLabel, cartTestNote } from "@/lib/offer-links";
 import { OfferReportLink } from "@/components/deals/OfferReportLink";
 import { OfferEvidenceDetails } from "@/components/deals/OfferEvidenceDetails";
 
@@ -21,7 +21,7 @@ export function CouponRevealModal({ deal, isOpen, onClose }: { deal: SaaSDeal | 
         <p className="text-xs text-zinc-400">{deal.toolName} · {deal.category}</p>
         <h2 className="font-display text-xl font-bold text-white">{deal.title}</h2>
       </div>
-      {deal.code ? <CouponCode key={`${deal.slug}:${deal.code}`} code={deal.code} /> : <p className="text-sm text-zinc-300">{deal.dealType === "pricing" ? "This is a pricing link. No coupon or paid-plan discount is recorded." : "No coupon code is recorded for this option. Review the provider’s signup and eligibility terms."}</p>}
+      {deal.code ? <CouponCode key={`${deal.slug}:${deal.code}`} code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} /> : <p className="text-sm text-zinc-300">{deal.dealType === "pricing" ? "This is a pricing link. No coupon or paid-plan discount is recorded." : "No coupon code is recorded for this option. Review the provider’s signup and eligibility terms."}</p>}
       <p className="text-sm leading-relaxed text-zinc-300">{deal.terms}</p>
       <OfferEvidenceDetails deal={deal} />
       <Link href={deal.detailHref ?? `/deals/${deal.slug}`} onClick={onClose} className="inline-block text-sm text-[#C6FF3D] underline underline-offset-4">Full offer details & redemption steps →</Link>

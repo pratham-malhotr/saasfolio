@@ -4,7 +4,7 @@ import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { OFFER_TYPES, offerValue } from "@/components/deals/OfferCard";
 import { CouponCode } from "@/components/deals/CouponCode";
 import { OfferEvidenceDetails } from "@/components/deals/OfferEvidenceDetails";
-import { getOfferHref, offerActionLabel } from "@/lib/offer-links";
+import { getOfferHref, offerActionLabel, cartTestNote } from "@/lib/offer-links";
 import type { SaaSDeal } from "@/lib/types";
 
 export function SavingsOfferCard({ deal }: { deal: SaaSDeal }) {
@@ -21,7 +21,7 @@ export function SavingsOfferCard({ deal }: { deal: SaaSDeal }) {
     </div>
     <div className="flex flex-1 flex-col gap-4 px-[1.15rem] pb-1 pt-4">
       <h3><Link prefetch={false} href={deal.detailHref ?? `/deals/${deal.slug}`}>{deal.title}</Link></h3>
-      {deal.code && <CouponCode code={deal.code} />}
+      {deal.code && <CouponCode code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} />}
       <p className="text-sm leading-relaxed text-zinc-400">{deal.terms}</p>
       <OfferEvidenceDetails deal={deal} />
     </div>
