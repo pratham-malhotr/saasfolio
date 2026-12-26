@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# Code brain
+
+Before changing shared code, run `npm run -s brain -- impact <name>` (or the `brain_impact` tool) and test what it lists. Before opening a pull request, run `npm run -s brain -- check`. Details: `docs/CODE-BRAIN.md`.
