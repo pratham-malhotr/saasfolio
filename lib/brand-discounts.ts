@@ -316,13 +316,17 @@ export function brandDiscountDescription(tool: DetailedTool, offers: SaaSDeal[])
 export function getBrandDiscountFaqs(tool: DetailedTool, offers: SaaSDeal[], visitorCodes = 0) {
   const codes = offers.filter(offer => offer.code);
   const { guide, savingsOptions, sourceNotesCurrent } = getBrandDiscountData(tool, offers);
+  // The savings table lists the terms, so repeat them only when no question of the guide's own gives a figure.
+  const figures = savingsOptions.flatMap(option => option.saving.match(/\d[\d,.]*\d%?|\d%?/g) || []);
+  const ownAnswers = sourceNotesCurrent ? (guide?.faqs || []).map(faq => faq.answer).join(" ") : "";
+  const savingsAnswered = figures.some(figure => ownAnswers.includes(figure));
   return [
     { question: `Is there a ${tool.name} discount code available?`, answer: !codes.length && getAffiliateProgram(tool.slug)?.code
       ? `Yes. SaaSFolio's ${tool.name} partner code is ${getAffiliateProgram(tool.slug)!.code}${getAffiliateProgram(tool.slug)?.codeSaving ? ` (${getAffiliateProgram(tool.slug)!.codeSaving!.toLowerCase()})` : ""}, supplied through ${tool.name}'s affiliate program. Enter it at ${tool.name} checkout; the provider confirms the discount before payment. It has not been checkout tested by SaaSFolio.`
       : codes.length
-      ? `${codes.length} sourced ${codes.length === 1 ? "code is" : "codes are"} recorded above: ${codeList(codes)}. Each listing identifies the publisher, source check date, and terms. ${codeTestingSummary(codes)} The provider determines eligibility.`
+      ? `${codes.length} sourced ${codes.length === 1 ? "code is" : "codes are"} recorded above: ${codeList(codes)}. ${codeTestingSummary(codes)}`
       : `${visitorCodes ? visitorCodesNote(tool, visitorCodes) : `No current ${tool.name} coupon code is recorded in our catalog.`} ${offers.length ? "The offers above are separately labeled, including any free plans or trials." : "Check the official provider for current pricing and promotions."} A referral link alone does not guarantee a discount.` },
-    ...(savingsOptions.length ? [{
+    ...(savingsOptions.length && !savingsAnswered ? [{
       question: `What ${tool.name} savings options does the provider publish?`,
       answer: `The reviewed provider sources describe these options: ${savingsOptions.map(option => `${option.saving}. ${option.terms}`).join(" ")} Each option has its own billing, code or eligibility requirements. Follow the linked provider terms and any application or redemption process.`,
     }] : []),
