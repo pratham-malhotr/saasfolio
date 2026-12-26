@@ -225,7 +225,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
         SUBMIT A CODE OR SAAS DEAL
       </h1>
       <p className="text-zinc-400 text-sm leading-relaxed mb-8 max-w-3xl">
-        Found a discount code or vendor promotion? Share it with other buyers, no account needed for codes.
+        Found a discount code or vendor promotion? Share it with other buyers, no account needed.
         Codes are checked automatically against published pages. Submitting a code does not verify that it works at checkout.
       </p>
 
@@ -327,7 +327,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
                 <span className="text-zinc-400">Review status:</span>
                 <span className="font-bold text-amber-300">Pending editorial review</span>
               </div>
-              <p className="text-[11px] text-zinc-400">{verificationReport.summary}</p>
+              <p className="text-[11px] text-zinc-400">Deals and tools are read by an editor. Only discount codes are checked automatically.</p>
             </div>
           )}
 
@@ -585,7 +585,7 @@ export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOpti
                           : "bg-rose-500/15 text-rose-300 border border-rose-500/30"
                       }`}
                     >
-                      {verificationReport.statusLabel}
+                      {verificationReport.valid ? "Ready to send for review" : verificationReport.statusLabel}
                     </span>
                   </div>
                 </div>
