@@ -56,11 +56,13 @@ test("the map stays consistent with the graph", () => {
   assert.ok(map.edges.every(([from, to]) => map.nodes[from] && map.nodes[to]));
 });
 
-test("the map shows only parts and connections, with nothing written on it", () => {
+test("nothing is written on the map until a part is pointed at", () => {
   const page = readFileSync(writeMap(brain), "utf8");
   assert.equal(page.replace(/<(script|style|title)\b[\s\S]*?<\/\1>/g, "").replace(/<[^>]+>/g, "").trim(), "");
-  assert.doesNotMatch(page, /fillText|strokeText|innerHTML|textContent|createElement\(/);
-  assert.ok(!page.includes("lib/server"), "no project names inside the file");
+  assert.match(page, /#name\{[^}]*opacity:0/); assert.match(page, /<div id="name" role="status"><\/div>/);
+  assert.doesNotMatch(page, /fillText|strokeText|innerHTML/);
+  const data = JSON.parse(page.match(/const D=(\{.*?\}),\{nodes/)[1]);
+  assert.ok(data.nodes.length === graph.nodes.length && data.nodes.every(node => node.n && node.k));
 });
 
 test("AI tools can ask over the project connection", async () => {

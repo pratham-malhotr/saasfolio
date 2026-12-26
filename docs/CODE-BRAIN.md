@@ -15,7 +15,19 @@ One graph of the whole project: every file, function, page, API address, databas
 | Is anything broken? | `npm run brain -- check` |
 | Show me everything | `npm run brain -- map`, then open `.brain/map.html` |
 
-The map draws every part as a point in a 3D brain and every connection as a fibre, with nothing written on it. Colours are areas: pages at the front, the database at the lower back, automation in the stem. Drag or use the arrow keys to turn it, scroll to zoom. Click a point to light up what a change there can affect (orange) and what it needs (blue); press Escape to clear, or Space to stop the turning. To learn what a part is called, ask with `find`, `context` or `impact`.
+The map draws every part as a point in a 3D brain and every connection as a fibre. Colours are areas: pages at the front, the database at the lower back, automation in the stem. Nothing is written on it until you point at a part.
+
+| Do this | What happens |
+| --- | --- |
+| Point at a part | Its name, kind and file appear, and its connections light up |
+| Click it, or keep the pointer still on it | You fly inside: up to three layers of connections open around it. Orange uses it, blue is what it needs |
+| Click another part inside | You go one level deeper |
+| Click empty space, or press Escape | You go back one level |
+| Drag, or arrow keys | Turns it. Space stops or starts the slow turning |
+| Scroll or pinch, or + and - | Moves through the layers |
+| N and P, then Enter | Steps through the parts by name, then goes inside, without a mouse |
+
+An inside view shows the busiest parts first: at most 64, 72 and 48 in its three layers. `impact` gives the complete list.
 
 The graph rebuilds itself when a file changes. `.brain/` is not committed.
 
