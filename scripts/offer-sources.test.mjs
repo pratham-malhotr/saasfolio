@@ -6,7 +6,7 @@ import ts from "typescript";
 import { normalizePublicHttpsUrl } from "../lib/public-url.mjs";
 import { editorialGuideIssues } from "../lib/editorial-quality.mjs";
 import * as guideClaims from "../lib/guide-claims.mjs";
-import { plainText, discoverVendorOffer, extractCouponCandidates, safePublicUrl, robotsAllows, fetchPublicPage } from "./lib/offer-sources.mjs";
+import { plainText, discoverVendorOffer, extractCouponCandidates, safePublicUrl, robotsAllows, fetchPublicPage, linkCarriesCode } from "./lib/offer-sources.mjs";
 
 test("hidden payloads and unrelated percentage banners do not become offers", () => {
   const text = plainText('<script>Free forever</script><style>.free-plan{}</style><h1>Save up to 90%</h1>');
@@ -237,4 +237,14 @@ test("reviewed brand savings age out of summaries and FAQs without losing the gu
   assert.equal(catalog.getBrandDiscountData(tool).purchaseChecks.eligibility.length, 3);
   assert.doesNotMatch(JSON.stringify(catalog.getBrandDiscountData(tool).purchaseChecks), /20%|Lite|Pro/, "Expired plan claims become evaluation questions");
   assert.doesNotMatch(catalog.brandBestDiscountAnswer(addedBrand), /yearly quote/);
+});
+
+test("a plan code counts only in the vendor's own link and only as the whole code", () => {
+  const page = "https://example.com/pricing/";
+  const link = href => `<a href="${href}">Get started</a>`;
+  assert.equal(linkCarriesCode(link("https://app.example.com/checkout?plan=1&amp;discount=INTROPRO"), page, "discount=INTROPRO"), true);
+  assert.equal(linkCarriesCode(link("?add=1&amp;discount=PERSONAL50SAVE#"), page, "discount=PERSONAL50SAVE"), true);
+  assert.equal(linkCarriesCode(link("https://example.com/checkout?discount=SAVE50PRO"), page, "discount=SAVE50"), false);
+  assert.equal(linkCarriesCode(link("https://other.com/checkout?discount=INTROPRO"), page, "discount=INTROPRO"), false);
+  assert.equal(linkCarriesCode("<p>discount=INTROPRO</p>", page, "discount=INTROPRO"), false);
 });
