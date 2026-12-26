@@ -229,7 +229,6 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         </div>
         {savingsOptions.length > 0 && <div id="provider-savings" className="space-y-4 scroll-mt-28 rounded-2xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/[0.03] p-5 sm:p-6">
           <h3 className="font-display text-xl font-bold text-white">{tool.name} discounts at a glance</h3>
-          <p className="text-sm text-zinc-400">Compare these reviewed provider offers with any coupon listed below. Education and nonprofit programs can require an application or approval.</p>
           <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={`${tool.name} discount options`}>
             <table className="w-full min-w-[580px] text-left text-sm">
               <caption className="sr-only">Sourced {tool.name} discounts and eligibility, reviewed {guide!.reviewedAt}.</caption>
@@ -241,11 +240,10 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               </tr>)}</tbody>
             </table>
           </div>
-          <p className="text-xs text-zinc-500">Source reviewed <time dateTime={guide!.reviewedAt}>{guide!.reviewedAt}</time>. Displayed savings are subject to provider terms; no checkout test is recorded.</p>
+          <p className="text-xs text-zinc-500">Source reviewed <time dateTime={guide!.reviewedAt}>{guide!.reviewedAt}</time>.</p>
         </div>}
         {offerGroups.map(group => <section key={group.id} id={group.id} className="space-y-4 scroll-mt-28" aria-labelledby={`${group.id}-heading`}>
           <h3 id={`${group.id}-heading`} className="font-display text-xl font-bold text-white">{group.heading}</h3>
-          {group.id === "other-offers" && <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">These listings do not require a recorded coupon code. A free plan or trial has its own limits and any conversion to paid billing should be checked separately.</p>}
           <div className="grid gap-4 md:grid-cols-2">
           {group.offers.map(offer => (
             <div key={offer.id} id={offerAnchorId(offer.slug)} className="p-6 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] space-y-4 scroll-mt-28">
@@ -274,7 +272,6 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
 
       {purchaseChecks && <section id="eligibility" className="space-y-5 scroll-mt-28">
         <h2 className="font-display text-2xl font-bold text-white">Who qualifies for {tool.name} discounts?</h2>
-        <p className="max-w-3xl text-zinc-400">Check these details against the provider’s current terms before applying a promotion or changing your subscription.</p>
         <dl className="grid gap-4 md:grid-cols-3">{purchaseChecks.eligibility.map(check => <div key={check.label} className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-6 space-y-3">
           <dt className="font-display text-lg font-bold text-white">{check.label}</dt>
           <dd className="text-sm text-zinc-400 leading-relaxed">{check.detail}</dd>
@@ -329,17 +326,16 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
 
       {purchaseChecks && <section id="coupon-help" className="space-y-5 scroll-mt-28">
         <h2 className="font-display text-2xl font-bold text-white">{tool.name} coupon not working? What to check</h2>
-        <p className="max-w-3xl text-zinc-400">Use the order and account details to identify a mismatch before paying. These checks do not establish that an unsourced code is valid.</p>
         <div className="grid gap-4 md:grid-cols-2">{purchaseChecks.troubleshooting.map(check => <div key={check.problem} className="rounded-2xl border border-white/10 p-6 space-y-3">
           <h3 className="font-display text-lg font-bold text-white">{check.problem}</h3>
           <p className="text-sm text-zinc-400 leading-relaxed">{check.action}</p>
         </div>)}</div>
-        <p className="text-sm text-zinc-400">If a listed offer is inaccurate, <Link href="/contact" className="text-[#C6FF3D] underline">report the {tool.name} offer to SaaSFolio</Link> with the listing and the provider’s response.</p>
+        <p className="text-sm text-zinc-400"><Link href="/contact" className="text-[#C6FF3D] underline">Report a {tool.name} offer that failed</Link></p>
       </section>}
 
       {(savingsComparison.length > 0 || alternatives.length > 0) && <section id="alternatives" className="space-y-4 scroll-mt-28">
         <h2 className="font-display text-2xl font-bold text-white">Compare {tool.name} savings with alternatives</h2>
-        <p className="max-w-3xl text-zinc-400">Each saving below comes from that brand&apos;s own official pages and is inside its 30-day review window. Price the same seats, usage and billing term with each option, including renewal, before deciding a discount makes {tool.name} the cheaper choice.</p>
+        <p className="max-w-3xl text-zinc-400">Savings from each brand&apos;s own pages, reviewed in the last 30 days.</p>
         {savingsComparison.length > 0 && <div className="relative overflow-x-auto rounded-2xl border border-white/10"><table className="w-full min-w-[600px] text-left text-sm">
           <caption className="sr-only">Current verified savings for {tool.name} and similar software</caption>
           <thead className="bg-[#09090C] text-white"><tr><th scope="col" className="p-4">Software</th><th scope="col" className="p-4">Current verified saving</th><th scope="col" className="p-4">Kind of saving</th><th scope="col" className="p-4"><span className="sr-only">Links</span></th></tr></thead>
@@ -372,8 +368,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
       </section>
 
       <aside className="border-t border-white/10 pt-6 text-sm text-zinc-400 space-y-3">
-        <p>Sources are attributed on each listing. Offers leave the current catalog when their source check becomes older than 14 days or a published expiry passes. Unless a listing shows a dated cart test, its coupon is not checkout tested.</p>
-        <p>SaaSFolio is independent of {tool.name}. Some provider links may earn a commission; a referral does not by itself establish a discount. <Link href="/affiliate-disclosure" className="underline">Affiliate disclosure</Link> · <Link href="/contact" className="underline">Report an incorrect offer</Link></p>
+        <p>SaaSFolio is independent of {tool.name}. Some links may earn a commission. Codes without a dated cart test are not checkout tested. <Link href="/affiliate-disclosure" className="underline">Affiliate disclosure</Link> · <Link href="/contact" className="underline">Report an incorrect offer</Link></p>
       </aside>
 
       <nav aria-label="Explore related software savings" className="space-y-3 rounded-2xl border border-white/10 p-6">
