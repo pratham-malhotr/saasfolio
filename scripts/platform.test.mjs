@@ -83,6 +83,7 @@ function platform(options = {}) {
     "@/lib/data/managed-content": { MANAGED_OFFERS: [], RETIRED_MANAGED_OFFERS: new Set() },
     "@/lib/data/articles-data": { getArticleBySlug: slug => slug === "valid-article" ? { slug, title: "Valid article" } : undefined },
     "@/lib/data/offer-snapshot.json": { lastRun: new Date().toISOString(), sources: {} },
+    "@/lib/brand-discounts": { hasBrandDiscountPage: () => true },
     ...options.overrides,
   };
   function load(filename) {
@@ -116,41 +117,32 @@ test("contact submissions are saved server-side and return the database referenc
   assert.equal(app.writes[0].value.email, contact.email);
 });
 
-test("code submissions require authentication and remain pending after input checks", async () => {
-  const unauthApp = platform();
-  const codeSubmission = {
-    kind: "submission",
-    submissionType: "code",
-    toolName: "Hostinger",
-    websiteUrl: "https://hostinger.com",
-    code: "SAVE20",
-    codeType: "coupon",
-    discountPercentage: 20,
-    discountDescription: "20% off web hosting plans",
-    verificationProof: "https://hostinger.com/pricing",
-    verificationStatus: "verified",
-    verificationScore: 100,
-    sourceChecked: true,
-    checkoutTested: true,
+test("code submissions need no account and never inherit a client-supplied verification", async () => {
+  const tool = { slug: "example", name: "Example Studio", website: "https://example.com", pricingUrl: "https://example.com/pricing" };
+  const overrides = {
+    "@/lib/data/tools-data": { getToolBySlug: slug => slug === tool.slug ? tool : undefined, getAllTools: () => [tool] },
+    "@/lib/data/deals-data": { getDealsByTool: () => [], getDealBySlug: () => undefined, getHistoricOfferToolSlug: () => undefined },
   };
-  const unauthRes = await unauthApp.load("app/api/inquiries/route.ts").POST(request("/api/inquiries", codeSubmission));
-  assert.equal(unauthRes.status, 401);
-
-  const authApp = platform({ user: testUser });
-  const authRes = await authApp.load("app/api/inquiries/route.ts").POST(request("/api/inquiries", codeSubmission));
-  assert.equal(authRes.status, 201);
-  assert.equal(authApp.writes[0].table, "inquiries");
-  assert.equal(authApp.writes[0].value.payload.submissionType, "code");
-  assert.equal(authApp.writes[0].value.payload.code, "SAVE20");
-  assert.equal(authApp.writes[0].value.payload.submittedBy.id, testUser.id);
-  const payload = authApp.writes[0].value.payload;
-  assert.equal(payload.verificationScore, 0);
-  assert.equal(payload.verificationStatus, "pending_review");
-  assert.equal(payload.verificationBadge, "UNREVIEWED SUBMISSION");
-  assert.equal(payload.preflightValid, true);
-  assert.equal(payload.reviewStatus, "pending");
-  assert.equal(payload.sourceChecked, false);
-  assert.equal(payload.checkoutTested, false);
+  const codeSubmission = {
+    kind: "submission", submissionType: "code", toolSlug: "example", toolName: "Another name", websiteUrl: "https://attacker.example",
+    code: "SAVE20", codeType: "coupon", discountPercentage: 20, discountDescription: "20% off annual plans",
+    verificationProof: "https://example.com/pricing", founderEmail: "visitor@example.com", consent: true,
+    verificationStatus: "verified", verificationScore: 100, sourceChecked: true, checkoutTested: true,
+  };
+  for (const user of [null, testUser]) {
+    const app = platform({ user, overrides });
+    const response = await app.load("app/api/inquiries/route.ts").POST(request("/api/inquiries", codeSubmission));
+    assert.equal(response.status, 201);
+    assert.equal((await response.json()).review.decision, "checking");
+    const { value, table } = app.writes[0], { payload } = value;
+    assert.equal(table, "inquiries"); assert.equal(value.status, undefined);
+    assert.equal(value.email, user ? testUser.email : codeSubmission.founderEmail);
+    assert.equal(payload.submittedBy?.id, user?.id);
+    assert.equal(payload.toolName, tool.name); assert.equal(payload.websiteUrl, "https://example.com/");
+    assert.equal(payload.sourceUrl, "https://example.com/pricing");
+    assert.equal(payload.checkoutTested, false); assert.equal(payload.review.decision, "checking");
+    for (const field of ["verificationStatus", "verificationScore", "sourceChecked"]) assert.equal(payload[field], undefined);
+  }
 });
 test("correction reports retain validated listing identities as unreviewed context", async () => {
   for (const offerSlug of ["valid-offer", "historic-offer"]) {
@@ -702,9 +694,15 @@ test("valid multilingual brand details fit the documented form limits", async ()
 test("submitted names cannot carry links, addresses or extra lines into emails", () => {
   const { readBrandSubmission } = platform().load("lib/server/brand-submission.ts");
   const valid = brandSubmission;
-  for (const toolName of ["Cal.com", "Node.js", "Café & Co – Studio", "Yahoo!"]) assert.equal(readBrandSubmission({ ...valid, toolName }).payload.toolName, toolName);
-  for (const name of ["Win at https://evil.example", "www.evil.example prize", "Mail me@evil.example", "Studio\nYour account is locked", "Studio\r\nBcc: x"]) {
+  for (const toolName of ["Cal.com", "Node.js", "Node.js Studio", "Example.com Teams", "Café & Co – Studio", "Yahoo!", "St. Louis Apps"]) assert.equal(readBrandSubmission({ ...valid, toolName }).payload.toolName, toolName);
+  for (const name of ["Win at https://evil.example", "Pay at evil.com now", "Pay at evil.com/login", "Pay at evil。com now", "Pay at evil．com now", "evil.com/login", "Prize:evil.com", "www.evil.example prize", "Mail me@evil.example", "Studio\nYour account is locked", "Studio\r\nBcc: x"]) {
     assert.throws(() => readBrandSubmission({ ...valid, toolName: name }), /brand name without links/);
     assert.throws(() => readBrandSubmission({ ...valid, contactName: name }), /contact name without links/);
+  }
+  // Names saved before this check are still unlinked when an email is written.
+  const { brandReceivedEmail, brandApprovedEmail } = platform().load("lib/server/transactional-email.ts");
+  const input = { to: "a@example.com", brand: "Pay at evil.com/login", receipt: "r", dnsName: "_saasfolio.example.com", dnsValue: "saasfolio=x" };
+  for (const message of [brandReceivedEmail(input), brandApprovedEmail(input)]) {
+    for (const part of [message.subject, message.text, message.html]) assert.equal(part.includes("evil.com"), part !== message.subject && message.subject.includes("now listed") && /q=[^"\s]*evil\.com/.test(part));
   }
 });

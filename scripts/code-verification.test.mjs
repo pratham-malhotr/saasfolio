@@ -19,7 +19,7 @@ test("well-formed invented coupon and referral codes remain unreviewed without a
     assert.equal(report.checkoutTested, false);
     assert.equal(report.scope, "input-preflight");
     assert.ok(!report.checks.some(check => check.id === "uniqueness"));
-    assert.match(report.summary, /Submit.*editorial review/);
+    assert.match(report.summary, /Submit.*automatic source check/);
     assert.doesNotMatch(report.summary, /confidence|queued|active|success rate/i);
   }
   assert.equal(network.mock.callCount(), 0);

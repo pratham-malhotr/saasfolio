@@ -320,7 +320,7 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
             />
             <figcaption className="bg-[#101216] px-5 py-3 text-xs leading-6 text-zinc-400">
               {article.coverImage.credit ? (
-                <>Reference photo by <a href={article.coverImage.credit.sourceUrl} className="text-zinc-200 underline underline-offset-4">{article.coverImage.credit.author}</a></>
+                <>{article.coverImage.photo ? "Photo" : "Reference photo"} by <a href={article.coverImage.credit.sourceUrl} className="text-zinc-200 underline underline-offset-4">{article.coverImage.credit.author}</a></>
               ) : `Editorial illustration · ${article.subtitle}`}
             </figcaption>
           </figure>

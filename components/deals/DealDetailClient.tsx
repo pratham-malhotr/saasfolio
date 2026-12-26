@@ -11,7 +11,7 @@ import { OfferReportLink } from "@/components/deals/OfferReportLink";
 import { offerReportHref } from "@/lib/offer-report-links";
 import { trackProductEvent } from "@/lib/client-analytics";
 import { SaveItemButton } from "@/components/profile/SaveItemButton";
-import { getOfferHref, offerActionLabel } from "@/lib/offer-links";
+import { getOfferHref, offerActionLabel, cartTestNote, offerStatus } from "@/lib/offer-links";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import "./deal-detail.css";
 
@@ -87,7 +87,7 @@ export function DealDetailClient({
             <section className="deal-panel deal-claim" aria-labelledby="deal-claim-heading">
               <p className="deal-claim-label">{deal.toolName} offer</p>
               <h2 id="deal-claim-heading">{offerValue(deal)}</h2>
-              {deal.code && <div className="deal-claim-code"><p>Reported coupon code</p><CouponCode key={deal.code} code={deal.code} /></div>}
+              {deal.code && <div className="deal-claim-code"><p>Reported coupon code</p><CouponCode key={deal.code} code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} /></div>}
               <a href={getOfferHref(deal)} rel="sponsored nofollow noopener noreferrer" className="market-button market-button-primary">
                 {offerActionLabel(deal)} <ArrowUpRight size={18} aria-hidden="true" />
               </a>
@@ -96,7 +96,7 @@ export function DealDetailClient({
                 <div><dt><FileCheck2 size={14} aria-hidden="true" /> Evidence</dt><dd>{offerSourceLabel(deal)}</dd></div>
                 {checkedLabel && <div><dt><CalendarCheck size={14} aria-hidden="true" /> Source checked</dt><dd><time dateTime={deal.checkedAt}>{checkedLabel}</time></dd></div>}
               </dl>
-              <p className="deal-claim-note"><Info size={14} aria-hidden="true" /> Source-checked, not tested at checkout. Confirm the final price with {deal.toolName}.</p>
+              <p className="deal-claim-note"><Info size={14} aria-hidden="true" /> {offerStatus(deal)}. Confirm the final price with {deal.toolName}.</p>
               <a href="#offer-terms" className="deal-detail-link">See source and eligibility <ArrowUpRight size={15} aria-hidden="true" /></a>
             </section>
           </div>

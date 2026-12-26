@@ -7,6 +7,7 @@ import { parseSimplyCodes, compareDiscoveryCandidates } from "./lib/simplycodes.
 import { sourceBackoff, shouldAttemptSource } from "./lib/source-backoff.mjs";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
 import { rememberOfferIdentifiers, rememberOfferUrls, validateOfferUrlHistory } from "./lib/offer-url-history.mjs";
+import { DISCOVERED_KEY, eligibleDefinitions, judgeCode, officialBrand, otherBrandNames, publishedOffer } from "./lib/discovered-codes.mjs";
 import { validateManagedCatalog } from "../lib/managed-catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -34,7 +35,8 @@ const reviewed = [...(await read("lib/data/reviewed-offers.json", [])).filter(of
 })];
 const state = await read("lib/data/offer-snapshot.json", { sources: {}, offers: [], candidates: [] });
 const offerUrlHistory = validateOfferUrlHistory(JSON.parse(await fs.readFile(path.join(root, "lib/data/offer-url-history.json"), "utf8")));
-const { getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
+const { getToolBySlug, TOOLS_DATA } = loadCatalogModule("lib/data/tools-data.ts");
+const { AFFILIATE_PROGRAMS } = loadCatalogModule("lib/data/affiliate-links.ts");
 const canonicalBrand = slug => getToolBySlug(slug)?.slug;
 rememberOfferIdentifiers(offerUrlHistory, Object.entries(await read("lib/data/legacy-deal-aliases.json", {})), canonicalBrand);
 // Capture identities before successful replacement or 404/410 source removal.
@@ -48,6 +50,31 @@ const vendorSeeds = [...managedBrands.filter(entry => !entry.retired).map(entry 
 const discoveryOnly = process.argv.includes("--discovery-only");
 const jobs = discoveryOnly ? [] : vendorSeeds.map(b => ({ ...b, kind: "vendor", key: `vendor:${b.slug}` }));
 if (!discoveryOnly) for (const item of reviewed) if (!selected || selected.includes(item.toolSlug)) jobs.push({ ...item, offerSlug: item.slug, slug: item.toolSlug, url: item.sourceUrl, kind: item.sourceKind, key: `reviewed:${item.slug}` });
+// Codes that discover-codes.mjs found on a brand's own pages are confirmed again
+// by the same rules on every refresh, and leave the catalog when they fail.
+const availableTools = TOOLS_DATA.filter(tool => tool.providerStatus !== "unavailable");
+const discovered = eligibleDefinitions((await read("lib/data/discovered-codes.json", { offers: [] })).offers, {
+  reviewed: await read("lib/data/reviewed-offers.json", []), managedOffers, excluded: await read("lib/data/excluded-codes.json", []), partners: new Set(Object.keys(AFFILIATE_PROGRAMS)),
+  available: new Set(availableTools.map(tool => tool.slug)),
+});
+const discoveredKeys = new Set(discovered.map(item => `${DISCOVERED_KEY}${item.slug}`));
+const withdrawnDiscovery = key => key?.startsWith(DISCOVERED_KEY) && !discoveredKeys.has(key);
+// A reviewed record that an editor removed must not linger for its 14 days either.
+const reviewedKeys = new Set([...reviewed, ...managedOffers].map(item => `reviewed:${item.slug}`));
+const withdrawn = key => withdrawnDiscovery(key) || key?.startsWith("reviewed:") && !reviewedKeys.has(key);
+state.offers = state.offers.filter(offer => !withdrawn(offer.sourceKey));
+for (const key of Object.keys(state.sources)) if (withdrawn(key)) delete state.sources[key];
+if (!discoveryOnly) for (const definition of discovered) if (!selected || selected.includes(definition.toolSlug)) {
+  jobs.push({ definition, slug: definition.toolSlug, url: definition.sourceUrl, kind: "vendor", key: `${DISCOVERED_KEY}${definition.slug}` });
+}
+function recheckDiscovered({ definition }, page, checkedAt, updatedAt) {
+  const tool = getToolBySlug(definition.toolSlug);
+  const brand = officialBrand(tool, availableTools);
+  const verdict = judgeCode({ html: page.html, url: page.url, code: definition.code, brand, otherBrands: otherBrandNames(availableTools, brand) });
+  if (!verdict.ok) return undefined;
+  const { discountPercentage, expiryDate, evidence } = verdict;
+  return publishedOffer({ ...definition, discountPercentage, expiryDate, evidence }, { name: tool.name, checkedAt, updatedAt });
+}
 // Public discovery pages are deliberately separate from merchant offers.
 if (process.argv.includes("--discovery") || discoveryOnly) for (const source of await read("lib/data/discount-source-registry.json", [])) {
   if (!selected || selected.includes(source.toolSlug)) jobs.push({ slug: source.toolSlug,
@@ -90,8 +117,9 @@ async function run(job) {
       if (!await allowed(job.url)) throw new Error("Disallowed by robots.txt");
       sourceRequests++;
       page = await fetchPublicPage(job.url, {
-        etag: previous?.definitionHash === definitionHash ? previous.etag : undefined,
-        lastModified: previous?.definitionHash === definitionHash ? previous.lastModified : undefined,
+        // A discovered code is always judged on a full page: its rules depend on today's date.
+        etag: !job.definition && previous?.definitionHash === definitionHash ? previous.etag : undefined,
+        lastModified: !job.definition && previous?.definitionHash === definitionHash ? previous.lastModified : undefined,
       });
       await new Promise(resolve => setTimeout(resolve, 1000));
     } finally { release(); }
@@ -115,6 +143,11 @@ async function run(job) {
       discountPercentage: 0, sourceUrl: page.url, destinationUrl: page.url, sourceKind: "vendor", sourceKey: job.key,
       evidence: found.evidence, checkedAt: now, updatedAt: state.sources[job.key].changedAt,
       terms: "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested." });
+    if (job.definition) {
+      const offer = recheckDiscovered(job, page, now, state.sources[job.key].changedAt);
+      if (offer) state.offers.push(offer);
+      else state.candidates.push({ toolSlug: job.slug, sourceUrl: job.url, status: "evidence-changed", observedAt: now });
+    }
     if (job.key.startsWith("reviewed:")) {
       const evidenceFound = job.evidence.every(fragment => text.toLowerCase().includes(fragment.toLowerCase()));
       if (evidenceFound && (!job.expiryDate || Date.parse(job.expiryDate) > Date.now())) {

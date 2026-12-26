@@ -32,6 +32,7 @@
     "audit:publisher": "node scripts/audit-publisher-readiness.mjs",
     "catalog:expand": "node scripts/build-brand-expansion.mjs",
     "catalog:refresh": "node scripts/refresh-offers.mjs",
+    "catalog:discover-codes": "node scripts/discover-codes.mjs",
     "validate:catalog": "node scripts/validate-catalog.mjs",
     "test:offers": "node --test scripts/offer-sources.test.mjs scripts/simplycodes.test.mjs scripts/offer-url-history.test.mjs",
     "test:indexing": "node --test scripts/indexing-audit.test.mjs",

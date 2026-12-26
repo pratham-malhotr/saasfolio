@@ -2,6 +2,8 @@
 
 import { useServiceAvailability } from "@/lib/use-service-availability";
 import { EmailInquiry } from "@/components/forms/EmailInquiry";
+import type { BrandOption } from "@/components/submit/BrandPicker";
+import { CodeSubmissionForm } from "@/components/submit/CodeSubmissionForm";
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import {
@@ -31,17 +33,21 @@ interface AuthUser {
   isAdmin: boolean;
 }
 
-export function SubmitWizardClient() {
-  const { available: serviceAvailable } = useServiceAvailability("formsConfigured");
+export function SubmitWizardClient({ brands, initialBrand }: { brands: BrandOption[]; initialBrand?: BrandOption }) {
+  const { status: serviceStatus } = useServiceAvailability("formsConfigured");
   // Accounts can be switched off in production; offers then go through the stored contact form.
   const { status: accountStatus } = useServiceAvailability("accountsConfigured");
   const accountsOff = accountStatus === "unavailable";
 
-  // User Authentication State
+  const [submissionMode, setSubmissionMode] = useState<SubmissionMode>("code");
+  const needsAccount = submissionMode !== "code";
+
+  // Deals and tools are submitted from an account; codes never need one.
   const [currentUser, setCurrentUser] = useState<AuthUser | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
 
   useEffect(() => {
+    if (!needsAccount) return;
     let active = true;
     apiRequest<{ user: AuthUser | null }>("/api/auth/session", undefined, "GET")
       .then((res) => {
@@ -60,10 +66,7 @@ export function SubmitWizardClient() {
     return () => {
       active = false;
     };
-  }, []);
-
-  // Submission Mode
-  const [submissionMode, setSubmissionMode] = useState<SubmissionMode>("code");
+  }, [needsAccount]);
 
   // Form State
   const [formData, setFormData] = useState({
@@ -132,7 +135,7 @@ export function SubmitWizardClient() {
     if (busy) return;
 
     if (!currentUser) {
-      setError("Please sign in to submit a promo or referral code.");
+      setError("Please sign in to submit a deal or tool.");
       return;
     }
 
@@ -143,11 +146,6 @@ export function SubmitWizardClient() {
 
     if (!formData.verificationProof.startsWith("https://")) {
       setError("The offer source must be a valid https:// URL.");
-      return;
-    }
-
-    if (submissionMode === "code" && (!formData.code.trim() || formData.code.trim().length < 3)) {
-      setError("Please enter a valid coupon or referral code (at least 3 characters).");
       return;
     }
 
@@ -177,6 +175,12 @@ export function SubmitWizardClient() {
     }
   };
 
+  const chooseMode = (mode: SubmissionMode) => {
+    setSubmissionMode(mode);
+    setIsSubmitted(false);
+    setError("");
+  };
+
   const handleCopyTrackingId = () => {
     if (!trackingId) return;
     navigator.clipboard.writeText(trackingId);
@@ -191,11 +195,11 @@ export function SubmitWizardClient() {
     return `${discount} ${brand}`;
   }, [formData.toolName, formData.discountPercentage]);
 
-  if (!serviceAvailable || authLoading) return <EmailInquiry
+  if (serviceStatus === "unavailable") return <EmailInquiry
     kind="submission"
     title="Suggest software or a sourced offer"
     description="Share a product, coupon or software offer for editorial consideration. Submitting an offer does not verify that it works at checkout. Include the official sources and conditions so the suggestion can be reviewed."
-    subject="Software or offer submission for editorial review"
+    subject={initialBrand ? `${initialBrand.name}: software or offer submission for editorial review` : "Software or offer submission for editorial review"}
     body={"Product or brand name:\n\nOfficial website URL:\n\nOfficial offer or pricing source URL:\n\nSuggested listing or coupon code:\n\nEligibility (new or existing users, region, plan):\n\nBilling period and renewal terms:\n\nExpiry or source observation date:\n\nYour relationship to the product or offer:\n"}
     details={[
       { heading: "Product and official source", text: "Name the product and include its official website plus the source page describing the offer or pricing. Identify a third-party coupon report separately." },
@@ -226,12 +230,60 @@ export function SubmitWizardClient() {
         SUBMIT A CODE OR SAAS DEAL
       </h1>
       <p className="text-zinc-400 text-sm leading-relaxed mb-8 max-w-3xl">
-        Discovered a working discount code, referral perk, or vendor promotion? Submit it to the SaaSFolio index.
-        We check the submitted format and collect the source and conditions for editorial review. Submitting a code does not verify that it works at checkout.
+        Found a discount code or vendor promotion? Share it with other buyers, no account needed for codes.
+        Codes are checked automatically against published pages. Submitting a code does not verify that it works at checkout.
       </p>
 
+      {/* Submission Mode Selector */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8" role="group" aria-label="What are you submitting?">
+        <button
+          type="button"
+          aria-pressed={submissionMode === "code"}
+          onClick={() => chooseMode("code")}
+          className={`p-5 rounded-2xl border text-left transition-all ${
+            submissionMode === "code"
+              ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
+              : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
+          }`}
+        >
+          <Tag className={`w-5 h-5 mb-2 ${submissionMode === "code" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
+          <span className="block font-display font-bold text-sm text-white">Discount Code</span>
+          <span className="block text-xs text-zinc-400 mt-1">Found a coupon or promo code that gives a discount?</span>
+        </button>
+
+        <button
+          type="button"
+          aria-pressed={submissionMode === "deal"}
+          onClick={() => chooseMode("deal")}
+          className={`p-5 rounded-2xl border text-left transition-all ${
+            submissionMode === "deal"
+              ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
+              : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
+          }`}
+        >
+          <Gift className={`w-5 h-5 mb-2 ${submissionMode === "deal" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
+          <span className="block font-display font-bold text-sm text-white">Vendor Deal / LTD</span>
+          <span className="block text-xs text-zinc-400 mt-1">Official SaaS founder or partner discount offer.</span>
+        </button>
+
+        <button
+          type="button"
+          aria-pressed={submissionMode === "tool"}
+          onClick={() => chooseMode("tool")}
+          className={`p-5 rounded-2xl border text-left transition-all ${
+            submissionMode === "tool"
+              ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
+              : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
+          }`}
+        >
+          <Layers className={`w-5 h-5 mb-2 ${submissionMode === "tool" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
+          <span className="block font-display font-bold text-sm text-white">New Tool Directory</span>
+          <span className="block text-xs text-zinc-400 mt-1">List an uncatalogued software tool on SaaSFolio.</span>
+        </button>
+      </div>
+
       {/* Logged in status banner */}
-      {currentUser && (
+      {needsAccount && currentUser && (
         <div className="mb-8 p-3.5 rounded-2xl bg-white/[0.04] border border-[#C6FF3D]/30 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full bg-[#C6FF3D] text-black font-display font-black text-xs flex items-center justify-center">
@@ -249,8 +301,12 @@ export function SubmitWizardClient() {
         </div>
       )}
 
-      {/* AUTHENTICATION GATE: If not logged in and not submitted */}
-      {!currentUser && !authLoading && !isSubmitted ? (
+      {/* Codes need no account; deals and tools keep the sign-in gate */}
+      {submissionMode === "code" ? (
+        <CodeSubmissionForm brands={brands} initialBrand={initialBrand} serviceStatus={serviceStatus} />
+      ) : authLoading ? (
+        <p role="status" className="rounded-2xl border border-white/10 p-6 text-sm text-zinc-400">Checking your account…</p>
+      ) : !currentUser && !isSubmitted ? (
         <div className="p-8 sm:p-12 rounded-3xl bg-[#0A0A0D] border border-[#C6FF3D]/30 shadow-[0_0_50px_rgba(198,255,61,0.1)] text-center space-y-6 relative overflow-hidden">
           <div className="w-16 h-16 rounded-2xl bg-[#C6FF3D]/10 border border-[#C6FF3D]/40 text-[#C6FF3D] flex items-center justify-center mx-auto shadow-[0_0_30px_rgba(198,255,61,0.2)]">
             <Lock className="w-8 h-8" />
@@ -261,12 +317,12 @@ export function SubmitWizardClient() {
               {accountsOff ? "EDITORIAL REVIEW" : "AUTHENTICATION REQUIRED"}
             </span>
             <h2 className="font-display font-black text-2xl sm:text-3xl text-white">
-              {accountsOff ? "Send Your Offer or Code for Review" : "Sign In To Submit Promo & Referral Codes"}
+              {accountsOff ? "Send Your Offer for Review" : "Sign In To Submit a Deal or Tool"}
             </h2>
             <p className="text-zinc-400 text-sm leading-relaxed">
               {accountsOff
-                ? "Contributor accounts are not open right now. Send the code or offer, its official source and its conditions through our partnerships form. It is saved for editorial review; sending it does not establish that a code works."
-                : "Sign in to attach your submission to your account and send its source and conditions for review. Account access does not establish that a code works."}
+                ? "Contributor accounts are not open right now. Send the offer, its official source and its conditions through our partnerships form. It is saved for editorial review; sending it does not establish that an offer works."
+                : "Sign in to attach your submission to your account and send its source and conditions for review. Account access does not establish that an offer works."}
             </p>
           </div>
 
@@ -278,7 +334,7 @@ export function SubmitWizardClient() {
             </div>
             <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-1">
               <span className="font-mono text-xs font-bold text-[#C6FF3D] block">2. Input checks</span>
-              <p className="text-xs text-zinc-400">Review the code format, source URL and reported expiry before submitting.</p>
+              <p className="text-xs text-zinc-400">Review the offer details, source URL and reported expiry before submitting.</p>
             </div>
             <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 space-y-1">
               <span className="font-mono text-xs font-bold text-[#C6FF3D] block">3. Source context</span>
@@ -303,14 +359,14 @@ export function SubmitWizardClient() {
           ) : (
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 border-t border-white/10">
             <Link
-              href="/login?redirect=/submit"
+              href="/login?redirect=/submit/offer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-[#C6FF3D] hover:bg-[#D6FF66] text-black font-display font-bold text-xs uppercase tracking-wider transition-all shadow-[0_0_25px_rgba(198,255,61,0.3)] hover:shadow-[0_0_35px_rgba(198,255,61,0.5)] flex items-center justify-center gap-2"
             >
-              <span>Sign In to Submit Code</span>
+              <span>Sign In to Continue</span>
               <ArrowRight className="w-4 h-4 stroke-[2.5]" />
             </Link>
             <Link
-              href="/signup?redirect=/submit"
+              href="/signup?redirect=/submit/offer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-mono text-xs uppercase tracking-wider transition-colors border border-white/10"
             >
               Create Free Account
@@ -371,7 +427,7 @@ export function SubmitWizardClient() {
               }}
               className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-mono text-xs uppercase tracking-wider transition-colors"
             >
-              Submit Another Code
+              Submit Another
             </button>
             <Link
               href="/deals"
@@ -382,10 +438,10 @@ export function SubmitWizardClient() {
           </div>
         </div>
       ) : (
-        /* The Code Submission Form */
+        /* The deal and tool form */
         <form onSubmit={handleSubmit} className="space-y-8" aria-busy={busy}>
           <fieldset className="contents">
-            <legend className="sr-only">Code submission details</legend>
+            <legend className="sr-only">Offer submission details</legend>
             <input name="companyWebsite" aria-label="Leave this field empty" tabIndex={-1} autoComplete="off" className="hidden" />
 
             {error && (
@@ -394,51 +450,6 @@ export function SubmitWizardClient() {
                 <span>{error}</span>
               </div>
             )}
-
-            {/* Submission Mode Selector */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <button
-                type="button"
-                onClick={() => setSubmissionMode("code")}
-                className={`p-5 rounded-2xl border text-left transition-all ${
-                  submissionMode === "code"
-                    ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
-                    : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
-                }`}
-              >
-                <Tag className={`w-5 h-5 mb-2 ${submissionMode === "code" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
-                <h3 className="font-display font-bold text-sm text-white">Promo or Referral Code</h3>
-                <p className="text-xs text-zinc-400 mt-1">Found a coupon or referral code that gives a discount?</p>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSubmissionMode("deal")}
-                className={`p-5 rounded-2xl border text-left transition-all ${
-                  submissionMode === "deal"
-                    ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
-                    : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
-                }`}
-              >
-                <Gift className={`w-5 h-5 mb-2 ${submissionMode === "deal" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
-                <h3 className="font-display font-bold text-sm text-white">Vendor Deal / LTD</h3>
-                <p className="text-xs text-zinc-400 mt-1">Official SaaS founder or partner discount offer.</p>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSubmissionMode("tool")}
-                className={`p-5 rounded-2xl border text-left transition-all ${
-                  submissionMode === "tool"
-                    ? "bg-[#C6FF3D]/10 border-[#C6FF3D] shadow-[0_0_20px_rgba(198,255,61,0.15)]"
-                    : "bg-black/40 border-white/10 hover:border-white/20 text-zinc-400"
-                }`}
-              >
-                <Layers className={`w-5 h-5 mb-2 ${submissionMode === "tool" ? "text-[#C6FF3D]" : "text-zinc-500"}`} />
-                <h3 className="font-display font-bold text-sm text-white">New Tool Directory</h3>
-                <p className="text-xs text-zinc-400 mt-1">List an uncatalogued software tool on SaaSFolio.</p>
-              </button>
-            </div>
 
             {/* Quick Brand Selectors */}
             <div className="p-5 rounded-2xl bg-black/40 border border-white/10 space-y-3">
@@ -522,12 +533,11 @@ export function SubmitWizardClient() {
 
                 <div>
                   <label htmlFor="submit-code" className="block text-xs font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
-                    The Exact Code *
+                    Code, if one is required
                   </label>
                   <input
                     id="submit-code"
                     type="text"
-                    required={submissionMode === "code"}
                     value={formData.code}
                     onChange={(e) => setFormData({ ...formData, code: e.target.value.toUpperCase() })}
                     placeholder="e.g. SAVE20"

@@ -1,3 +1,4 @@
+import { guideCovers } from "@/lib/data/guide-photography";
 import type { DetailedArticle } from "./articles-data";
 
 /*
@@ -36,7 +37,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["zapier"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/zapier-vs-make-vs-n8n.webp", alt: "Three automation pipelines compared side by side, each counting the same workflow in tasks, credits and executions" },
+    coverImage: guideCovers["zapier-vs-make-vs-n8n"],
     sections: [
       {
         id: "quick-answer",
@@ -135,7 +136,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["asana", "monday", "clickup"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/asana-vs-monday-vs-clickup.webp", alt: "Three project boards side by side with seat counts and an annual cost total for a ten-person team" },
+    coverImage: guideCovers["asana-vs-monday-vs-clickup"],
     sections: [
       {
         id: "quick-answer",
@@ -228,7 +229,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["intercom"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/intercom-vs-zendesk-startups.webp", alt: "Three customer support inboxes with discount labels stepping down from year one to year three" },
+    coverImage: guideCovers["intercom-vs-zendesk-startups"],
     sections: [
       {
         id: "quick-answer",
@@ -317,7 +318,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["smartlead", "snov-io"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/smartlead-vs-snov-io.webp", alt: "Two cold email pipelines compared, one finding and verifying prospects and one sending sequences across many mailboxes" },
+    coverImage: guideCovers["smartlead-vs-snov-io"],
     sections: [
       {
         id: "quick-answer",
@@ -399,7 +400,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["cal-com"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/cal-com-vs-calendly.webp", alt: "Two scheduling calendars compared with yearly cost totals for a solo user and a five-person team" },
+    coverImage: guideCovers["cal-com-vs-calendly"],
     sections: [
       {
         id: "quick-answer",
@@ -481,7 +482,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["beehiiv", "convertkit"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: { src: "/images/comparisons/beehiiv-vs-kit-vs-substack.webp", alt: "Three newsletter platforms compared by monthly price at 5,000 subscribers and the share each takes from paid subscriptions" },
+    coverImage: guideCovers["beehiiv-vs-kit-vs-substack"],
     sections: [
       {
         id: "quick-answer",

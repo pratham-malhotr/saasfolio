@@ -3,11 +3,16 @@ import { CATEGORIES } from "@/lib/catalog-categories";
 import { BRAND_PRICING_MODELS, BRAND_RELATIONSHIPS } from "@/lib/brand-submission";
 import { email, HttpError, text, website } from "@/lib/server/http";
 
-// These names appear in emails sent to the submitted address, so they must not
-// be able to carry a link, another address or extra lines of someone's message.
-function plainName(data: Record<string, unknown>, key: string) {
+// The brand name appears in emails sent to the submitted, unconfirmed address,
+// so names must not carry a link, another address or extra lines of a message.
+// Mail apps also link bare domains: one is allowed only as the whole name
+// ("Cal.com") or when it is the submitted website's own domain.
+function plainName(data: Record<string, unknown>, key: string, websiteUrl: string) {
   const value = text(data, key, 2, 100);
-  if (/[\r\n\t\u2028\u2029]|:\/\/|\bwww\.|@[\w-]+\./i.test(value)) throw new HttpError(400, `Enter a ${key === "toolName" ? "brand" : "contact"} name without links, email addresses or line breaks.`);
+  const host = new URL(websiteUrl).hostname.replace(/^www\./, "");
+  const words = value.normalize("NFKC").replace(/[\u3002\uff61]/g, ".").toLowerCase().split(/[\s,;:()<>[\]"']+/).filter(Boolean);
+  const linked = words.some(word => /[\p{L}\p{N}]\.\p{L}{2,}/u.test(word) && !/^[\p{L}\p{N}-]+\.js$/u.test(word) && words.length > 1 && word.replace(/\.+$/, "") !== host);
+  if (linked || /[\r\n\t\u2028\u2029/\\@\p{Cf}]|\bwww\./iu.test(value.normalize("NFKC"))) throw new HttpError(400, `Enter a ${key === "toolName" ? "brand" : "contact"} name without links, email addresses or line breaks.`);
   return value;
 }
 
@@ -23,14 +28,15 @@ export function readBrandSubmission(data: Record<string, unknown>) {
   if (!Array.isArray(data.keyFeatures) || data.keyFeatures.length < 3 || data.keyFeatures.length > 8) throw new HttpError(400, "Include between three and eight product features.");
   const keyFeatures = data.keyFeatures.map(feature => text({ feature }, "feature", 5, 160));
   if (new Set(keyFeatures.map(value => value.toLowerCase())).size !== keyFeatures.length) throw new HttpError(400, "Describe distinct product features.");
+  const websiteUrl = website(data, "websiteUrl");
   return {
     address: email(data, "founderEmail"),
     payload: {
-      submissionType: "brand", toolName: plainName(data, "toolName"),
-      websiteUrl: website(data, "websiteUrl"), pricingUrl: website(data, "pricingUrl"),
+      submissionType: "brand", toolName: plainName(data, "toolName", websiteUrl),
+      websiteUrl, pricingUrl: website(data, "pricingUrl"),
       tagline: text(data, "tagline", 60, 300), differentiator: text(data, "differentiator", 200, 8000),
       categorySlug, category: category.name, pricingModel, keyFeatures,
-      contactName: plainName(data, "contactName"), relationship,
+      contactName: plainName(data, "contactName", websiteUrl), relationship,
       reviewStatus: "pending", consent: true, submittedAt: new Date().toISOString(),
     },
   };

@@ -236,7 +236,7 @@ export default function HomePage() {
             <div>
               <p className="market-kicker">Our standards</p>
               <h2 id="checks-title" className="home-section-title">How we check every offer</h2>
-              <p>Offers are source-checked, not tested through checkout. Always confirm the final price with the provider.</p>
+              <p>Offers are source-checked. Codes we applied in a guest cart show the date and totals. Always confirm the final price with the provider.</p>
             </div>
             <Link href="/about#standards" className="market-button market-button-secondary">Read our standards <ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
