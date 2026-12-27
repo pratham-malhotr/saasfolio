@@ -150,10 +150,10 @@ async function run(job) {
     }
     if (job.key.startsWith("reviewed:")) {
       const evidenceFound = job.evidence.every(fragment => text.toLowerCase().includes(fragment.toLowerCase())) &&
-        (!job.linkEvidence || linkCarriesCode(page.html, page.url, job.linkEvidence));
+        (!job.linkEvidence || linkCarriesCode(page.html, page.url, job.linkEvidence, job.linkHost));
       if (evidenceFound && (!job.expiryDate || Date.parse(job.expiryDate) > Date.now())) {
-        const { key, url, kind, evidence, linkEvidence, offerSlug, ...offer } = job;
-        void key; void url; void kind; void linkEvidence;
+        const { key, url, kind, evidence, linkEvidence, linkHost, offerSlug, ...offer } = job;
+        void key; void url; void kind; void linkEvidence; void linkHost;
         state.offers.push({ ...offer, slug: offerSlug, sourceKey: job.key, evidence: evidence.join("; "), checkedAt: now, updatedAt: state.sources[job.key].changedAt });
       } else state.candidates.push({ toolSlug: job.slug, sourceUrl: job.url, status: "evidence-changed", observedAt: now });
     }

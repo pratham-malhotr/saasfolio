@@ -67,13 +67,13 @@ for (const tool of getAllTools()) assert.equal(sitemapPaths.has(`/tools/${tool.s
 for (const slug of publishedTools.keys()) if (brandGuideHref(slug)) assert.ok(sitemapPaths.has(brandGuideHref(slug)), `${slug}: guide replaces its profile in the sitemap`);
 
 const probes = [];
-for (const path of ["/tools/cogniflow-ai", "/tools/replit", "/tools/metricpulse", "/tools?page=2", "/tools?page=9999", "/tools/publisher-nonexistent", "/editorial-policy"]) {
+for (const path of ["/tools/cogniflow-ai", "/tools/frase-io", "/tools/metricpulse", "/tools?page=2", "/tools?page=9999", "/tools/publisher-nonexistent", "/editorial-policy"]) {
   const response = await fetch(`${origin}${path}`, { redirect: "manual", signal: AbortSignal.timeout(30000) });
   const raw = await response.text(), document = parse(raw);
   const text = visibleText(nodes(document, node => node.tagName === "main")[0]);
   const noindex = nodes(document, node => node.tagName === "meta" && attr(node, "name") === "robots").some(node => /noindex/.test(attr(node, "content") || ""));
   const record = { path, status: response.status, noindex, findings: [] };
-  if (["/tools/cogniflow-ai", "/tools/replit", "/tools/metricpulse"].includes(path)) {
+  if (["/tools/cogniflow-ai", "/tools/frase-io", "/tools/metricpulse"].includes(path)) {
     if (response.status !== 200 || !noindex || !raw.includes('data-catalog-reference="true"')) record.findings.push("Legacy reference must remain accessible, non-indexed and clearly identified");
     if (/2,400 engineering teams|100% GDPR|SOC2 Type II|zero impact on Lighthouse/.test(text)) record.findings.push("Unreviewed legacy claim is still rendered");
   } else if (["/tools?page=9999", "/tools/publisher-nonexistent"].includes(path)) {
@@ -86,7 +86,10 @@ const toolPage = await (await fetch(`${origin}/tools`)).text();
 const secondPage = await (await fetch(`${origin}/tools?page=2`)).text();
 const profileLinks = html => nodes(parse(html), node => node.tagName === "a" && /^\/tools\/[^/?]+$/.test(attr(node, "href") || "")).map(node => attr(node, "href"));
 assert.ok(profileLinks(toolPage).length <= 48, "Only the first 24 cards render, with title and action links");
-assert.ok(profileLinks(secondPage).some(path => !profileLinks(toolPage).includes(path)), "The second page contains different profiles before JavaScript");
+// Brands with a guide link to /discounts/, so a whole page can have no /tools/ link.
+const brandLinks = html => new Set(nodes(parse(html), node => node.tagName === "a" && /^\/(?:tools|discounts)\/[^/?#]+$/.test(attr(node, "href") || "")).map(node => attr(node, "href")));
+const firstPageBrands = brandLinks(toolPage);
+assert.ok([...brandLinks(secondPage)].filter(path => !firstPageBrands.has(path)).length >= 20, "The second page contains different brands before JavaScript");
 assert.match(secondPage, /canonical[^>]+href="https:\/\/saasfolio.tech\/tools\?page=2"/);
 
 const scripts = [];

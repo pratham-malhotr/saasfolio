@@ -8,9 +8,8 @@ import { Search, Tag, FileText, ExternalLink, X, Sparkles, ArrowRight, Layers } 
 import { CouponCode } from "@/components/deals/CouponCode";
 import { OfferAction } from "@/components/deals/OfferAction";
 import { CATEGORIES } from "@/lib/catalog-categories";
-import type { PublicSearchCatalog } from "@/lib/search-catalog-types";
+import type { PublicSearchCatalog, SearchOffer } from "@/lib/search-catalog-types";
 import { getOfferHref, offerLabel, offerStatus } from "@/lib/offer-links";
-import type { SaaSDeal } from "@/lib/types";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { useRouter } from "next/navigation";
@@ -63,7 +62,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
     const coreTokens = tokens.filter((t) => !intentWords.includes(t));
 
     return offers.filter((d) => {
-      const target = `${d.toolName} ${d.toolSlug} ${d.title} ${d.description} ${d.code || ""} ${d.category}`.toLowerCase();
+      const target = `${d.toolName} ${d.toolSlug} ${d.title} ${d.code || ""} ${d.category}`.toLowerCase();
       if (coreTokens.length > 0) {
         return coreTokens.every((tok) => target.includes(tok));
       }
@@ -78,7 +77,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
         if (aHasCode && !bHasCode) return -1;
         if (!aHasCode && bHasCode) return 1;
       }
-      return (b.revealsCount || 0) - (a.revealsCount || 0);
+      return 0;
     }).slice(0, 6);
   }, [query, offers]);
 
@@ -95,7 +94,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
   }, [query, filteredDeals]);
 
   // Showing a code does not open a popup or claim it was copied successfully.
-  const handleRevealAndRedirect = (deal: SaaSDeal) => {
+  const handleRevealAndRedirect = (deal: SearchOffer) => {
     if (deal.code) setRevealedNotice({ code: deal.code, toolSlug: deal.toolSlug, toolName: deal.toolName, url: getOfferHref(deal) });
   };
 

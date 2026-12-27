@@ -9,6 +9,7 @@ import { editorialGuideIssues } from "@/lib/editorial-quality.mjs";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import { MANAGED_BRANDS } from "@/lib/data/managed-content";
 import { brandGuideHref, offerPageHref } from "@/lib/canonical-pages";
+import { summarize } from "@/lib/seo";
 
 // Publication is an editorial decision, independent of word count, commissions
 // and the existence of a generated record or an automatically fetched offer.
@@ -50,10 +51,10 @@ export function getPublishedOffers(deals: SaaSDeal[] = getAllDeals()): SaaSDeal[
 
 export function getPublicSearchCatalog(): PublicSearchCatalog {
   return {
-    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref }) => ({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref })),
-    // Search matches and shows titles, descriptions and codes. The long terms and the
-    // recorded evidence stay on the pages, which keeps this download small.
-    offers: getPublishedOffers().map(offer => ({ ...offer, terms: "", evidence: undefined, sourceKey: undefined })),
-    articles: DETAILED_ARTICLES.map(({ id, slug, title, summary, category, readTime, author, tags, featured }) => ({ id, slug, title, summary, category, readTime, author, tags, featured })),
+    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref }) => ({ id, slug, name, category, tagline: summarize(tagline, 120), bestFor: bestFor === tagline ? "" : summarize(bestFor, 80), logoLetter, profileHref })),
+    // Search matches and shows titles and codes; the brand row above carries the description. Terms, evidence, links and
+    // dates it never reads stay on the pages, which keeps this download small.
+    offers: getPublishedOffers().map(({ id, slug, detailHref, toolName, toolSlug, title, code, category, dealType, discountPercentage, discountKind, featured, checkedAt, sourceKind }) => ({ id, slug, detailHref, toolName, toolSlug, title, code, category, dealType, discountPercentage, discountKind, featured: featured || undefined, checkedAt, sourceKind })),
+    articles: DETAILED_ARTICLES.map(({ id, slug, title, summary, category, readTime, author, tags, featured }) => ({ id, slug, title, summary, category, readTime, author: { ...author, bio: "" }, tags, featured })),
   };
 }

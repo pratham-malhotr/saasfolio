@@ -134,6 +134,9 @@ try {
   }
   async function layout(width, path) {
     await until(() => evaluate("!!document.querySelector('main h1')"), `${path} primary heading`);
+    // Chrome can report a loaded image without a size for a moment while decoding it.
+    // Give it time to settle; a missing or broken file still fails below.
+    for (let attempt = 0; attempt < 100 && await evaluate("[...document.images].some(image=>image.complete&&!image.naturalWidth)"); attempt++) await new Promise(resolve => setTimeout(resolve, 100));
     const state = await evaluate(`({ width:document.documentElement.scrollWidth, heading:document.querySelector('main h1').textContent.trim(), images:[...document.images].filter(image=>image.complete&&!image.naturalWidth).map(image=>image.src) })`);
     assert.ok(state.heading.length, `${path}: nonempty heading`);
     assert.ok(state.width <= width + 1, `${path}: ${state.width}px fits ${width}px viewport`);

@@ -26,7 +26,7 @@ import { codeReports, getCodeFeedback } from "@/lib/server/code-feedback";
 import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
-  brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, brandSavingsSummary, getBrandDiscountData,
+  brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, discountYear, brandSavingsSummary, getBrandDiscountData,
   getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage, brandHeadlineSaving, getSavingsComparison,
 } from "@/lib/brand-discounts";
 
@@ -57,6 +57,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   if (slug !== tool.slug) permanentRedirect(`/discounts/${tool.slug}`);
   const { offers, savingsOptions, purchaseChecks, guide, modifiedAt, sourceNotesCurrent, sourceVerifiedAt } = getBrandDiscountData(tool);
   const readableDate = (value: string) => new Intl.DateTimeFormat("en", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(Date.parse(value.length === 10 ? `${value}T00:00:00Z` : value));
+  const bestYear = sourceNotesCurrent || offers.length ? discountYear(modifiedAt) : undefined;
   const couponOffers = offers.filter(offer => offer.code);
   const otherOffers = offers.filter(offer => !offer.code);
   const freeOptions = otherOffers.filter(offer => offer.dealType === "free_plan" || offer.dealType === "free_trial");
@@ -224,8 +225,9 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
         </dl>
         {guide && !sourceNotesCurrent && <p className="max-w-3xl rounded-xl border border-amber-300/20 bg-amber-300/5 p-4 text-sm leading-relaxed text-zinc-300">The provider savings review dated <time dateTime={guide.reviewedAt}>{guide.reviewedAt}</time> needs an update, so previous savings amounts are hidden. <a href={pricingHref} target="_blank" rel={pricingRel} className="text-[#C6FF3D] underline">Check current {tool.name} pricing ↗</a>. Any current sourced offers below have their own check dates.</p>}
         <div id="best-discount" className="max-w-3xl space-y-2">
-          <h3 className="font-display text-xl font-semibold text-white">How to choose the best {tool.name} discount</h3>
+          <h3 className="font-display text-xl font-semibold text-white">{bestYear ? `What is the best ${tool.name} discount in ${bestYear}?` : `How to choose the best ${tool.name} discount`}</h3>
           <p className="text-sm leading-relaxed text-zinc-400">{brandBestDiscountAnswer(tool, offers)}</p>
+          {bestYear && modifiedAt && <p className="text-xs text-zinc-500">Last checked <time dateTime={modifiedAt}>{readableDate(modifiedAt)}</time>. Prices can change, so confirm the total at checkout.</p>}
         </div>
         {savingsOptions.length > 0 && <div id="provider-savings" className="space-y-4 scroll-mt-28 rounded-2xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/[0.03] p-5 sm:p-6">
           <h3 className="font-display text-xl font-bold text-white">{tool.name} discounts at a glance</h3>
