@@ -64,6 +64,14 @@ test("published offer selection excludes generated pricing pages and unreviewed 
   }
 });
 
+test("offer links open the page at the top, while records keep the offer's exact address", () => {
+  const offers = published.getPublishedOffers();
+  const onGuides = offers.filter(offer => offer.detailHref.startsWith("/discounts/"));
+  assert.ok(onGuides.length > 100);
+  for (const offer of offers) assert.ok(!offer.detailHref.includes("#"), `${offer.slug}: ${offer.detailHref}`);
+  for (const offer of onGuides) assert.equal(canonical.offerHref(offer), `${offer.detailHref}#offer-${offer.slug}`);
+});
+
 test("browser search receives only public projections rather than the generated catalog or article bodies", () => {
   const catalog = published.getPublicSearchCatalog();
   assert.ok(catalog.tools.length && Array.isArray(catalog.offers) && catalog.articles.length);

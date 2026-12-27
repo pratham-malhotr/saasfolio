@@ -15,8 +15,17 @@ export function offerAnchorId(offerSlug: string): string {
   return `offer-${offerSlug}`;
 }
 
-/** Where an offer lives: its section on the brand guide, or its own page when the brand has none. */
+/**
+ * The exact address of one offer: its section on the brand guide, or its own page
+ * when the brand has none. For structured data and correction emails; links that
+ * visitors click use offerPageHref, so the page opens at the top.
+ */
 export function offerHref(offer: { slug: string; toolSlug: string }): string {
   const guide = brandGuideHref(offer.toolSlug);
   return guide ? `${guide}#${offerAnchorId(offer.slug)}` : `/deals/${offer.slug}`;
+}
+
+/** The page a visitor opens for an offer, from the top. */
+export function offerPageHref(offer: { slug: string; toolSlug: string }): string {
+  return brandGuideHref(offer.toolSlug) ?? `/deals/${offer.slug}`;
 }

@@ -67,6 +67,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
+      data-scroll-behavior="smooth"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} dark`}
     >
       <body className="min-h-screen bg-[#050605] text-[#F4F7F1] antialiased selection:bg-[#C6FF3D] selection:text-black font-body overflow-x-hidden">

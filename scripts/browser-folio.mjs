@@ -3,6 +3,9 @@ import { writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { openChromePage } from "./lib/chrome-page.mjs";
+import { loadCatalogModule } from "./lib/load-catalog.mjs";
+
+const { GUIDE_COVERS } = loadCatalogModule("lib/data/guide-photography.ts");
 
 const origin = (process.argv[2] || "http://127.0.0.1:3227").replace(/\/$/, "");
 const { page, evaluate, until, close, runtimeErrors, failedAssets, writes } = await openChromePage(origin);
@@ -46,9 +49,14 @@ async function verifyPhoto(selector, photo, credit) {
       credit: figure.querySelector('figcaption a').textContent.trim(),
     };
   })()`);
-  assert.equal(state.source, `/images/research/${photo}.webp`);
+  assert.equal(state.source, photo.startsWith('/') ? photo : `/images/research/${photo}.webp`);
   assert.equal(state.credit, credit);
   assert.ok(state.local && state.alt, `${photo}: locally served with a description`);
+}
+
+function guidePhoto(href) {
+  const cover = GUIDE_COVERS[href.split('/').pop()];
+  return [cover.src, cover.credit.author];
 }
 
 async function verifyHub(hub) {
@@ -74,11 +82,11 @@ try {
   }
 
   await navigate("/hosting");
-  assert.ok(await evaluate("[...document.querySelectorAll('#guides img')].every(img => new URL(img.src).searchParams.get('url')?.startsWith('/images/research/'))"), "Every hosting guide uses local photography");
+  assert.ok(await evaluate("[...document.querySelectorAll('#guides img')].every(img => new URL(img.src).searchParams.get('url')?.startsWith('/images/covers/'))"), "Every hosting guide uses its own local cover");
   await navigate(hubs[0].shortcuts[0]);
-  await verifyPhoto("main figure", "equipment-racks", "Kevin Ache");
+  await verifyPhoto("main figure", ...guidePhoto(hubs[0].shortcuts[0]));
   await navigate(hubs[1].shortcuts[2]);
-  await verifyPhoto("main figure", "software-workshop", "Marvin Meyer");
+  await verifyPhoto("main figure", ...guidePhoto(hubs[1].shortcuts[2]));
 
   await page("Emulation.setScriptExecutionDisabled", { value: true });
   for (const hub of hubs) await verifyHub(hub);
