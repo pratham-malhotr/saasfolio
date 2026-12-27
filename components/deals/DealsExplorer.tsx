@@ -4,6 +4,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, RotateCcw, Search, SlidersHorizontal, Tag, X } from "lucide-react";
+import { OfferIcon } from "@/components/deals/OfferIcon";
 import { OfferAction } from "@/components/deals/OfferAction";
 import { OfferCard, OFFER_TYPES } from "@/components/deals/OfferCard";
 import { CouponRevealModal } from "@/components/modals/CouponRevealModal";
@@ -270,7 +271,7 @@ export function DealsExplorer({
               <div className="market-offer-grid">
                 {filteredDeals.map(deal => <OfferCard key={deal.id} deal={deal} action={
                   <OfferAction deal={deal} onReveal={offer => { setModalDeal(offer); setModalOpen(true); }}
-                    className="market-button market-button-primary" icon={deal.code ? <Tag size={15} aria-hidden="true" /> : <ArrowUpRight size={16} aria-hidden="true" />} />
+                    className="market-button market-button-primary" icon={deal.code ? <OfferIcon name="tag" size={15} /> : <OfferIcon name="arrow-up-right" />} />
                 } />)}
               </div>
             ) : (

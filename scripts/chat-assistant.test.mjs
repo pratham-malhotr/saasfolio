@@ -63,3 +63,10 @@ test("personal details are removed before a message leaves the site", () => {
   const cleaned = chat.withoutPersonalDetails("I am a@b.com, card 4242 4242 4242 4242, key gsk_abcdefghijklmnop");
   assert.ok(!/a@b\.com|4242|gsk_abc/.test(cleaned)); assert.match(chat.withoutPersonalDetails("50% off in 2026"), /50% off in 2026/);
 });
+
+test("a VPN question lists VPN services only", () => {
+  const { lookUp: ask } = loadCatalogModule("lib/chat/assistant.ts");
+  const vpns = ask("best vpn discount").brands.map(brand => brand.name);
+  assert.ok(vpns.length >= 3 && vpns.every(name => /vpn|surfshark|private internet access/i.test(name)), vpns.join(", "));
+  assert.ok(ask("password manager deals").brands.every(brand => !/vpn/i.test(brand.name)));
+});

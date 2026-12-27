@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowUpRight, BadgeCheck, FileCheck2 } from "lucide-react";
+import { OfferIcon } from "@/components/deals/OfferIcon";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import type { SaaSDeal } from "@/lib/types";
 import { isPartnerBrand } from "@/lib/data/affiliate-links";
@@ -47,8 +47,8 @@ export function OfferCard({ deal, letters, action, motionIndex }: {
       <header className="market-offer-top">
         <BrandAvatar name={deal.toolName} slug={deal.toolSlug} category={deal.categorySlug} letters={letters} />
         <p className="market-offer-brand"><strong>{deal.toolName}</strong><small>{deal.category}</small></p>
-        {isPartnerBrand(deal.toolSlug) ? <span className="market-badge market-badge-partner" title="SaaSFolio partner: we may earn a commission"><BadgeCheck size={13} aria-hidden="true" /><span className="market-badge-text">Partner</span></span>
-          : deal.sourceKind === "vendor" && <span className="market-badge market-badge-verified" title="Official provider source"><BadgeCheck size={13} aria-hidden="true" /><span className="market-badge-text">Official source</span></span>}
+        {isPartnerBrand(deal.toolSlug) ? <span className="market-badge market-badge-partner" title="SaaSFolio partner: we may earn a commission"><OfferIcon name="badge-check" size={13} /><span className="market-badge-text">Partner</span></span>
+          : deal.sourceKind === "vendor" && <span className="market-badge market-badge-verified" title="Official provider source"><OfferIcon name="badge-check" size={13} /><span className="market-badge-text">Official source</span></span>}
       </header>
       <div className="market-offer-deal">
         <span className="market-offer-value">{value}</span>
@@ -67,13 +67,13 @@ export function OfferCard({ deal, letters, action, motionIndex }: {
       </div>
       <footer className="market-offer-footer">
         <p className="market-offer-evidence">
-          <FileCheck2 size={14} aria-hidden="true" />
+          <OfferIcon name="file-check" size={14} />
           <span>{offerSourceLabel(deal)}</span>
           {Number.isFinite(checkedAt) && <time dateTime={deal.checkedAt} title="Source check date">Checked {checkDate.format(checkedAt)}</time>}
         </p>
         <div className="market-offer-actions">
           <Link href={href} prefetch={false} className={action ? "market-button market-button-secondary" : "market-offer-details"} aria-label={`See offer details for ${deal.toolName}`}>
-            {action ? "Details" : "See offer details"} <ArrowUpRight size={16} aria-hidden="true" />
+            {action ? "Details" : "See offer details"} <OfferIcon name="arrow-up-right" />
           </Link>
           {action}
         </div>

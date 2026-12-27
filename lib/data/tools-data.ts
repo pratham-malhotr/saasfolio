@@ -49950,16 +49950,38 @@ const COMBINED_TOOLS_DATA: DetailedTool[] = [...MANAGED_BRANDS, ...HOSTING_BRAND
 // "Spline") must not split an older slug back out into its own profile.
 const RENAMED_BRANDS: Record<string, string> = { "spline-3d": "spline" };
 const brandKey = (tool: DetailedTool) => RENAMED_BRANDS[tool.slug] || tool.name.toLowerCase().replace(/[^a-z0-9]/g, "");
-export const TOOLS_DATA: DetailedTool[] = COMBINED_TOOLS_DATA.filter((tool, index, all) =>
+// The name and address people use today, for older records. Page addresses (slugs) stay the same.
+const CURRENT_BRAND_DETAILS: Record<string, Partial<Pick<DetailedTool, "name" | "website" | "pricingUrl">>> = {
+  surfshark: { name: "Surfshark" },
+  lovable: { name: "Lovable" },
+  "quillbot-premium": { name: "QuillBot" },
+  "skool-community": { name: "Skool" },
+  cyberghost: { name: "CyberGhost VPN" },
+  "gamma-app": { name: "Gamma" },
+  "leonardo-ai": { name: "Leonardo.Ai" },
+  "lovo-ai": { name: "LOVO AI" },
+  tella: { website: "https://www.tella.com", pricingUrl: "https://www.tella.com/pricing" },
+  chatbase: { website: "https://www.chatbase.com", pricingUrl: "https://www.chatbase.com/pricing" },
+  publer: { website: "https://publer.com", pricingUrl: "https://publer.com/plans" },
+  papermark: { website: "https://www.papermark.com", pricingUrl: "https://www.papermark.com/pricing" },
+  "kling-ai": { website: "https://kling.ai", pricingUrl: "https://kling.ai/app/membership/membership-plan" },
+  ubersuggest: { website: "https://ubersuggest.com", pricingUrl: "https://ubersuggest.com/en/pricing" },
+};
+const UNIQUE_TOOLS_DATA = COMBINED_TOOLS_DATA.filter((tool, index, all) =>
   all.findIndex(other => brandKey(other) === brandKey(tool)) === index);
+const withCurrentDetails = (tool: DetailedTool): DetailedTool => {
+  const details = CURRENT_BRAND_DETAILS[tool.slug];
+  return details ? { ...tool, ...details } : tool;
+};
+const CURRENT_TOOLS = new Map(UNIQUE_TOOLS_DATA.map(tool => [brandKey(tool), withCurrentDetails(tool)]));
+export const TOOLS_DATA: DetailedTool[] = [...CURRENT_TOOLS.values()];
 
 // Lookups run thousands of times per render (offers, alternatives, publication
 // checks), so index the static catalog once instead of scanning it each call.
 // First match wins, as with Array.find over the same arrays.
 const TOOL_BY_SLUG = new Map<string, DetailedTool>();
 for (const tool of COMBINED_TOOLS_DATA) if (!TOOL_BY_SLUG.has(tool.slug)) TOOL_BY_SLUG.set(tool.slug, tool);
-const TOOL_BY_BRAND = new Map<string, DetailedTool>();
-for (const tool of TOOLS_DATA) if (!TOOL_BY_BRAND.has(brandKey(tool))) TOOL_BY_BRAND.set(brandKey(tool), tool);
+const TOOL_BY_BRAND: Map<string, DetailedTool> = CURRENT_TOOLS;
 export function getToolBySlug(slug: string): DetailedTool | undefined {
   const requested = TOOL_BY_SLUG.get(slug);
   return requested ? TOOL_BY_BRAND.get(brandKey(requested)) : undefined;

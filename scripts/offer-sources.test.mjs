@@ -246,5 +246,8 @@ test("a plan code counts only in the vendor's own link and only as the whole cod
   assert.equal(linkCarriesCode(link("?add=1&amp;discount=PERSONAL50SAVE#"), page, "discount=PERSONAL50SAVE"), true);
   assert.equal(linkCarriesCode(link("https://example.com/checkout?discount=SAVE50PRO"), page, "discount=SAVE50"), false);
   assert.equal(linkCarriesCode(link("https://other.com/checkout?discount=INTROPRO"), page, "discount=INTROPRO"), false);
+  // A vendor whose checkout runs on another address: only the named one counts.
+  assert.equal(linkCarriesCode(link("https://store.other.com/checkout?discount=INTROPRO"), page, "discount=INTROPRO", "store.other.com"), true);
+  assert.equal(linkCarriesCode(link("https://evil.com/checkout?discount=INTROPRO"), page, "discount=INTROPRO", "store.other.com"), false);
   assert.equal(linkCarriesCode("<p>discount=INTROPRO</p>", page, "discount=INTROPRO"), false);
 });

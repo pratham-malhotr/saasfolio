@@ -16,8 +16,8 @@ const FILLER = new Set(("a an the of for to on in at is are was do does did can 
 // Brand names that are also everyday words need a clear signal before they count.
 const EVERYDAY = new Set("make render buffer kit cap close linear ghost box zoom wave later front height copy frame craft drift pitch station switch sketch unity monday neon bubble cursor railway notion loom".split(" "));
 
-const TOPICS: { test: RegExp; words: string[]; label: string }[] = [
-  { test: /\b(web ?)?hosting|\bvps\b|\bserver/, words: ["hosting", "vps", "server"], label: "hosting" },
+const TOPICS: { test: RegExp; words: string[]; label: string; own?: RegExp }[] = [
+  { test: /\b(web ?)?hosting|\bvps\b|\bserver/, words: ["hosting", "vps", "server"], label: "hosting", own: /^(?!.*(?:plugin|ssl|dashboard|control panel)).*(?:\bhosting\b|\bhosts? websites|\bvps\b)/i },
   { test: /\bemail|newsletter/, words: ["email", "newsletter"], label: "email marketing" },
   { test: /\bform(s)?\b|survey/, words: ["form", "forms", "survey"], label: "forms and surveys" },
   { test: /\bseo\b|keyword|backlink/, words: ["seo", "keyword", "search engine"], label: "SEO" },
@@ -32,7 +32,10 @@ const TOPICS: { test: RegExp; words: string[]; label: string }[] = [
   { test: /analytics|tracking/, words: ["analytics", "tracking"], label: "analytics" },
   { test: /automation|workflow|integrat/, words: ["automation", "workflow"], label: "automation" },
   { test: /wordpress|plugin/, words: ["wordpress"], label: "WordPress" },
-  { test: /security|password|\bvpn\b/, words: ["security", "password", "vpn"], label: "security" },
+  // "own" must match the brand's name or description, so a password manager that mentions a VPN is not a VPN.
+  { test: /\bvpns?\b/, words: ["vpn"], label: "VPN", own: /\bvpn/i },
+  { test: /password manager/, words: ["password"], label: "password manager", own: /^(?!.*vpn).*password/i },
+  { test: /security|password/, words: ["security", "password"], label: "security" },
   { test: /course|learning|\blms\b/, words: ["course", "courses", "lms"], label: "online courses" },
   { test: /developer|coding|\bapi\b|database/, words: ["developer", "api", "database", "code editor"], label: "developer tools" },
   { test: /accounting|invoice|finance|budget/, words: ["accounting", "invoice", "finance", "budget"], label: "finance" },
@@ -196,7 +199,7 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
   const topic = TOPICS.find(item => item.test.test(text));
   if (topic) {
     const brands = entries().map(entry => ({ tool: entry.tool, score: topic.words.reduce((sum, word) => sum + (entry.text.includes(` ${word} `) ? 1 : 0), 0) }))
-      .filter(item => item.score).map(item => ({ ...item, card: brandCard(item.tool) }))
+      .filter(item => item.score && (!topic.own || topic.own.test(`${item.tool.name} ${item.tool.description}`))).map(item => ({ ...item, card: brandCard(item.tool) }))
       .sort((a, b) => Number(b.card.codes.some(code => code.tested)) - Number(a.card.codes.some(code => code.tested)) || b.card.codes.length - a.card.codes.length || b.score - a.score || Number(Boolean(b.card.headline)) - Number(Boolean(a.card.headline)))
       .slice(0, MAX_BRANDS).map(item => item.card);
     if (brands.length) return { reply: `Here are some ${topic.label} brands with savings we have checked. Brands with a tested code come first.`, brands, links: [{ label: "Browse all discounts", href: "/discounts" }], suggestions: [`${brands[0].name} codes`, "Student discounts", "Startup credits"], rephrase: false };
