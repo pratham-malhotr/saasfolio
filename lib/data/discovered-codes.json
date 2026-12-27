@@ -1,7 +1,6 @@
 {
   "version": 1,
   "offers": [
-    {"slug":"mainwp-code-mainwp","toolSlug":"mainwp","code":"MAINWP","discountPercentage":10,"sourceUrl":"https://mainwp.com/mainwp-exclusives/","evidence":"by RoseHosting.com offers fully managed WordPress hosting with free 24/7 support and free migration. Use coupon code \"MAINWP\" to get a recurring 10% discount on all Shared and VPS hosting plans and free Dashboard","foundAt":"2026-12-26"},
     {"slug":"reclaim-ai-code-meetings","toolSlug":"reclaim-ai","code":"MEETINGS","discountPercentage":20,"sourceUrl":"https://reclaim.ai","evidence":"20% off with code MEETINGS","foundAt":"2026-12-25"}
   ],
   "scans": {
