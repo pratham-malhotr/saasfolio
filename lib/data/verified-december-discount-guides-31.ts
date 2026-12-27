@@ -252,7 +252,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     profile: {"isNew":true,"categorySlug":"hosting","pricingModel":"Paid","description":"Spaceship is a domain registrar that also offers shared hosting, WordPress hosting, business email and virtual machines.","features":["Domain registration and transfer","Free privacy on eligible domains","Shared and WordPress hosting","Spacemail business email","Hourly virtual machines"]},
     savings: [
       {"type":"Organization offer","saving":"Transfer a .com for $10.18 and get a year of renewal","terms":"The year is added to your current expiry date. A domain must be at least 60 days past its registration or last transfer.","sourceUrl":"https://www.spaceship.com/domains/transfer/"},
-      {"type":"Bundle discount","saving":"Spacemail Pro free for one year with a domain transfer","terms":"Spaceship emails a personal code after the transfer is complete. Add the email plan to your basket and enter that code there.","sourceUrl":"https://www.spaceship.com/domains/transfer/"},
+      {"type":"Bundle discount","saving":"Spacemail Pro included for the first year with a domain transfer","terms":"Spaceship emails a personal code after the transfer is complete. Add the email plan to your basket and enter that code there.","sourceUrl":"https://www.spaceship.com/domains/transfer/"},
       {"type":"Annual billing","saving":"Essential hosting at $19.88 for the first year","terms":"It renews at $28.88 a year. Pro goes from $28.88 to $48.88, and Supreme goes from $38.88 to $68.88.","sourceUrl":"https://www.spaceship.com/web-hosting/"},
     ],
     options: [
@@ -642,7 +642,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     related: ["runwayml","pollo-ai","hedra","heygen"],
     profile: {"isNew":false,"categorySlug":"ai-tools","pricingModel":"Freemium","description":"Kling AI is a video and image generator that works from text prompts, still images and reference clips.","features":["Text to video","Image to video","Lip sync and avatars","AI image generation","Developer API"]},
     savings: [
-      {"type":"Annual billing","saving":"Yearly plans labelled 34% off","terms":"Shown on the yearly toggle of the membership page. Saved copies of that page differ, so confirm the yearly total in your own account before you pay.","sourceUrl":"https://kling.ai/app/membership/membership-plan"},
+      {"type":"Annual billing","saving":"Lower monthly rate with yearly billing","terms":"Some copies of the page label it 34% off. Shown on the yearly toggle of the membership page. Saved copies of that page differ, so confirm the yearly total in your own account before you pay.","sourceUrl":"https://kling.ai/app/membership/membership-plan"},
       {"type":"Organization offer","saving":"500 credits for each friend you invite","terms":"Paid out when the friend buys an individual plan for the first time. Only users who have already bought an individual plan get a referral code.","sourceUrl":"https://kling.ai/app/invitation"},
     ],
     options: [
@@ -721,7 +721,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     profile: {"isNew":true,"categorySlug":"crm-sales","pricingModel":"Freemium","description":"Lusha is a B2B contact database that gives sales teams verified emails, phone numbers and company data for credits.","features":["Verified emails and phone numbers","Chrome extension","Company data and filters","CRM and CSV export","Buying intent topics"]},
     savings: [
       {"type":"Annual billing","saving":"Pro at $52.45 a month billed yearly, against $69.90 monthly","terms":"Lusha charges $629.10 once a year and grants 7,200 credits upfront. Unused credits reset at the end of the annual cycle.","sourceUrl":"https://www.lusha.com/pricing/"},
-      {"type":"Team discount","saving":"Scale plan: 50%+ off the price per credit","terms":"Scale is a custom plan for large organizations, sold through a demo. Ask for the credit price and the contract length in writing.","sourceUrl":"https://www.lusha.com/pricing/"},
+      {"type":"Team discount","saving":"Scale plan: lower price per credit for large teams","terms":"The pricing page says 50% or more off the credit price. Scale is a custom plan for large organizations, sold through a demo. Ask for the credit price and the contract length in writing.","sourceUrl":"https://www.lusha.com/pricing/"},
     ],
     options: [
       ["Free","One person who needs a few contacts","$0 with 40 credits a month"],

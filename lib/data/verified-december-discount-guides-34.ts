@@ -557,7 +557,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     related: ["snov-io","mailivery","warmy","findymail"],
     profile: {"isNew":true,"categorySlug":"marketing","pricingModel":"Free Trial","description":"EmailListVerify checks bulk email lists and single addresses, with an API and extra deliverability tools.","features":["Bulk list cleaning","Verification API","Email finder","Blacklist monitoring","Inbox placement tests"]},
     savings: [
-      {"type":"Bundle discount","saving":"Save 11%, 17% or 25% per credit on monthly plans","terms":"Starter saves 11%, Pro saves 17% and Business saves 25% against pay as you go. Unused monthly credits expire on the billing date.","sourceUrl":"https://emaillistverify.com/pricing"},
+      {"type":"Organization offer","saving":"Save up to 25% per credit on monthly plans","terms":"Starter saves 11%, Pro saves 17% and Business saves 25% against pay as you go. Unused monthly credits expire on the billing date.","sourceUrl":"https://emaillistverify.com/pricing"},
       {"type":"Bundle discount","saving":"10% to 25% off extra credits for subscribers","terms":"The top-up discount is 10% on Starter, 15% on Pro and 25% on Business. It applies when you need more than the monthly allowance.","sourceUrl":"https://emaillistverify.com/pricing"},
     ],
     options: [

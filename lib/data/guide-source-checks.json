@@ -1918,7 +1918,7 @@
   "creative-market": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:49:33.002Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$1000",
       "$30",
@@ -2593,7 +2593,7 @@
   "emaillistverify": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:51:35.870Z",
+    "checkedAt": "2026-12-27T15:04:07.754Z",
     "tokens": [
       "$139",
       "$24",
@@ -2601,8 +2601,6 @@
       "$45",
       "$5",
       "10%",
-      "11%",
-      "17%",
       "25%"
     ],
     "missing": [
@@ -2610,7 +2608,11 @@
       "$24",
       "$27",
       "$45",
-      "$5"
+      "$5",
+      "Organization offer"
+    ],
+    "errors": [
+      "https://emaillistverify.com/: The operation was aborted due to timeout"
     ]
   },
   "encharge": {
@@ -4172,22 +4174,20 @@
   "inmotion-hosting": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:49:36.157Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$13.99",
       "$196.99",
       "$279.99",
       "$4.99",
-      "24month",
-      "30%"
+      "24month"
     ],
     "missing": [
       "$13.99",
       "$196.99",
       "$279.99",
       "$4.99",
-      "24month",
-      "30%"
+      "24month"
     ],
     "errors": [
       "https://www.inmotionhosting.com/pricing: HTTP 403",
@@ -4649,18 +4649,16 @@
   "kling-ai": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:50:34.360Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$1",
       "$6.99",
-      "$8.80",
-      "34%"
+      "$8.80"
     ],
     "missing": [
       "$1",
       "$6.99",
       "$8.80",
-      "34%",
       "Annual billing",
       "Organization offer"
     ],
@@ -4772,13 +4770,11 @@
   "latenode": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:52:02.111Z",
+    "checkedAt": "2026-12-27T15:04:08.282Z",
     "tokens": [
       "$0.00005",
       "$0.00012",
-      "$10.80",
-      "10%",
-      "20%"
+      "$10.80"
     ],
     "missing": [
       "Nonprofit discount"
@@ -5145,16 +5141,20 @@
     ]
   },
   "lusha": {
-    "status": "changed",
+    "verifiedAt": "2026-12-27T15:04:07.572Z",
+    "status": "verified",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:50:35.884Z",
+    "checkedAt": "2026-12-27T15:04:07.572Z",
     "tokens": [
       "$52.45",
-      "$69.90",
-      "50%"
+      "$69.90"
     ],
-    "missing": [
-      "50%"
+    "missing": [],
+    "sources": [
+      "https://www.lusha.com/pricing/",
+      "https://www.lusha.com/faq/",
+      "https://docs.lusha.com/user-guide/plans-and-upgrades/account-cancellation-what-happens-to-your-credits-and-data",
+      "https://docs.lusha.com/user-guide/billing-and-payments/billing-faq"
     ]
   },
   "magai": {
@@ -6148,7 +6148,7 @@
   "omnisend": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:50:15.370Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$132",
       "$33.60",
@@ -6219,7 +6219,7 @@
   "optery": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:49:25.279Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$14.99",
       "$24.99",
@@ -8208,22 +8208,20 @@
   "spaceship": {
     "status": "error",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:50:23.338Z",
+    "checkedAt": "2026-12-27T15:04:01.990Z",
     "tokens": [
       "$10.18",
       "$10.68",
       "$19.88",
       "$28.88",
-      "$9.48",
-      "1year"
+      "$9.48"
     ],
     "missing": [
       "$10.18",
       "$10.68",
       "$19.88",
       "$28.88",
-      "$9.48",
-      "1year"
+      "$9.48"
     ],
     "errors": [
       "https://www.spaceship.com/domain-search/pricing/: HTTP 403",

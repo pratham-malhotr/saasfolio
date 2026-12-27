@@ -753,7 +753,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     related: ["mailchimp","brevo","mailerlite","activecampaign"],
     profile: {"isNew":false,"categorySlug":"marketing","pricingModel":"Freemium","description":"Omnisend is an email, SMS and web push marketing platform made for online stores.","features":["Ecommerce email automations","SMS on the Pro plan","Web push notifications","Signup forms and pop-ups","Free account migration"]},
     savings: [
-      {"type":"Bundle discount","saving":"Save 30% when you pay 3 months upfront","terms":"Shown for the Standard and Pro plans on the pricing page. After 3 months you are billed monthly at the regular rate.","sourceUrl":"https://www.omnisend.com/pricing/"},
+      {"type":"Organization offer","saving":"Save 30% when you pay 3 months upfront","terms":"Shown for the Standard and Pro plans on the pricing page. After 3 months you are billed monthly at the regular rate.","sourceUrl":"https://www.omnisend.com/pricing/"},
       {"type":"Organization offer","saving":"Free migration in up to 5 days for stores that switch","terms":"Omnisend moves your automations, forms, segments and templates at no extra charge. You need to give its team access to the old account.","sourceUrl":"https://www.omnisend.com/pricing/"},
     ],
     options: [

@@ -16,7 +16,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     profile: {"isNew":true,"categorySlug":"productivity","pricingModel":"Freemium","description":"Latenode is an automation platform for building workflows and AI agents across business apps, billed by run time.","features":["Visual workflow builder","AI agents","App integrations","Built-in database","Browser automation"]},
     savings: [
       {"type":"Nonprofit discount","saving":"Sliding-scale discount for nonprofits","terms":"Latenode's FAQ says the price depends on the needs and size of the organisation. No percentage is given, so contact the team for a quote.","sourceUrl":"https://latenode.com/how-were-the-10k-execs-examples-calculated"},
-      {"type":"Organization offer","saving":"Partner discount of 10% at Bronze and 20% at Silver","terms":"Listed on the partner page for agencies and resellers. The page text we read does not explain how to reach each level, so ask first.","sourceUrl":"https://latenode.com/partners"},
+      {"type":"Organization offer","saving":"Partner pricing for agencies and resellers","terms":"The partner page lists 10% at Bronze and 20% at Silver. Listed on the partner page for agencies and resellers. The page text we read does not explain how to reach each level, so ask first.","sourceUrl":"https://latenode.com/partners"},
     ],
     options: [
       ["Free","Learning and light automations","$0 with 10,000 CPU seconds and 5 active workflows"],

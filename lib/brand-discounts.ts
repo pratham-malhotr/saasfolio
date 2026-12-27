@@ -160,6 +160,8 @@ const titleCase = (text: string) => text.replace(/\b([a-z])/g, letter => letter.
 // The headline figure of one reviewed saving, or undefined when it states none.
 function savingHeadline(option: { type: string; saving: string; terms: string }): string | undefined {
   const audience = savingAudience(option);
+  // "Free domain for the first year with a 12-month plan" is a free domain, not a free year.
+  if (/\bfree domain\b/i.test(option.saving)) return "Free Domain for the First Year";
   const percent = option.saving.match(/(up to\s+)?(\d+(?:\.\d+)?)\s?%/i);
   if (percent) return `${percent[1] ? "Up to " : ""}${percent[2]}% Off ${audience}`.trim();
   const credits = option.saving.match(/(up to\s+)?([$€£][\d,.]+\s?[kKmM]?)\b([^.;]*?)\bcredits?\b/i);

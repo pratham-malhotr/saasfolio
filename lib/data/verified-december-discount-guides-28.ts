@@ -250,8 +250,8 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     related: ["deleteme","surfshark","nordvpn","onepassword"],
     profile: {"isNew":true,"categorySlug":"security","pricingModel":"Freemium","description":"Optery scans data broker and people search sites for your personal data and automates opt-out requests on paid plans.","features":["Free exposure report with screenshots","Self-service removal tools","Monthly automated scans","Before and after removal reports","Family and business accounts"]},
     savings: [
-      {"type":"Team discount","saving":"Optery for Family: 20%, 25% or 30% off all plans","terms":"The rate is 20% with two paid plans, 25% with three and 30% with four or more. It applies automatically and cannot be joined with a promo code.","sourceUrl":"https://help.optery.com/en/article/getting-started-with-optery-for-family-for-family-administrators-63ddpc/"},
       {"type":"Annual billing","saving":"Save 17% with yearly billing","terms":"Core is $39, Extended is $149 and Ultimate is $249 for a year. The yearly saving also applies to family plans.","sourceUrl":"https://www.optery.com/pricing/"},
+      {"type":"Team discount","saving":"Optery for Family: 20%, 25% or 30% off all plans","terms":"The rate is 20% with two paid plans, 25% with three and 30% with four or more. It applies automatically and cannot be joined with a promo code.","sourceUrl":"https://help.optery.com/en/article/getting-started-with-optery-for-family-for-family-administrators-63ddpc/"},
       {"type":"Organization offer","saving":"20% off for military, healthcare workers, teachers and public servants","terms":"Listed on Optery's promo codes page, with immediate family included. Optery may ask for documents and can cancel a discount used in bad faith.","sourceUrl":"https://www.optery.com/optery-promo-codes/"},
       {"type":"Education offer","saving":"20% off for full-time students","terms":"For students enrolled at an accredited university, college or secondary school. The student offer is valid for 12 months from purchase, not forever.","sourceUrl":"https://www.optery.com/optery-promo-codes/"},
     ],
@@ -526,7 +526,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     related: ["creative-fabrica","storyblocks","shutterstock","icons8"],
     profile: {"isNew":true,"categorySlug":"design","pricingModel":"Paid","description":"Creative Market is a marketplace where independent creators sell fonts, graphics, templates, photos and mockups.","features":["Fonts and typefaces","Graphics and illustrations","Website and social templates","Mockups","Monthly Drop for members"]},
     savings: [
-      {"type":"Bundle discount","saving":"Members save up to 25% on every asset","terms":"The membership page gives this as the top rate. Smaller plans have a lower rate, so read the percentage on the plan you choose.","sourceUrl":"https://creativemarket.com/membership"},
+      {"type":"Organization offer","saving":"Members save up to 25% on every asset","terms":"The membership page gives this as the top rate. Smaller plans have a lower rate, so read the percentage on the plan you choose.","sourceUrl":"https://creativemarket.com/membership"},
       {"type":"Annual billing","saving":"Up to $30 off the first download for annual members","terms":"Monthly members do not get this benefit. Annual members also receive all their credits for the year at the start.","sourceUrl":"https://support.creativemarket.com/hc/en-us/articles/18898288075035-Annual-Membership-Plans"},
     ],
     options: [
@@ -641,7 +641,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     profile: {"isNew":true,"categorySlug":"hosting","pricingModel":"Paid","description":"InMotion Hosting is a US web host that offers shared, WordPress, VPS, reseller and dedicated server plans.","features":["Shared and WordPress hosting","VPS plans","Dedicated servers","NVMe storage","Data center in Amsterdam"]},
     savings: [
       {"type":"Annual billing","saving":"Shared Launch at $4.99 a month for the first term, renewing at $13.99","terms":"InMotion's pages show more than one Launch price. Read the first total and the renewal rate in your cart before you pay.","sourceUrl":"https://www.inmotionhosting.com/pricing"},
-      {"type":"Annual billing","saving":"30% off a CC-1000 dedicated server in Amsterdam on a 24-month term","terms":"Listed at $196.99 a month for the 24-month term. It then renews at $279.99 a month, so plan for the higher rate.","sourceUrl":"https://www.inmotionhosting.com/dedicated-servers/amsterdam-netherlands"},
+      {"type":"Annual billing","saving":"Lower rate on a CC-1000 dedicated server in Amsterdam for 24 months","terms":"Listed at $196.99 a month for the 24-month term. It then renews at $279.99 a month, so plan for the higher rate.","sourceUrl":"https://www.inmotionhosting.com/dedicated-servers/amsterdam-netherlands"},
     ],
     options: [
       ["Shared Launch","A small number of ordinary websites","$4.99 a month at first, renewing at $13.99 on the pricing page"],
