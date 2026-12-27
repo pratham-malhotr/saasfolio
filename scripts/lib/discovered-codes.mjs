@@ -147,6 +147,13 @@ function mentions(text, code, reach) {
     index: match.index,
   }));
 }
+const SITE_ADDRESS = /(?<![\p{L}\p{N}@._-])((?:[a-z0-9-]+\.)+(?:com|net|org|io|co|ai|app|dev))(?![\p{L}\p{N}_-])/giu;
+/** Another company's web address beside a code: "by OtherHost.com ... use coupon code X" is that company's deal. */
+function otherSite(text, brand) {
+  const own = [brand.website, brand.pricingUrl].filter(Boolean).map(bareHost);
+  return [...text.matchAll(SITE_ADDRESS)].map(match => match[1].toLowerCase().replace(/^www\./, ""))
+    .find(host => !own.some(known => known === host || known.endsWith(`.${host}`) || host.endsWith(`.${known}`)));
+}
 /** Text of the smallest page element that holds both the code and its saving. */
 function quoteElement(html, code) {
   let best = "";
@@ -192,6 +199,8 @@ export function judgeCode({ html, page = readPage(html), url, code, brand, other
   if (!saving) return no("no stated saving");
   const other = otherBrands.find(name => near.some(({ around }) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegex(name)}(?![\\p{L}\\p{N}])`, "u").test(around)));
   if (other) return no(`names another product (${other})`);
+  const site = near.map(({ around }) => otherSite(around, brand)).find(Boolean);
+  if (site) return no(`names another site (${site})`);
   const match = findCode({ ...page, url, code, brand: brand.name, evidence: "provider-page", sharedHost: brand.sharedHost, now });
   if (!match.found) return no(match.reason);
   const expiryDate = match.expirationDate || near.map(({ around }) => yearlessEnd(around, now)).filter(Boolean).sort()[0] || "";

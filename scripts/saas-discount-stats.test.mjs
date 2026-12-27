@@ -20,6 +20,8 @@ test("startup credits are counted only when stated in US dollars", () => {
   assert.equal(stats.dollarCredits("Up to $30k in free compute credits for startups"), 30000);
   assert.equal(stats.dollarCredits("Up to €100,000 in free cloud credits (Scale level)"), undefined);
   assert.equal(stats.dollarCredits("$10/mo in compute credits included"), undefined);
+  assert.equal(stats.dollarCredits("Up to $200,000 in credits, or $350,000 for AI startups"), 350000);
+  assert.equal(stats.dollarCredits("$13 a month in credits for 24 months"), undefined);
   assert.equal(stats.median([10, 30, 20]), 20);
   assert.equal(stats.median([10, 20, 30, 40]), 25);
 });
@@ -29,6 +31,10 @@ test("published statistics are consistent with the brand guides they summarise",
   const current = brandDiscounts.getIndexableDiscountBrands().filter(tool => brandDiscounts.getBrandDiscountData(tool).savingsOptions.length);
   // Only guides whose savings are currently shown on their own page are counted.
   assert.deepEqual(result.brands.map(brand => brand.slug).sort(), current.map(tool => tool.slug).sort());
+  // Every guide is either counted, awaiting re-review, or current without a counted saving.
+  const outdated = brandDiscounts.getIndexableDiscountBrands().filter(tool => !brandDiscounts.getBrandDiscountData(tool).sourceNotesCurrent);
+  assert.equal(result.awaitingReview, outdated.length);
+  assert.equal(result.brands.length + result.awaitingReview + result.withoutSaving, result.guides);
   assert.ok(result.brands.length >= 50, "enough brands for meaningful statistics");
   for (const entry of result.programs) {
     assert.equal(entry.count, result.brands.filter(brand => brand.options.some(option => option.type === entry.type)).length, entry.type);
