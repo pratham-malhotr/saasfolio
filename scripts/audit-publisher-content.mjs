@@ -86,7 +86,10 @@ const toolPage = await (await fetch(`${origin}/tools`)).text();
 const secondPage = await (await fetch(`${origin}/tools?page=2`)).text();
 const profileLinks = html => nodes(parse(html), node => node.tagName === "a" && /^\/tools\/[^/?]+$/.test(attr(node, "href") || "")).map(node => attr(node, "href"));
 assert.ok(profileLinks(toolPage).length <= 48, "Only the first 24 cards render, with title and action links");
-assert.ok(profileLinks(secondPage).some(path => !profileLinks(toolPage).includes(path)), "The second page contains different profiles before JavaScript");
+// Brands with a guide link to /discounts/, so a whole page can have no /tools/ link.
+const brandLinks = html => new Set(nodes(parse(html), node => node.tagName === "a" && /^\/(?:tools|discounts)\/[^/?#]+$/.test(attr(node, "href") || "")).map(node => attr(node, "href")));
+const firstPageBrands = brandLinks(toolPage);
+assert.ok([...brandLinks(secondPage)].filter(path => !firstPageBrands.has(path)).length >= 20, "The second page contains different brands before JavaScript");
 assert.match(secondPage, /canonical[^>]+href="https:\/\/saasfolio.tech\/tools\?page=2"/);
 
 const scripts = [];

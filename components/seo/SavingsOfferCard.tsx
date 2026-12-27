@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { OFFER_TYPES, offerValue } from "@/components/deals/OfferCard";
+import { OfferIcon } from "@/components/deals/OfferIcon";
 import { CouponCode } from "@/components/deals/CouponCode";
 import { OfferEvidenceDetails } from "@/components/deals/OfferEvidenceDetails";
 import { getOfferHref, offerActionLabel, cartTestNote } from "@/lib/offer-links";
@@ -21,12 +21,12 @@ export function SavingsOfferCard({ deal }: { deal: SaaSDeal }) {
     </div>
     <div className="flex flex-1 flex-col gap-4 px-[1.15rem] pb-1 pt-4">
       <h3><Link prefetch={false} href={deal.detailHref ?? `/deals/${deal.slug}`}>{deal.title}</Link></h3>
-      {deal.code && <CouponCode code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} />}
+      {deal.code && <CouponCode code={deal.code} toolSlug={deal.toolSlug} note={cartTestNote(deal)} feedback={false} />}
       <p className="text-sm leading-relaxed text-zinc-400">{deal.terms}</p>
-      <OfferEvidenceDetails deal={deal} />
+      <OfferEvidenceDetails deal={deal} compact />
     </div>
     <div className="market-offer-footer flex flex-wrap items-center gap-4 text-sm">
-      <a href={getOfferHref(deal)} target="_blank" rel="sponsored nofollow noopener noreferrer" className="market-button market-button-primary">{offerActionLabel(deal)} <ArrowUpRight size={16} aria-hidden="true" /></a>
+      <a href={getOfferHref(deal)} target="_blank" rel="sponsored nofollow noopener noreferrer" className="market-button market-button-primary">{offerActionLabel(deal)} <OfferIcon name="arrow-up-right" /></a>
       <Link prefetch={false} href={deal.detailHref ?? `/deals/${deal.slug}`} className="text-[#C6FF3D] underline underline-offset-4">Offer details and conditions</Link>
     </div>
   </article>;

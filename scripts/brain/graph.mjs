@@ -190,6 +190,8 @@ export function buildGraph() {
   for (const item of links) {
     const address = item.address.split(/[?#]/)[0] || "/";
     if (/^\/[^*]*\*$/.test(address) && address.split("/").length === 2 && address !== "/*") continue;
+    // A file in public/ is served at its own address, such as /offer-icons.svg.
+    if (path.posix.extname(address) && !address.includes("*") && existsSync(path.join(ROOT, "public", address))) continue;
     const targets = pages.filter(page => routeMatches(page.name.replace(/^[A-Z]+ /, ""), address));
     for (const target of targets) link(item.owner, target.id, item.request ? "requests" : "links to", item.line);
     // "/api/auth" as a cookie path or crawl rule is the start of real addresses, not a request.

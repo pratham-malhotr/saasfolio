@@ -148,7 +148,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     meta: "MindMac discount code WELCOME20 is listed for 20% off a first purchase. Compare the three Mac licenses, the renewal rule and the refund terms.",
     intro: "MindMac has a code, WELCOME20, listed for 20% off the first purchase. We have not tested it in a cart, because the checkout page showed an error during our visit. Check the total before you pay.",
     summary: "Choose the license by the number of Macs you use. Then count the cost of your own API key, because MindMac is the app and not the AI model.",
-    best: "The best MindMac discount for a new buyer is WELCOME20, listed for 20% off the first purchase. Pick the license that matches your Macs, enter the code and look for a discount line. Students should ask the vendor about a student price first.",
+    best: "The best MindMac discount for a new buyer is WELCOME20, listed for 20% off the first purchase. Pick the license that matches your Macs, enter the code and look for a discount line. All three licenses are paid once, with one year of updates. Students should ask the vendor about a student price first.",
     related: ["chatgpt", "claude-ai", "hyperwrite", "simplified-app"],
     profile: { isNew: true, categorySlug: "ai-tools", pricingModel: "Freemium", description: "MindMac is a macOS chat app that connects to AI models through your own API key or to models running locally.", features: ["Many AI providers", "Local model support", "Prompt library", "Inline mode", "Conversation folders"] },
     options: [

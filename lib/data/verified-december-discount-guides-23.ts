@@ -47,7 +47,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     meta: "Bit Social discount codes bss17, bsaltd and bsayearly, tested in our guest cart. See lifetime prices, free plan limits and an instalment trap to avoid.",
     intro: "Three Bit Social codes worked in our guest cart. The one-site lifetime license fell from $120 to $89 with bss17, and Agency Lifetime fell from $399 to $149 with bsaltd.",
     summary: "The free version shares to a Facebook page and a LinkedIn profile. Pay when you need a calendar, more networks or reposting.",
-    best: "The best Bit Social discount is bsaltd, which cut the unlimited-site Agency Lifetime license from $399 to $149 on 27 December 2026. If you run one blog, bss17 is the cheaper choice at $89, also paid once.",
+    best: "The best Bit Social discount is bsaltd, which cut the unlimited-site Agency Lifetime license from $399 to $149 on 27 December 2026. If you run one blog, bss17 is the cheaper choice at $89, also paid once with no yearly renewal.",
     related: ["social-snap", "taplio", "buffer", "smash-balloon"],
     profile: { isNew: true, categorySlug: "marketing", pricingModel: "Freemium", description: "Bit Social publishes and schedules WordPress posts and WooCommerce products to social media accounts from your own site.", features: ["WordPress auto posting", "Social media calendar", "Reshare older content", "Custom post templates", "AI caption generation"] },
     options: [
@@ -152,7 +152,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     meta: "Bit Connect discount codes BCSY45, BCSL40 and BCAL40, tested in our guest cart. See yearly and lifetime prices and what to confirm before you pay.",
     intro: "Bit Connect is sold on the Bit Apps offer page beside the company's other products. Three codes worked in our guest cart, and BCSY45 gave the lowest price, $49 instead of $89 for one site for a year.",
     summary: "Bit Connect turns a WordPress site into a community with a forum, feedback board and roadmap. Start with the free plugin, then pay for groups and polls.",
-    best: "The best Bit Connect discount for one site is BCSL40, which cut the lifetime Starter license from $149 to $89 on 27 December 2026. For several sites, BCAL40 brings the unlimited lifetime license from $249 to $149.",
+    best: "The best Bit Connect discount for one site is BCSL40, which cut the lifetime Starter license from $149 to $89 on 27 December 2026. For several sites, BCAL40 brings the unlimited lifetime license from $249 to $149. Neither has a yearly renewal.",
     related: ["bit-integrations", "bit-crm", "smash-balloon", "gamipress"],
     profile: { isNew: true, categorySlug: "marketing", pricingModel: "Freemium", description: "Bit Connect builds discussion forums, customer communities, feedback portals and public roadmaps on a WordPress site.", features: ["Front-end community portal", "Threaded discussions", "Upvotes and feature requests", "Public roadmap", "Groups and polls in Pro"] },
     options: [
@@ -186,7 +186,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     meta: "Five OneTap discount codes tested in our guest cart, from $69 for one site to $599 for unlimited sites. See which licenses renew and which do not.",
     intro: "OneTap uses a different code for every license size. In our guest cart the one-site plan fell from $129 to $69 with 2253F1E4D3, and the other four codes worked too.",
     summary: "Plans for 1 and 3 sites include one year of updates. Agency plans for 5 sites or more are paid once and include lifetime updates.",
-    best: "The best OneTap discount for one site is 2253F1E4D3, which cut the license from $129 to $69 on 27 December 2026. With several sites, look at 48113139C8, which brings the 5-site lifetime license from $259 to $199.",
+    best: "The best OneTap discount for one site is 2253F1E4D3, which cut the license from $129 to $69 on 27 December 2026. With several sites, look at 48113139C8, which brings the 5-site lifetime license from $259 to $199 with no yearly renewal.",
     related: ["really-simple-ssl", "wpcode", "seedprod", "perfmatters"],
     profile: { isNew: true, categorySlug: "dev-tools", pricingModel: "Freemium", description: "OneTap adds an accessibility toolbar to WordPress sites, with display modules, ready profiles and a statement generator.", features: ["24 accessibility modules", "5 ready-made profiles", "Accessibility statement generator", "40+ languages", "Keyboard navigation"] },
     options: [
@@ -323,7 +323,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     meta: "Domain For Sale discount codes for the WordPress plugin. See six cart totals, what Pro adds for auctions and Escrow.com, and when free is enough.",
     intro: "Domain For Sale is a WordPress plugin for selling your own domain names. Its code 26MEGA50LT lowered the one-site lifetime license from $149 to $74.50 in our guest cart.",
     summary: "The free version handles fixed prices and offers. Buy Pro when you have a real use for auctions or Escrow.com checkout.",
-    best: "The best Domain For Sale discount for a private portfolio is 26MEGA50LT, because one website can list many domains. The lifetime license fell from $149 to $74.50 in our guest cart on 27 December 2026. The largest cut, 26MEGA70LT, is for unlimited websites.",
+    best: "The best Domain For Sale discount for a private portfolio is 26MEGA50LT, because one website can list many domains. The lifetime license fell from $149 to $74.50 in our guest cart on 27 December 2026. The largest cut, 26MEGA70LT, is for unlimited websites. A lifetime license has no yearly renewal.",
     related: ["namecheap", "seedprod", "wpforms", "hostinger"],
     profile: { isNew: true, categorySlug: "marketing", pricingModel: "Freemium", description: "Domain For Sale is a WordPress plugin for listing domain names with fixed prices, offers, auctions and Escrow.com checkout.", features: ["Fixed-price listings", "Offer forms", "Domain auctions in Pro", "Escrow.com checkout in Pro", "CSV export of offers"] },
     options: [
