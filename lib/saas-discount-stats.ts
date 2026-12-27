@@ -28,12 +28,14 @@ export function annualDiscountPercent(saving: string): number | undefined {
   return months > 0 && months < 12 ? Math.round(months / 12 * 1000) / 10 : undefined;
 }
 
-/** Startup or cloud credits stated in US dollars ("Up to $200,000 in credits", "$30k credits"). */
+/** The largest startup or cloud credit a saving states in US dollars ("Up to $200,000 in credits, or $350,000 for AI startups" = 350,000). */
 export function dollarCredits(saving: string): number | undefined {
-  const match = saving.match(/\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k|m|million)?\b[^.]*\bcredits?\b/i);
-  if (!match) return undefined;
-  const unit = match[2]?.toLowerCase();
-  const value = Number(match[1].replace(/,/g, "")) * (unit === "k" ? 1_000 : unit === "m" || unit === "million" ? 1_000_000 : 1);
+  if (!/\$\s?\d[^.]*\bcredits?\b/i.test(saving)) return undefined;
+  const amounts = [...saving.matchAll(/\$\s?(\d[\d,]*(?:\.\d+)?)\s?(k|m|million)?\b/gi)].map(match => {
+    const unit = match[2]?.toLowerCase();
+    return Number(match[1].replace(/,/g, "")) * (unit === "k" ? 1_000 : unit ? 1_000_000 : 1);
+  });
+  const value = Math.max(...amounts);
   return Number.isFinite(value) && value >= 1_000 ? value : undefined;
 }
 
@@ -63,6 +65,11 @@ export function getSaasDiscountStats() {
     return [{ slug: tool.slug, name: tool.name, categorySlug: tool.categorySlug, category: tool.category, reviewedAt: data.evidenceAt || data.guide?.reviewedAt, options: data.savingsOptions, annualPercent: annual.length ? Math.max(...annual) : undefined }];
   }).sort((a, b) => a.name.localeCompare(b.name, "en"));
 
+  // Guides left out of the brand count, split by reason: an outdated source
+  // review, or a current review that records no published saving of these kinds
+  // (for example a brand whose only offer is a coupon code).
+  const awaitingReview = guides.filter(tool => !getBrandDiscountData(tool).sourceNotesCurrent).length;
+
   const withType = (type: ProgramType) => brands.filter(brand => brand.options.some(option => option.type === type));
   const programs = PROGRAM_TYPES.map(type => ({ type, brands: withType(type) })).map(entry => ({ ...entry, count: entry.brands.length, share: share(entry.brands.length, brands.length) }));
   const annualBrands = brands.filter((brand): brand is DiscountStatsBrand & { annualPercent: number } => brand.annualPercent !== undefined);
@@ -87,6 +94,8 @@ export function getSaasDiscountStats() {
 
   return {
     guides: guides.length,
+    awaitingReview,
+    withoutSaving: guides.length - brands.length - awaitingReview,
     brands,
     programs,
     annual: { count: annualBrands.length, share: share(withType("Annual billing").length, brands.length), median: median(annualValues), mean: annualValues.length ? Math.round(annualValues.reduce((sum, value) => sum + value, 0) / annualValues.length * 10) / 10 : undefined, lowest: annualValues.length ? Math.min(...annualValues) : undefined, highest: annualValues.length ? Math.max(...annualValues) : undefined, bands, top: [...annualBrands].sort((a, b) => b.annualPercent - a.annualPercent || a.name.localeCompare(b.name)).slice(0, 10) },

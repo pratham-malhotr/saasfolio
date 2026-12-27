@@ -45,6 +45,9 @@ test("pages about the product's own coupon feature are rejected", () => {
 
 test("codes for other products, seasonal and finished codes are rejected", () => {
   assert.equal(scan("Use code PARTNER20 for 20% off Bluehost hosting.", { otherBrands: ["Bluehost"] }).codes.length, 0);
+  // A partner's deal on the brand's own page, from a company outside our catalog.
+  assert.equal(scan('Hosting by RoseHosting.com with free migration. Use coupon code "ACMEMAIL10" to get a recurring 10% discount on all VPS plans.').codes.length, 0);
+  assert.equal(scan("Use code ACME20 for 20% off any plan at www.acmemail.com or app.acmemail.com. Built with Node.js.").codes.length, 1);
   for (const body of ["Christmas sale: use code ACME30 for 30% off.", "Use code BFCM30 for 30% off.", "Use code EOY26 for 30% off.", "Use code ACME2025 for 30% off.",
     "Use code ACME30 for 30% off. This offer has expired.", "Use code ACME30 for 30% off. Ends December 1, 2026.", "Use code ACME30 for 30% off. Ends Dec 1."]) assert.equal(scan(body).codes.length, 0, body);
   assert.equal(scan("Use code ACME30 for 30% off. Ends Jan 5.").codes[0].expiryDate, "2027-01-05");
