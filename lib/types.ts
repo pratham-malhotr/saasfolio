@@ -29,7 +29,7 @@ export interface SaaSDeal {
   id: string;
   title: string;
   slug: string;
-  /** Server-resolved canonical location (guide section or own page); set by getPublishedOffers. */
+  /** Server-resolved page a visitor opens for this offer (brand guide or own page); set by getPublishedOffers. */
   detailHref?: string;
   toolName: string;
   toolSlug: string;

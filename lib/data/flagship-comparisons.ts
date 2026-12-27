@@ -1,4 +1,4 @@
-import { guideCovers } from "@/lib/data/guide-photography";
+import { guideCover } from "@/lib/data/guide-photography";
 import type { DetailedArticle } from "./articles-data";
 
 /*
@@ -37,7 +37,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["zapier"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["zapier-vs-make-vs-n8n"],
+    coverImage: guideCover("zapier-vs-make-vs-n8n-pricing"),
     sections: [
       {
         id: "quick-answer",
@@ -136,7 +136,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["asana", "monday", "clickup"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["asana-vs-monday-vs-clickup"],
+    coverImage: guideCover("asana-vs-monday-vs-clickup-pricing"),
     sections: [
       {
         id: "quick-answer",
@@ -229,7 +229,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["intercom"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["intercom-vs-zendesk-startups"],
+    coverImage: guideCover("intercom-early-stage-vs-zendesk-for-startups"),
     sections: [
       {
         id: "quick-answer",
@@ -318,7 +318,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["smartlead", "snov-io"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["smartlead-vs-snov-io"],
+    coverImage: guideCover("smartlead-vs-snov-io"),
     sections: [
       {
         id: "quick-answer",
@@ -400,7 +400,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["cal-com"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["cal-com-vs-calendly"],
+    coverImage: guideCover("cal-com-vs-calendly"),
     sections: [
       {
         id: "quick-answer",
@@ -482,7 +482,7 @@ const guides: FlagshipGuide[] = [
     brandSlugs: ["beehiiv", "convertkit"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["beehiiv-vs-kit-vs-substack"],
+    coverImage: guideCover("beehiiv-vs-kit-vs-substack"),
     sections: [
       {
         id: "quick-answer",

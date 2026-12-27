@@ -39,12 +39,13 @@ export default function SaasDiscountStatisticsPage() {
   const program = (type: string) => stats.programs.find(entry => entry.type === type)!;
   const startup = program("Organization offer"), nonprofit = program("Nonprofit discount"), education = program("Education offer");
   const updated = stats.reviewWindow?.to;
+  const largest = stats.credits.filter(entry => entry.amount === stats.credits[0].amount).map(entry => entry.brand.name);
   const findings = [
     `${stats.annual.share}% of the ${total} brands with a current verified saving discount annual billing. Where the discount is stated as a number (${stats.annual.count} brands), the median is ${percent(stats.annual.median)} and the range runs from ${percent(stats.annual.lowest)} to ${percent(stats.annual.highest)}.`,
     `"Two months free" (16.7%) and 20% are the most common annual offers: ${stats.annual.bands[1].share + stats.annual.bands[2].share}% of numeric annual discounts fall between 15% and 24%.`,
     `${startup.share}% run a startup, open-source or organization program, ${nonprofit.share}% publish a nonprofit discount and ${education.share}% an education offer.`,
     `${stats.multiProgram.share}% offer more than one kind of saving, so the cheapest route depends on who is buying, not only on the plan.`,
-    ...(stats.credits[0] ? [`The largest published startup credit offer is ${stats.credits[0].brand.name}'s ${dollars(stats.credits[0].amount)}; ${stats.credits.filter(entry => entry.amount >= 100_000).length} programs offer $100,000 or more in credits.`] : []),
+    ...(stats.credits[0] ? [`The largest published startup credit ${largest.length > 1 ? "offers are" : "offer is"} up to ${dollars(stats.credits[0].amount)}, from ${largest.join(" and ")}; ${stats.credits.filter(entry => entry.amount >= 100_000).length} programs offer $100,000 or more in credits.`] : []),
   ];
   const faqs = [
     { question: "What is the average SaaS discount for paying annually?", answer: `Across ${stats.annual.count} SaaS brands that state their annual-billing discount as a number, the median is ${percent(stats.annual.median)} and the mean ${percent(stats.annual.mean)}, ranging from ${percent(stats.annual.lowest)} to ${percent(stats.annual.highest)}. "Two months free" equals about 16.7%.` },
@@ -142,7 +143,7 @@ export default function SaasDiscountStatisticsPage() {
         <h2 className="font-display text-2xl font-bold text-white">Methodology and limitations</h2>
         <ul className="list-disc space-y-3 pl-5 text-sm leading-relaxed text-zinc-400">
           <li><strong className="text-zinc-200">Sources.</strong> Each saving comes from the provider&apos;s own pricing, startup, education, nonprofit or help page, cited on its <Link href="/discounts" className="text-[#C6FF3D] underline">SaaSFolio guide</Link>. Coupon aggregators, affiliate posts and reviews are not used.</li>
-          <li><strong className="text-zinc-200">Freshness.</strong> A brand is included only while its source review is under 30 days old; an automated check re-reads the official pages twice a day. {stats.guides - total} of {stats.guides} guides are currently awaiting re-review and are excluded.</li>
+          <li><strong className="text-zinc-200">Freshness.</strong> A brand is included only while its source review is under 30 days old; an automated check re-reads the official pages twice a day. {stats.awaitingReview} of our {stats.guides} guides are currently awaiting re-review and are excluded. Another {stats.withoutSaving} are current but list no saving of the kinds counted here, for example brands whose only offer is a coupon code.</li>
           <li><strong className="text-zinc-200">What counts.</strong> Seasonal sales, unpublished sales-negotiated discounts and coupon codes without an official source are excluded. Free plans and trials are not counted as discounts.</li>
           <li><strong className="text-zinc-200">Sample.</strong> The brands are those SaaSFolio covers with a guide, weighted toward developer, productivity, marketing and design software. They are not a random sample of all SaaS companies.</li>
           <li><strong className="text-zinc-200">Not tested at checkout.</strong> Figures are what providers publish. Eligibility and approval are decided by each provider. See the <Link href="/editorial-policy" className="text-[#C6FF3D] underline">editorial policy</Link>.</li>

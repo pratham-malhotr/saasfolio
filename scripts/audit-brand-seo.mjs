@@ -186,7 +186,7 @@ for (const tool of brands) {
   assert.ok(article.citation.every(url => links(document).includes(url)), `${path}: article citations are visible`);
   assert.equal(article.author["@id"], `${canonicalOrigin}/authors/pratham-malhotra#person`, `${path}: attributed to the named editor`);
   assert.ok(schemas.some(node => node["@type"] === "Person" && node["@id"] === article.author["@id"]), `${path}: the editor entity is described on the page`);
-  // Each offer is a section of the guide; its former page permanently redirects to that section.
+  // Each offer is a section of the guide; its former page permanently redirects to the top of the guide.
   const listed = schemas.find(node => node["@type"] === "ItemList" && node["@id"] === `${canonicalOrigin}${path}#current-offers`);
   for (const offer of expected.offers) {
     const id = `offer-${offer.slug}`;
@@ -195,7 +195,7 @@ for (const tool of brands) {
     const response = await fetch(`${origin}/deals/${offer.slug}`, { redirect: "manual", signal: AbortSignal.timeout(30000) });
     assert.equal(response.status, 308, `/deals/${offer.slug}: permanently consolidated into the guide`);
     const location = new URL(response.headers.get("location"), origin);
-    assert.equal(`${location.pathname}${location.hash}`, `${path}#${id}`, `/deals/${offer.slug}: redirects to its guide section`);
+    assert.equal(`${location.pathname}${location.hash}`, path, `/deals/${offer.slug}: redirects to the top of its guide`);
   }
   const profileResponse = await fetch(`${origin}/tools/${slug}`, { redirect: "manual", signal: AbortSignal.timeout(30000) });
   assert.equal(profileResponse.status, 308, `${path}: duplicate software profile permanently consolidated`);

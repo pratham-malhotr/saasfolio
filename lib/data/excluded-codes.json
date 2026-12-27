@@ -1,3 +1,4 @@
 [
-  { "toolSlug": "seedprod", "code": "SAVE50", "reason": "A guest-cart test on 2026-12-25 showed a higher total with this code than with the automatic offer." }
+  { "toolSlug": "seedprod", "code": "SAVE50", "reason": "A guest-cart test on 2026-12-25 showed a higher total with this code than with the automatic offer." },
+  { "toolSlug": "mainwp", "code": "MAINWP", "reason": "A RoseHosting web-hosting code listed on MainWP's partner page (checked 2026-12-27); it is not a discount on MainWP." }
 ]

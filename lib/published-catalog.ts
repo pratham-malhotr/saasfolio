@@ -8,7 +8,7 @@ import type { PublicSearchCatalog } from "@/lib/search-catalog-types";
 import { editorialGuideIssues } from "@/lib/editorial-quality.mjs";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 import { MANAGED_BRANDS } from "@/lib/data/managed-content";
-import { brandGuideHref, offerHref } from "@/lib/canonical-pages";
+import { brandGuideHref, offerPageHref } from "@/lib/canonical-pages";
 
 // Publication is an editorial decision, independent of word count, commissions
 // and the existence of a generated record or an automatically fetched offer.
@@ -45,7 +45,7 @@ export function getPublishedTools(): DetailedTool[] {
 
 export function getPublishedOffers(deals: SaaSDeal[] = getAllDeals()): SaaSDeal[] {
   return deals.filter(deal => deal.dealType !== "pricing" && hasPublishedToolProfile(deal.toolSlug))
-    .map(deal => ({ ...deal, detailHref: offerHref(deal) }));
+    .map(deal => ({ ...deal, detailHref: offerPageHref(deal) }));
 }
 
 export function getPublicSearchCatalog(): PublicSearchCatalog {
