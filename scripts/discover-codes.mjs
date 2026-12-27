@@ -177,7 +177,9 @@ async function save() {
   await replace("offer-snapshot.json", `${JSON.stringify(snapshot, null, 2)}\n`);
   return offers.length;
 }
-const total = dryRun || !results.size ? initial.offers.length : await locked(save);
+// A code excluded since the last scan goes now, even when no brand is due.
+const outdated = eligibleDefinitions(initial.offers, rules).length < initial.offers.length;
+const total = dryRun || !results.size && !outdated ? initial.offers.length : await locked(save);
 const count = result => [...results.values()].filter(item => item.result === result).length;
 console.log(JSON.stringify({ scanned: results.size, due: queue.length, ok: count("ok"), blocked: count("blocked"), error: count("error"),
   confirmed: [...results.values()].reduce((sum, item) => sum + item.found.length, 0), discoveredOffers: total, seconds: Math.round((Date.now() - started) / 1000), dryRun }));
