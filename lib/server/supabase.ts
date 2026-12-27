@@ -143,6 +143,9 @@ function trustedAddress(request: Request) {
   return (trusted ? request.headers.get(header)?.split(",")[0].trim().slice(0, 64) : undefined) || undefined;
 }
 
+/** A visitor's trusted address for in-memory limits, or undefined when visitors cannot be told apart. */
+export const visitorKey = (request: Request) => trustedAddress(request);
+
 /** False when every visitor shares one bucket, so a strict per-visitor limit would block everyone. */
 export function canTellVisitorsApart(request: Request) { return Boolean(trustedAddress(request)); }
 

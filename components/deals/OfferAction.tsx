@@ -4,9 +4,9 @@ import type { ReactNode } from "react";
 import type { SaaSDeal } from "@/lib/types";
 import { getOfferHref, offerActionLabel } from "@/lib/offer-links";
 
-export function OfferAction({ deal, onReveal, className, icon }: {
-  deal: SaaSDeal;
-  onReveal?: (deal: SaaSDeal) => void;
+export function OfferAction<T extends Pick<SaaSDeal, "slug" | "code" | "dealType" | "toolName">>({ deal, onReveal, className, icon }: {
+  deal: T;
+  onReveal?: (deal: T) => void;
   className?: string;
   icon?: ReactNode;
 }) {

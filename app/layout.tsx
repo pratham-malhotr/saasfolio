@@ -10,6 +10,7 @@ import "./shell.css";
 import { SmoothScroll } from "@/components/animations/SmoothScroll";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/navigation/Footer";
+import { ChatLauncher } from "@/components/chat/ChatLauncher";
 import { ConsentAnalytics } from "@/components/privacy/ConsentAnalytics";
 import { authConfigured } from "@/lib/server/supabase";
 import { getCatalogCategories } from "@/lib/categories";
@@ -86,6 +87,7 @@ export default function RootLayout({
             <Footer />
           </div>
         </SmoothScroll>
+        <ChatLauncher />
       </body>
     </html>
   );

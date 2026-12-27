@@ -61,7 +61,7 @@ export const SAVINGS_COLLECTIONS: SavingsCollection[] = [
     heading: "Startup software deals, discounts & credits",
     answer: "Startup software benefits usually require approval rather than a universal coupon. Compare temporary plan access, service credits and subscription discounts separately, then budget for the first invoice after the benefit. Funding, company age, partner affiliation and previous paid use can change eligibility.",
     intro: "Build a shortlist around software your team actually needs. A large credit balance is useful only if it covers the workload you would otherwise pay for; a free period can create a much larger renewal commitment. The program directory below links official application routes and the matching brand buying guides.",
-    updatedAt: "2026-10-28",
+    updatedAt: "2026-12-27",
     programs: [
       { brandSlug: "notion", name: "Notion for Startups", sourceUrl: "https://www.notion.com/startups", audience: "Startups seeking workspace access through an approved application", check: "Confirm the approved Business-plan period, existing-workspace restrictions and paid renewal for your team." },
       { brandSlug: "hubspot", name: "HubSpot for Startups", sourceUrl: "https://www.hubspot.com/startups", audience: "Startups qualifying through the provider’s funding and partner routes", check: "Compare your eligible program tier, the products covered and the cost as introductory benefits change." },
@@ -96,7 +96,7 @@ export const SAVINGS_COLLECTIONS: SavingsCollection[] = [
     heading: "Student software discounts & education offers",
     answer: "Student software savings can be an individual education account, an institution-provided license or an application-based benefit. Check which route you qualify for, which applications it includes and when eligibility must be renewed. A school email address alone does not guarantee every provider’s education offer.",
     intro: "Start with your school’s existing software access before buying another subscription. An individual education benefit and a campus-managed license can have different storage, collaboration and account-ownership rules. The links below lead to official education programs and the relevant brand terms, rather than guessed student promo codes.",
-    updatedAt: "2026-10-28",
+    updatedAt: "2026-12-27",
     programs: [
       { brandSlug: "github", name: "GitHub Student Developer Pack", sourceUrl: "https://education.github.com/pack", audience: "Students verified through GitHub Education", check: "Inspect each partner benefit separately: activation requirements and duration can differ across the pack." },
       { brandSlug: "figma", name: "Figma for Education", sourceUrl: "https://www.figma.com/education/", audience: "Verified students and educators using the education route", check: "Check the current education workspace, product coverage and any restrictions on the work you plan to do." },
@@ -130,7 +130,7 @@ export const SAVINGS_COLLECTIONS: SavingsCollection[] = [
     heading: "Nonprofit software discounts & SaaS programs",
     answer: "A nonprofit software program normally approves an organization and a specific product or workspace. Compare the provider’s eligibility rules, included users and activation process before counting a saving. Nonprofit status in one country or approval for one vendor does not automatically qualify every account elsewhere.",
     intro: "Choose software around the work your staff and volunteers need to do. A free base allocation, a reduced additional seat and a paid-plan discount solve different budgeting problems. The official application routes below help you check the organization requirements before migrating a team or purchasing an access membership.",
-    updatedAt: "2026-10-28",
+    updatedAt: "2026-12-27",
     programs: [
       { brandSlug: "google-workspace", name: "Google Workspace for Nonprofits", sourceUrl: "https://www.google.com/nonprofits/offerings/workspace/", audience: "Organizations qualifying for Google for Nonprofits in an eligible country", check: "Confirm organization approval, domain activation and the Workspace edition you need; other Google benefits have their own rules." },
       { brandSlug: "asana", name: "Asana for Nonprofits", sourceUrl: "https://asana.com/industry/nonprofit", audience: "Eligible organizations applying for Asana’s nonprofit plan offer", check: "Check the supported plan, organization validation and how the discount is applied to the billed workspace." },

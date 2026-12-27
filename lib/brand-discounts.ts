@@ -160,6 +160,8 @@ const titleCase = (text: string) => text.replace(/\b([a-z])/g, letter => letter.
 // The headline figure of one reviewed saving, or undefined when it states none.
 function savingHeadline(option: { type: string; saving: string; terms: string }): string | undefined {
   const audience = savingAudience(option);
+  // "Free domain for the first year with a 12-month plan" is a free domain, not a free year.
+  if (/\bfree domain\b/i.test(option.saving)) return "Free Domain for the First Year";
   const percent = option.saving.match(/(up to\s+)?(\d+(?:\.\d+)?)\s?%/i);
   if (percent) return `${percent[1] ? "Up to " : ""}${percent[2]}% Off ${audience}`.trim();
   const credits = option.saving.match(/(up to\s+)?([$€£][\d,.]+\s?[kKmM]?)\b([^.;]*?)\bcredits?\b/i);
@@ -267,6 +269,14 @@ export function brandSearchTitle(tool: DetailedTool, catalogDeals = getAllDeals(
   ].filter((title): title is string => Boolean(title));
   // Leave room for " | SaaSFolio" inside a typical result-title width.
   return candidates.find(title => title.length <= 62) || candidates.at(-1)!;
+}
+
+/** The year a reader is buying for, taken from the last real check. Evidence confirmed in the
+ *  final two weeks of December answers next year's question; older evidence claims no year. */
+export function discountYear(modifiedAt?: string, now = Date.now()): number | undefined {
+  const checked = modifiedAt ? Date.parse(modifiedAt) : NaN;
+  if (!Number.isFinite(checked) || checked > now + 86400000 || now - checked > 30 * 86400000) return undefined;
+  return new Date(checked + 14 * 86400000).getUTCFullYear();
 }
 
 /** "SAVE50 (50% off, cart-tested), INTROPRO (up to 40% off)": codes by name, so an answer can be read or quoted alone. */

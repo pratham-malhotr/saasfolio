@@ -39,7 +39,7 @@ export default async function DealsPage({ searchParams }: { searchParams: Promis
       ).sort((a, b) => b.revealsCount - a.revealsCount).map((deal) => ({ name: deal.title, path: offerHref(deal) })))} />}
       <DealsExplorer
         key={JSON.stringify([category, type, query])}
-        initialDeals={allDeals}
+        initialDeals={allDeals.map(deal => ({ ...deal, evidence: undefined, sourceKey: undefined, updatedAt: undefined, destinationUrl: undefined }))}
         initialCategory={category}
         initialType={type}
         initialQuery={query}

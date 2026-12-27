@@ -17,14 +17,23 @@ function recordedDate(value?: string) {
 
 // Plain markup can render in server cards and client dialogs. A source check
 // records an observation; it does not establish successful coupon redemption.
-export function OfferEvidenceDetails({ deal }: { deal: OfferEvidence }) {
+export function OfferEvidenceDetails({ deal, compact = false }: { deal: OfferEvidence; /** One line, for lists with hundreds of cards. */ compact?: boolean }) {
   const sourceUrl = publicHttpsUrl(deal.sourceUrl);
   const checked = recordedDate(deal.checkedAt);
   const expiry = recordedDate(deal.expiryDate);
   const sourceLabel = deal.sourceKind === "vendor" ? "Provider source" : deal.sourceKind === "coupon-site" ? "Coupon publisher" : "Recorded source";
 
+  const status = offerStatus({ ...deal, checkedAt: checked ? deal.checkedAt : undefined });
+
+  if (compact) return <p data-offer-evidence={deal.slug} className="text-xs text-zinc-400">
+    {`${status}. `}
+    {sourceUrl && <a href={sourceUrl} target="_blank" rel="nofollow noopener noreferrer" className="break-all underline">{`${sourceLabel}: ${new URL(sourceUrl).hostname}`}</a>}
+    {checked && <>{", checked "}<time dateTime={checked.label}>{checked.label}</time></>}
+    {expiry && <>{", expires "}<time dateTime={expiry.label}>{expiry.label}</time></>}
+  </p>;
+
   return <div data-offer-evidence={deal.slug} className="space-y-3 text-xs leading-relaxed text-zinc-400">
-    <p>{offerStatus({ ...deal, checkedAt: checked ? deal.checkedAt : undefined })}.</p>
+    <p>{status}.</p>
     {(sourceUrl || checked || expiry) && <dl className="space-y-2 rounded-xl border border-white/10 bg-black/30 p-4">
       {sourceUrl && <div className="space-y-1">
         <dt className="text-zinc-500">Source</dt>
