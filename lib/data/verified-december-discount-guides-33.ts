@@ -744,9 +744,9 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     slug: "lovo-ai", name: "LOVO AI", url: "https://lovo.ai/pricing",
     searchTitle: "LOVO AI Discount: Pro for the Price of Basic",
     meta: "LOVO AI discount guide: yearly Pro and Basic are both listed at $288 for the first year, plus voice hour limits, trial rules and refunds.",
-    intro: "LOVO AI turns text into speech and includes a video editor called Genny. The paid plans differ mostly by voice hours per month. The yearly discount is for the first year.",
+    intro: "LOVO AI turns text into speech and includes a video editor called Genny. The paid plans differ mostly by voice hours per month. The yearly discount is for the first year. On 27 December 2026 the LOVO website did not open and showed a \"Deployment Paused\" message, so do not pay until it is back.",
     summary: "Count the hours of finished voice you make each month. In the first year, Pro on yearly billing gives more than Basic for the same listed price.",
-    best: "The best LOVO AI discount is Pro on yearly billing, listed at $24 a month or $288 for the first year. Basic is listed at the same price, but it has 2 voice hours a month while Pro has 5. The page calls this a first-year discount and shows a crossed-out $48 for Pro. Check the renewal price before the second year begins.",
+    best: "The best LOVO AI discount, once the vendor's website is back online, is Pro on yearly billing, listed at $24 a month or $288 for the first year. Basic is listed at the same price, but it has 2 voice hours a month while Pro has 5. The page calls this a first-year discount and shows a crossed-out $48 for Pro. Check the renewal price before the second year begins.",
     related: ["elevenlabs","murf-ai","wondercraft","descript"],
     profile: {"isNew":false,"categorySlug":"ai-tools","pricingModel":"Freemium","description":"LOVO AI is a text to speech tool with a large voice library and a built-in video editor named Genny.","features":["500+ AI voices","Genny video editor","Commercial rights on paid plans","14-day Pro trial without a card","Team tools on Pro+"]},
     savings: [
@@ -768,7 +768,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     ],
     redeem: ["Start the 14-day Pro trial and test one short script in your own language.","Estimate how many hours of voice you need each month.","Choose yearly Pro over yearly Basic while both show the same $288 total.","Ask for the second-year price, then cancel in the Subscription tab before renewal if it is too high."],
     eligibility: [["Free trial","14 days of Pro, with no payment or card details."],["Yearly discount","First year, on the plans marked in the pricing page."],["Commercial rights","Included with Basic, Pro, Pro+ and Enterprise."],["Refund","Not given once 24 hours have passed after payment."]],
-    troubleshooting: [["The download button does not work","Downloads are blocked during the free trial. Share the project link for feedback, or move to a paid plan when the project is ready."],["Voice hours run out early","Generate only final text. Compare 5 hours on Pro with 20 hours on Pro+ before you upgrade."]],
+    troubleshooting: [["The LOVO website does not open","It was offline when we checked on 27 December 2026. Wait until it returns, and ask support about your account before you pay for a year."],["The download button does not work","Downloads are blocked during the free trial. Share the project link for feedback, or move to a paid plan when the project is ready."],["Voice hours run out early","Generate only final text. Compare 5 hours on Pro with 20 hours on Pro+ before you upgrade."]],
     notes: ["The pricing page (reviewed 2026-12-27) lists Basic and Pro at $24 per user a month, billed as $288 a year.","On 2026-12-27, Pro+ was listed at $75 per user a month, billed as $900 a year, with a crossed-out $149."],
     faqs: [
       ["Is there a LOVO AI coupon code?","We found no working public code to list on 27 December 2026. The saving to use is yearly billing, which LOVO advertises as up to 50% off in the first year. Pro is then $288 for the year."],
