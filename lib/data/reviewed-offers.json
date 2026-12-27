@@ -6443,5 +6443,191 @@
       "Use coupon code 10PERCENTOFF"
     ],
     "terms": "Printed on ThemeSelection's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "webinarkit-wkhome-code",
+    "toolSlug": "webinarkit",
+    "title": "WebinarKit: 30% off code",
+    "dealType": "coupon",
+    "code": "WKHOME",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://getwebinarkit.com/",
+    "destinationUrl": "https://getwebinarkit.com/",
+    "evidence": [
+      "WebinarKit",
+      "WKHOME"
+    ],
+    "terms": "Published on WebinarKit's homepage, which describes the saving as lasting for life. We tested it in a guest cart on the yearly plan, where it saved 30%. The plan starts with a 7-day trial for $1. The banner has a countdown, so the code may end.",
+    "linkEvidence": "coupon=WKHOME",
+    "linkHost": "mkeymarketing.thrivecart.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "WebinarKit, annual",
+      "before": "$297.00",
+      "after": "$207.90",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "webinarkit-wklive-code",
+    "toolSlug": "webinarkit",
+    "title": "WebinarKit Live: 30% off code",
+    "dealType": "coupon",
+    "code": "WKLIVE",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://getwebinarkit.com/live/",
+    "destinationUrl": "https://getwebinarkit.com/live/",
+    "evidence": [
+      "WebinarKit",
+      "30% off coupon"
+    ],
+    "terms": "Used in WebinarKit's own purchase link for WebinarKit Live. We tested it in a guest cart on Live Starter, where it saved 30% on the monthly price after the $1 trial. A sale countdown was showing, so the code may end.",
+    "linkEvidence": "coupon=WKLIVE",
+    "linkHost": "checkout.webinarkit.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Live Starter, monthly",
+      "before": "$67.00",
+      "after": "$46.90",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "link-whisper-off25-code",
+    "toolSlug": "link-whisper",
+    "title": "Link Whisper: 25% off code",
+    "dealType": "coupon",
+    "code": "OFF25",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://linkwhisper.com/pricing-lp2/",
+    "destinationUrl": "https://linkwhisper.com/pricing-lp2/",
+    "evidence": [
+      "Coupon Code - OFF25",
+      "Save 25%"
+    ],
+    "terms": "Published on Link Whisper's own offer page as 25% off with double AI credits. We tested it in a guest cart on the yearly Starter plan, shown in Indian rupees. Check the renewal price before you pay.",
+    "linkEvidence": "discount=OFF25",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "₹6,999.00",
+      "after": "₹4,661.88",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "getgenie-ai-get20-code",
+    "toolSlug": "getgenie-ai",
+    "title": "GetGenie AI: 20% off code",
+    "dealType": "coupon",
+    "code": "GET20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://getgenie.ai/coupon-code/",
+    "destinationUrl": "https://getgenie.ai/pricing/",
+    "evidence": [
+      "GET20",
+      "20% OFF"
+    ],
+    "terms": "Published on GetGenie's own coupon page for any plan, all year. We tested it in a guest cart on the monthly Writer plan, where it saved 20%. Compare it with yearly billing, which can cost less.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Writer, monthly",
+      "before": "$19.00",
+      "after": "$15.20"
+    }
+  },
+  {
+    "slug": "pretty-links-welcome-code",
+    "toolSlug": "pretty-links",
+    "title": "Pretty Links: 60% off code",
+    "dealType": "coupon",
+    "code": "WELCOME",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://prettylinks.com/pretty-links-coupon-code/",
+    "destinationUrl": "https://prettylinks.com/pricing/",
+    "evidence": [
+      "Use code WELCOME",
+      "50% off"
+    ],
+    "terms": "Published on Pretty Links's own coupon page as 50% off. The cart applied it at 60% when we tested the Beginner plan. It covers the first year only, and renewals are at the full price.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Beginner, annual",
+      "before": "$249.00",
+      "after": "$99.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "thirstyaffiliates-welcome-code",
+    "toolSlug": "thirstyaffiliates",
+    "title": "ThirstyAffiliates: 60% off code",
+    "dealType": "coupon",
+    "code": "WELCOME",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://thirstyaffiliates.com/thirstyaffiliates-coupon-code/",
+    "destinationUrl": "https://thirstyaffiliates.com/pricing/",
+    "evidence": [
+      "Use code WELCOME",
+      "50% off"
+    ],
+    "terms": "Published on ThirstyAffiliates's own coupon page as 50% off. The cart applied it at 60% when we tested the Basic plan. It covers the first year only, and renewals are at the full price.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Basic, annual",
+      "before": "$249.00",
+      "after": "$99.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "purevpn-pure10-code",
+    "toolSlug": "purevpn",
+    "title": "PureVPN monthly plans: 10% off code",
+    "dealType": "coupon",
+    "code": "PURE10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.purevpn.com/vpn-deals/coupons",
+    "destinationUrl": "https://www.purevpn.com/order",
+    "evidence": [
+      "PURE10",
+      "10% off"
+    ],
+    "terms": "Published on PureVPN's own coupon page for monthly plans. We tested it in a guest cart on monthly Plus, where it saved 10%. Longer plans cost less per month and did not accept a code.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, monthly",
+      "before": "$17.95",
+      "after": "$16.15"
+    }
+  },
+  {
+    "slug": "updf-enarticle-code",
+    "toolSlug": "updf",
+    "title": "UPDF: 10% off code",
+    "dealType": "coupon",
+    "code": "ENARTICLE",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://updf.com/knowledge/updf-coupon/",
+    "destinationUrl": "https://updf.com/pricing-individuals/",
+    "evidence": [
+      "ENARTICLE",
+      "10% off"
+    ],
+    "terms": "Published by UPDF for its products. We tested it in a guest cart on the lifetime Pro licence, where it saved $10. Only one code works per order. The AI Assistant is a separate yearly subscription.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "UPDF Pro, lifetime",
+      "before": "$94.99",
+      "after": "$84.99"
+    }
   }
 ]

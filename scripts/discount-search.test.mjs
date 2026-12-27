@@ -47,3 +47,13 @@ test("search titles take the audience from the offer, not from the brand's name"
   assert.match(brandSearchTitle(getToolBySlug("wpx-hosting"), [deal("wpx-hosting", "WPX Hosting", "WPX Hosting: 50% off the first month")]), /First Month/);
   assert.match(brandSearchTitle(getToolBySlug("smartscout"), [deal("smartscout", "SmartScout", "SmartScout: 50% off the first 3 months")]), /First 3 Months/);
 });
+
+test("the yearly question follows the real check date", () => {
+  const { discountYear } = loadCatalogModule("lib/brand-discounts.ts");
+  const now = Date.parse("2026-12-27T12:00:00Z");
+  assert.equal(discountYear("2026-12-27", now), 2027, "a late-December check answers for the coming year");
+  assert.equal(discountYear("2026-12-10", now), 2026);
+  assert.equal(discountYear("2026-11-20", now), undefined, "old evidence claims no year");
+  assert.equal(discountYear(undefined, now), undefined);
+  assert.equal(discountYear("2027-02-01", now), undefined, "a future date claims no year");
+});

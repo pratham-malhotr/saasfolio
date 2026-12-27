@@ -269,6 +269,14 @@ export function brandSearchTitle(tool: DetailedTool, catalogDeals = getAllDeals(
   return candidates.find(title => title.length <= 62) || candidates.at(-1)!;
 }
 
+/** The year a reader is buying for, taken from the last real check. Evidence confirmed in the
+ *  final two weeks of December answers next year's question; older evidence claims no year. */
+export function discountYear(modifiedAt?: string, now = Date.now()): number | undefined {
+  const checked = modifiedAt ? Date.parse(modifiedAt) : NaN;
+  if (!Number.isFinite(checked) || checked > now + 86400000 || now - checked > 30 * 86400000) return undefined;
+  return new Date(checked + 14 * 86400000).getUTCFullYear();
+}
+
 /** "SAVE50 (50% off, cart-tested), INTROPRO (up to 40% off)": codes by name, so an answer can be read or quoted alone. */
 export function codeList(coupons: SaaSDeal[], limit = 6, now = Date.now()): string {
   const named = coupons.slice(0, limit).map(offer => {

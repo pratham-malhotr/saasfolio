@@ -3,6 +3,57 @@
 import type { DetailedTool } from "@/lib/types";
 
 export const DISCOUNT_REVIEWED_PROFILE_COPY = {
+  "10web": {
+    "name": "10Web",
+    "website": "https://10web.io",
+    "pricingUrl": "https://10web.io/pricing-platform/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "10Web is an AI builder with hosting for websites, online stores and apps, with a WordPress backend.",
+    "description": "10Web is an AI builder with hosting for websites, online stores and apps, with a WordPress backend.",
+    "longDescription": "10Web is an AI builder with hosting for websites, online stores and apps, with a WordPress backend.\n\nCompare ai website builder, hosting included, online store and payments, bookings and forms, in-app code editor against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI website builder",
+      "Hosting included",
+      "Online store and payments",
+      "Bookings and forms",
+      "In-app code editor"
+    ]
+  },
+  "1min-ai": {
+    "name": "1min.AI",
+    "website": "https://1min.ai",
+    "pricingUrl": "https://1min.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "1min.AI gives access to many AI models for chat, writing, images, video and audio through one shared credit balance.",
+    "description": "1min.AI gives access to many AI models for chat, writing, images, video and audio through one shared credit balance.",
+    "longDescription": "1min.AI gives access to many AI models for chat, writing, images, video and audio through one shared credit balance.\n\nCompare chat with several ai models, writing and document tools, image generation and editing, video and audio tools, shared credit balance against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Chat with several AI models",
+      "Writing and document tools",
+      "Image generation and editing",
+      "Video and audio tools",
+      "Shared credit balance"
+    ]
+  },
+  "accessibe": {
+    "name": "accessiBe",
+    "website": "https://accessibe.com",
+    "pricingUrl": "https://accessibe.com/pricing/accesswidget",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "accessiBe provides website accessibility tools and expert services, including the accessWidget overlay for existing sites.",
+    "description": "accessiBe provides website accessibility tools and expert services, including the accessWidget overlay for existing sites.",
+    "longDescription": "accessiBe provides website accessibility tools and expert services, including the accessWidget overlay for existing sites.\n\nCompare automated accessibility adjustments, accessibility reports, litigation support options, free accessscan checker, wordpress and shopify support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automated accessibility adjustments",
+      "Accessibility reports",
+      "Litigation support options",
+      "Free accessScan checker",
+      "WordPress and Shopify support"
+    ]
+  },
   "activecampaign": {
     "name": "ActiveCampaign",
     "website": "https://www.activecampaign.com",
@@ -105,6 +156,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Optional AI add-on"
     ]
   },
+  "agility-writer": {
+    "name": "Agility Writer",
+    "website": "https://agilitywriter.ai",
+    "pricingUrl": "https://agilitywriter.ai/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Agility Writer is an AI writing tool that plans topical maps and drafts long SEO articles using live search results.",
+    "description": "Agility Writer is an AI writing tool that plans topical maps and drafts long SEO articles using live search results.",
+    "longDescription": "Agility Writer is an AI writing tool that plans topical maps and drafts long SEO articles using live search results.\n\nCompare topical map planning, bulk article mode, product review templates, search console data, wordpress publishing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Topical map planning",
+      "Bulk article mode",
+      "Product review templates",
+      "Search Console data",
+      "WordPress publishing"
+    ]
+  },
   "ahrefs": {
     "name": "Ahrefs",
     "website": "https://ahrefs.com",
@@ -120,6 +188,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Site Audit",
       "Rank Tracker",
       "Verified-site free access"
+    ]
+  },
+  "aimfox": {
+    "name": "Aimfox",
+    "website": "https://aimfox.com",
+    "pricingUrl": "https://aimfox.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Aimfox is a LinkedIn outreach tool that runs campaigns from several profiles and collects the replies in one inbox.",
+    "description": "Aimfox is a LinkedIn outreach tool that runs campaigns from several profiles and collects the replies in one inbox.",
+    "longDescription": "Aimfox is a LinkedIn outreach tool that runs campaigns from several profiles and collects the replies in one inbox.\n\nCompare campaigns from several linkedin profiles, unified inbox, message sequences, outreach analytics, white label on agency against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Campaigns from several LinkedIn profiles",
+      "Unified inbox",
+      "Message sequences",
+      "Outreach analytics",
+      "White label on Agency"
     ]
   },
   "aioseo": {
@@ -224,6 +309,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI analytics agents"
     ]
   },
+  "answerthepublic": {
+    "name": "AnswerThePublic",
+    "website": "https://answerthepublic.com",
+    "pricingUrl": "https://answerthepublic.com/en/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "AnswerThePublic turns a topic into a map of the questions and phrases that people search for online.",
+    "description": "AnswerThePublic turns a topic into a map of the questions and phrases that people search for online.",
+    "longDescription": "AnswerThePublic turns a topic into a map of the questions and phrases that people search for online.\n\nCompare question and phrase maps, free daily searches, content studio credits, api and mcp on recurring plans, research by topic or brand against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Question and phrase maps",
+      "Free daily searches",
+      "Content Studio credits",
+      "API and MCP on recurring plans",
+      "Research by topic or brand"
+    ]
+  },
   "apollo-io": {
     "name": "Apollo.io",
     "website": "https://www.apollo.io",
@@ -241,6 +343,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Credit-based data enrichment"
     ]
   },
+  "appy-pie": {
+    "name": "Appy Pie",
+    "website": "https://www.appypie.com",
+    "pricingUrl": "https://www.appypie.com/app-builder/pricing-plan",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Appy Pie is an AI app builder that writes Android and iPhone apps with a backend and an admin panel.",
+    "description": "Appy Pie is an AI app builder that writes Android and iPhone apps with a backend and an admin panel.",
+    "longDescription": "Appy Pie is an AI app builder that writes Android and iPhone apps with a backend and an admin panel.\n\nCompare ai app generation, google play publishing, app store publishing on platinum, push notifications, code download against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI app generation",
+      "Google Play publishing",
+      "App Store publishing on Platinum",
+      "Push notifications",
+      "Code download"
+    ]
+  },
   "apxy": {
     "name": "APXY",
     "website": "https://apxy.dev",
@@ -256,6 +375,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Mock rules",
       "Command line checks",
       "Mobile capture"
+    ]
+  },
+  "artlist": {
+    "name": "Artlist",
+    "website": "https://artlist.io",
+    "pricingUrl": "https://artlist.io/page/pricing/max",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Artlist is a subscription library of music, sound effects and footage for video creators, with AI video and voice tools.",
+    "description": "Artlist is a subscription library of music, sound effects and footage for video creators, with AI video and voice tools.",
+    "longDescription": "Artlist is a subscription library of music, sound effects and footage for video creators, with AI video and voice tools.\n\nCompare royalty-free music, sound effects, stock footage, ai voiceover, ai image and video tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Royalty-free music",
+      "Sound effects",
+      "Stock footage",
+      "AI voiceover",
+      "AI image and video tools"
     ]
   },
   "asana": {
@@ -326,6 +462,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email notices"
     ]
   },
+  "autoblogging-ai": {
+    "name": "Autoblogging.ai",
+    "website": "https://autoblogging.ai",
+    "pricingUrl": "https://autoblogging.ai/#pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Autoblogging.ai is an AI writer that researches, writes and publishes SEO articles in bulk to WordPress and other sites.",
+    "description": "Autoblogging.ai is an AI writer that researches, writes and publishes SEO articles in bulk to WordPress and other sites.",
+    "longDescription": "Autoblogging.ai is an AI writer that researches, writes and publishes SEO articles in bulk to WordPress and other sites.\n\nCompare bulk article writing, fact-checking step, auto-posting to wordpress, 38 languages, ai images in articles against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Bulk article writing",
+      "Fact-checking step",
+      "Auto-posting to WordPress",
+      "38 languages",
+      "AI images in articles"
+    ]
+  },
   "autods": {
     "name": "AutoDS",
     "website": "https://www.autods.com",
@@ -394,6 +547,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Spending limits"
     ]
   },
+  "b12": {
+    "name": "B12",
+    "website": "https://www.b12.io",
+    "pricingUrl": "https://www.b12.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "B12 builds websites, stores and simple web apps with AI, and adds client tools such as intake forms and contracts.",
+    "description": "B12 builds websites, stores and simple web apps with AI, and adds client tools such as intake forms and contracts.",
+    "longDescription": "B12 builds websites, stores and simple web apps with AI, and adds client tools such as intake forms and contracts.\n\nCompare ai website builder, visual editor with ai chat, online store tools, client intake and contracts, email marketing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI website builder",
+      "Visual editor with AI chat",
+      "Online store tools",
+      "Client intake and contracts",
+      "Email marketing"
+    ]
+  },
   "basecamp": {
     "name": "Basecamp",
     "website": "https://basecamp.com",
@@ -428,6 +598,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted deployment"
     ]
   },
+  "beacons": {
+    "name": "Beacons",
+    "website": "https://beacons.ai",
+    "pricingUrl": "https://beacons.ai/i/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Beacons is a creator platform with a link-in-bio page, online shop, media kit and email tools.",
+    "description": "Beacons is a creator platform with a link-in-bio page, online shop, media kit and email tools.",
+    "longDescription": "Beacons is a creator platform with a link-in-bio page, online shop, media kit and email tools.\n\nCompare link-in-bio page, creator shop, media kit, email sending, ai credits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Link-in-bio page",
+      "Creator shop",
+      "Media kit",
+      "Email sending",
+      "AI credits"
+    ]
+  },
+  "beaver-builder": {
+    "name": "Beaver Builder",
+    "website": "https://www.wpbeaverbuilder.com",
+    "pricingUrl": "https://www.wpbeaverbuilder.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Beaver Builder is a drag-and-drop WordPress page builder with its own theme and a tool for designing theme parts.",
+    "description": "Beaver Builder is a drag-and-drop WordPress page builder with its own theme and a tool for designing theme parts.",
+    "longDescription": "Beaver Builder is a drag-and-drop WordPress page builder with its own theme and a tool for designing theme parts.\n\nCompare drag-and-drop page editor, beaver builder theme, beaver themer, loop builder, ai layouts on plus and above against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Drag-and-drop page editor",
+      "Beaver Builder Theme",
+      "Beaver Themer",
+      "Loop Builder",
+      "AI layouts on Plus and above"
+    ]
+  },
   "better-chat-support": {
     "name": "Better Chat Support",
     "website": "https://betterchatsupport.com",
@@ -443,6 +647,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI assistant in Pro",
       "WooCommerce orders in chat",
       "Messenger, WhatsApp and Telegram buttons"
+    ]
+  },
+  "betterdocs": {
+    "name": "BetterDocs",
+    "website": "https://betterdocs.co",
+    "pricingUrl": "https://betterdocs.co/#pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "BetterDocs is a WordPress plugin for building a searchable help centre, with AI answers in the paid version.",
+    "description": "BetterDocs is a WordPress plugin for building a searchable help centre, with AI answers in the paid version.",
+    "longDescription": "BetterDocs is a WordPress plugin for building a searchable help centre, with AI answers in the paid version.\n\nCompare knowledge base and live search, ai faq builder in the free plugin, multiple knowledge bases in pro, ai instant answer in pro, optional ai chatbot add-on against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Knowledge base and live search",
+      "AI FAQ builder in the free plugin",
+      "Multiple knowledge bases in Pro",
+      "AI Instant Answer in Pro",
+      "Optional AI chatbot add-on"
+    ]
+  },
+  "bigcommerce": {
+    "name": "BigCommerce",
+    "website": "https://www.bigcommerce.com",
+    "pricingUrl": "https://www.bigcommerce.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "BigCommerce is a hosted ecommerce platform for retail and B2B shops, with plans based on yearly sales.",
+    "description": "BigCommerce is a hosted ecommerce platform for retail and B2B shops, with plans based on yearly sales.",
+    "longDescription": "BigCommerce is a hosted ecommerce platform for retail and B2B shops, with plans based on yearly sales.\n\nCompare hosted online store, retail and b2b selling, choice of payment providers, phone support on growth and scale, 15-day free trial against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Hosted online store",
+      "Retail and B2B selling",
+      "Choice of payment providers",
+      "Phone support on Growth and Scale",
+      "15-day free trial"
     ]
   },
   "bit-assist": {
@@ -547,6 +785,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI caption generation"
     ]
   },
+  "bitrix24": {
+    "name": "Bitrix24",
+    "website": "https://www.bitrix24.com",
+    "pricingUrl": "https://www.bitrix24.com/prices/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bitrix24 combines a CRM, tasks, team chat, a website builder and HR tools in one online workspace.",
+    "description": "Bitrix24 combines a CRM, tasks, team chat, a website builder and HR tools in one online workspace.",
+    "longDescription": "Bitrix24 combines a CRM, tasks, team chat, a website builder and HR tools in one online workspace.\n\nCompare crm and sales pipeline, tasks and projects, team chat and video calls, website and store builder, hr and automation tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "CRM and sales pipeline",
+      "Tasks and projects",
+      "Team chat and video calls",
+      "Website and store builder",
+      "HR and automation tools"
+    ]
+  },
   "bitwarden": {
     "name": "Bitwarden",
     "website": "https://bitwarden.com",
@@ -562,6 +817,91 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Integrated authenticator on Premium",
       "Secure sharing with Bitwarden Send",
       "SSO and self-hosting on Enterprise"
+    ]
+  },
+  "bizee": {
+    "name": "Bizee",
+    "website": "https://bizee.com",
+    "pricingUrl": "https://bizee.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bizee is a business formation service that files LLC, corporation and nonprofit papers with US states.",
+    "description": "Bizee is a business formation service that files LLC, corporation and nonprofit papers with US states.",
+    "longDescription": "Bizee is a business formation service that files LLC, corporation and nonprofit papers with US states.\n\nCompare $0 basic formation package, registered agent for the first year, virtual address, compliance alerts, annual report filing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "$0 Basic formation package",
+      "Registered agent for the first year",
+      "Virtual address",
+      "Compliance alerts",
+      "Annual report filing"
+    ]
+  },
+  "blinkist": {
+    "name": "Blinkist",
+    "website": "https://www.blinkist.com",
+    "pricingUrl": "https://www.blinkist.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Blinkist offers short text and audio summaries of nonfiction books for reading or listening on the go.",
+    "description": "Blinkist offers short text and audio summaries of nonfiction books for reading or listening on the go.",
+    "longDescription": "Blinkist offers short text and audio summaries of nonfiction books for reading or listening on the go.\n\nCompare short book summaries, audio versions, free daily title, offline downloads on premium, team plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Short book summaries",
+      "Audio versions",
+      "Free daily title",
+      "Offline downloads on Premium",
+      "Team plans"
+    ]
+  },
+  "blotato": {
+    "name": "Blotato",
+    "website": "https://www.blotato.com",
+    "pricingUrl": "https://www.blotato.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Blotato is a social media tool that creates posts with AI and publishes them to 11 platforms from an app or API.",
+    "description": "Blotato is a social media tool that creates posts with AI and publishes them to 11 platforms from an app or API.",
+    "longDescription": "Blotato is a social media tool that creates posts with AI and publishes them to 11 platforms from an app or API.\n\nCompare publishing to 11 platforms, social media api, ai images and videos, official n8n and make nodes, direct message automations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Publishing to 11 platforms",
+      "Social media API",
+      "AI images and videos",
+      "Official n8n and Make nodes",
+      "Direct message automations"
+    ]
+  },
+  "bluehost": {
+    "name": "Bluehost",
+    "website": "https://www.bluehost.com",
+    "pricingUrl": "https://www.bluehost.com/pricing/web-hosting",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Bluehost is a web hosting company with shared and WordPress plans for beginners, small businesses and online stores.",
+    "description": "Bluehost is a web hosting company with shared and WordPress plans for beginners, small businesses and online stores.",
+    "longDescription": "Bluehost is a web hosting company with shared and WordPress plans for beginners, small businesses and online stores.\n\nCompare shared and wordpress hosting, first-year domain on eligible plans, nvme storage, ai website builder, store hosting plan against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shared and WordPress hosting",
+      "First-year domain on eligible plans",
+      "NVMe storage",
+      "AI website builder",
+      "Store hosting plan"
+    ]
+  },
+  "bonsai": {
+    "name": "Bonsai",
+    "website": "https://www.hellobonsai.com",
+    "pricingUrl": "https://www.hellobonsai.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Bonsai is business software for freelancers and agencies that joins projects, clients, contracts, time tracking and invoices.",
+    "description": "Bonsai is business software for freelancers and agencies that joins projects, clients, contracts, time tracking and invoices.",
+    "longDescription": "Bonsai is business software for freelancers and agencies that joins projects, clients, contracts, time tracking and invoices.\n\nCompare projects and time tracking, client records, proposals and contracts, invoices and payments, client portal against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Projects and time tracking",
+      "Client records",
+      "Proposals and contracts",
+      "Invoices and payments",
+      "Client portal"
     ]
   },
   "booking-activities": {
@@ -649,6 +989,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reports and exports"
     ]
   },
+  "brandcrowd": {
+    "name": "BrandCrowd",
+    "website": "https://www.brandcrowd.com",
+    "pricingUrl": "https://www.brandcrowd.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "BrandCrowd is an online maker for logos, business cards, social posts and other brand designs.",
+    "description": "BrandCrowd is an online maker for logos, business cards, social posts and other brand designs.",
+    "longDescription": "BrandCrowd is an online maker for logos, business cards, social posts and other brand designs.\n\nCompare logo maker, free logo library, business card designs, social media templates, vector logo files against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Logo maker",
+      "Free logo library",
+      "Business card designs",
+      "Social media templates",
+      "Vector logo files"
+    ]
+  },
   "brevo": {
     "name": "Brevo",
     "website": "https://www.brevo.com",
@@ -664,6 +1021,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Marketing automation workflows",
       "Sales CRM and pipelines",
       "Pay-as-you-go email credits"
+    ]
+  },
+  "brightlocal": {
+    "name": "BrightLocal",
+    "website": "https://www.brightlocal.com",
+    "pricingUrl": "https://www.brightlocal.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "BrightLocal is a local SEO platform for tracking rankings, keeping business listings correct and managing reviews.",
+    "description": "BrightLocal is a local SEO platform for tracking rankings, keeping business listings correct and managing reviews.",
+    "longDescription": "BrightLocal is a local SEO platform for tracking rankings, keeping business listings correct and managing reviews.\n\nCompare local rank tracking, geo-grid ranking map, citation monitoring, google business profile audits, review requests and replies against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Local rank tracking",
+      "Geo-grid ranking map",
+      "Citation monitoring",
+      "Google Business Profile audits",
+      "Review requests and replies"
     ]
   },
   "browserstack": {
@@ -751,6 +1125,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent integrations"
     ]
   },
+  "callhippo": {
+    "name": "CallHippo",
+    "website": "https://callhippo.com",
+    "pricingUrl": "https://callhippo.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "CallHippo is a cloud phone system for sales and support teams, with virtual numbers, call routing and AI tools.",
+    "description": "CallHippo is a cloud phone system for sales and support teams, with virtual numbers, call routing and AI tools.",
+    "longDescription": "CallHippo is a cloud phone system for sales and support teams, with virtual numbers, call routing and AI tools.\n\nCompare virtual phone numbers, desktop and mobile calling, call recording, multilingual ivr, crm integrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Virtual phone numbers",
+      "Desktop and mobile calling",
+      "Call recording",
+      "Multilingual IVR",
+      "CRM integrations"
+    ]
+  },
+  "callrail": {
+    "name": "CallRail",
+    "website": "https://www.callrail.com",
+    "pricingUrl": "https://www.callrail.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "CallRail is call tracking software that shows which marketing campaigns lead to phone calls, texts and forms.",
+    "description": "CallRail is call tracking software that shows which marketing campaigns lead to phone calls, texts and forms.",
+    "longDescription": "CallRail is call tracking software that shows which marketing campaigns lead to phone calls, texts and forms.\n\nCompare local and toll-free numbers, call recording and transcription, form tracking on some plans, conversation analysis, ai voice assistant add-on against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Local and toll-free numbers",
+      "Call recording and transcription",
+      "Form tracking on some plans",
+      "Conversation analysis",
+      "AI voice assistant add-on"
+    ]
+  },
   "cap": {
     "name": "Cap",
     "website": "https://cap.so",
@@ -768,6 +1176,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Custom S3 storage"
     ]
   },
+  "carry": {
+    "name": "Carry",
+    "website": "https://carry.com",
+    "pricingUrl": "https://carry.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Carry is a US financial platform where self-employed people can open a Solo 401(k), IRAs and a brokerage account.",
+    "description": "Carry is a US financial platform where self-employed people can open a Solo 401(k), IRAs and a brokerage account.",
+    "longDescription": "Carry is a US financial platform where self-employed people can open a Solo 401(k), IRAs and a brokerage account.\n\nCompare solo 401(k) accounts, traditional and roth iras, taxable brokerage account, stocks, etfs and mutual funds, smart yield and roboadvisor against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Solo 401(k) accounts",
+      "Traditional and Roth IRAs",
+      "Taxable brokerage account",
+      "Stocks, ETFs and mutual funds",
+      "Smart Yield and Roboadvisor"
+    ]
+  },
   "charitable": {
     "name": "Charitable",
     "website": "https://www.wpcharitable.com",
@@ -783,6 +1208,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Peer-to-peer fundraising",
       "Donor management",
       "Donation receipts"
+    ]
+  },
+  "chatbase": {
+    "name": "Chatbase",
+    "website": "https://www.chatbase.com",
+    "pricingUrl": "https://www.chatbase.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Chatbase is a platform for AI agents that handle customer support and sales questions by chat, email and voice.",
+    "description": "Chatbase is a platform for AI agents that handle customer support and sales questions by chat, email and voice.",
+    "longDescription": "Chatbase is a platform for AI agents that handle customer support and sales questions by chat, email and voice.\n\nCompare ai support agents, helpdesk inbox, voice and telephony, whatsapp and phone outreach, actions and procedures against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI support agents",
+      "Helpdesk inbox",
+      "Voice and telephony",
+      "WhatsApp and phone outreach",
+      "Actions and procedures"
     ]
   },
   "chatgpt": {
@@ -885,6 +1327,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "File and document analysis",
       "Projects",
       "Team and Enterprise workspaces"
+    ]
+  },
+  "clean-email": {
+    "name": "Clean Email",
+    "website": "https://clean.email",
+    "pricingUrl": "https://clean.email/plans",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Clean Email is an inbox cleaner that groups messages for bulk deletion, unsubscribing and automatic sorting.",
+    "description": "Clean Email is an inbox cleaner that groups messages for bulk deletion, unsubscribing and automatic sorting.",
+    "longDescription": "Clean Email is an inbox cleaner that groups messages for bulk deletion, unsubscribing and automatic sorting.\n\nCompare bulk email cleaning, unsubscribe tool, automatic cleaning rules, works with any email provider, web and phone apps against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Bulk email cleaning",
+      "Unsubscribe tool",
+      "Automatic cleaning rules",
+      "Works with any email provider",
+      "Web and phone apps"
     ]
   },
   "cleanshot-x": {
@@ -1023,6 +1482,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team subscriptions"
     ]
   },
+  "constant-contact": {
+    "name": "Constant Contact",
+    "website": "https://www.constantcontact.com",
+    "pricingUrl": "https://www.constantcontact.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Constant Contact is an email and digital marketing service for small businesses, nonprofits and local groups.",
+    "description": "Constant Contact is an email and digital marketing service for small businesses, nonprofits and local groups.",
+    "longDescription": "Constant Contact is an email and digital marketing service for small businesses, nonprofits and local groups.\n\nCompare email campaigns, contact list management, marketing automation, sign-up forms, event marketing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Email campaigns",
+      "Contact list management",
+      "Marketing automation",
+      "Sign-up forms",
+      "Event marketing"
+    ]
+  },
+  "context-dev": {
+    "name": "Context.dev",
+    "website": "https://www.context.dev",
+    "pricingUrl": "https://www.context.dev/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Context.dev is a web data API that lets developers search, scrape and crawl public pages for AI products.",
+    "description": "Context.dev is a web data API that lets developers search, scrape and crawl public pages for AI products.",
+    "longDescription": "Context.dev is a web data API that lets developers search, scrape and crawl public pages for AI products.\n\nCompare web search api, scrape pages to markdown, site crawling and maps, brand data by domain, mcp server and sdks against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Web search API",
+      "Scrape pages to Markdown",
+      "Site crawling and maps",
+      "Brand data by domain",
+      "MCP server and SDKs"
+    ]
+  },
   "convert-pro": {
     "name": "Convert Pro",
     "website": "https://www.convertpro.net",
@@ -1074,6 +1567,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Open-source self-hosted backend"
     ]
   },
+  "cookieyes": {
+    "name": "CookieYes",
+    "website": "https://www.cookieyes.com",
+    "pricingUrl": "https://www.cookieyes.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "CookieYes is a Google-certified consent platform that adds a cookie banner, scans cookies and records visitor choices.",
+    "description": "CookieYes is a Google-certified consent platform that adds a cookie banner, scans cookies and records visitor choices.",
+    "longDescription": "CookieYes is a Google-certified consent platform that adds a cookie banner, scans cookies and records visitor choices.\n\nCompare cookie banner for gdpr and us state laws, automatic cookie blocking, google consent mode v2, cookie scans, privacy policy generator against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Cookie banner for GDPR and US state laws",
+      "Automatic cookie blocking",
+      "Google Consent Mode v2",
+      "Cookie scans",
+      "Privacy policy generator"
+    ]
+  },
   "copy-ai": {
     "name": "Copy.ai",
     "website": "https://www.copy.ai",
@@ -1089,6 +1599,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflow automation with credits",
       "API access and bulk runs on Enterprise",
       "Team seats on every plan"
+    ]
+  },
+  "copyleaks": {
+    "name": "Copyleaks",
+    "website": "https://copyleaks.com",
+    "pricingUrl": "https://copyleaks.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Copyleaks is an AI content detector and plagiarism checker for individuals, schools and companies, priced by scan credits.",
+    "description": "Copyleaks is an AI content detector and plagiarism checker for individuals, schools and companies, priced by scan credits.",
+    "longDescription": "Copyleaks is an AI content detector and plagiarism checker for individuals, schools and companies, priced by scan credits.\n\nCompare ai content detection, plagiarism checking, detailed scan reports, team seats on pro, lms and api access through sales against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI content detection",
+      "Plagiarism checking",
+      "Detailed scan reports",
+      "Team seats on Pro",
+      "LMS and API access through sales"
     ]
   },
   "craft-docs": {
@@ -1142,6 +1669,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Model playground with third-party video models"
     ]
   },
+  "creative-fabrica": {
+    "name": "Creative Fabrica",
+    "website": "https://www.creativefabrica.com",
+    "pricingUrl": "https://www.creativefabrica.com/subscription/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Creative Fabrica is a design marketplace with a subscription for fonts, graphics, cut files and embroidery designs.",
+    "description": "Creative Fabrica is a design marketplace with a subscription for fonts, graphics, cut files and embroidery designs.",
+    "longDescription": "Creative Fabrica is a design marketplace with a subscription for fonts, graphics, cut files and embroidery designs.\n\nCompare fonts and graphics, svg cut files, embroidery designs, commercial license, studio ai tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Fonts and graphics",
+      "SVG cut files",
+      "Embroidery designs",
+      "Commercial license",
+      "Studio AI tools"
+    ]
+  },
+  "creative-market": {
+    "name": "Creative Market",
+    "website": "https://creativemarket.com",
+    "pricingUrl": "https://creativemarket.com/membership",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Creative Market is a marketplace where independent creators sell fonts, graphics, templates, photos and mockups.",
+    "description": "Creative Market is a marketplace where independent creators sell fonts, graphics, templates, photos and mockups.",
+    "longDescription": "Creative Market is a marketplace where independent creators sell fonts, graphics, templates, photos and mockups.\n\nCompare fonts and typefaces, graphics and illustrations, website and social templates, mockups, monthly drop for members against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Fonts and typefaces",
+      "Graphics and illustrations",
+      "Website and social templates",
+      "Mockups",
+      "Monthly Drop for members"
+    ]
+  },
+  "crocoblock": {
+    "name": "Crocoblock",
+    "website": "https://crocoblock.com",
+    "pricingUrl": "https://crocoblock.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Crocoblock sells JetPlugins for WordPress that add dynamic content, filters, bookings, forms and popups to a website.",
+    "description": "Crocoblock sells JetPlugins for WordPress that add dynamic content, filters, bookings, forms and popups to a website.",
+    "longDescription": "Crocoblock sells JetPlugins for WordPress that add dynamic content, filters, bookings, forms and popups to a website.\n\nCompare jetengine dynamic content, ajax search and filters, booking and appointments, woocommerce widgets, ready-made templates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "JetEngine dynamic content",
+      "AJAX search and filters",
+      "Booking and appointments",
+      "WooCommerce widgets",
+      "Ready-made templates"
+    ]
+  },
   "customer-io": {
     "name": "Customer.io",
     "website": "https://customer.io",
@@ -1174,6 +1752,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "WooCommerce settings",
       "Elementor widgets",
       "AI content writer for blocks"
+    ]
+  },
+  "cyberghost": {
+    "name": "CyberGhost VPN",
+    "website": "https://www.cyberghostvpn.com",
+    "pricingUrl": "https://www.cyberghostvpn.com/buy",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "CyberGhost VPN is a privacy service with apps for computers and phones and servers in over 100 countries.",
+    "description": "CyberGhost VPN is a privacy service with apps for computers and phones and servers in over 100 countries.",
+    "longDescription": "CyberGhost VPN is a privacy service with apps for computers and phones and servers in over 100 countries.\n\nCompare 7 devices at the same time, servers in over 100 countries, optional dedicated ip, apps for desktop and mobile, 45-day guarantee on long plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "7 devices at the same time",
+      "Servers in over 100 countries",
+      "Optional dedicated IP",
+      "Apps for desktop and mobile",
+      "45-day guarantee on long plans"
     ]
   },
   "cyberpanel": {
@@ -1210,6 +1805,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Custom CSS support"
     ]
   },
+  "dashlane": {
+    "name": "Dashlane",
+    "website": "https://www.dashlane.com",
+    "pricingUrl": "https://www.dashlane.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Dashlane is a password manager for individuals, families and companies that stores and fills logins on all devices.",
+    "description": "Dashlane is a password manager for individuals, families and companies that stores and fills logins on all devices.",
+    "longDescription": "Dashlane is a password manager for individuals, families and companies that stores and fills logins on all devices.\n\nCompare password storage and autofill, family plan for 10 members, business admin tools, vpn on paid premium, 14-day premium trial against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Password storage and autofill",
+      "Family plan for 10 members",
+      "Business admin tools",
+      "VPN on paid Premium",
+      "14-day Premium trial"
+    ]
+  },
+  "datacamp": {
+    "name": "DataCamp",
+    "website": "https://www.datacamp.com",
+    "pricingUrl": "https://www.datacamp.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "DataCamp is an online learning platform for data science, analytics and AI with practice in the browser.",
+    "description": "DataCamp is an online learning platform for data science, analytics and AI with practice in the browser.",
+    "longDescription": "DataCamp is an online learning platform for data science, analytics and AI with practice in the browser.\n\nCompare python, sql and r courses, browser-based coding practice, guided projects, certifications, team learning reports against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Python, SQL and R courses",
+      "Browser-based coding practice",
+      "Guided projects",
+      "Certifications",
+      "Team learning reports"
+    ]
+  },
   "datadog": {
     "name": "Datadog",
     "website": "https://www.datadoghq.com",
@@ -1225,6 +1854,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Log management",
       "Real user monitoring",
       "Security monitoring"
+    ]
+  },
+  "datafast": {
+    "name": "DataFast",
+    "website": "https://datafa.st",
+    "pricingUrl": "https://datafa.st/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "DataFast is a web analytics tool that shows which traffic sources, pages and campaigns bring paying customers.",
+    "description": "DataFast is a web analytics tool that shows which traffic sources, pages and campaigns bring paying customers.",
+    "longDescription": "DataFast is a web analytics tool that shows which traffic sources, pages and campaigns bring paying customers.\n\nCompare revenue linked to traffic sources, session replay, custom goals and payment events, api, cli and mcp access, social media mention tracking against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Revenue linked to traffic sources",
+      "Session replay",
+      "Custom goals and payment events",
+      "API, CLI and MCP access",
+      "Social media mention tracking"
     ]
   },
   "datocms": {
@@ -1430,6 +2076,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Document collaboration"
     ]
   },
+  "dropcontact": {
+    "name": "Dropcontact",
+    "website": "https://www.dropcontact.com",
+    "pricingUrl": "https://www.dropcontact.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Dropcontact is a B2B email finder and contact enrichment tool that processes data on servers in the EU.",
+    "description": "Dropcontact is a B2B email finder and contact enrichment tool that processes data on servers in the EU.",
+    "longDescription": "Dropcontact is a B2B email finder and contact enrichment tool that processes data on servers in the EU.\n\nCompare b2b email finding, email validation, csv and excel file enrichment, api and google sheets add-on, contact and company data cleaning against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "B2B email finding",
+      "Email validation",
+      "CSV and Excel file enrichment",
+      "API and Google Sheets add-on",
+      "Contact and company data cleaning"
+    ]
+  },
+  "dropship-io": {
+    "name": "Dropship.io",
+    "website": "https://www.dropship.io",
+    "pricingUrl": "https://www.dropship.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Dropship.io shows estimated sales, ads and stores so that Shopify and TikTok Shop sellers can research products.",
+    "description": "Dropship.io shows estimated sales, ads and stores so that Shopify and TikTok Shop sellers can research products.",
+    "longDescription": "Dropship.io shows estimated sales, ads and stores so that Shopify and TikTok Shop sellers can research products.\n\nCompare shopify product search, tiktok shop data, meta ads search, store and product tracker, ai search against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shopify product search",
+      "TikTok Shop data",
+      "Meta ads search",
+      "Store and product tracker",
+      "AI search"
+    ]
+  },
+  "duda": {
+    "name": "Duda",
+    "website": "https://www.duda.co",
+    "pricingUrl": "https://www.duda.co/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Duda is a website builder for agencies and freelancers who create, host and manage websites for many clients.",
+    "description": "Duda is a website builder for agencies and freelancers who create, host and manage websites for many clients.",
+    "longDescription": "Duda is a website builder for agencies and freelancers who create, host and manage websites for many clients.\n\nCompare website builder for client sites, client and team workspaces, white-label option, ai visibility add-on, bookings and online stores against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Website builder for client sites",
+      "Client and team workspaces",
+      "White-label option",
+      "AI Visibility add-on",
+      "Bookings and online stores"
+    ]
+  },
   "duplicator": {
     "name": "Duplicator",
     "website": "https://duplicator.com",
@@ -1445,6 +2142,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Scheduled backups",
       "Recovery workflows",
       "Plan-dependent remote storage integrations"
+    ]
+  },
+  "durable": {
+    "name": "Durable",
+    "website": "https://durable.com",
+    "pricingUrl": "https://durable.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Durable is an AI website builder for small businesses that also includes bookings, a customer list and marketing agents.",
+    "description": "Durable is an AI website builder for small businesses that also includes bookings, a customer list and marketing agents.",
+    "longDescription": "Durable is an AI website builder for small businesses that also includes bookings, a customer list and marketing agents.\n\nCompare ai website builder, online bookings, built-in crm, blog and seo agents, custom domain included against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI website builder",
+      "Online bookings",
+      "Built-in CRM",
+      "Blog and SEO agents",
+      "Custom domain included"
+    ]
+  },
+  "easeus": {
+    "name": "EaseUS",
+    "website": "https://www.easeus.com",
+    "pricingUrl": "https://www.easeus.com/datarecoverywizardpro/drw-pro-buy.html",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "EaseUS makes desktop software for recovering lost files, managing disk partitions, backing up computers and moving to a new PC.",
+    "description": "EaseUS makes desktop software for recovering lost files, managing disk partitions, backing up computers and moving to a new PC.",
+    "longDescription": "EaseUS makes desktop software for recovering lost files, managing disk partitions, backing up computers and moving to a new PC.\n\nCompare data recovery wizard for windows and mac, partition master disk tool, todo backup for files and systems, todo pctrans for moving pcs, recexperts screen recorder against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Data Recovery Wizard for Windows and Mac",
+      "Partition Master disk tool",
+      "Todo Backup for files and systems",
+      "Todo PCTrans for moving PCs",
+      "RecExperts screen recorder"
     ]
   },
   "easy-digital-downloads": {
@@ -1479,6 +2210,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Failure alerts",
       "Backup connection",
       "Smart conditional routing"
+    ]
+  },
+  "easywebinar": {
+    "name": "EasyWebinar",
+    "website": "https://easywebinar.com",
+    "pricingUrl": "https://easywebinar.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "EasyWebinar is a browser-based platform for live, automated and evergreen webinars with lead follow-up tools.",
+    "description": "EasyWebinar is a browser-based platform for live, automated and evergreen webinars with lead follow-up tools.",
+    "longDescription": "EasyWebinar is a browser-based platform for live, automated and evergreen webinars with lead follow-up tools.\n\nCompare live webinars in the browser, automated and evergreen sessions, checkout inside the webinar, easycrm lead scoring, streaming to social channels against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Live webinars in the browser",
+      "Automated and evergreen sessions",
+      "Checkout inside the webinar",
+      "EasyCRM lead scoring",
+      "Streaming to social channels"
+    ]
+  },
+  "edrawmind": {
+    "name": "EdrawMind",
+    "website": "https://www.edrawmind.com",
+    "pricingUrl": "https://www.edrawmind.com/pricing.html",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "EdrawMind is a mind mapping, outlining and brainstorming tool by Wondershare with AI map and slide makers.",
+    "description": "EdrawMind is a mind mapping, outlining and brainstorming tool by Wondershare with AI map and slide makers.",
+    "longDescription": "EdrawMind is a mind mapping, outlining and brainstorming tool by Wondershare with AI map and slide makers.\n\nCompare mind maps and outlines, ai mind map maker, pdf to mind map, mind map to slides, team brainstorming against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Mind maps and outlines",
+      "AI mind map maker",
+      "PDF to mind map",
+      "Mind map to slides",
+      "Team brainstorming"
+    ]
+  },
+  "educative": {
+    "name": "Educative",
+    "website": "https://www.educative.io",
+    "pricingUrl": "https://www.educative.io/unlimited",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Educative is an online learning site with interactive coding, system design and interview preparation courses for developers.",
+    "description": "Educative is an online learning site with interactive coding, system design and interview preparation courses for developers.",
+    "longDescription": "Educative is an online learning site with interactive coding, system design and interview preparation courses for developers.\n\nCompare code runs in the browser, grokking interview courses, ai mock interviews, hands-on projects, completion certificates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Code runs in the browser",
+      "Grokking interview courses",
+      "AI mock interviews",
+      "Hands-on projects",
+      "Completion certificates"
     ]
   },
   "elevenlabs": {
@@ -1532,6 +2314,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reference exports"
     ]
   },
+  "emaillistverify": {
+    "name": "EmailListVerify",
+    "website": "https://emaillistverify.com",
+    "pricingUrl": "https://emaillistverify.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "EmailListVerify checks bulk email lists and single addresses, with an API and extra deliverability tools.",
+    "description": "EmailListVerify checks bulk email lists and single addresses, with an API and extra deliverability tools.",
+    "longDescription": "EmailListVerify checks bulk email lists and single addresses, with an API and extra deliverability tools.\n\nCompare bulk list cleaning, verification api, email finder, blacklist monitoring, inbox placement tests against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Bulk list cleaning",
+      "Verification API",
+      "Email finder",
+      "Blacklist monitoring",
+      "Inbox placement tests"
+    ]
+  },
+  "encharge": {
+    "name": "Encharge",
+    "website": "https://encharge.io",
+    "pricingUrl": "https://encharge.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Encharge is a marketing automation tool that sends behaviour-based emails for SaaS and online companies.",
+    "description": "Encharge is a marketing automation tool that sends behaviour-based emails for SaaS and online companies.",
+    "longDescription": "Encharge is a marketing automation tool that sends behaviour-based emails for SaaS and online companies.\n\nCompare visual email flows, behaviour-based emails, user segmentation, billing tool integrations, transactional emails on premium against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual email flows",
+      "Behaviour-based emails",
+      "User segmentation",
+      "Billing tool integrations",
+      "Transactional emails on Premium"
+    ]
+  },
   "essential-classy": {
     "name": "Essential Classy Addons",
     "website": "https://ecaddons.com",
@@ -1583,6 +2399,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Popular posts"
     ]
   },
+  "expressvpn": {
+    "name": "ExpressVPN",
+    "website": "https://www.expressvpn.com",
+    "pricingUrl": "https://www.expressvpn.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "ExpressVPN is a VPN service with servers in 145 countries, sold in three tiers that add password, email and eSIM tools.",
+    "description": "ExpressVPN is a VPN service with servers in 145 countries, sold in three tiers that add password, email and eSIM tools.",
+    "longDescription": "ExpressVPN is a VPN service with servers in 145 countries, sold in three tiers that add password, email and eSIM tools.\n\nCompare vpn servers in 145 countries, 10 to 14 devices at once, ad and tracker blocking, expresskeys password manager, expressmailguard email relay against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "VPN servers in 145 countries",
+      "10 to 14 devices at once",
+      "Ad and tracker blocking",
+      "ExpressKeys password manager",
+      "ExpressMailGuard email relay"
+    ]
+  },
+  "ezycourse": {
+    "name": "EzyCourse",
+    "website": "https://ezycourse.com",
+    "pricingUrl": "https://ezycourse.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "EzyCourse is a platform for selling online courses, memberships, coaching and community access.",
+    "description": "EzyCourse is a platform for selling online courses, memberships, coaching and community access.",
+    "longDescription": "EzyCourse is a platform for selling online courses, memberships, coaching and community access.\n\nCompare online courses and quizzes, community spaces, memberships, email marketing, branded mobile app against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Online courses and quizzes",
+      "Community spaces",
+      "Memberships",
+      "Email marketing",
+      "Branded mobile app"
+    ]
+  },
   "fabric": {
     "name": "Fabric",
     "website": "https://fabric.so",
@@ -1598,6 +2448,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Canvas workspace",
       "Voice and meeting notes",
       "Personal and team plans"
+    ]
+  },
+  "fastbots": {
+    "name": "FastBots",
+    "website": "https://fastbots.ai",
+    "pricingUrl": "https://fastbots.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "FastBots is a no-code builder for AI chatbots trained on your website pages, documents and files.",
+    "description": "FastBots is a no-code builder for AI chatbots trained on your website pages, documents and files.",
+    "longDescription": "FastBots is a no-code builder for AI chatbots trained on your website pages, documents and files.\n\nCompare bots trained on your content, whatsapp and instagram links, live chat handover, voice chatbots, white-label reseller plan against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Bots trained on your content",
+      "WhatsApp and Instagram links",
+      "Live chat handover",
+      "Voice chatbots",
+      "White-label reseller plan"
     ]
   },
   "fasting-host": {
@@ -1633,6 +2500,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team collaboration and CRM workflows"
     ]
   },
+  "fathom-analytics": {
+    "name": "Fathom Analytics",
+    "website": "https://usefathom.com",
+    "pricingUrl": "https://usefathom.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Fathom Analytics is a simple website analytics service that works without cookies and is priced by pageviews.",
+    "description": "Fathom Analytics is a simple website analytics service that works without cookies and is priced by pageviews.",
+    "longDescription": "Fathom Analytics is a simple website analytics service that works without cookies and is priced by pageviews.\n\nCompare cookie-free tracking, event and revenue tracking, 50 sites on every plan, google analytics import, unlimited team members against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Cookie-free tracking",
+      "Event and revenue tracking",
+      "50 sites on every plan",
+      "Google Analytics import",
+      "Unlimited team members"
+    ]
+  },
   "feather-so": {
     "name": "Feather",
     "website": "https://feather.so",
@@ -1665,6 +2549,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Documents and knowledge",
       "Workflow configuration",
       "Customer feedback organization"
+    ]
+  },
+  "findymail": {
+    "name": "Findymail",
+    "website": "https://www.findymail.com",
+    "pricingUrl": "https://www.findymail.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Findymail finds and verifies B2B email addresses and phone numbers for sales teams, with an API for developers.",
+    "description": "Findymail finds and verifies B2B email addresses and phone numbers for sales teams, with an API for developers.",
+    "longDescription": "Findymail finds and verifies B2B email addresses and phone numbers for sales teams, with an API for developers.\n\nCompare b2b email finder, email verifier, phone number lookup, chrome extension, email finder api against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "B2B email finder",
+      "Email verifier",
+      "Phone number lookup",
+      "Chrome extension",
+      "Email finder API"
     ]
   },
   "firebox": {
@@ -1819,6 +2720,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Automated actions"
     ]
   },
+  "fraud-blocker": {
+    "name": "Fraud Blocker",
+    "website": "https://fraudblocker.com",
+    "pricingUrl": "https://fraudblocker.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Fraud Blocker detects bots and invalid clicks on paid ads and blocks the sources before they use more budget.",
+    "description": "Fraud Blocker detects bots and invalid clicks on paid ads and blocks the sources before they use more budget.",
+    "longDescription": "Fraud Blocker detects bots and invalid clicks on paid ads and blocks the sources before they use more budget.\n\nCompare ai click fraud detection, customizable blocking rules, email verifications, white label platform, 90-day data retention against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI click fraud detection",
+      "Customizable blocking rules",
+      "Email verifications",
+      "White label platform",
+      "90-day data retention"
+    ]
+  },
   "freshdesk": {
     "name": "Freshdesk",
     "website": "https://www.freshworks.com",
@@ -1834,6 +2752,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Knowledge base",
       "AI agent and copilot",
       "Reporting"
+    ]
+  },
+  "freshlearn": {
+    "name": "FreshLearn",
+    "website": "https://freshlearn.com",
+    "pricingUrl": "https://freshlearn.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "FreshLearn is a course platform for creators and academies that sell lessons, live sessions and downloads.",
+    "description": "FreshLearn is a course platform for creators and academies that sell lessons, live sessions and downloads.",
+    "longDescription": "FreshLearn is a course platform for creators and academies that sell lessons, live sessions and downloads.\n\nCompare online courses, live masterclasses, digital downloads, email campaigns, no transaction fees against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Online courses",
+      "Live masterclasses",
+      "Digital downloads",
+      "Email campaigns",
+      "No transaction fees"
+    ]
+  },
+  "fullenrich": {
+    "name": "FullEnrich",
+    "website": "https://fullenrich.com",
+    "pricingUrl": "https://fullenrich.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "FullEnrich finds and verifies B2B emails and mobile numbers by checking many data providers in turn.",
+    "description": "FullEnrich finds and verifies B2B emails and mobile numbers by checking many data providers in turn.",
+    "longDescription": "FullEnrich finds and verifies B2B emails and mobile numbers by checking many data providers in turn.\n\nCompare work email lookup, mobile phone lookup, reverse email lookup, crm and api connections, unlimited users against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Work email lookup",
+      "Mobile phone lookup",
+      "Reverse email lookup",
+      "CRM and API connections",
+      "Unlimited users"
+    ]
+  },
+  "fyxer": {
+    "name": "Fyxer",
+    "website": "https://www.fyxer.com",
+    "pricingUrl": "https://www.fyxer.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Fyxer is an AI assistant that drafts email replies in your tone, labels your inbox and records meeting notes.",
+    "description": "Fyxer is an AI assistant that drafts email replies in your tone, labels your inbox and records meeting notes.",
+    "longDescription": "Fyxer is an AI assistant that drafts email replies in your tone, labels your inbox and records meeting notes.\n\nCompare reply drafts in your tone, automatic inbox labels, meeting notes and recording, follow-up list, shared client spaces against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Reply drafts in your tone",
+      "Automatic inbox labels",
+      "Meeting notes and recording",
+      "Follow-up list",
+      "Shared client spaces"
     ]
   },
   "gamipress": {
@@ -1853,6 +2822,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Badge builder"
     ]
   },
+  "gamma-app": {
+    "name": "Gamma",
+    "website": "https://gamma.app",
+    "pricingUrl": "https://gamma.app",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Gamma is an AI tool that creates presentations, documents, websites and social graphics from a short prompt.",
+    "description": "Gamma is an AI tool that creates presentations, documents, websites and social graphics from a short prompt.",
+    "longDescription": "Gamma is an AI tool that creates presentations, documents, websites and social graphics from a short prompt.\n\nCompare ai presentations, documents and web pages, social graphics, team workspaces, api access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI presentations",
+      "Documents and web pages",
+      "Social graphics",
+      "Team workspaces",
+      "API access"
+    ]
+  },
   "gatevo": {
     "name": "Gatevo",
     "website": "https://gatevo.idievo.com",
@@ -1870,6 +2856,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Emergency pause"
     ]
   },
+  "gelato": {
+    "name": "Gelato",
+    "website": "https://www.gelato.com",
+    "pricingUrl": "https://www.gelato.com/subscription-plans",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Gelato is a print on demand service that makes and ships custom products for online shops as orders arrive.",
+    "description": "Gelato is a print on demand service that makes and ships custom products for online shops as orders arrive.",
+    "longDescription": "Gelato is a print on demand service that makes and ships custom products for online shops as orders arrive.\n\nCompare no stock and no minimum order, connects to shopify and etsy, mockup tools for product images, free plan with 2 connected stores, product discounts with gelato+ against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "No stock and no minimum order",
+      "Connects to Shopify and Etsy",
+      "Mockup tools for product images",
+      "Free plan with 2 connected stores",
+      "Product discounts with Gelato+"
+    ]
+  },
+  "generatepress": {
+    "name": "GeneratePress",
+    "website": "https://generatepress.com",
+    "pricingUrl": "https://generatepress.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GeneratePress is a lightweight WordPress theme with a paid bundle of blocks, starter sites and design tools.",
+    "description": "GeneratePress is a lightweight WordPress theme with a paid bundle of blocks, starter sites and design tools.",
+    "longDescription": "GeneratePress is a lightweight WordPress theme with a paid bundle of blocks, starter sites and design tools.\n\nCompare free wordpress theme, gp premium theme upgrade, generateblocks pro, 80+ starter sites, generatecloud pattern library against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Free WordPress theme",
+      "GP Premium theme upgrade",
+      "GenerateBlocks Pro",
+      "80+ starter sites",
+      "GenerateCloud pattern library"
+    ]
+  },
+  "genspark": {
+    "name": "Genspark",
+    "website": "https://www.genspark.ai",
+    "pricingUrl": "https://www.genspark.ai/helpcenter/membership-plans",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Genspark is an AI workspace for research, slides, documents, images, video and code, paid for with monthly credits.",
+    "description": "Genspark is an AI workspace for research, slides, documents, images, video and code, paid for with monthly credits.",
+    "longDescription": "Genspark is an AI workspace for research, slides, documents, images, video and code, paid for with monthly credits.\n\nCompare ai slides and documents, research agents, image and video creation, several ai models, ai drive file storage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI slides and documents",
+      "Research agents",
+      "Image and video creation",
+      "Several AI models",
+      "AI Drive file storage"
+    ]
+  },
   "geo-my-wp": {
     "name": "GEO my WP",
     "website": "https://geomywp.com",
@@ -1885,6 +2922,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Nearby listings",
       "Member locations",
       "Custom field filters"
+    ]
+  },
+  "getgenie-ai": {
+    "name": "GetGenie AI",
+    "website": "https://getgenie.ai",
+    "pricingUrl": "https://getgenie.ai/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GetGenie AI is a WordPress assistant for keyword research, article writing and on-page SEO scoring.",
+    "description": "GetGenie AI is a WordPress assistant for keyword research, article writing and on-page SEO scoring.",
+    "longDescription": "GetGenie AI is a WordPress assistant for keyword research, article writing and on-page SEO scoring.\n\nCompare ai writing in wordpress, keyword research, competitor serp analysis, ai overview answer builder, page and keyword tracking against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI writing in WordPress",
+      "Keyword research",
+      "Competitor SERP analysis",
+      "AI Overview answer builder",
+      "Page and keyword tracking"
     ]
   },
   "ghost": {
@@ -1953,6 +3007,74 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Network scanner",
       "New device alerts",
       "Data usage history"
+    ]
+  },
+  "gleam": {
+    "name": "Gleam",
+    "website": "https://gleam.io",
+    "pricingUrl": "https://gleam.io/pricing/competitions",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Gleam is a marketing platform for running giveaways, instant rewards, social galleries and email capture forms.",
+    "description": "Gleam is a marketing platform for running giveaways, instant rewards, social galleries and email capture forms.",
+    "longDescription": "Gleam is a marketing platform for running giveaways, instant rewards, social galleries and email capture forms.\n\nCompare contests and giveaways, instant rewards, social galleries, email capture forms, free plan with unlimited contests against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Contests and giveaways",
+      "Instant rewards",
+      "Social galleries",
+      "Email capture forms",
+      "Free plan with unlimited contests"
+    ]
+  },
+  "godaddy": {
+    "name": "GoDaddy",
+    "website": "https://www.godaddy.com",
+    "pricingUrl": "https://www.godaddy.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "GoDaddy is a domain registrar that also sells web hosting, business email and a website builder.",
+    "description": "GoDaddy is a domain registrar that also sells web hosting, business email and a website builder.",
+    "longDescription": "GoDaddy is a domain registrar that also sells web hosting, business email and a website builder.\n\nCompare domain registration, web hosting, website builder, business email, discount domain club against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Domain registration",
+      "Web hosting",
+      "Website builder",
+      "Business email",
+      "Discount Domain Club"
+    ]
+  },
+  "gohighlevel": {
+    "name": "GoHighLevel",
+    "website": "https://www.gohighlevel.com",
+    "pricingUrl": "https://www.gohighlevel.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "GoHighLevel is a CRM with funnels, booking, messaging and automation that agencies can offer to their clients.",
+    "description": "GoHighLevel is a CRM with funnels, booking, messaging and automation that agencies can offer to their clients.",
+    "longDescription": "GoHighLevel is a CRM with funnels, booking, messaging and automation that agencies can offer to their clients.\n\nCompare crm and sales pipelines, funnels and websites, text, email and call tools, client sub-accounts, rebilling on higher plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "CRM and sales pipelines",
+      "Funnels and websites",
+      "Text, email and call tools",
+      "Client sub-accounts",
+      "Rebilling on higher plans"
+    ]
+  },
+  "gologin": {
+    "name": "GoLogin",
+    "website": "https://gologin.com",
+    "pricingUrl": "https://gologin.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GoLogin is a multi-account browser that keeps cookies, storage and settings separate for every profile.",
+    "description": "GoLogin is a multi-account browser that keeps cookies, storage and settings separate for every profile.",
+    "longDescription": "GoLogin is a multi-account browser that keeps cookies, storage and settings separate for every profile.\n\nCompare isolated browser profiles, profile sharing for teams, cloud browser sessions, rest api on paid plans, android app against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Isolated browser profiles",
+      "Profile sharing for teams",
+      "Cloud browser sessions",
+      "REST API on paid plans",
+      "Android app"
     ]
   },
   "google-cloud": {
@@ -2040,6 +3162,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Annual or lifetime license"
     ]
   },
+  "gumlet": {
+    "name": "Gumlet",
+    "website": "https://www.gumlet.com",
+    "pricingUrl": "https://www.gumlet.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Gumlet hosts, protects and streams video for courses, apps and marketing teams, and also optimises images.",
+    "description": "Gumlet hosts, protects and streams video for courses, apps and marketing teams, and also optimises images.",
+    "longDescription": "Gumlet hosts, protects and streams video for courses, apps and marketing teams, and also optimises images.\n\nCompare video hosting and streaming, customisable video player, drm add-on, ai subtitles and chapters, viewer analytics against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Video hosting and streaming",
+      "Customisable video player",
+      "DRM add-on",
+      "AI subtitles and chapters",
+      "Viewer analytics"
+    ]
+  },
+  "gusto": {
+    "name": "Gusto",
+    "website": "https://gusto.com",
+    "pricingUrl": "https://gusto.com/product/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Gusto is a payroll, benefits and HR service for small businesses in the United States, with tax filing included.",
+    "description": "Gusto is a payroll, benefits and HR service for small businesses in the United States, with tax filing included.",
+    "longDescription": "Gusto is a payroll, benefits and HR service for small businesses in the United States, with tax filing included.\n\nCompare unlimited payroll runs, payroll tax filing, contractor payments, employee onboarding, benefits administration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited payroll runs",
+      "Payroll tax filing",
+      "Contractor payments",
+      "Employee onboarding",
+      "Benefits administration"
+    ]
+  },
+  "happyscribe": {
+    "name": "HappyScribe",
+    "website": "https://www.happyscribe.com",
+    "pricingUrl": "https://www.happyscribe.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "HappyScribe offers AI transcription, subtitles, translation and meeting notes, with human proofreading as a paid service.",
+    "description": "HappyScribe offers AI transcription, subtitles, translation and meeting notes, with human proofreading as a paid service.",
+    "longDescription": "HappyScribe offers AI transcription, subtitles, translation and meeting notes, with human proofreading as a paid service.\n\nCompare ai transcription, subtitles and translation, ai meeting notes, human proofreading, free meeting recordings against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI transcription",
+      "Subtitles and translation",
+      "AI meeting notes",
+      "Human proofreading",
+      "Free meeting recordings"
+    ]
+  },
   "harvest": {
     "name": "Harvest",
     "website": "https://www.getharvest.com",
@@ -2091,6 +3264,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email campaigns"
     ]
   },
+  "helcim": {
+    "name": "Helcim",
+    "website": "https://www.helcim.com",
+    "pricingUrl": "https://www.helcim.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Helcim is a payment processor for businesses in the US and Canada, with interchange-plus pricing and no monthly fee.",
+    "description": "Helcim is a payment processor for businesses in the US and Canada, with interchange-plus pricing and no monthly fee.",
+    "longDescription": "Helcim is a payment processor for businesses in the US and Canada, with interchange-plus pricing and no monthly fee.\n\nCompare in-person card payments, online payments, bank transfers, invoicing tools, automatic volume rates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "In-person card payments",
+      "Online payments",
+      "Bank transfers",
+      "Invoicing tools",
+      "Automatic volume rates"
+    ]
+  },
   "helium-10": {
     "name": "Helium 10",
     "website": "https://www.helium10.com",
@@ -2106,6 +3296,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Chrome extension",
       "Profit tracking",
       "Ad automation on Diamond"
+    ]
+  },
+  "hello-bar": {
+    "name": "Hello Bar",
+    "website": "https://www.hellobar.com",
+    "pricingUrl": "https://www.hellobar.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Hello Bar is a website popup tool that adds bars, sliders and forms to collect leads and promote offers.",
+    "description": "Hello Bar is a website popup tool that adds bars, sliders and forms to collect leads and promote offers.",
+    "longDescription": "Hello Bar is a website popup tool that adds bars, sliders and forms to collect leads and promote offers.\n\nCompare announcement bars, popups and sliders, email capture forms, monthly view allowances, free starter plan against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Announcement bars",
+      "Popups and sliders",
+      "Email capture forms",
+      "Monthly view allowances",
+      "Free Starter plan"
     ]
   },
   "help-scout": {
@@ -2227,6 +3434,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI content creation"
     ]
   },
+  "hostgator": {
+    "name": "HostGator",
+    "website": "https://www.hostgator.com",
+    "pricingUrl": "https://www.hostgator.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "HostGator is a web hosting company that sells shared, WordPress, cloud and VPS hosting, domain names and email.",
+    "description": "HostGator is a web hosting company that sells shared, WordPress, cloud and VPS hosting, domain names and email.",
+    "longDescription": "HostGator is a web hosting company that sells shared, WordPress, cloud and VPS hosting, domain names and email.\n\nCompare shared hosting, wordpress hosting, vps hosting, free ssl certificate, domain registration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shared hosting",
+      "WordPress hosting",
+      "VPS hosting",
+      "Free SSL certificate",
+      "Domain registration"
+    ]
+  },
+  "hostpapa": {
+    "name": "HostPapa",
+    "website": "https://www.hostpapa.com",
+    "pricingUrl": "https://www.hostpapa.com/web-hosting-plan/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "HostPapa provides shared, WordPress and VPS hosting with domains and email for small businesses.",
+    "description": "HostPapa provides shared, WordPress and VPS hosting with domains and email for small businesses.",
+    "longDescription": "HostPapa provides shared, WordPress and VPS hosting with domains and email for small businesses.\n\nCompare web hosting, wordpress hosting, managed vps, domain registration, cpanel access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Web hosting",
+      "WordPress hosting",
+      "Managed VPS",
+      "Domain registration",
+      "cPanel access"
+    ]
+  },
   "hostwinds": {
     "name": "Hostwinds",
     "website": "https://www.hostwinds.com",
@@ -2329,6 +3570,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Library of AI tools"
     ]
   },
+  "icons8": {
+    "name": "Icons8",
+    "website": "https://icons8.com",
+    "pricingUrl": "https://icons8.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Icons8 is a library of icons, illustrations, photos and music, with AI tools for creating and editing images.",
+    "description": "Icons8 is a library of icons, illustrations, photos and music, with AI tools for creating and editing images.",
+    "longDescription": "Icons8 is a library of icons, illustrations, photos and music, with AI tools for creating and editing images.\n\nCompare icons in png and svg, illustrations and photos, royalty-free music, ai image tools, pichon desktop icon app against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Icons in PNG and SVG",
+      "Illustrations and photos",
+      "Royalty-free music",
+      "AI image tools",
+      "Pichon desktop icon app"
+    ]
+  },
   "imageseo": {
     "name": "Image SEO",
     "website": "https://imageseo.io",
@@ -2363,6 +3621,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent processing allowance"
     ]
   },
+  "inboxally": {
+    "name": "InboxAlly",
+    "website": "https://www.inboxally.com",
+    "pricingUrl": "https://www.inboxally.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "InboxAlly is an email deliverability tool that uses seed inboxes to improve sender reputation and inbox placement.",
+    "description": "InboxAlly is an email deliverability tool that uses seed inboxes to improve sender reputation and inbox placement.",
+    "longDescription": "InboxAlly is an email deliverability tool that uses seed inboxes to improve sender reputation and inbox placement.\n\nCompare seed email engagement, automatic warmup, inbox placement tests, blacklist monitoring, reputation scoring against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Seed email engagement",
+      "Automatic warmup",
+      "Inbox placement tests",
+      "Blacklist monitoring",
+      "Reputation scoring"
+    ]
+  },
   "incident-io": {
     "name": "incident.io",
     "website": "https://incident.io",
@@ -2378,6 +3653,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "On-call response",
       "Incident automation",
       "Status communication"
+    ]
+  },
+  "infinity": {
+    "name": "Infinity",
+    "website": "https://startinfinity.com",
+    "pricingUrl": "https://startinfinity.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Infinity is a flexible work management app that shows the same data as tables, boards, calendars, lists and Gantt charts.",
+    "description": "Infinity is a flexible work management app that shows the same data as tables, boards, calendars, lists and Gantt charts.",
+    "longDescription": "Infinity is a flexible work management app that shows the same data as tables, boards, calendars, lists and Gantt charts.\n\nCompare table, board and calendar views, gantt and chart views, forms and formulas, automations, white-label option against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Table, board and calendar views",
+      "Gantt and chart views",
+      "Forms and formulas",
+      "Automations",
+      "White-label option"
+    ]
+  },
+  "inmotion-hosting": {
+    "name": "InMotion Hosting",
+    "website": "https://www.inmotionhosting.com",
+    "pricingUrl": "https://www.inmotionhosting.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "InMotion Hosting is a US web host that offers shared, WordPress, VPS, reseller and dedicated server plans.",
+    "description": "InMotion Hosting is a US web host that offers shared, WordPress, VPS, reseller and dedicated server plans.",
+    "longDescription": "InMotion Hosting is a US web host that offers shared, WordPress, VPS, reseller and dedicated server plans.\n\nCompare shared and wordpress hosting, vps plans, dedicated servers, nvme storage, data center in amsterdam against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shared and WordPress hosting",
+      "VPS plans",
+      "Dedicated servers",
+      "NVMe storage",
+      "Data center in Amsterdam"
     ]
   },
   "inngest": {
@@ -2431,6 +3740,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Seat and usage reporting"
     ]
   },
+  "invideo": {
+    "name": "InVideo",
+    "website": "https://invideo.io",
+    "pricingUrl": "https://invideo.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "InVideo is an AI video creation and editing platform that turns prompts and footage into finished videos.",
+    "description": "InVideo is an AI video creation and editing platform that turns prompts and footage into finished videos.",
+    "longDescription": "InVideo is an AI video creation and editing platform that turns prompts and footage into finished videos.\n\nCompare ai agents for video creation, timeline editor, multiplayer editing, premium stock footage, access to several video models against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI agents for video creation",
+      "Timeline editor",
+      "Multiplayer editing",
+      "Premium stock footage",
+      "Access to several video models"
+    ]
+  },
+  "invoiceninja": {
+    "name": "Invoice Ninja",
+    "website": "https://invoiceninja.com",
+    "pricingUrl": "https://invoiceninja.com/pricing-plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Invoice Ninja is invoicing software with quotes, expenses, time tracking and online payments, hosted or on your own server.",
+    "description": "Invoice Ninja is invoicing software with quotes, expenses, time tracking and online payments, hosted or on your own server.",
+    "longDescription": "Invoice Ninja is invoicing software with quotes, expenses, time tracking and online payments, hosted or on your own server.\n\nCompare unlimited invoices on free, recurring invoices and auto-billing, client payment portal, projects and time tracking, self-hosted version against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited invoices on Free",
+      "Recurring invoices and auto-billing",
+      "Client payment portal",
+      "Projects and time tracking",
+      "Self-hosted version"
+    ]
+  },
+  "iproyal": {
+    "name": "IPRoyal",
+    "website": "https://iproyal.com",
+    "pricingUrl": "https://iproyal.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "IPRoyal is a proxy provider for price monitoring, search result tracking, public web data collection and similar business tasks.",
+    "description": "IPRoyal is a proxy provider for price monitoring, search result tracking, public web data collection and similar business tasks.",
+    "longDescription": "IPRoyal is a proxy provider for price monitoring, search result tracking, public web data collection and similar business tasks.\n\nCompare residential proxies sold by the gb, isp proxies with unlimited sessions, datacenter proxies in 60+ locations, mobile proxies on 5g, 4g and 3g, web scraping api against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Residential proxies sold by the GB",
+      "ISP proxies with unlimited sessions",
+      "Datacenter proxies in 60+ locations",
+      "Mobile proxies on 5G, 4G and 3G",
+      "Web Scraping API"
+    ]
+  },
   "istock": {
     "name": "iStock",
     "website": "https://www.istockphoto.com",
@@ -2446,6 +3806,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Stock video",
       "Music tracks",
       "Legal protection on licenses"
+    ]
+  },
+  "iubenda": {
+    "name": "iubenda",
+    "website": "https://www.iubenda.com",
+    "pricingUrl": "https://www.iubenda.com/en/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "iubenda creates privacy and cookie policies, consent banners and terms documents for websites and apps.",
+    "description": "iubenda creates privacy and cookie policies, consent banners and terms documents for websites and apps.",
+    "longDescription": "iubenda creates privacy and cookie policies, consent banners and terms documents for websites and apps.\n\nCompare privacy and cookie policy, cookie consent banner, terms and conditions, regular site scans, wordpress and shopify support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Privacy and cookie policy",
+      "Cookie consent banner",
+      "Terms and conditions",
+      "Regular site scans",
+      "WordPress and Shopify support"
     ]
   },
   "jenni-ai": {
@@ -2533,6 +3910,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team workspaces"
     ]
   },
+  "jobber": {
+    "name": "Jobber",
+    "website": "https://www.getjobber.com",
+    "pricingUrl": "https://www.getjobber.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Jobber is software for home service companies to send quotes, schedule visits, invoice customers and collect payments.",
+    "description": "Jobber is software for home service companies to send quotes, schedule visits, invoice customers and collect payments.",
+    "longDescription": "Jobber is software for home service companies to send quotes, schedule visits, invoice customers and collect payments.\n\nCompare quotes and invoices, job scheduling, customer records, card and bank payments, mobile app for field teams against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Quotes and invoices",
+      "Job scheduling",
+      "Customer records",
+      "Card and bank payments",
+      "Mobile app for field teams"
+    ]
+  },
   "jotform": {
     "name": "Jotform",
     "website": "https://www.jotform.com",
@@ -2548,6 +3942,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Approval workflows",
       "Tables and reports",
       "Form templates"
+    ]
+  },
+  "joturl": {
+    "name": "JotURL",
+    "website": "https://joturl.com",
+    "pricingUrl": "https://joturl.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "JotURL is a link management platform for branded short links, QR codes, deep links and conversion tracking.",
+    "description": "JotURL is a link management platform for branded short links, QR codes, deep links and conversion tracking.",
+    "longDescription": "JotURL is a link management platform for branded short links, QR codes, deep links and conversion tracking.\n\nCompare branded short links, dynamic qr codes, deep linking, conversion tracking, bio pages against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Branded short links",
+      "Dynamic QR codes",
+      "Deep linking",
+      "Conversion tracking",
+      "Bio pages"
+    ]
+  },
+  "judge-me": {
+    "name": "Judge.me",
+    "website": "https://judge.me",
+    "pricingUrl": "https://judge.me/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Judge.me is a product reviews app for Shopify stores that requests, shows and imports customer reviews.",
+    "description": "Judge.me is a product reviews app for Shopify stores that requests, shows and imports customer reviews.",
+    "longDescription": "Judge.me is a product reviews app for Shopify stores that requests, shows and imports customer reviews.\n\nCompare unlimited review requests, photo and video reviews, star rating badges, review import from other apps, ai review summaries on awesome against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited review requests",
+      "Photo and video reviews",
+      "Star rating badges",
+      "Review import from other apps",
+      "AI review summaries on Awesome"
     ]
   },
   "julius-ai": {
@@ -2567,6 +3995,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reports and notebooks"
     ]
   },
+  "justworks": {
+    "name": "Justworks",
+    "website": "https://www.justworks.com",
+    "pricingUrl": "https://www.justworks.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Justworks provides payroll, HR tools, employee benefits and PEO services for small and growing teams.",
+    "description": "Justworks provides payroll, HR tools, employee benefits and PEO services for small and growing teams.",
+    "longDescription": "Justworks provides payroll, HR tools, employee benefits and PEO services for small and growing teams.\n\nCompare payroll, peo services, health benefits on peo plus, contractor payments, international hiring against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Payroll",
+      "PEO services",
+      "Health benefits on PEO Plus",
+      "Contractor payments",
+      "International hiring"
+    ]
+  },
+  "kadence": {
+    "name": "Kadence",
+    "website": "https://www.liquidweb.com",
+    "pricingUrl": "https://www.liquidweb.com/software/kadence/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Kadence is a WordPress theme and block toolkit from Liquid Web, with a free version and a paid yearly plugin stack.",
+    "description": "Kadence is a WordPress theme and block toolkit from Liquid Web, with a free version and a paid yearly plugin stack.",
+    "longDescription": "Kadence is a WordPress theme and block toolkit from Liquid Web, with a free version and a paid yearly plugin stack.\n\nCompare free wordpress theme, header and footer builder, gutenberg blocks, starter templates, learndash and give in paid plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Free WordPress theme",
+      "Header and footer builder",
+      "Gutenberg blocks",
+      "Starter templates",
+      "LearnDash and Give in paid plans"
+    ]
+  },
   "kagi": {
     "name": "Kagi",
     "website": "https://kagi.com",
@@ -2582,6 +4044,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Kagi Summarize and Translate",
       "Personalized results and site ranking",
       "Kagi Mail on Ultimate"
+    ]
+  },
+  "keap": {
+    "name": "Keap",
+    "website": "https://keap.com",
+    "pricingUrl": "https://keap.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Keap is a small-business CRM that joins contacts, email and text marketing, sales pipeline, appointments and payments.",
+    "description": "Keap is a small-business CRM that joins contacts, email and text marketing, sales pipeline, appointments and payments.",
+    "longDescription": "Keap is a small-business CRM that joins contacts, email and text marketing, sales pipeline, appointments and payments.\n\nCompare contact management and tags, email and text automation, sales pipeline, landing pages and forms, appointments and payments against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Contact management and tags",
+      "Email and text automation",
+      "Sales pipeline",
+      "Landing pages and forms",
+      "Appointments and payments"
+    ]
+  },
+  "kick": {
+    "name": "Kick",
+    "website": "https://www.kick.co",
+    "pricingUrl": "https://www.kick.co/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Kick is bookkeeping software that sorts business transactions automatically and builds financial reports.",
+    "description": "Kick is bookkeeping software that sorts business transactions automatically and builds financial reports.",
+    "longDescription": "Kick is bookkeeping software that sorts business transactions automatically and builds financial reports.\n\nCompare automatic categorization, receipt matching, profit and loss reports, reconciliation, multiple business entities against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic categorization",
+      "Receipt matching",
+      "Profit and loss reports",
+      "Reconciliation",
+      "Multiple business entities"
     ]
   },
   "kikote": {
@@ -2635,6 +4131,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Online payments"
     ]
   },
+  "kling-ai": {
+    "name": "Kling AI",
+    "website": "https://kling.ai",
+    "pricingUrl": "https://kling.ai/app/membership/membership-plan",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Kling AI is a video and image generator that works from text prompts, still images and reference clips.",
+    "description": "Kling AI is a video and image generator that works from text prompts, still images and reference clips.",
+    "longDescription": "Kling AI is a video and image generator that works from text prompts, still images and reference clips.\n\nCompare text to video, image to video, lip sync and avatars, ai image generation, developer api against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text to video",
+      "Image to video",
+      "Lip sync and avatars",
+      "AI image generation",
+      "Developer API"
+    ]
+  },
+  "koinly": {
+    "name": "Koinly",
+    "website": "https://koinly.io",
+    "pricingUrl": "https://koinly.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Koinly is crypto tax software that imports wallet and exchange activity and prepares tax reports for each year.",
+    "description": "Koinly is crypto tax software that imports wallet and exchange activity and prepares tax reports for each year.",
+    "longDescription": "Koinly is crypto tax software that imports wallet and exchange activity and prepares tax reports for each year.\n\nCompare wallet and exchange imports, portfolio tracking, tax reports by year, free data review, accountant licences against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Wallet and exchange imports",
+      "Portfolio tracking",
+      "Tax reports by year",
+      "Free data review",
+      "Accountant licences"
+    ]
+  },
   "koyeb": {
     "name": "Koyeb",
     "website": "https://www.koyeb.com",
@@ -2650,6 +4180,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Per-second billing",
       "Git push or container deploys",
       "Managed Postgres"
+    ]
+  },
+  "krispcall": {
+    "name": "KrispCall",
+    "website": "https://krispcall.com",
+    "pricingUrl": "https://krispcall.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "KrispCall is a cloud phone system for business calls and texts, with numbers in many countries and CRM integrations.",
+    "description": "KrispCall is a cloud phone system for business calls and texts, with numbers in many countries and CRM integrations.",
+    "longDescription": "KrispCall is a cloud phone system for business calls and texts, with numbers in many countries and CRM integrations.\n\nCompare business calling and sms, one us, uk or canada number per user, multi-level call menus, call transcripts and summaries, power dialer add-on against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Business calling and SMS",
+      "One US, UK or Canada number per user",
+      "Multi-level call menus",
+      "Call transcripts and summaries",
+      "Power dialer add-on"
+    ]
+  },
+  "lalal-ai": {
+    "name": "LALAL.AI",
+    "website": "https://www.lalal.ai",
+    "pricingUrl": "https://www.lalal.ai/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "LALAL.AI splits vocals, instruments, speech and noise out of audio and video files.",
+    "description": "LALAL.AI splits vocals, instruments, speech and noise out of audio and video files.",
+    "longDescription": "LALAL.AI splits vocals, instruments, speech and noise out of audio and video files.\n\nCompare vocal remover, stem splitter, voice cleaner, voice cloner, vst plugin on pro against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Vocal remover",
+      "Stem splitter",
+      "Voice cleaner",
+      "Voice cloner",
+      "VST plugin on Pro"
     ]
   },
   "langsmith": {
@@ -2669,6 +4233,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Works with or without LangChain"
     ]
   },
+  "latenode": {
+    "name": "Latenode",
+    "website": "https://latenode.com",
+    "pricingUrl": "https://latenode.com/pricing-plans",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Latenode is an automation platform for building workflows and AI agents across business apps, billed by run time.",
+    "description": "Latenode is an automation platform for building workflows and AI agents across business apps, billed by run time.",
+    "longDescription": "Latenode is an automation platform for building workflows and AI agents across business apps, billed by run time.\n\nCompare visual workflow builder, ai agents, app integrations, built-in database, browser automation against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual workflow builder",
+      "AI agents",
+      "App integrations",
+      "Built-in database",
+      "Browser automation"
+    ]
+  },
+  "learndash": {
+    "name": "LearnDash",
+    "website": "https://www.liquidweb.com",
+    "pricingUrl": "https://www.liquidweb.com/software/learndash/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "LearnDash is a WordPress plugin for building and selling online courses, sold in a yearly bundle by Liquid Web.",
+    "description": "LearnDash is a WordPress plugin for building and selling online courses, sold in a yearly bundle by Liquid Web.",
+    "longDescription": "LearnDash is a WordPress plugin for building and selling online courses, sold in a yearly bundle by Liquid Web.\n\nCompare course builder for wordpress, quizzes and certificates, learner progress tracking, kadence site tools included, give and the events calendar included against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Course builder for WordPress",
+      "Quizzes and certificates",
+      "Learner progress tracking",
+      "Kadence site tools included",
+      "Give and The Events Calendar included"
+    ]
+  },
+  "legalzoom": {
+    "name": "LegalZoom",
+    "website": "https://www.legalzoom.com",
+    "pricingUrl": "https://www.legalzoom.com/compare/legalzoom-vs-northwest-registered-agent",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "LegalZoom is an online service for forming a business, preparing estate documents and getting attorney help.",
+    "description": "LegalZoom is an online service for forming a business, preparing estate documents and getting attorney help.",
+    "longDescription": "LegalZoom is an online service for forming a business, preparing estate documents and getting attorney help.\n\nCompare llc and corporation filing, registered agent service, wills and living trusts, attorney legal plans, virtual mail service against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "LLC and corporation filing",
+      "Registered agent service",
+      "Wills and living trusts",
+      "Attorney legal plans",
+      "Virtual mail service"
+    ]
+  },
   "lemlist": {
     "name": "lemlist",
     "website": "https://www.lemlist.com",
@@ -2684,6 +4299,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Lead database and enrichment",
       "Email warm-up",
       "CRM integrations"
+    ]
+  },
+  "leonardo-ai": {
+    "name": "Leonardo.Ai",
+    "website": "https://leonardo.ai",
+    "pricingUrl": "https://leonardo.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Leonardo.Ai is an AI platform for creating, editing, animating and upscaling images and video.",
+    "description": "Leonardo.Ai is an AI platform for creating, editing, animating and upscaling images and video.",
+    "longDescription": "Leonardo.Ai is an AI platform for creating, editing, animating and upscaling images and video.\n\nCompare ai image generation, image to video, editing and upscaling, token bank for unused tokens, team plans and api against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI image generation",
+      "Image to video",
+      "Editing and upscaling",
+      "Token bank for unused tokens",
+      "Team plans and API"
     ]
   },
   "lifterlms": {
@@ -2754,6 +4386,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Supported writing integrations"
     ]
   },
+  "link-whisper": {
+    "name": "Link Whisper",
+    "website": "https://linkwhisper.com",
+    "pricingUrl": "https://linkwhisper.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Link Whisper is a WordPress plugin that finds internal linking gaps and suggests links as you write or edit.",
+    "description": "Link Whisper is a WordPress plugin that finds internal linking gaps and suggests links as you write or edit.",
+    "longDescription": "Link Whisper is a WordPress plugin that finds internal linking gaps and suggests links as you write or edit.\n\nCompare ai link suggestions, auto linking, orphan page finder, 404 finder, yearly ai credits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI link suggestions",
+      "Auto linking",
+      "Orphan page finder",
+      "404 finder",
+      "Yearly AI credits"
+    ]
+  },
+  "linktree": {
+    "name": "Linktree",
+    "website": "https://linktr.ee",
+    "pricingUrl": "https://linktr.ee/s/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Linktree is a link-in-bio page that holds your links, products and contact options behind one short address.",
+    "description": "Linktree is a link-in-bio page that holds your links, products and contact options behind one short address.",
+    "longDescription": "Linktree is a link-in-bio page that holds your links, products and contact options behind one short address.\n\nCompare link-in-bio page, custom page design, click analytics, digital product sales, social media tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Link-in-bio page",
+      "Custom page design",
+      "Click analytics",
+      "Digital product sales",
+      "Social media tools"
+    ]
+  },
   "liveblocks": {
     "name": "Liveblocks",
     "website": "https://liveblocks.io",
@@ -2788,6 +4454,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "SDKs for web, mobile and servers"
     ]
   },
+  "local-viking": {
+    "name": "Local Viking",
+    "website": "https://localviking.com",
+    "pricingUrl": "https://localviking.com",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Local Viking is a tool for managing Google Business Profiles, scheduling posts and tracking local search rankings on a map grid.",
+    "description": "Local Viking is a tool for managing Google Business Profiles, scheduling posts and tracking local search rankings on a map grid.",
+    "longDescription": "Local Viking is a tool for managing Google Business Profiles, scheduling posts and tracking local search rankings on a map grid.\n\nCompare geogrid local rank tracking, scheduled google business profile posts, review management, photo upload scheduling, white label reports against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "GeoGrid local rank tracking",
+      "Scheduled Google Business Profile posts",
+      "Review management",
+      "Photo upload scheduling",
+      "White label reports"
+    ]
+  },
   "loginpress": {
     "name": "LoginPress",
     "website": "https://loginpress.pro",
@@ -2805,6 +4488,125 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "reCAPTCHA"
     ]
   },
+  "looka": {
+    "name": "Looka",
+    "website": "https://looka.com",
+    "pricingUrl": "https://looka.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Looka is an AI logo maker with one-time logo packages and a yearly Brand Kit subscription.",
+    "description": "Looka is an AI logo maker with one-time logo packages and a yearly Brand Kit subscription.",
+    "longDescription": "Looka is an AI logo maker with one-time logo packages and a yearly Brand Kit subscription.\n\nCompare ai logo maker, free logo previews, vector logo files, brand kit templates, website builder option against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI logo maker",
+      "Free logo previews",
+      "Vector logo files",
+      "Brand Kit templates",
+      "Website builder option"
+    ]
+  },
+  "lovable": {
+    "name": "Lovable",
+    "website": "https://lovable.dev",
+    "pricingUrl": "https://lovable.dev/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Lovable is an AI app builder that turns plain-language prompts into working websites and web apps.",
+    "description": "Lovable is an AI app builder that turns plain-language prompts into working websites and web apps.",
+    "longDescription": "Lovable is an AI app builder that turns plain-language prompts into working websites and web apps.\n\nCompare build apps by chatting, hosting on lovable.app domains, custom domains on paid plans, credit rollovers on pro, unlimited users per workspace against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Build apps by chatting",
+      "Hosting on lovable.app domains",
+      "Custom domains on paid plans",
+      "Credit rollovers on Pro",
+      "Unlimited users per workspace"
+    ]
+  },
+  "lovo-ai": {
+    "name": "LOVO AI",
+    "website": "https://lovo.ai",
+    "pricingUrl": "https://lovo.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "LOVO AI is a text to speech tool with a large voice library and a built-in video editor named Genny.",
+    "description": "LOVO AI is a text to speech tool with a large voice library and a built-in video editor named Genny.",
+    "longDescription": "LOVO AI is a text to speech tool with a large voice library and a built-in video editor named Genny.\n\nCompare 500+ ai voices, genny video editor, commercial rights on paid plans, 14-day pro trial without a card, team tools on pro+ against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "500+ AI voices",
+      "Genny video editor",
+      "Commercial rights on paid plans",
+      "14-day Pro trial without a card",
+      "Team tools on Pro+"
+    ]
+  },
+  "lucidchart": {
+    "name": "Lucidchart",
+    "website": "https://lucid.app",
+    "pricingUrl": "https://lucid.app/pricing/lucidchart#/pricing/chart",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Lucidchart is a browser-based diagram tool for flowcharts, org charts, process maps and system diagrams.",
+    "description": "Lucidchart is a browser-based diagram tool for flowcharts, org charts, process maps and system diagrams.",
+    "longDescription": "Lucidchart is a browser-based diagram tool for flowcharts, org charts, process maps and system diagrams.\n\nCompare flowcharts and org charts, visio import and export, real-time collaboration, data linking, template library against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Flowcharts and org charts",
+      "Visio import and export",
+      "Real-time collaboration",
+      "Data linking",
+      "Template library"
+    ]
+  },
+  "lusha": {
+    "name": "Lusha",
+    "website": "https://www.lusha.com",
+    "pricingUrl": "https://www.lusha.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Lusha is a B2B contact database that gives sales teams verified emails, phone numbers and company data for credits.",
+    "description": "Lusha is a B2B contact database that gives sales teams verified emails, phone numbers and company data for credits.",
+    "longDescription": "Lusha is a B2B contact database that gives sales teams verified emails, phone numbers and company data for credits.\n\nCompare verified emails and phone numbers, chrome extension, company data and filters, crm and csv export, buying intent topics against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Verified emails and phone numbers",
+      "Chrome extension",
+      "Company data and filters",
+      "CRM and CSV export",
+      "Buying intent topics"
+    ]
+  },
+  "magai": {
+    "name": "Magai",
+    "website": "https://magai.co",
+    "pricingUrl": "https://magai.co/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Magai is one workspace for ChatGPT, Claude, Gemini and other text, image and video models.",
+    "description": "Magai is one workspace for ChatGPT, Claude, Gemini and other text, image and video models.",
+    "longDescription": "Magai is one workspace for ChatGPT, Claude, Gemini and other text, image and video models.\n\nCompare many ai models in one chat, reusable agents, image and video models, team workspaces, document editor against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Many AI models in one chat",
+      "Reusable agents",
+      "Image and video models",
+      "Team workspaces",
+      "Document editor"
+    ]
+  },
+  "magnific": {
+    "name": "Magnific",
+    "website": "https://www.magnific.com",
+    "pricingUrl": "https://www.magnific.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Magnific, formerly Freepik, combines AI image, video and audio tools with a stock library for designers.",
+    "description": "Magnific, formerly Freepik, combines AI image, video and audio tools with a stock library for designers.",
+    "longDescription": "Magnific, formerly Freepik, combines AI image, video and audio tools with a stock library for designers.\n\nCompare ai image and video generation, stock photos, vectors and psd files, yearly or monthly ai credits, commercial licence on paid plans, shared credits for business teams against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI image and video generation",
+      "Stock photos, vectors and PSD files",
+      "Yearly or monthly AI credits",
+      "Commercial licence on paid plans",
+      "Shared credits for business teams"
+    ]
+  },
   "mailchimp": {
     "name": "Mailchimp",
     "website": "https://mailchimp.com",
@@ -2820,6 +4622,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Marketing automations",
       "Signup forms",
       "Plan-dependent reporting"
+    ]
+  },
+  "mailivery": {
+    "name": "Mailivery",
+    "website": "https://mailivery.io",
+    "pricingUrl": "https://mailivery.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Mailivery is an email warm-up and deliverability tool that prices plans by daily volume with unlimited mailboxes.",
+    "description": "Mailivery is an email warm-up and deliverability tool that prices plans by daily volume with unlimited mailboxes.",
+    "longDescription": "Mailivery is an email warm-up and deliverability tool that prices plans by daily volume with unlimited mailboxes.\n\nCompare automatic email warm-up, inbox placement tests, blacklist monitoring, email verification credits, api access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic email warm-up",
+      "Inbox placement tests",
+      "Blacklist monitoring",
+      "Email verification credits",
+      "API access"
     ]
   },
   "mailmeteor": {
@@ -2890,6 +4709,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Credit-based usage"
     ]
   },
+  "makeugc": {
+    "name": "MakeUGC",
+    "website": "https://makeugc.ai",
+    "pricingUrl": "https://makeugc.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "MakeUGC is an AI studio for making creator-style video ads, product videos and image ads from a script or product page.",
+    "description": "MakeUGC is an AI studio for making creator-style video ads, product videos and image ads from a script or product page.",
+    "longDescription": "MakeUGC is an AI studio for making creator-style video ads, product videos and image ads from a script or product page.\n\nCompare ai actors in 50+ languages, custom ai avatars, product in hand videos, batch ad creation, studio video editor against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI actors in 50+ languages",
+      "Custom AI avatars",
+      "Product in hand videos",
+      "Batch ad creation",
+      "Studio video editor"
+    ]
+  },
   "mangools": {
     "name": "Mangools",
     "website": "https://mangools.com",
@@ -2907,6 +4743,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "SiteProfiler domain metrics"
     ]
   },
+  "manychat": {
+    "name": "Manychat",
+    "website": "https://manychat.com",
+    "pricingUrl": "https://manychat.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Manychat is a chat marketing tool that automates messages on Instagram, Messenger, WhatsApp and TikTok.",
+    "description": "Manychat is a chat marketing tool that automates messages on Instagram, Messenger, WhatsApp and TikTok.",
+    "longDescription": "Manychat is a chat marketing tool that automates messages on Instagram, Messenger, WhatsApp and TikTok.\n\nCompare instagram dm automation, messenger and tiktok chats, whatsapp on pro, shared inbox, free plan for testing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Instagram DM automation",
+      "Messenger and TikTok chats",
+      "WhatsApp on Pro",
+      "Shared inbox",
+      "Free plan for testing"
+    ]
+  },
   "media-library-organizer": {
     "name": "Media Library Organizer",
     "website": "https://wpmedialibrary.com",
@@ -2922,6 +4775,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Media filters",
       "ZIP import and export",
       "Page builder support"
+    ]
+  },
+  "memberpress": {
+    "name": "MemberPress",
+    "website": "https://memberpress.com",
+    "pricingUrl": "https://memberpress.com/plans/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "MemberPress is a WordPress plugin for selling memberships, online courses and access to protected content.",
+    "description": "MemberPress is a WordPress plugin for selling memberships, online courses and access to protected content.",
+    "longDescription": "MemberPress is a WordPress plugin for selling memberships, online courses and access to protected content.\n\nCompare paid memberships, content access rules, online courses, subscription billing, member coupons against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Paid memberships",
+      "Content access rules",
+      "Online courses",
+      "Subscription billing",
+      "Member coupons"
+    ]
+  },
+  "merlin-ai": {
+    "name": "Merlin AI",
+    "website": "https://www.getmerlin.in",
+    "pricingUrl": "https://www.getmerlin.in/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Merlin AI is a chat assistant and browser extension that gives access to several AI models from one account.",
+    "description": "Merlin AI is a chat assistant and browser extension that gives access to several AI models from one account.",
+    "longDescription": "Merlin AI is a chat assistant and browser extension that gives access to several AI models from one account.\n\nCompare several ai models in one place, browser extension, chat with documents, projects for your files, deep research tool against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Several AI models in one place",
+      "Browser extension",
+      "Chat with documents",
+      "Projects for your files",
+      "Deep research tool"
     ]
   },
   "microsoft-365": {
@@ -2956,6 +4843,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Azure AI services",
       "App Service hosting",
       "Free monthly service allowances"
+    ]
+  },
+  "midjourney": {
+    "name": "Midjourney",
+    "website": "https://www.midjourney.com",
+    "pricingUrl": "https://www.midjourney.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Midjourney is an AI tool that makes images and short videos from text prompts and reference pictures.",
+    "description": "Midjourney is an AI tool that makes images and short videos from text prompts and reference pictures.",
+    "longDescription": "Midjourney is an AI tool that makes images and short videos from text prompts and reference pictures.\n\nCompare text to image, image to video, relax mode on standard and up, stealth mode on pro and mega, works on web and discord against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text to image",
+      "Image to video",
+      "Relax Mode on Standard and up",
+      "Stealth Mode on Pro and Mega",
+      "Works on web and Discord"
     ]
   },
   "mighty-networks": {
@@ -3179,6 +5083,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Domain Authority"
     ]
   },
+  "multilogin": {
+    "name": "Multilogin",
+    "website": "https://multilogin.com",
+    "pricingUrl": "https://multilogin.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Multilogin gives teams separate browser profiles and Android cloud phones for managing many client accounts.",
+    "description": "Multilogin gives teams separate browser profiles and Android cloud phones for managing many client accounts.",
+    "longDescription": "Multilogin gives teams separate browser profiles and Android cloud phones for managing many client accounts.\n\nCompare separate browser profiles, android cloud phones, team seats and permissions, api access, built-in proxy traffic against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Separate browser profiles",
+      "Android cloud phones",
+      "Team seats and permissions",
+      "API access",
+      "Built-in proxy traffic"
+    ]
+  },
   "murf-ai": {
     "name": "Murf AI",
     "website": "https://murf.ai",
@@ -3332,6 +5253,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email marketing add-ons"
     ]
   },
+  "nitropack": {
+    "name": "NitroPack",
+    "website": "https://nitropack.io",
+    "pricingUrl": "https://nitropack.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "NitroPack is a hosted speed optimization service for WordPress and WooCommerce sites with caching and a built-in CDN.",
+    "description": "NitroPack is a hosted speed optimization service for WordPress and WooCommerce sites with caching and a built-in CDN.",
+    "longDescription": "NitroPack is a hosted speed optimization service for WordPress and WooCommerce sites with caching and a built-in CDN.\n\nCompare page caching and warmup, image optimization and webp, built-in cdn, delayed scripts on plus, html and css minification against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Page caching and warmup",
+      "Image optimization and WebP",
+      "Built-in CDN",
+      "Delayed scripts on Plus",
+      "HTML and CSS minification"
+    ]
+  },
   "nocodb": {
     "name": "NocoDB",
     "website": "https://nocodb.com",
@@ -3349,6 +5287,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted editions"
     ]
   },
+  "nordpass": {
+    "name": "NordPass",
+    "website": "https://nordpass.com",
+    "pricingUrl": "https://nordpass.com/plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "NordPass is a password manager that stores passwords and passkeys for individuals, families and companies.",
+    "description": "NordPass is a password manager that stores passwords and passkeys for individuals, families and companies.",
+    "longDescription": "NordPass is a password manager that stores passwords and passkeys for individuals, families and companies.\n\nCompare password and passkey storage, autofill in browsers and apps, family plan with six accounts, business admin controls, free version against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Password and passkey storage",
+      "Autofill in browsers and apps",
+      "Family plan with six accounts",
+      "Business admin controls",
+      "Free version"
+    ]
+  },
+  "nordvpn": {
+    "name": "NordVPN",
+    "website": "https://nordvpn.com",
+    "pricingUrl": "https://nordvpn.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "NordVPN is a VPN service with several bundles that add malware blocking and other security tools to the basic VPN.",
+    "description": "NordVPN is a VPN service with several bundles that add malware blocking and other security tools to the basic VPN.",
+    "longDescription": "NordVPN is a VPN service with several bundles that add malware blocking and other security tools to the basic VPN.\n\nCompare vpn apps for major devices, ad and tracker blocking, dark web monitoring, basic, complete and prime bundles, live chat support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "VPN apps for major devices",
+      "Ad and tracker blocking",
+      "Dark web monitoring",
+      "Basic, Complete and Prime bundles",
+      "Live chat support"
+    ]
+  },
   "northflank": {
     "name": "Northflank",
     "website": "https://northflank.com",
@@ -3364,6 +5336,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Bring your own cloud (BYOC)",
       "GPU workloads and autoscaling",
       "Per-second usage billing"
+    ]
+  },
+  "northwest-registered-agent": {
+    "name": "Northwest Registered Agent",
+    "website": "https://www.northwestregisteredagent.com",
+    "pricingUrl": "https://www.northwestregisteredagent.com/registered-agent",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Northwest Registered Agent forms US companies and receives legal mail for them as their registered agent.",
+    "description": "Northwest Registered Agent forms US companies and receives legal mail for them as their registered agent.",
+    "longDescription": "Northwest Registered Agent forms US companies and receives legal mail for them as their registered agent.\n\nCompare llc and corporation formation, registered agent service, business address, free first domain, annual report filing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "LLC and corporation formation",
+      "Registered agent service",
+      "Business address",
+      "Free first domain",
+      "Annual report filing"
+    ]
+  },
+  "norton": {
+    "name": "Norton",
+    "website": "https://us.norton.com",
+    "pricingUrl": "https://us.norton.com/products",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Norton sells antivirus, VPN and identity protection plans for computers and phones.",
+    "description": "Norton sells antivirus, VPN and identity protection plans for computers and phones.",
+    "longDescription": "Norton sells antivirus, VPN and identity protection plans for computers and phones.\n\nCompare antivirus protection, vpn in norton 360 deluxe, dark web monitoring, parental controls in deluxe, 50 gb cloud backup in deluxe against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Antivirus protection",
+      "VPN in Norton 360 Deluxe",
+      "Dark web monitoring",
+      "Parental controls in Deluxe",
+      "50 GB cloud backup in Deluxe"
     ]
   },
   "notesnook": {
@@ -3433,6 +5439,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Optional Publish for websites"
     ]
   },
+  "omnisend": {
+    "name": "Omnisend",
+    "website": "https://www.omnisend.com",
+    "pricingUrl": "https://www.omnisend.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Omnisend is an email, SMS and web push marketing platform made for online stores.",
+    "description": "Omnisend is an email, SMS and web push marketing platform made for online stores.",
+    "longDescription": "Omnisend is an email, SMS and web push marketing platform made for online stores.\n\nCompare ecommerce email automations, sms on the pro plan, web push notifications, signup forms and pop-ups, free account migration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Ecommerce email automations",
+      "SMS on the Pro plan",
+      "Web push notifications",
+      "Signup forms and pop-ups",
+      "Free account migration"
+    ]
+  },
   "onepassword": {
     "name": "1Password",
     "website": "https://1password.com",
@@ -3450,6 +5473,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Breach monitoring"
     ]
   },
+  "onestream-live": {
+    "name": "OneStream Live",
+    "website": "https://onestream.live",
+    "pricingUrl": "https://onestream.live/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "OneStream Live broadcasts live, encoder or pre-recorded video to many social platforms at the same time.",
+    "description": "OneStream Live broadcasts live, encoder or pre-recorded video to many social platforms at the same time.",
+    "longDescription": "OneStream Live broadcasts live, encoder or pre-recorded video to many social platforms at the same time.\n\nCompare multistreaming to social platforms, browser-based live studio, scheduled recorded streams, obs and zoom encoder input, embeddable stream player against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Multistreaming to social platforms",
+      "Browser-based live studio",
+      "Scheduled recorded streams",
+      "OBS and Zoom encoder input",
+      "Embeddable stream player"
+    ]
+  },
   "onetap": {
     "name": "OneTap",
     "website": "https://wponetap.com",
@@ -3465,6 +5505,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Accessibility statement generator",
       "40+ languages",
       "Keyboard navigation"
+    ]
+  },
+  "optery": {
+    "name": "Optery",
+    "website": "https://www.optery.com",
+    "pricingUrl": "https://www.optery.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Optery scans data broker and people search sites for your personal data and automates opt-out requests on paid plans.",
+    "description": "Optery scans data broker and people search sites for your personal data and automates opt-out requests on paid plans.",
+    "longDescription": "Optery scans data broker and people search sites for your personal data and automates opt-out requests on paid plans.\n\nCompare free exposure report with screenshots, self-service removal tools, monthly automated scans, before and after removal reports, family and business accounts against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Free exposure report with screenshots",
+      "Self-service removal tools",
+      "Monthly automated scans",
+      "Before and after removal reports",
+      "Family and business accounts"
     ]
   },
   "optinmonster": {
@@ -3498,6 +5555,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI summaries and conversation chat",
       "Audio and video file imports",
       "Individual and team workspaces"
+    ]
+  },
+  "outrank": {
+    "name": "Outrank",
+    "website": "https://www.outrank.so",
+    "pricingUrl": "https://www.outrank.so/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Outrank is an AI SEO service that researches keywords, writes and publishes articles, and builds backlinks for a website.",
+    "description": "Outrank is an AI SEO service that researches keywords, writes and publishes articles, and builds backlinks for a website.",
+    "longDescription": "Outrank is an AI SEO service that researches keywords, writes and publishes articles, and builds backlinks for a website.\n\nCompare 30 articles a month, keyword research, backlink building, cms publishing, unlimited users against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "30 articles a month",
+      "Keyword research",
+      "Backlink building",
+      "CMS publishing",
+      "Unlimited users"
     ]
   },
   "ovhcloud": {
@@ -3534,6 +5608,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Subscription billing"
     ]
   },
+  "pageoptimizer-pro": {
+    "name": "PageOptimizer Pro",
+    "website": "https://www.pageoptimizer.pro",
+    "pricingUrl": "https://www.pageoptimizer.pro/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "PageOptimizer Pro is an on-page SEO tool that scores pages for Google and AI search and suggests changes.",
+    "description": "PageOptimizer Pro is an on-page SEO tool that scores pages for Google and AI search and suggests changes.",
+    "longDescription": "PageOptimizer Pro is an on-page SEO tool that scores pages for Google and AI search and suggests changes.\n\nCompare on-page seo reports, pop ai writer, ai visibility tracker, watchdog page monitoring, eeat and nlp checks against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "On-page SEO reports",
+      "POP AI Writer",
+      "AI visibility tracker",
+      "Watchdog page monitoring",
+      "EEAT and NLP checks"
+    ]
+  },
+  "paperbell": {
+    "name": "Paperbell",
+    "website": "https://paperbell.com",
+    "pricingUrl": "https://paperbell.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Paperbell is software for coaches that combines scheduling, payments, contracts and client packages.",
+    "description": "Paperbell is software for coaches that combines scheduling, payments, contracts and client packages.",
+    "longDescription": "Paperbell is software for coaches that combines scheduling, payments, contracts and client packages.\n\nCompare client scheduling, package and subscription sales, contract signing, coaching website, client portal against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Client scheduling",
+      "Package and subscription sales",
+      "Contract signing",
+      "Coaching website",
+      "Client portal"
+    ]
+  },
   "paperguide": {
     "name": "Paperguide",
     "website": "https://paperguide.ai",
@@ -3551,6 +5659,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI Writer"
     ]
   },
+  "papermark": {
+    "name": "Papermark",
+    "website": "https://www.papermark.com",
+    "pricingUrl": "https://www.papermark.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Papermark is an open-source document sharing and data room tool with page-by-page analytics for each visitor.",
+    "description": "Papermark is an open-source document sharing and data room tool with page-by-page analytics for each visitor.",
+    "longDescription": "Papermark is an open-source document sharing and data room tool with page-by-page analytics for each visitor.\n\nCompare trackable document links, page-by-page analytics, virtual data rooms, custom domains and branding, screenshot protection against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Trackable document links",
+      "Page-by-page analytics",
+      "Virtual data rooms",
+      "Custom domains and branding",
+      "Screenshot protection"
+    ]
+  },
   "paperpal": {
     "name": "Paperpal",
     "website": "https://paperpal.com",
@@ -3566,6 +5691,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Document integrations",
       "Research workflow support",
       "Institutional access enquiries"
+    ]
+  },
+  "parallels": {
+    "name": "Parallels",
+    "website": "https://www.parallels.com",
+    "pricingUrl": "https://www.parallels.com/products/desktop/buy/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Parallels Desktop is Mac software that runs Windows and Linux in a virtual machine beside your Mac apps.",
+    "description": "Parallels Desktop is Mac software that runs Windows and Linux in a virtual machine beside your Mac apps.",
+    "longDescription": "Parallels Desktop is Mac software that runs Windows and Linux in a virtual machine beside your Mac apps.\n\nCompare windows on intel and apple silicon, no restart to switch systems, directx and opengl graphics, command line tools in pro, yearly or one-time standard licence against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Windows on Intel and Apple silicon",
+      "No restart to switch systems",
+      "DirectX and OpenGL graphics",
+      "Command line tools in Pro",
+      "Yearly or one-time Standard licence"
+    ]
+  },
+  "patriot-software": {
+    "name": "Patriot Software",
+    "website": "https://www.patriotsoftware.com",
+    "pricingUrl": "https://www.patriotsoftware.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Patriot Software is online payroll and accounting software for small businesses in the United States.",
+    "description": "Patriot Software is online payroll and accounting software for small businesses in the United States.",
+    "longDescription": "Patriot Software is online payroll and accounting software for small businesses in the United States.\n\nCompare basic and full service payroll, payroll tax filing option, accounting software, time and attendance add-on, hr add-on against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Basic and full service payroll",
+      "Payroll tax filing option",
+      "Accounting software",
+      "Time and attendance add-on",
+      "HR add-on"
+    ]
+  },
+  "payhip": {
+    "name": "Payhip",
+    "website": "https://help.payhip.com",
+    "pricingUrl": "https://help.payhip.com/article/102-billing-and-upgrading",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Payhip is a platform for selling digital downloads, online courses, memberships and physical products.",
+    "description": "Payhip is a platform for selling digital downloads, online courses, memberships and physical products.",
+    "longDescription": "Payhip is a platform for selling digital downloads, online courses, memberships and physical products.\n\nCompare digital download sales, online courses, memberships, coupons for your buyers, unlimited products against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Digital download sales",
+      "Online courses",
+      "Memberships",
+      "Coupons for your buyers",
+      "Unlimited products"
     ]
   },
   "pdf-embedder": {
@@ -3600,6 +5776,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "WordPress performance settings",
       "Database optimization",
       "Caching-plugin compatibility"
+    ]
+  },
+  "phantombuster": {
+    "name": "PhantomBuster",
+    "website": "https://phantombuster.com",
+    "pricingUrl": "https://phantombuster.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "PhantomBuster finds sales leads, enriches profiles and runs outreach steps on LinkedIn and other platforms.",
+    "description": "PhantomBuster finds sales leads, enriches profiles and runs outreach steps on LinkedIn and other platforms.",
+    "longDescription": "PhantomBuster finds sales leads, enriches profiles and runs outreach steps on LinkedIn and other platforms.\n\nCompare lead list building, email finder credits, linkedin outreach, scheduled automations, ai filtering and writing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Lead list building",
+      "Email finder credits",
+      "LinkedIn outreach",
+      "Scheduled automations",
+      "AI filtering and writing"
+    ]
+  },
+  "picwish": {
+    "name": "PicWish",
+    "website": "https://picwish.com",
+    "pricingUrl": "https://picwish.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "PicWish is an AI photo editor for background removal, photo enhancement and online shop images.",
+    "description": "PicWish is an AI photo editor for background removal, photo enhancement and online shop images.",
+    "longDescription": "PicWish is an AI photo editor for background removal, photo enhancement and online shop images.\n\nCompare background removal, photo enhancement, object and watermark cleanup, product photo generator, batch editing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Background removal",
+      "Photo enhancement",
+      "Object and watermark cleanup",
+      "Product photo generator",
+      "Batch editing"
+    ]
+  },
+  "piktochart": {
+    "name": "Piktochart",
+    "website": "https://piktochart.com",
+    "pricingUrl": "https://piktochart.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Piktochart is an online design tool for infographics, reports, posters and presentations, with AI drafts.",
+    "description": "Piktochart is an online design tool for infographics, reports, posters and presentations, with AI drafts.",
+    "longDescription": "Piktochart is an online design tool for infographics, reports, posters and presentations, with AI drafts.\n\nCompare infographic templates, ai design generator, charts and data visuals, report and slide layouts, png, pdf and ppt export by plan against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Infographic templates",
+      "AI design generator",
+      "Charts and data visuals",
+      "Report and slide layouts",
+      "PNG, PDF and PPT export by plan"
     ]
   },
   "pinboostr": {
@@ -3721,6 +5948,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Client portals"
     ]
   },
+  "podbean": {
+    "name": "Podbean",
+    "website": "https://www.podbean.com",
+    "pricingUrl": "https://www.podbean.com/podcast-hosting-pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Podbean is a podcast host with a website, embed player, statistics and tools for ads and paid content.",
+    "description": "Podbean is a podcast host with a website, embed player, statistics and tools for ads and paid content.",
+    "longDescription": "Podbean is a podcast host with a website, embed player, statistics and tools for ads and paid content.\n\nCompare audio and video hosting, one-click distribution, podcast site and embed player, monetization features, ai audio clean-up and show notes against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Audio and video hosting",
+      "One-click distribution",
+      "Podcast site and embed player",
+      "Monetization features",
+      "AI audio clean-up and show notes"
+    ]
+  },
+  "podpage": {
+    "name": "Podpage",
+    "website": "https://www.podpage.com",
+    "pricingUrl": "https://www.podpage.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Podpage builds a podcast website from an RSS feed and adds a page for each new episode automatically.",
+    "description": "Podpage builds a podcast website from an RSS feed and adds a page for each new episode automatically.",
+    "longDescription": "Podpage builds a podcast website from an RSS feed and adds a page for each new episode automatically.\n\nCompare automatic episode pages, custom domain, blog and transcripts on pro, listener voicemail, email capture tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic episode pages",
+      "Custom domain",
+      "Blog and transcripts on Pro",
+      "Listener voicemail",
+      "Email capture tools"
+    ]
+  },
+  "pollo-ai": {
+    "name": "Pollo AI",
+    "website": "https://pollo.ai",
+    "pricingUrl": "https://pollo.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Pollo AI is a credit-based platform for creating AI videos and images with several different models.",
+    "description": "Pollo AI is a credit-based platform for creating AI videos and images with several different models.",
+    "longDescription": "Pollo AI is a credit-based platform for creating AI videos and images with several different models.\n\nCompare text to video, image to video, ai image generation, several ai models, watermark-free exports on paid plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text to video",
+      "Image to video",
+      "AI image generation",
+      "Several AI models",
+      "Watermark-free exports on paid plans"
+    ]
+  },
   "popup-maker": {
     "name": "Popup Maker",
     "website": "https://wppopupmaker.com",
@@ -3789,6 +6067,91 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team workspaces"
     ]
   },
+  "powr": {
+    "name": "POWR",
+    "website": "https://www.powr.io",
+    "pricingUrl": "https://www.powr.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "POWR offers more than 60 no-code website apps, including forms, popups, social feeds and galleries.",
+    "description": "POWR offers more than 60 no-code website apps, including forms, popups, social feeds and galleries.",
+    "longDescription": "POWR offers more than 60 no-code website apps, including forms, popups, social feeds and galleries.\n\nCompare form and popup builders, social media feeds, works on many site builders, free plan for each app, all apps on business against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Form and popup builders",
+      "Social media feeds",
+      "Works on many site builders",
+      "Free plan for each app",
+      "All apps on Business"
+    ]
+  },
+  "pretty-links": {
+    "name": "Pretty Links",
+    "website": "https://prettylinks.com",
+    "pricingUrl": "https://prettylinks.com/pricing/plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Pretty Links is a WordPress plugin that shortens, brands, redirects and tracks links on your own domain.",
+    "description": "Pretty Links is a WordPress plugin that shortens, brands, redirects and tracks links on your own domain.",
+    "longDescription": "Pretty Links is a WordPress plugin that shortens, brands, redirects and tracks links on your own domain.\n\nCompare branded short links, click tracking, auto-link keywords on marketer, split testing on marketer, link import and export against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Branded short links",
+      "Click tracking",
+      "Auto-link keywords on Marketer",
+      "Split testing on Marketer",
+      "Link import and export"
+    ]
+  },
+  "private-internet-access": {
+    "name": "Private Internet Access",
+    "website": "https://www.privateinternetaccess.com",
+    "pricingUrl": "https://www.privateinternetaccess.com/buy-vpn-online",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Private Internet Access is a no-logs VPN with one account for unlimited devices and optional dedicated IP and antivirus add-ons.",
+    "description": "Private Internet Access is a no-logs VPN with one account for unlimited devices and optional dedicated IP and antivirus add-ons.",
+    "longDescription": "Private Internet Access is a no-logs VPN with one account for unlimited devices and optional dedicated IP and antivirus add-ons.\n\nCompare unlimited devices on one account, no browsing logs kept, apps for desktop and mobile, optional dedicated ip, optional antivirus against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited devices on one account",
+      "No browsing logs kept",
+      "Apps for desktop and mobile",
+      "Optional dedicated IP",
+      "Optional antivirus"
+    ]
+  },
+  "promptwatch": {
+    "name": "Promptwatch",
+    "website": "https://promptwatch.com",
+    "pricingUrl": "https://promptwatch.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Promptwatch tracks how brands appear in answers from AI search tools and helps teams plan content around those answers.",
+    "description": "Promptwatch tracks how brands appear in answers from AI search tools and helps teams plan content around those answers.",
+    "longDescription": "Promptwatch tracks how brands appear in answers from AI search tools and helps teams plan content around those answers.\n\nCompare daily prompt tracking, chatgpt and gemini monitoring, crawler logs above essential, content gap analysis, unlimited team seats against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Daily prompt tracking",
+      "ChatGPT and Gemini monitoring",
+      "Crawler logs above Essential",
+      "Content gap analysis",
+      "Unlimited team seats"
+    ]
+  },
+  "proprofs": {
+    "name": "ProProfs",
+    "website": "https://www.proprofs.com",
+    "pricingUrl": "https://www.proprofs.com/quiz-school/signup/business/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ProProfs is a set of online tools for making quizzes, training employees, running surveys and building a knowledge base.",
+    "description": "ProProfs is a set of online tools for making quizzes, training employees, running surveys and building a knowledge base.",
+    "longDescription": "ProProfs is a set of online tools for making quizzes, training employees, running surveys and building a knowledge base.\n\nCompare quiz and test maker, employee training courses, surveys, knowledge base, quiz reports against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Quiz and test maker",
+      "Employee training courses",
+      "Surveys",
+      "Knowledge base",
+      "Quiz reports"
+    ]
+  },
   "proton-pass": {
     "name": "Proton Pass",
     "website": "https://proton.me",
@@ -3821,6 +6184,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "No activity logs",
       "Kill switch",
       "NetShield ad blocker"
+    ]
+  },
+  "publer": {
+    "name": "Publer",
+    "website": "https://publer.com",
+    "pricingUrl": "https://publer.com/plans",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Publer is a social media scheduler for planning, posting and reporting across networks from one calendar.",
+    "description": "Publer is a social media scheduler for planning, posting and reporting across networks from one calendar.",
+    "longDescription": "Publer is a social media scheduler for planning, posting and reporting across networks from one calendar.\n\nCompare post scheduling and calendar, bulk and rss posting, approval workflows, analytics and best times, link in bio page against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Post scheduling and calendar",
+      "Bulk and RSS posting",
+      "Approval workflows",
+      "Analytics and best times",
+      "Link in bio page"
+    ]
+  },
+  "purevpn": {
+    "name": "PureVPN",
+    "website": "https://www.purevpn.com",
+    "pricingUrl": "https://www.purevpn.com/order",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "PureVPN is a VPN service for personal and team use, with plans that can add a password manager, dark web monitoring and data removal.",
+    "description": "PureVPN is a VPN service for personal and team use, with plans that can add a password manager, dark web monitoring and data removal.",
+    "longDescription": "PureVPN is a VPN service for personal and team use, with plans that can add a password manager, dark web monitoring and data removal.\n\nCompare vpn on 10 devices at once, tracker blocking, password manager, dark web monitoring, team plan with static ips against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "VPN on 10 devices at once",
+      "Tracker blocking",
+      "Password manager",
+      "Dark web monitoring",
+      "Team plan with static IPs"
+    ]
+  },
+  "quillbot-premium": {
+    "name": "QuillBot",
+    "website": "https://quillbot.com",
+    "pricingUrl": "https://quillbot.com/premium",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "QuillBot is an AI writing suite with a paraphraser, grammar checker and other tools for students, writers and teams.",
+    "description": "QuillBot is an AI writing suite with a paraphraser, grammar checker and other tools for students, writers and teams.",
+    "longDescription": "QuillBot is an AI writing suite with a paraphraser, grammar checker and other tools for students, writers and teams.\n\nCompare paraphraser with several modes, grammar checker, ai detector, browser extensions for chrome and edge, team plan with central billing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Paraphraser with several modes",
+      "Grammar checker",
+      "AI detector",
+      "Browser extensions for Chrome and Edge",
+      "Team Plan with central billing"
     ]
   },
   "racknerd": {
@@ -3874,6 +6288,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team workspaces"
     ]
   },
+  "rankability": {
+    "name": "Rankability",
+    "website": "https://www.rankability.com",
+    "pricingUrl": "https://www.rankability.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Rankability is AI visibility and SEO software that lets agencies track, audit and improve client results.",
+    "description": "Rankability is AI visibility and SEO software that lets agencies track, audit and improve client results.",
+    "longDescription": "Rankability is AI visibility and SEO software that lets agencies track, audit and improve client results.\n\nCompare ai answer tracking, weekly google rank tracking, page and site audits, content writing and optimization, unlimited clients and team members against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI answer tracking",
+      "Weekly Google rank tracking",
+      "Page and site audits",
+      "Content writing and optimization",
+      "Unlimited clients and team members"
+    ]
+  },
+  "rankscale": {
+    "name": "Rankscale",
+    "website": "https://rankscale.ai",
+    "pricingUrl": "https://rankscale.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Rankscale tracks how AI search engines mention, cite and describe a brand, with usage measured in monthly credits.",
+    "description": "Rankscale tracks how AI search engines mention, cite and describe a brand, with usage measured in monthly credits.",
+    "longDescription": "Rankscale tracks how AI search engines mention, cite and describe a brand, with usage measured in monthly credits.\n\nCompare tracks 20+ ai engines, unlimited seats on every plan, unlimited prompts, page audits included, unused credits roll over against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Tracks 20+ AI engines",
+      "Unlimited seats on every plan",
+      "Unlimited prompts",
+      "Page audits included",
+      "Unused credits roll over"
+    ]
+  },
   "ranktracker": {
     "name": "Ranktracker",
     "website": "https://www.ranktracker.com",
@@ -3906,6 +6354,74 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Limit login attempts",
       "Vulnerability scans",
       "HTTPS and Let's Encrypt SSL"
+    ]
+  },
+  "redtrack": {
+    "name": "RedTrack",
+    "website": "https://www.redtrack.io",
+    "pricingUrl": "https://www.redtrack.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "RedTrack is an ad tracking and attribution tool that records conversions and sends them back to ad platforms.",
+    "description": "RedTrack is an ad tracking and attribution tool that records conversions and sends them back to ad platforms.",
+    "longDescription": "RedTrack is an ad tracking and attribution tool that records conversions and sends them back to ad platforms.\n\nCompare conversion api connections, ad-level cost updates, automatic stop rules, cookieless tracking, shareable dashboards against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Conversion API connections",
+      "Ad-level cost updates",
+      "Automatic Stop Rules",
+      "Cookieless tracking",
+      "Shareable dashboards"
+    ]
+  },
+  "relume": {
+    "name": "Relume",
+    "website": "https://www.relume.ai",
+    "pricingUrl": "https://www.relume.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Relume is an AI website builder that plans and designs marketing sites, then hosts or exports them.",
+    "description": "Relume is an AI website builder that plans and designs marketing sites, then hosts or exports them.",
+    "longDescription": "Relume is an AI website builder that plans and designs marketing sites, then hosts or exports them.\n\nCompare ai site generation, component library, hosting on your own domain, figma and webflow export, react export against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI site generation",
+      "Component library",
+      "Hosting on your own domain",
+      "Figma and Webflow export",
+      "React export"
+    ]
+  },
+  "replit": {
+    "name": "Replit",
+    "website": "https://replit.com",
+    "pricingUrl": "https://replit.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Replit is a browser workspace where an AI agent builds, runs and hosts apps from written instructions.",
+    "description": "Replit is a browser workspace where an AI agent builds, runs and hosts apps from written instructions.",
+    "longDescription": "Replit is a browser workspace where an AI agent builds, runs and hosts apps from written instructions.\n\nCompare ai agent that builds apps, browser code editor, built-in database, app hosting, shared projects against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI agent that builds apps",
+      "Browser code editor",
+      "Built-in database",
+      "App hosting",
+      "Shared projects"
+    ]
+  },
+  "repurpose-io": {
+    "name": "Repurpose.io",
+    "website": "https://repurpose.io",
+    "pricingUrl": "https://repurpose.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Repurpose.io automatically republishes videos from one social channel to other connected platforms.",
+    "description": "Repurpose.io automatically republishes videos from one social channel to other connected platforms.",
+    "longDescription": "Repurpose.io automatically republishes videos from one social channel to other connected platforms.\n\nCompare automatic cross-posting, tiktok, reels and shorts support, several accounts per network, agency plan for client accounts, no card needed for the trial against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic cross-posting",
+      "TikTok, Reels and Shorts support",
+      "Several accounts per network",
+      "Agency plan for client accounts",
+      "No card needed for the trial"
     ]
   },
   "resend": {
@@ -3958,6 +6474,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Podcast, livestream and webinar packages"
     ]
   },
+  "rocket-lawyer": {
+    "name": "Rocket Lawyer",
+    "website": "https://www.rocketlawyer.com",
+    "pricingUrl": "https://www.rocketlawyer.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Rocket Lawyer is a legal membership with document templates, e-signatures, AI answers and access to attorneys.",
+    "description": "Rocket Lawyer is a legal membership with document templates, e-signatures, AI answers and access to attorneys.",
+    "longDescription": "Rocket Lawyer is a legal membership with document templates, e-signatures, AI answers and access to attorneys.\n\nCompare legal document builder, e-signatures, ask an attorney, ai contract review, business registration against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Legal document builder",
+      "E-signatures",
+      "Ask an Attorney",
+      "AI contract review",
+      "Business registration"
+    ]
+  },
   "rocket-net": {
     "name": "Rocket.net",
     "website": "https://rocket.net",
@@ -4007,6 +6540,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "24/7 support",
       "Free migrations",
       "Free weekly backup"
+    ]
+  },
+  "rosie-ai": {
+    "name": "Rosie AI",
+    "website": "https://heyrosie.com",
+    "pricingUrl": "https://heyrosie.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Rosie AI is a phone answering service that takes messages, answers questions, books appointments and transfers calls.",
+    "description": "Rosie AI is a phone answering service that takes messages, answers questions, books appointments and transfers calls.",
+    "longDescription": "Rosie AI is a phone answering service that takes messages, answers questions, books appointments and transfers calls.\n\nCompare 24/7 call answering, appointment booking, call transfers, summaries and recordings, english and spanish calls against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "24/7 call answering",
+      "Appointment booking",
+      "Call transfers",
+      "Summaries and recordings",
+      "English and Spanish calls"
+    ]
+  },
+  "rss-com": {
+    "name": "RSS.com",
+    "website": "https://rss.com",
+    "pricingUrl": "https://rss.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "RSS.com is a podcast hosting service with unlimited episodes, distribution to major apps and tools to earn from a show.",
+    "description": "RSS.com is a podcast hosting service with unlimited episodes, distribution to major apps and tools to earn from a show.",
+    "longDescription": "RSS.com is a podcast hosting service with unlimited episodes, distribution to major apps and tools to earn from a show.\n\nCompare unlimited episodes and downloads, publishing to apple and spotify, free podcast website, ads and paid subscriptions, team access on larger plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited episodes and downloads",
+      "Publishing to Apple and Spotify",
+      "Free podcast website",
+      "Ads and paid subscriptions",
+      "Team access on larger plans"
     ]
   },
   "runwayml": {
@@ -4433,6 +7000,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Subscription and one-time options"
     ]
   },
+  "shutterstock": {
+    "name": "Shutterstock",
+    "website": "https://www.shutterstock.com",
+    "pricingUrl": "https://www.shutterstock.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Shutterstock is a stock library of licensed photos, vectors, video and music, with AI image tools.",
+    "description": "Shutterstock is a stock library of licensed photos, vectors, video and music, with AI image tools.",
+    "longDescription": "Shutterstock is a stock library of licensed photos, vectors, video and music, with AI image tools.\n\nCompare licensed stock photos, vectors and illustrations, video clips, music tracks, ai image generation against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Licensed stock photos",
+      "Vectors and illustrations",
+      "Video clips",
+      "Music tracks",
+      "AI image generation"
+    ]
+  },
+  "sider": {
+    "name": "Sider",
+    "website": "https://sider.ai",
+    "pricingUrl": "https://sider.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Sider is a browser sidebar that lets you chat with several AI models, summarize pages and translate text while you browse.",
+    "description": "Sider is a browser sidebar that lets you chat with several AI models, summarize pages and translate text while you browse.",
+    "longDescription": "Sider is a browser sidebar that lets you chat with several AI models, summarize pages and translate text while you browse.\n\nCompare ai chat in a browser sidebar, web page summaries, several ai models, translation tools, wisebase knowledge library against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI chat in a browser sidebar",
+      "Web page summaries",
+      "Several AI models",
+      "Translation tools",
+      "Wisebase knowledge library"
+    ]
+  },
   "simplefill": {
     "name": "SimpleFill",
     "website": "https://simplefill.app",
@@ -4516,6 +7117,74 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Prototyping",
       "Developer handoff",
       "Design system libraries"
+    ]
+  },
+  "skillshare": {
+    "name": "Skillshare",
+    "website": "https://www.skillshare.com",
+    "pricingUrl": "https://www.skillshare.com/en/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Skillshare is a membership library of online classes in design, illustration, video, business and other creative skills.",
+    "description": "Skillshare is a membership library of online classes in design, illustration, video, business and other creative skills.",
+    "longDescription": "Skillshare is a membership library of online classes in design, illustration, video, business and other creative skills.\n\nCompare creative classes, class projects, mobile app, team plans, student referrals against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Creative classes",
+      "Class projects",
+      "Mobile app",
+      "Team plans",
+      "Student referrals"
+    ]
+  },
+  "skool-community": {
+    "name": "Skool",
+    "website": "https://www.skool.com",
+    "pricingUrl": "https://www.skool.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Skool is a platform for running free or paid communities with courses, live calls and member payments.",
+    "description": "Skool is a platform for running free or paid communities with courses, live calls and member payments.",
+    "longDescription": "Skool is a platform for running free or paid communities with courses, live calls and member payments.\n\nCompare unlimited members, unlimited courses, unlimited live calls, custom url, built-in payments against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited members",
+      "Unlimited courses",
+      "Unlimited live calls",
+      "Custom URL",
+      "Built-in payments"
+    ]
+  },
+  "skylum": {
+    "name": "Skylum",
+    "website": "https://skylum.com",
+    "pricingUrl": "https://skylum.com/luminar/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Skylum is the maker of Luminar Neo, a photo editor with AI tools for desktop computers and mobile devices.",
+    "description": "Skylum is the maker of Luminar Neo, a photo editor with AI tools for desktop computers and mobile devices.",
+    "longDescription": "Skylum is the maker of Luminar Neo, a photo editor with AI tools for desktop computers and mobile devices.\n\nCompare ai photo editing, sky and portrait tools, presets and overlays, desktop and mobile apps, one-time licences against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI photo editing",
+      "Sky and portrait tools",
+      "Presets and overlays",
+      "Desktop and mobile apps",
+      "One-time licences"
+    ]
+  },
+  "slidemodel": {
+    "name": "SlideModel",
+    "website": "https://slidemodel.com",
+    "pricingUrl": "https://slidemodel.com/account/plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "SlideModel is a library of editable presentation templates, diagrams and shapes for PowerPoint and Google Slides.",
+    "description": "SlideModel is a library of editable presentation templates, diagrams and shapes for PowerPoint and Google Slides.",
+    "longDescription": "SlideModel is a library of editable presentation templates, diagrams and shapes for PowerPoint and Google Slides.\n\nCompare over 50,000 slide templates, editable diagrams and maps, ai presentation maker, new content every week, free template section against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Over 50,000 slide templates",
+      "Editable diagrams and maps",
+      "AI Presentation Maker",
+      "New content every week",
+      "Free template section"
     ]
   },
   "smartscout": {
@@ -4654,6 +7323,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Assigned developer seats"
     ]
   },
+  "spaceship": {
+    "name": "Spaceship",
+    "website": "https://www.spaceship.com",
+    "pricingUrl": "https://www.spaceship.com/domain-search/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Spaceship is a domain registrar that also offers shared hosting, WordPress hosting, business email and virtual machines.",
+    "description": "Spaceship is a domain registrar that also offers shared hosting, WordPress hosting, business email and virtual machines.",
+    "longDescription": "Spaceship is a domain registrar that also offers shared hosting, WordPress hosting, business email and virtual machines.\n\nCompare domain registration and transfer, free privacy on eligible domains, shared and wordpress hosting, spacemail business email, hourly virtual machines against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Domain registration and transfer",
+      "Free privacy on eligible domains",
+      "Shared and WordPress hosting",
+      "Spacemail business email",
+      "Hourly virtual machines"
+    ]
+  },
   "spectra": {
     "name": "Spectra",
     "website": "https://wpspectra.com",
@@ -4720,6 +7406,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Domains",
       "Online store",
       "Email marketing"
+    ]
+  },
+  "storyblocks": {
+    "name": "Storyblocks",
+    "website": "https://www.storyblocks.com",
+    "pricingUrl": "https://www.storyblocks.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Storyblocks is a subscription library of royalty-free stock video, images, templates, music and sound effects.",
+    "description": "Storyblocks is a subscription library of royalty-free stock video, images, templates, music and sound effects.",
+    "longDescription": "Storyblocks is a subscription library of royalty-free stock video, images, templates, music and sound effects.\n\nCompare stock video and images, templates for editors, music and sound effects on all access, monthly ai credits, royalty-free licence against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Stock video and images",
+      "Templates for editors",
+      "Music and sound effects on All Access",
+      "Monthly AI credits",
+      "Royalty-free licence"
     ]
   },
   "strapi-cloud": {
@@ -4824,6 +7527,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Realtime and pgvector support"
     ]
   },
+  "supercut": {
+    "name": "Supercut",
+    "website": "https://supercut.ai",
+    "pricingUrl": "https://supercut.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Supercut is a screen and camera recorder that turns recordings into branded, shareable business videos with AI chapters and summaries.",
+    "description": "Supercut is a screen and camera recorder that turns recordings into branded, shareable business videos with AI chapters and summaries.",
+    "longDescription": "Supercut is a screen and camera recorder that turns recordings into branded, shareable business videos with AI chapters and summaries.\n\nCompare screen and camera recording up to 4k, native macos and windows apps, ai chapters, titles and summaries, free unlimited viewer seats, custom branding and domains against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Screen and camera recording up to 4K",
+      "Native macOS and Windows apps",
+      "AI chapters, titles and summaries",
+      "Free unlimited viewer seats",
+      "Custom branding and domains"
+    ]
+  },
   "supportcandy": {
     "name": "SupportCandy",
     "website": "https://supportcandy.net",
@@ -4875,6 +7595,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI search visibility tracking"
     ]
   },
+  "surfshark": {
+    "name": "Surfshark",
+    "website": "https://surfshark.com",
+    "pricingUrl": "https://surfshark.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Surfshark is a VPN service sold in three bundles that can add antivirus, data leak alerts and data removal.",
+    "description": "Surfshark is a VPN service sold in three bundles that can add antivirus, data leak alerts and data removal.",
+    "longDescription": "Surfshark is a VPN service sold in three bundles that can add antivirus, data leak alerts and data removal.\n\nCompare vpn on unlimited devices, ad and cookie pop-up blocker, alternative id email masking, antivirus and leak alerts, data removal by incogni against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "VPN on unlimited devices",
+      "Ad and cookie pop-up blocker",
+      "Alternative ID email masking",
+      "Antivirus and leak alerts",
+      "Data removal by Incogni"
+    ]
+  },
   "svix": {
     "name": "Svix",
     "website": "https://www.svix.com",
@@ -4892,6 +7629,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Webhook receiving and streaming"
     ]
   },
+  "sweetprocess": {
+    "name": "SweetProcess",
+    "website": "https://www.sweetprocess.com",
+    "pricingUrl": "https://www.sweetprocess.com/sweetprocess-pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "SweetProcess documents company procedures, policies and tasks in one shared place.",
+    "description": "SweetProcess documents company procedures, policies and tasks in one shared place.",
+    "longDescription": "SweetProcess documents company procedures, policies and tasks in one shared place.\n\nCompare procedure documents, policy management, task assignment, knowledge base, all features on every plan against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Procedure documents",
+      "Policy management",
+      "Task assignment",
+      "Knowledge base",
+      "All features on every plan"
+    ]
+  },
+  "synder": {
+    "name": "Synder",
+    "website": "https://synder.com",
+    "pricingUrl": "https://synder.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Synder syncs sales, fees and refunds from payment and ecommerce platforms into accounting software.",
+    "description": "Synder syncs sales, fees and refunds from payment and ecommerce platforms into accounting software.",
+    "longDescription": "Synder syncs sales, fees and refunds from payment and ecommerce platforms into accounting software.\n\nCompare transaction sync to accounting, multi-channel sales data, fee and refund records, reconciliation support, revenue recognition option against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Transaction sync to accounting",
+      "Multi-channel sales data",
+      "Fee and refund records",
+      "Reconciliation support",
+      "Revenue recognition option"
+    ]
+  },
   "synthesia": {
     "name": "Synthesia",
     "website": "https://www.synthesia.io",
@@ -4907,6 +7678,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI voices",
       "Video dubbing",
       "Templates and brand kits"
+    ]
+  },
+  "tagembed": {
+    "name": "Tagembed",
+    "website": "https://tagembed.com",
+    "pricingUrl": "https://tagembed.com/price/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Tagembed collects social media posts and customer reviews and displays them on a website as a widget.",
+    "description": "Tagembed collects social media posts and customer reviews and displays them on a website as a widget.",
+    "longDescription": "Tagembed collects social media posts and customer reviews and displays them on a website as a widget.\n\nCompare instagram and facebook feeds, google and yelp reviews, content moderation, shoppable feeds, unlimited website embeds against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Instagram and Facebook feeds",
+      "Google and Yelp reviews",
+      "Content moderation",
+      "Shoppable feeds",
+      "Unlimited website embeds"
     ]
   },
   "tailscale": {
@@ -4960,6 +7748,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Task, board, Gantt and table views"
     ]
   },
+  "tella": {
+    "name": "Tella",
+    "website": "https://www.tella.com",
+    "pricingUrl": "https://www.tella.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Tella is a screen and camera recorder with a built-in video editor, captions, AI editing tools and shareable video pages.",
+    "description": "Tella is a screen and camera recorder with a built-in video editor, captions, AI editing tools and shareable video pages.",
+    "longDescription": "Tella is a screen and camera recorder with a built-in video editor, captions, AI editing tools and shareable video pages.\n\nCompare screen and camera recording, transcript-based editing, auto zoom and layouts, 4k video export, shareable video pages against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Screen and camera recording",
+      "Transcript-based editing",
+      "Auto zoom and layouts",
+      "4K video export",
+      "Shareable video pages"
+    ]
+  },
+  "termly": {
+    "name": "Termly",
+    "website": "https://termly.io",
+    "pricingUrl": "https://termly.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Termly creates website policies and runs a cookie consent banner, with a separate licence for each website.",
+    "description": "Termly creates website policies and runs a cookie consent banner, with a separate licence for each website.",
+    "longDescription": "Termly creates website policies and runs a cookie consent banner, with a separate licence for each website.\n\nCompare privacy and cookie policies, cookie consent banner, scheduled cookie scans, google consent mode v2, consent logs on pro+ against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Privacy and cookie policies",
+      "Cookie consent banner",
+      "Scheduled cookie scans",
+      "Google Consent Mode v2",
+      "Consent logs on Pro+"
+    ]
+  },
   "text-blaze": {
     "name": "Text Blaze",
     "website": "https://blaze.today",
@@ -4977,6 +7799,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent team management"
     ]
   },
+  "textexpander": {
+    "name": "TextExpander",
+    "website": "https://textexpander.com",
+    "pricingUrl": "https://textexpander.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "TextExpander saves text you type often as Snippets and inserts them with a short abbreviation in any app.",
+    "description": "TextExpander saves text you type often as Snippets and inserts them with a short abbreviation in any app.",
+    "longDescription": "TextExpander saves text you type often as Snippets and inserts them with a short abbreviation in any app.\n\nCompare snippets on all devices, fill-in fields and dates, shared snippet groups, team statistics, mac, windows and chrome apps against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Snippets on all devices",
+      "Fill-in fields and dates",
+      "Shared Snippet Groups",
+      "Team statistics",
+      "Mac, Windows and Chrome apps"
+    ]
+  },
   "themeselection": {
     "name": "ThemeSelection",
     "website": "https://themeselection.com",
@@ -4992,6 +7831,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Tailwind CSS blocks",
       "Figma UI components",
       "Free starter kits"
+    ]
+  },
+  "thinkific": {
+    "name": "Thinkific",
+    "website": "https://www.thinkific.com",
+    "pricingUrl": "https://www.thinkific.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Thinkific is a platform for building and selling online courses, communities and memberships.",
+    "description": "Thinkific is a platform for building and selling online courses, communities and memberships.",
+    "longDescription": "Thinkific is a platform for building and selling online courses, communities and memberships.\n\nCompare online course builder, communities for learners, built-in checkout, 30-day free trial, plus plan for larger companies against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Online course builder",
+      "Communities for learners",
+      "Built-in checkout",
+      "30-day free trial",
+      "Plus plan for larger companies"
+    ]
+  },
+  "thirstyaffiliates": {
+    "name": "ThirstyAffiliates",
+    "website": "https://thirstyaffiliates.com",
+    "pricingUrl": "https://thirstyaffiliates.com/plans/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ThirstyAffiliates is a WordPress plugin that cloaks, organizes and automatically inserts affiliate links.",
+    "description": "ThirstyAffiliates is a WordPress plugin that cloaks, organizes and automatically inserts affiliate links.",
+    "longDescription": "ThirstyAffiliates is a WordPress plugin that cloaks, organizes and automatically inserts affiliate links.\n\nCompare affiliate link cloaking, automatic keyword linking, amazon api importing, geographic redirects, csv import and export against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Affiliate link cloaking",
+      "Automatic keyword linking",
+      "Amazon API importing",
+      "Geographic redirects",
+      "CSV import and export"
     ]
   },
   "thrive-themes": {
@@ -5095,6 +7968,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Background remover"
     ]
   },
+  "topview": {
+    "name": "Topview",
+    "website": "https://www.topview.ai",
+    "pricingUrl": "https://www.topview.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Topview is an AI video platform that makes ads, avatar clips and short films with many video and image models in one account.",
+    "description": "Topview is an AI video platform that makes ads, avatar clips and short films with many video and image models in one account.",
+    "longDescription": "Topview is an AI video platform that makes ads, avatar clips and short films with many video and image models in one account.\n\nCompare many ai video models, talking avatar videos, product photos and videos, ai image generation, api and mcp access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Many AI video models",
+      "Talking avatar videos",
+      "Product photos and videos",
+      "AI image generation",
+      "API and MCP access"
+    ]
+  },
   "tradingview": {
     "name": "TradingView",
     "website": "https://www.tradingview.com",
@@ -5110,6 +8000,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Price and technical alerts",
       "Stock and crypto screeners",
       "Broker trading integration"
+    ]
+  },
+  "trafft": {
+    "name": "Trafft",
+    "website": "https://trafft.com",
+    "pricingUrl": "https://trafft.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Trafft is online booking software that gives service businesses a booking website, reminders, staff calendars and online payments.",
+    "description": "Trafft is online booking software that gives service businesses a booking website, reminders, staff calendars and online payments.",
+    "longDescription": "Trafft is online booking software that gives service businesses a booking website, reminders, staff calendars and online payments.\n\nCompare booking website, email and sms reminders, calendar sync, deposits and gift cards, android and ios apps against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Booking website",
+      "Email and SMS reminders",
+      "Calendar sync",
+      "Deposits and gift cards",
+      "Android and iOS apps"
     ]
   },
   "trello": {
@@ -5129,6 +8036,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Project integrations"
     ]
   },
+  "trendspider": {
+    "name": "TrendSpider",
+    "website": "https://trendspider.com",
+    "pricingUrl": "https://trendspider.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "TrendSpider is stock charting software with market scanners, strategy backtesting, alerts and no-code trading bots.",
+    "description": "TrendSpider is stock charting software with market scanners, strategy backtesting, alerts and no-code trading bots.",
+    "longDescription": "TrendSpider is stock charting software with market scanners, strategy backtesting, alerts and no-code trading bots.\n\nCompare automated chart analysis, market scanners, no-code strategy backtesting, cloud alerts and trading bots, sidekick ai assistant against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automated chart analysis",
+      "Market scanners",
+      "No-code strategy backtesting",
+      "Cloud alerts and trading bots",
+      "Sidekick AI assistant"
+    ]
+  },
   "trigger-dev": {
     "name": "Trigger.dev",
     "website": "https://trigger.dev",
@@ -5146,6 +8070,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Run tracing and observability"
     ]
   },
+  "triple-whale": {
+    "name": "Triple Whale",
+    "website": "https://www.triplewhale.com",
+    "pricingUrl": "https://www.triplewhale.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Triple Whale is an ecommerce analytics platform that connects store sales, ad spend and attribution in one dashboard.",
+    "description": "Triple Whale is an ecommerce analytics platform that connects store sales, ad spend and attribution in one dashboard.",
+    "longDescription": "Triple Whale is an ecommerce analytics platform that connects store sales, ad spend and attribution in one dashboard.\n\nCompare ad attribution, sales and marketing dashboard, moby ai assistant, creative analysis, marketing mix modeling against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Ad attribution",
+      "Sales and marketing dashboard",
+      "Moby AI assistant",
+      "Creative analysis",
+      "Marketing mix modeling"
+    ]
+  },
+  "trulyinbox": {
+    "name": "TrulyInbox",
+    "website": "https://www.trulyinbox.com",
+    "pricingUrl": "https://www.trulyinbox.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "TrulyInbox is an email warm-up tool that builds sender reputation and tracks whether messages reach the inbox.",
+    "description": "TrulyInbox is an email warm-up tool that builds sender reputation and tracks whether messages reach the inbox.",
+    "longDescription": "TrulyInbox is an email warm-up tool that builds sender reputation and tracks whether messages reach the inbox.\n\nCompare ai-written warm-up emails, unlimited connected inboxes, reputation score and alerts, spf, dkim and dmarc checks, spam rescue against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI-written warm-up emails",
+      "Unlimited connected inboxes",
+      "Reputation score and alerts",
+      "SPF, DKIM and DMARC checks",
+      "Spam rescue"
+    ]
+  },
   "trustpulse": {
     "name": "TrustPulse",
     "website": "https://trustpulse.com",
@@ -5161,6 +8119,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Smart targeting",
       "Design customisation",
       "Works on any website"
+    ]
+  },
+  "tubebuddy": {
+    "name": "TubeBuddy",
+    "website": "https://www.tubebuddy.com",
+    "pricingUrl": "https://www.tubebuddy.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "TubeBuddy is a YouTube toolkit for keyword research, tags, thumbnails, bulk editing and channel analytics.",
+    "description": "TubeBuddy is a YouTube toolkit for keyword research, tags, thumbnails, bulk editing and channel analytics.",
+    "longDescription": "TubeBuddy is a YouTube toolkit for keyword research, tags, thumbnails, bulk editing and channel analytics.\n\nCompare keyword explorer, tag lists and rankings, thumbnail and title tools, bulk video editing, search insights against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Keyword Explorer",
+      "Tag lists and rankings",
+      "Thumbnail and title tools",
+      "Bulk video editing",
+      "Search Insights"
+    ]
+  },
+  "turboscribe": {
+    "name": "TurboScribe",
+    "website": "https://turboscribe.ai",
+    "pricingUrl": "https://turboscribe.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "TurboScribe transcribes audio and video files into text and exports subtitles, with a free daily allowance.",
+    "description": "TurboScribe transcribes audio and video files into text and exports subtitles, with a free daily allowance.",
+    "longDescription": "TurboScribe transcribes audio and video files into text and exports subtitles, with a free daily allowance.\n\nCompare audio and video transcription, subtitle export, files up to 10 hours, batch uploads, team billing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Audio and video transcription",
+      "Subtitle export",
+      "Files up to 10 hours",
+      "Batch uploads",
+      "Team billing"
     ]
   },
   "turso": {
@@ -5212,6 +8204,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Prompt and agent tools",
       "Conversation organization",
       "Client license options"
+    ]
+  },
+  "ubersuggest": {
+    "name": "Ubersuggest",
+    "website": "https://ubersuggest.com",
+    "pricingUrl": "https://ubersuggest.com/en/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Ubersuggest is an SEO tool for keyword ideas, site audits, rank tracking and AI search visibility.",
+    "description": "Ubersuggest is an SEO tool for keyword ideas, site audits, rank tracking and AI search visibility.",
+    "longDescription": "Ubersuggest is an SEO tool for keyword ideas, site audits, rank tracking and AI search visibility.\n\nCompare keyword and content ideas, weekly site audits, rank tracking by project, ai search visibility checks, backlink and competitor data against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Keyword and content ideas",
+      "Weekly site audits",
+      "Rank tracking by project",
+      "AI search visibility checks",
+      "Backlink and competitor data"
+    ]
+  },
+  "ultahost": {
+    "name": "UltaHost",
+    "website": "https://ultahost.com",
+    "pricingUrl": "https://ultahost.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "UltaHost is a web host with shared plans, managed VPS servers, VDS servers and dedicated machines.",
+    "description": "UltaHost is a web host with shared plans, managed VPS servers, VDS servers and dedicated machines.",
+    "longDescription": "UltaHost is a web host with shared plans, managed VPS servers, VDS servers and dedicated machines.\n\nCompare shared hosting with nvme storage, linux and windows vps, free ddos protection, free daily backups on shared plans, free ssl certificates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Shared hosting with NVMe storage",
+      "Linux and Windows VPS",
+      "Free DDoS protection",
+      "Free daily backups on shared plans",
+      "Free SSL certificates"
     ]
   },
   "ultimate-addons-beaver-builder": {
@@ -5299,6 +8325,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Monthly spend budgets"
     ]
   },
+  "updf": {
+    "name": "UPDF",
+    "website": "https://updf.com",
+    "pricingUrl": "https://updf.com",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "UPDF is a PDF editor for computers and phones, with an optional AI Assistant sold as a separate yearly plan.",
+    "description": "UPDF is a PDF editor for computers and phones, with an optional AI Assistant sold as a separate yearly plan.",
+    "longDescription": "UPDF is a PDF editor for computers and phones, with an optional AI Assistant sold as a separate yearly plan.\n\nCompare edit pdf text, images and links, convert pdfs to other formats, ocr for scanned pages, use on 4 devices with pro, optional ai chat with pdfs against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Edit PDF text, images and links",
+      "Convert PDFs to other formats",
+      "OCR for scanned pages",
+      "Use on 4 devices with Pro",
+      "Optional AI chat with PDFs"
+    ]
+  },
+  "upfluence": {
+    "name": "Upfluence",
+    "website": "https://www.upfluence.com",
+    "pricingUrl": "https://www.upfluence.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Upfluence is an influencer and affiliate marketing platform for finding creators, managing campaigns and paying them.",
+    "description": "Upfluence is an influencer and affiliate marketing platform for finding creators, managing campaigns and paying them.",
+    "longDescription": "Upfluence is an influencer and affiliate marketing platform for finding creators, managing campaigns and paying them.\n\nCompare creator search, outreach by email, campaign management, affiliate tracking, creator payments against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Creator search",
+      "Outreach by email",
+      "Campaign management",
+      "Affiliate tracking",
+      "Creator payments"
+    ]
+  },
   "upsellwp": {
     "name": "UpsellWP",
     "website": "https://upsellwp.com",
@@ -5350,6 +8410,125 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Next.js integration"
     ]
   },
+  "videoscribe": {
+    "name": "VideoScribe",
+    "website": "https://www.videoscribe.co",
+    "pricingUrl": "https://www.videoscribe.co/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "VideoScribe is whiteboard animation software for explainer videos, lessons and training, with AI image and voice tools.",
+    "description": "VideoScribe is whiteboard animation software for explainer videos, lessons and training, with AI image and voice tools.",
+    "longDescription": "VideoScribe is whiteboard animation software for explainer videos, lessons and training, with AI image and voice tools.\n\nCompare hand-drawn animation, image and icon library, ai script and voiceover, full hd mp4 download, education templates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Hand-drawn animation",
+      "Image and icon library",
+      "AI script and voiceover",
+      "Full HD MP4 download",
+      "Education templates"
+    ]
+  },
+  "vidiq": {
+    "name": "vidIQ",
+    "website": "https://vidiq.com",
+    "pricingUrl": "https://vidiq.com/plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "vidIQ helps YouTube creators find keywords, plan video ideas, study competitors and improve titles and thumbnails.",
+    "description": "vidIQ helps YouTube creators find keywords, plan video ideas, study competitors and improve titles and thumbnails.",
+    "longDescription": "vidIQ helps YouTube creators find keywords, plan video ideas, study competitors and improve titles and thumbnails.\n\nCompare youtube keyword research, ai coach, outlier video finder, thumbnail and script tools, browser extension against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "YouTube keyword research",
+      "AI Coach",
+      "Outlier video finder",
+      "Thumbnail and script tools",
+      "Browser extension"
+    ]
+  },
+  "viktor": {
+    "name": "Viktor",
+    "website": "https://viktor.com",
+    "pricingUrl": "https://viktor.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Viktor is an AI coworker that receives tasks in Slack, Microsoft Teams or email and completes them in connected tools.",
+    "description": "Viktor is an AI coworker that receives tasks in Slack, Microsoft Teams or email and completes them in connected tools.",
+    "longDescription": "Viktor is an AI coworker that receives tasks in Slack, Microsoft Teams or email and completes them in connected tools.\n\nCompare works in slack and microsoft teams, tasks by email, connects to 9,800+ tools, shared workspace credits, monthly spend cap on auto top-ups against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Works in Slack and Microsoft Teams",
+      "Tasks by email",
+      "Connects to 9,800+ tools",
+      "Shared workspace credits",
+      "Monthly spend cap on auto top-ups"
+    ]
+  },
+  "vimeo": {
+    "name": "Vimeo",
+    "website": "https://vimeo.com",
+    "pricingUrl": "https://vimeo.com/upgrade-plan",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Vimeo is a video hosting platform with an ad-free player, review tools, a browser editor and webinar features.",
+    "description": "Vimeo is a video hosting platform with an ad-free player, review tools, a browser editor and webinar features.",
+    "longDescription": "Vimeo is a video hosting platform with an ad-free player, review tools, a browser editor and webinar features.\n\nCompare ad-free video player, password protection, review and collaboration tools, text-based video editing, webinars on professional against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Ad-free video player",
+      "Password protection",
+      "Review and collaboration tools",
+      "Text-based video editing",
+      "Webinars on Professional"
+    ]
+  },
+  "voiceflow": {
+    "name": "Voiceflow",
+    "website": "https://www.voiceflow.com",
+    "pricingUrl": "https://www.voiceflow.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Voiceflow is a platform where teams build, test and launch chat and voice AI agents for customer support and other tasks.",
+    "description": "Voiceflow is a platform where teams build, test and launch chat and voice AI agents for customer support and other tasks.",
+    "longDescription": "Voiceflow is a platform where teams build, test and launch chat and voice AI agents for customer support and other tasks.\n\nCompare chat and voice agent builder, choice of major ai model providers, development, staging and production environments, conversation analytics and evaluations, white-labeling for agencies against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Chat and voice agent builder",
+      "Choice of major AI model providers",
+      "Development, staging and production environments",
+      "Conversation analytics and evaluations",
+      "White-labeling for agencies"
+    ]
+  },
+  "warmy": {
+    "name": "Warmy",
+    "website": "https://www.warmy.io",
+    "pricingUrl": "https://www.warmy.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Warmy is an email deliverability tool that warms up mailboxes, tests inbox placement and monitors sender reputation.",
+    "description": "Warmy is an email deliverability tool that warms up mailboxes, tests inbox placement and monitors sender reputation.",
+    "longDescription": "Warmy is an email deliverability tool that warms up mailboxes, tests inbox placement and monitors sender reputation.\n\nCompare automatic mailbox warm-up, inbox placement tests, dmarc monitoring, google postmaster data, deliverability expert against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automatic mailbox warm-up",
+      "Inbox placement tests",
+      "DMARC monitoring",
+      "Google Postmaster data",
+      "Deliverability expert"
+    ]
+  },
+  "watermelon": {
+    "name": "Watermelon",
+    "website": "https://watermelon.ai",
+    "pricingUrl": "https://watermelon.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Watermelon is a customer service platform with AI agents for chat, email, WhatsApp and phone, plus a shared inbox for people.",
+    "description": "Watermelon is a customer service platform with AI agents for chat, email, WhatsApp and phone, plus a shared inbox for people.",
+    "longDescription": "Watermelon is a customer service platform with AI agents for chat, email, WhatsApp and phone, plus a shared inbox for people.\n\nCompare ai agents from your own content, chat, email and whatsapp, ai phone calls, shared inbox and handover, unlimited users on pro against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI agents from your own content",
+      "Chat, email and WhatsApp",
+      "AI phone calls",
+      "Shared inbox and handover",
+      "Unlimited users on Pro"
+    ]
+  },
   "wave-invoicing": {
     "name": "Wave",
     "website": "https://www.waveapps.com",
@@ -5384,6 +8563,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI site building"
     ]
   },
+  "webinarkit": {
+    "name": "WebinarKit",
+    "website": "https://getwebinarkit.com",
+    "pricingUrl": "https://getwebinarkit.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "WebinarKit is a webinar platform for automated, on-demand and live events with AI chat and a webinar builder.",
+    "description": "WebinarKit is a webinar platform for automated, on-demand and live events with AI chat and a webinar builder.",
+    "longDescription": "WebinarKit is a webinar platform for automated, on-demand and live events with AI chat and a webinar builder.\n\nCompare automated evergreen webinars, ai webinar builder, ai chat replies, unlimited registrants on standard, multi-day events against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Automated evergreen webinars",
+      "AI webinar builder",
+      "AI chat replies",
+      "Unlimited registrants on Standard",
+      "Multi-day events"
+    ]
+  },
+  "webshare": {
+    "name": "Webshare",
+    "website": "https://www.webshare.io",
+    "pricingUrl": "https://www.webshare.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Webshare rents datacenter, static residential and rotating residential proxies that you set up yourself.",
+    "description": "Webshare rents datacenter, static residential and rotating residential proxies that you set up yourself.",
+    "longDescription": "Webshare rents datacenter, static residential and rotating residential proxies that you set up yourself.\n\nCompare 10 free datacenter proxies, http and socks5 support, static residential proxies, rotating residential proxies, api and browser extension against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "10 free datacenter proxies",
+      "HTTP and SOCKS5 support",
+      "Static residential proxies",
+      "Rotating residential proxies",
+      "API and browser extension"
+    ]
+  },
   "webvizio": {
     "name": "Webvizio",
     "website": "https://webvizio.com",
@@ -5399,6 +8612,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Kanban task boards",
       "MCP server for coding agents",
       "Guest access"
+    ]
+  },
+  "whatconverts": {
+    "name": "WhatConverts",
+    "website": "https://www.whatconverts.com",
+    "pricingUrl": "https://www.whatconverts.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "WhatConverts tracks phone calls, forms, chats and sales, and shows which marketing brought each lead.",
+    "description": "WhatConverts tracks phone calls, forms, chats and sales, and shows which marketing brought each lead.",
+    "longDescription": "WhatConverts tracks phone calls, forms, chats and sales, and shows which marketing brought each lead.\n\nCompare call tracking, form and chat tracking, dynamic number insertion, lead reports, ai call analysis against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Call tracking",
+      "Form and chat tracking",
+      "Dynamic number insertion",
+      "Lead reports",
+      "AI call analysis"
     ]
   },
   "wishlist-member": {
@@ -5435,6 +8665,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Free plan"
     ]
   },
+  "wondercraft": {
+    "name": "Wondercraft",
+    "website": "https://www.wondercraft.ai",
+    "pricingUrl": "https://www.wondercraft.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Wondercraft is an AI studio for making business videos, podcasts and voiceovers in a browser.",
+    "description": "Wondercraft is an AI studio for making business videos, podcasts and voiceovers in a browser.",
+    "longDescription": "Wondercraft is an AI studio for making business videos, podcasts and voiceovers in a browser.\n\nCompare ai video studio, podcast generator, voice cloning, custom ai characters, api access on paid plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI video studio",
+      "Podcast generator",
+      "Voice cloning",
+      "Custom AI characters",
+      "API access on paid plans"
+    ]
+  },
   "woody-code-snippets": {
     "name": "Woody Code Snippets",
     "website": "https://woodysnippet.com",
@@ -5450,6 +8697,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Code revisions",
       "Snippet templates",
       "Custom shortcodes"
+    ]
+  },
+  "woorise": {
+    "name": "Woorise",
+    "website": "https://woorise.com",
+    "pricingUrl": "https://woorise.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Woorise is a campaign builder for forms, quizzes, surveys, giveaways, landing pages and popups.",
+    "description": "Woorise is a campaign builder for forms, quizzes, surveys, giveaways, landing pages and popups.",
+    "longDescription": "Woorise is a campaign builder for forms, quizzes, surveys, giveaways, landing pages and popups.\n\nCompare unlimited campaigns, forms, quizzes and surveys, giveaways with referral sharing, conditional logic, landing pages and popups against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited campaigns",
+      "Forms, quizzes and surveys",
+      "Giveaways with referral sharing",
+      "Conditional logic",
+      "Landing pages and popups"
     ]
   },
   "wp-adminify": {
@@ -5707,6 +8971,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Points to coupons"
     ]
   },
+  "wpml": {
+    "name": "WPML",
+    "website": "https://app.wpml.org",
+    "pricingUrl": "https://app.wpml.org/purchase",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "WPML is a WordPress plugin for building and running websites and WooCommerce stores in more than one language.",
+    "description": "WPML is a WordPress plugin for building and running websites and WooCommerce stores in more than one language.",
+    "longDescription": "WPML is a WordPress plugin for building and running websites and WooCommerce stores in more than one language.\n\nCompare translate posts and pages, woocommerce stores, ai automatic translation, multilingual seo, page builder support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Translate posts and pages",
+      "WooCommerce stores",
+      "AI automatic translation",
+      "Multilingual SEO",
+      "Page builder support"
+    ]
+  },
   "wpmu-dev": {
     "name": "WPMU DEV",
     "website": "https://wpmudev.com",
@@ -5775,6 +9056,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Shared workspaces"
     ]
   },
+  "yomu-ai": {
+    "name": "Yomu AI",
+    "website": "https://www.yomu.ai",
+    "pricingUrl": "https://www.yomu.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Yomu AI is an academic writing assistant that drafts, edits and cites papers, and lets you chat with PDFs.",
+    "description": "Yomu AI is an academic writing assistant that drafts, edits and cites papers, and lets you chat with PDFs.",
+    "longDescription": "Yomu AI is an academic writing assistant that drafts, edits and cites papers, and lets you chat with PDFs.\n\nCompare academic writing editor, citations and references, chat with pdfs and images, plagiarism checker, free writing tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Academic writing editor",
+      "Citations and references",
+      "Chat with PDFs and images",
+      "Plagiarism checker",
+      "Free writing tools"
+    ]
+  },
   "youcanbookme": {
     "name": "YouCanBookMe",
     "website": "https://youcanbook.me",
@@ -5792,6 +9090,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reminder emails and SMS"
     ]
   },
+  "yourgpt": {
+    "name": "YourGPT",
+    "website": "https://yourgpt.ai",
+    "pricingUrl": "https://yourgpt.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "YourGPT is a no-code platform for AI agents that answer customers, run workflows and support sales teams.",
+    "description": "YourGPT is a no-code platform for AI agents that answer customers, run workflows and support sales teams.",
+    "longDescription": "YourGPT is a no-code platform for AI agents that answer customers, run workflows and support sales teams.\n\nCompare no-code ai agents, ai studio workflows, ai helpdesk, phone ai agent, whatsapp and slack channels against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "No-code AI agents",
+      "AI Studio workflows",
+      "AI helpdesk",
+      "Phone AI agent",
+      "WhatsApp and Slack channels"
+    ]
+  },
   "zapier": {
     "name": "Zapier",
     "website": "https://zapier.com",
@@ -5807,6 +9122,57 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Task usage reporting",
       "Workflow collaboration",
       "Platform automation tools"
+    ]
+  },
+  "zapmail": {
+    "name": "Zapmail",
+    "website": "https://zapmail.ai",
+    "pricingUrl": "https://zapmail.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Zapmail provides Google and Microsoft mailboxes with domain setup, warmup and deliverability reports for outbound email.",
+    "description": "Zapmail provides Google and Microsoft mailboxes with domain setup, warmup and deliverability reports for outbound email.",
+    "longDescription": "Zapmail provides Google and Microsoft mailboxes with domain setup, warmup and deliverability reports for outbound email.\n\nCompare google and microsoft mailboxes, automatic dns setup, zapbox unified inbox, monthly zappulse report, export to outreach tools against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Google and Microsoft mailboxes",
+      "Automatic DNS setup",
+      "Zapbox unified inbox",
+      "Monthly ZapPulse report",
+      "Export to outreach tools"
+    ]
+  },
+  "zebracat": {
+    "name": "Zebracat",
+    "website": "https://www.zebracat.ai",
+    "pricingUrl": "https://www.zebracat.ai/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Zebracat is an AI video tool that turns text, links and ideas into social videos with voiceover and images.",
+    "description": "Zebracat is an AI video tool that turns text, links and ideas into social videos with voiceover and images.",
+    "longDescription": "Zebracat is an AI video tool that turns text, links and ideas into social videos with voiceover and images.\n\nCompare text or link to video, ai voiceovers, publishing to tiktok, ig and youtube, custom avatars, video translation against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Text or link to video",
+      "AI voiceovers",
+      "Publishing to TikTok, IG and YouTube",
+      "Custom avatars",
+      "Video translation"
+    ]
+  },
+  "zenbusiness": {
+    "name": "ZenBusiness",
+    "website": "https://www.zenbusiness.com",
+    "pricingUrl": "https://www.zenbusiness.com/pricing-formation-plans/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ZenBusiness forms US companies online and sells yearly registered agent, compliance and business setup services.",
+    "description": "ZenBusiness forms US companies online and sells yearly registered agent, compliance and business setup services.",
+    "longDescription": "ZenBusiness forms US companies online and sells yearly registered agent, compliance and business setup services.\n\nCompare llc and corporation filing, registered agent service, annual report filing, operating agreement and ein on pro, free business name generator against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "LLC and corporation filing",
+      "Registered agent service",
+      "Annual report filing",
+      "Operating agreement and EIN on Pro",
+      "Free business name generator"
     ]
   },
   "zendesk": {
@@ -5892,6 +9258,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Webinars",
       "AI meeting summaries",
       "Cloud recording"
+    ]
+  },
+  "zoviz": {
+    "name": "Zoviz",
+    "website": "https://zoviz.com",
+    "pricingUrl": "https://zoviz.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Zoviz is an AI branding tool that creates logos, brand kits, social media designs and small websites.",
+    "description": "Zoviz is an AI branding tool that creates logos, brand kits, social media designs and small websites.",
+    "longDescription": "Zoviz is an AI branding tool that creates logos, brand kits, social media designs and small websites.\n\nCompare ai logo maker, brand kit files, social media templates, website and link pages, ai marketing credits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI logo maker",
+      "Brand kit files",
+      "Social media templates",
+      "Website and link pages",
+      "AI marketing credits"
     ]
   }
 } satisfies Record<string, Pick<DetailedTool,

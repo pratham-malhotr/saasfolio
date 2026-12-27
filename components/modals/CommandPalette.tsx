@@ -62,7 +62,7 @@ export function CommandPalette({ isOpen, onClose, discountBrands, searchCatalog 
     const coreTokens = tokens.filter((t) => !intentWords.includes(t));
 
     return offers.filter((d) => {
-      const target = `${d.toolName} ${d.toolSlug} ${d.title} ${d.description} ${d.code || ""} ${d.category}`.toLowerCase();
+      const target = `${d.toolName} ${d.toolSlug} ${d.title} ${d.code || ""} ${d.category}`.toLowerCase();
       if (coreTokens.length > 0) {
         return coreTokens.every((tok) => target.includes(tok));
       }

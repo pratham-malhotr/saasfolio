@@ -1744,6 +1744,22 @@
       "lastModified": "Sat, 01 Feb 2025 10:17:58 GMT",
       "error": null
     },
+    "reviewed:getgenie-ai-get20-code": {
+      "toolSlug": "getgenie-ai",
+      "url": "https://getgenie.ai/coupon-code/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:15.307Z",
+      "definitionHash": "ebb82ece74305ad9c7c9da573eee70ec27c4b45a4421dfe8caffc45e4aa3ed51",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:15.307Z",
+      "contentHash": "25082dda8b34c1b0f2c078885a0c7794f87616881acf3d24330490bf3ae0e4e4",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "reviewed:github-student-developer-pack": {
       "toolSlug": "github",
       "url": "https://education.github.com/pack",
@@ -2302,6 +2318,22 @@
       "contentHash": "6e05ad57bd49ff773363a0e7eca307b2aecfd55fcd6cbd425e650dfb6aca4c23",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "reviewed:link-whisper-off25-code": {
+      "toolSlug": "link-whisper",
+      "url": "https://linkwhisper.com/pricing-lp2/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:14.937Z",
+      "definitionHash": "10f2a4f8eae65ed418c6ef23386c66165bc036229eecf00eb89ca098622cf104",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:14.937Z",
+      "contentHash": "860e00293a02b1d96270a4f228dc1129a167db014c55d4ecd0e27ca4bb00a891",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:38:35 GMT",
       "error": null
     },
     "reviewed:loginpress-welcome50-code": {
@@ -2993,6 +3025,22 @@
       "lastModified": null,
       "error": null
     },
+    "reviewed:pretty-links-welcome-code": {
+      "toolSlug": "pretty-links",
+      "url": "https://prettylinks.com/pretty-links-coupon-code/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:16.416Z",
+      "definitionHash": "fff52f4dcc023a6bb1e9074385f722b9e70c3b0afe4ed6842c8ae802f0362d13",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:16.416Z",
+      "contentHash": "87b667181cbbbcce8fa1062e3e4d0fb206d649fd9161151b84a2824215c382b3",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "reviewed:proton-vpn-vpnintro449349-code": {
       "toolSlug": "proton-vpn",
       "url": "https://protonvpn.com/pricing",
@@ -3007,6 +3055,22 @@
       "contentHash": "0de9a016c10847ccd3318c0932612469d2807176c22561d74de50a313ea0ee47",
       "etag": "\"d91d-66371c737da3d\"",
       "lastModified": "Fri, 25 Dec 2026 09:16:25 GMT",
+      "error": null
+    },
+    "reviewed:purevpn-pure10-code": {
+      "toolSlug": "purevpn",
+      "url": "https://www.purevpn.com/vpn-deals/coupons",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:16.879Z",
+      "definitionHash": "29f4adbc207c63e1a30284d3bd5ad4cc90e42fda0508e192e268c6ce52d0b509",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:16.879Z",
+      "contentHash": "4bc4d6abf089b88be6c8a5c178483c5798a76d1d18b6a75774e4168bea89f080",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:12:53 GMT",
       "error": null
     },
     "reviewed:racknerd-15offdedi-code": {
@@ -3865,6 +3929,22 @@
       "lastModified": "Sun, 27 Dec 2026 02:48:56 GMT",
       "error": null
     },
+    "reviewed:thirstyaffiliates-welcome-code": {
+      "toolSlug": "thirstyaffiliates",
+      "url": "https://thirstyaffiliates.com/thirstyaffiliates-coupon-code/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:16.864Z",
+      "definitionHash": "bf377e4dc3e803ab22e80549c83b8affc2dc90cb06975e9bfcf460d6618dbb31",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:16.864Z",
+      "contentHash": "d7acd2a87bb90079134afea169ca36d13a125ebf2c165c3f3b797e35770ab50d",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "reviewed:thrive-themes-suite-yearly-50off-code": {
       "toolSlug": "thrive-themes",
       "url": "https://thrivethemes.com/pricing/",
@@ -4207,6 +4287,22 @@
       "lastModified": "Sat, 26 Dec 2026 23:33:47 GMT",
       "error": null
     },
+    "reviewed:updf-enarticle-code": {
+      "toolSlug": "updf",
+      "url": "https://updf.com/knowledge/updf-coupon/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:17.200Z",
+      "definitionHash": "a97d5ababb899f6a4ee92c74faf0952235e71fc488a64bb7cf12f22f514a2b78",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:17.200Z",
+      "contentHash": "123f417e99aa509b8dcc028e91927210e7d0b3e67872a9827900cc197b5941d2",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:50:17 GMT",
+      "error": null
+    },
     "reviewed:upsellwp-save30-code": {
       "toolSlug": "upsellwp",
       "url": "https://upsellwp.com/pricing/",
@@ -4269,6 +4365,38 @@
       "contentHash": "def3b6e9256cf5287ea376ca922dca8f4e3b2571b4785b7707a635d6489f2d68",
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 06:37:49 GMT",
+      "error": null
+    },
+    "reviewed:webinarkit-wkhome-code": {
+      "toolSlug": "webinarkit",
+      "url": "https://getwebinarkit.com/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:13.677Z",
+      "definitionHash": "d7a518df967677d51a6d00e8ec18e1d31201283403e41df82d93439a8c081081",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:13.677Z",
+      "contentHash": "8316434740098d5e2aaa80f3650e62b4219446725cd0443188cb2d452c5b3d49",
+      "etag": null,
+      "lastModified": "Tue, 01 Dec 2026 14:49:21 GMT",
+      "error": null
+    },
+    "reviewed:webinarkit-wklive-code": {
+      "toolSlug": "webinarkit",
+      "url": "https://getwebinarkit.com/live/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:14.648Z",
+      "definitionHash": "c8b288cfba87c6e05df7116e70b4059a740b51a4612ade34d8dc44f08be84904",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:14.648Z",
+      "contentHash": "433abe30f75f99b39f08cdc3cad649dba74cf9f3db292fe79bcad50cb7c30f33",
+      "etag": null,
+      "lastModified": "Tue, 01 Dec 2026 14:57:35 GMT",
       "error": null
     },
     "reviewed:webvizio-extra40-code": {
@@ -5100,6 +5228,38 @@
       "lastModified": "Sun, 27 Dec 2026 06:11:02 GMT",
       "error": null
     },
+    "vendor:10web": {
+      "toolSlug": "10web",
+      "url": "https://10web.io/pricing-platform/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:36.932Z",
+      "definitionHash": "df96d932c46e5f4d5daaf81cce38be8014522006c252467bdba98bba886854a5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:36.932Z",
+      "contentHash": "bb963cf756fe765d081184dcb404f24526fa3e6d01c40807554d451294fb1da1",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:1min-ai": {
+      "toolSlug": "1min-ai",
+      "url": "https://1min.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:53.499Z",
+      "definitionHash": "23b885da93429abb9ee707e30e43edf351df297cbaaa1dafbf823c841b4f6cbb",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:53.499Z",
+      "contentHash": "372668573b2c0093a7156c7bf747d5e300f30d022b88a3dfad679f4cfb6e6105",
+      "etag": "W/\"qixbqm6l583kaz\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:ably": {
       "toolSlug": "ably",
       "url": "https://ably.com",
@@ -5112,6 +5272,22 @@
       "httpStatus": 200,
       "changedAt": "2026-12-24T06:40:42.991Z",
       "contentHash": "76bae676f7c2aea9b8613521058da7bc575d83e7364d4608bfcca6b3eaeab17c",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:accessibe": {
+      "toolSlug": "accessibe",
+      "url": "https://accessibe.com/pricing/accesswidget",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:41.351Z",
+      "definitionHash": "b25bb3c0f2981237839e9bf25567c85fcd11f9ec29adbdae02516e8eecbb7dfc",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:41.351Z",
+      "contentHash": "7b38838e6ce115d33c2cbdc6231d0c1a30e9f8ac1566de86746742569040893d",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -5278,6 +5454,22 @@
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:12:06.824Z"
     },
+    "vendor:agility-writer": {
+      "toolSlug": "agility-writer",
+      "url": "https://agilitywriter.ai/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:37.689Z",
+      "definitionHash": "a446816d0e23e764c745474ac4225e54fa6d6c1f971a3c8b0b4cfc599f4e1d4d",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:37.689Z",
+      "contentHash": "35a97fe4cc2cab00698cb3fb76baac701b410d21dc2ca1937a4a6c31723344f0",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:ahrefs": {
       "toolSlug": "ahrefs",
       "url": "https://ahrefs.com/pricing/",
@@ -5324,6 +5516,22 @@
       "contentHash": "15d6ae9401a897ddf4ceb22dfc821969631e57f7923309ccb3d20c99ef43c6d5",
       "etag": null,
       "lastModified": "Thu, 24 Dec 2026 13:04:39 GMT",
+      "error": null
+    },
+    "vendor:aimfox": {
+      "toolSlug": "aimfox",
+      "url": "https://aimfox.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:56.975Z",
+      "definitionHash": "4cdb3c04e53bed91088c7776d9eb4547e24af3fc0a71990e60a7a3595488e406",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:56.975Z",
+      "contentHash": "206c3366c38d7ddf8ca774ce97e496d7d0f3126b4296e25f17546723b3fced88",
+      "etag": "W/\"84e56afd9c8c5b1fee83a5ac6d88ddf6\"",
+      "lastModified": "Sun, 27 Dec 2026 05:49:56 GMT",
       "error": null
     },
     "vendor:aioseo": {
@@ -5503,6 +5711,22 @@
       "lastModified": "Sat, 19 Dec 2026 17:55:16 GMT",
       "error": null
     },
+    "vendor:answerthepublic": {
+      "toolSlug": "answerthepublic",
+      "url": "https://answerthepublic.com/en/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:45.987Z",
+      "definitionHash": "05611310e13c651e5dad20708f9a47b03c79cb107c277eb09f90800e5c379486",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:45.987Z",
+      "contentHash": "8662baa32dfa2357b3e61f128b6c8f385ef3513f450362e3e60898357930eb8a",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:anthropic": {
       "toolSlug": "anthropic",
       "url": "https://www.anthropic.com",
@@ -5657,6 +5881,22 @@
       "contentHash": "0643fc9705e9a0bf89ae137518591c47a26e0a91bc21b4a78ba1a1cc9172794f",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "vendor:appy-pie": {
+      "toolSlug": "appy-pie",
+      "url": "https://www.appypie.com/app-builder/pricing-plan",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:30.498Z",
+      "definitionHash": "deaf4210449bb455c16507001f6d93e82cf33a2754aa535c813ba6ec239d4d89",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:30.498Z",
+      "contentHash": "752d8f22c3ad7daad228cdb929975ac863c0f8c7942b6885b7a9fbe6adf90c42",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 09:47:48 GMT",
       "error": null
     },
     "vendor:aptabase": {
@@ -5863,6 +6103,22 @@
       "lastModified": "Fri, 25 Dec 2026 16:16:10 GMT",
       "error": null
     },
+    "vendor:autoblogging-ai": {
+      "toolSlug": "autoblogging-ai",
+      "url": "https://autoblogging.ai/#pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:09.123Z",
+      "definitionHash": "58497e8bee49df5e7fd539e7c0103cad704cd0bdc713fccb91934569e8bf02d2",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:09.123Z",
+      "contentHash": "9c70e1e811d4a81339031403194424d9f884574b159862971e35d3428ee3c105",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:autods": {
       "toolSlug": "autods",
       "url": "https://www.autods.com/pricing/",
@@ -5940,6 +6196,22 @@
       "changedAt": "2026-10-27T20:44:42.651Z",
       "contentHash": "23268dab3c3d92d8d1aace1c903b2653d95b8f6747b3c220fc2a58f4bf68b4f3",
       "etag": "W/\"d706c9d59f055a1060556384bced98b2\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:b12": {
+      "toolSlug": "b12",
+      "url": "https://www.b12.io/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:52.181Z",
+      "definitionHash": "d07d1fbaab3999efa202b7eb0cb4830c29129390b1dfba15c2fd7fcdeb5eb92f",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:52.181Z",
+      "contentHash": "9ba7807d680ecc035cc4cb813a82e8398553a874b7c01914f2f9af8b91bc4b9b",
+      "etag": "W/\"fa7e9a28f0222648cfae2fc8873e6d76-ssl\"",
       "lastModified": null,
       "error": null
     },
@@ -6055,6 +6327,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:beacons": {
+      "toolSlug": "beacons",
+      "url": "https://beacons.ai/i/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:46.390Z",
+      "definitionHash": "5a4ce2e8e5de8e61a9a81ae509708c8f745c22d1a48878b6a61c5138ab4bfc03",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:46.390Z",
+      "contentHash": "ea09086ac4e9f846571150bda788d303bc18122cb9b7e68eb7137a66fe8ceab8",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:bear-notes": {
       "toolSlug": "bear-notes",
       "url": "https://bear.app",
@@ -6084,6 +6372,22 @@
       "changedAt": "2026-12-21T11:54:18.831Z",
       "contentHash": "eac14f9e0c78cb80354ba15789e70031f6e78b0f2a15ee7682c88abac5d8fc17",
       "etag": "W/\"76351-I4A57KY/r9LjPCcevbKsaszpBsk\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:beaver-builder": {
+      "toolSlug": "beaver-builder",
+      "url": "https://www.wpbeaverbuilder.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:13.051Z",
+      "definitionHash": "ace3b22679748c753d658e8c802230ef01f843da074455ae4788300314a34f8a",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:13.051Z",
+      "contentHash": "13bffccbf25e4c6156e7b6c8c650759662bdb0e6f94bbaf3dfabf19d44298208",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -6135,6 +6439,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:betterdocs": {
+      "toolSlug": "betterdocs",
+      "url": "https://betterdocs.co/#pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:56.321Z",
+      "definitionHash": "ab773caa37c4abd2a8ba8b1ff2e5e10180131872eab6155cfcb41cd014248844",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:56.321Z",
+      "contentHash": "0117ffe0f15e0aab523c24abcddda5f3abd7fc5905b8cf81b4d928c57a7e70ef",
+      "etag": "W/\"6b30e05a-d515d\"",
+      "lastModified": "Sun, 27 Dec 2026 09:54:34 GMT",
+      "error": null
+    },
     "vendor:bettermode": {
       "toolSlug": "bettermode",
       "url": "https://bettermode.com",
@@ -6166,6 +6486,17 @@
       "etag": "W/\"e24ab451bfac042e7541f61b786c70a4\"",
       "lastModified": null,
       "error": null
+    },
+    "vendor:bigcommerce": {
+      "toolSlug": "bigcommerce",
+      "url": "https://www.bigcommerce.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:26.137Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:26.224Z",
+      "error": "HTTP 403"
     },
     "vendor:bigin": {
       "toolSlug": "bigin",
@@ -6312,6 +6643,17 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:bitrix24": {
+      "toolSlug": "bitrix24",
+      "url": "https://www.bitrix24.com/prices/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:41.592Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:42.394Z",
+      "error": "Source redirected outside its allowed hosts"
+    },
     "vendor:bitwarden": {
       "toolSlug": "bitwarden",
       "url": "https://bitwarden.com",
@@ -6326,6 +6668,22 @@
       "contentHash": "37995d78af6c3fcd5ab33418607d1fadd17612ef557352ff1688b34c81a1b030",
       "etag": "\"1813272c6fe9323825c6f68d4b1b92a1\"",
       "lastModified": null,
+      "error": null
+    },
+    "vendor:bizee": {
+      "toolSlug": "bizee",
+      "url": "https://bizee.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:51.165Z",
+      "definitionHash": "bc9f770eda2bfe34bbbacdff23e02fd377a803df50c719739e2dc04a52bd86a4",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:51.165Z",
+      "contentHash": "e6e885dcb336148ac531f6a456bacfe241a116a1e0f13a13dbd465588894474b",
+      "etag": null,
+      "lastModified": "Wed, 23 Dec 2026 08:21:48 GMT",
       "error": null
     },
     "vendor:bland-ai": {
@@ -6343,6 +6701,44 @@
       "etag": "W/\"8ptydeloarm69y\"",
       "lastModified": null,
       "error": null
+    },
+    "vendor:blinkist": {
+      "toolSlug": "blinkist",
+      "url": "https://www.blinkist.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:35.364Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:35.659Z",
+      "error": "HTTP 403"
+    },
+    "vendor:blotato": {
+      "toolSlug": "blotato",
+      "url": "https://www.blotato.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:13.632Z",
+      "definitionHash": "aaeab88f6a53996b192fd6208ac7ace0347dbab0bc31fc6b143587de18fad459",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:13.632Z",
+      "contentHash": "a3f67cf2bf35824532560fe58fb3a14ab84cbd12a785f649c89f7a19e05ca222",
+      "etag": "W/\"46d1438632f05f4c7c3693b39ba2bff3\"",
+      "lastModified": "Sun, 27 Dec 2026 05:43:11 GMT",
+      "error": null
+    },
+    "vendor:bluehost": {
+      "toolSlug": "bluehost",
+      "url": "https://www.bluehost.com/pricing/web-hosting",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:26.224Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:26.495Z",
+      "error": "HTTP 403"
     },
     "vendor:bolt-new": {
       "toolSlug": "bolt-new",
@@ -6484,6 +6880,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:brandcrowd": {
+      "toolSlug": "brandcrowd",
+      "url": "https://www.brandcrowd.com/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:09.518Z",
+      "definitionHash": "7e437ddcd4118e20a96191ee42f30eb683a3a57953a65bc77a3511bdc03963a1",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:09.518Z",
+      "contentHash": "179c4100724a9ef15303a854007dd38a806ba63766d168c39a6eeb2497c5553d",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:breeze": {
       "toolSlug": "breeze",
       "url": "https://www.breeze.pm/",
@@ -6530,6 +6942,22 @@
       "contentHash": "dac11b9b93e3498e3f1a34ab273088ac3455e541bb719cabc2ab798156487947",
       "etag": "W/\"ep0o29kwa4b46k\"",
       "lastModified": null,
+      "error": null
+    },
+    "vendor:brightlocal": {
+      "toolSlug": "brightlocal",
+      "url": "https://www.brightlocal.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:47.465Z",
+      "definitionHash": "ee57a3317e5c50ba70bc8e71f2a8f0a7a8ad6afe5b39e4674c218881e18d6a82",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:47.465Z",
+      "contentHash": "396011d541853f01d427432abd39bd6cc1074910790501cb71ef4205cf9e28e6",
+      "etag": null,
+      "lastModified": "Sat, 26 Dec 2026 19:03:31 GMT",
       "error": null
     },
     "vendor:browse-ai": {
@@ -6736,6 +7164,33 @@
       "lastModified": "Wed, 23 Dec 2026 20:45:28 GMT",
       "error": null
     },
+    "vendor:callhippo": {
+      "toolSlug": "callhippo",
+      "url": "https://callhippo.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:56.992Z",
+      "definitionHash": "645040a1daa1d77a46687bc5be97366c14480d6569d43d5e926d07a80c92d15f",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:56.992Z",
+      "contentHash": "fe39feb554cdf834661e6425a53465e453c1e7f51f228a6e70c12783a2c256f8",
+      "etag": null,
+      "lastModified": "Wed, 23 Dec 2026 06:57:57 GMT",
+      "error": null
+    },
+    "vendor:callrail": {
+      "toolSlug": "callrail",
+      "url": "https://www.callrail.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:42.171Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:43.914Z",
+      "error": "Insufficient visible source content"
+    },
     "vendor:campaign-monitor": {
       "toolSlug": "campaign-monitor",
       "url": "https://www.campaignmonitor.com/pricing/",
@@ -6870,6 +7325,22 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:10:21.568Z"
     },
+    "vendor:carry": {
+      "toolSlug": "carry",
+      "url": "https://carry.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:38.037Z",
+      "definitionHash": "2440922a03edcfe5ff6a40b51717e8d6ce42a05084a1570cecadf167611a4643",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:38.037Z",
+      "contentHash": "f6e03e8f9054d99b223aabf4db0561ef0dc21c86ca87e5da046fd5e092616e9a",
+      "etag": "W/\"19458-1a29ff2e750\"",
+      "lastModified": "Tue, 22 Dec 2026 22:50:26 GMT",
+      "error": null
+    },
     "vendor:cartesia-ai": {
       "toolSlug": "cartesia-ai",
       "url": "https://www.cartesia.ai/",
@@ -6989,15 +7460,15 @@
       "status": "error",
       "checkedAt": "2026-11-28T00:04:49.971Z",
       "definitionHash": "3bcee5e392f1eefbbf1805a633cdd07d41c54d954e827e86002e04b550a9538d",
-      "failureCount": 15,
-      "nextAttemptAt": "2026-12-27T08:10:17.120Z",
+      "failureCount": 16,
+      "nextAttemptAt": "2026-12-27T22:49:21.548Z",
       "httpStatus": null,
       "changedAt": "2026-11-27T20:09:35.003Z",
       "contentHash": "2f6652a4246161ef1ea78deb956e124460200ff7f489508ac086ea7e94ad8ff8",
       "etag": "W/\"bb3e57d07a934ce786d344d18fdf0af7\"",
       "lastModified": null,
       "error": "Source redirected outside its allowed hosts",
-      "lastAttemptAt": "2026-12-26T20:10:16.837Z"
+      "lastAttemptAt": "2026-12-27T10:49:20.777Z"
     },
     "vendor:chatfuel": {
       "toolSlug": "chatfuel",
@@ -7191,7 +7662,7 @@
       "url": "https://clean.email",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:16.261Z",
+      "checkedAt": "2026-12-27T10:49:21.768Z",
       "definitionHash": "be68123ee068a22365d0bd665ca9e6cf04b5fb94e55b4483d3720bd6838745d7",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -7594,6 +8065,22 @@
       "httpStatus": 429,
       "nextAttemptAt": "2026-12-27T08:11:36.076Z"
     },
+    "vendor:context-dev": {
+      "toolSlug": "context-dev",
+      "url": "https://www.context.dev/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:38.341Z",
+      "definitionHash": "73d771fc9df59392c429f4946228415655cb01cf8846e0665ec617610dc92d93",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:38.341Z",
+      "contentHash": "7930ffc7321b36e663920a757554fb240a22a3f2153e86a72341bf7bc4e2705d",
+      "etag": "W/\"a38767ac17f7816309184f9c6a224d07\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:continue-dev": {
       "toolSlug": "continue-dev",
       "url": "https://continue.dev",
@@ -7669,6 +8156,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:cookieyes": {
+      "toolSlug": "cookieyes",
+      "url": "https://www.cookieyes.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:26.427Z",
+      "definitionHash": "9f3605196e5a585e67064bf6b9d11e9044af5850b0a1c50cc255c30d350c179c",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:26.427Z",
+      "contentHash": "e18be807c3b1f59277f5a7a020e7c54765dffad164cc278e410e9eb6edd55e17",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:49:27 GMT",
+      "error": null
+    },
     "vendor:coolify": {
       "toolSlug": "coolify",
       "url": "https://coolify.io",
@@ -7716,6 +8219,17 @@
       "etag": null,
       "lastModified": "Sat, 26 Dec 2026 11:04:12 GMT",
       "error": null
+    },
+    "vendor:copyleaks": {
+      "toolSlug": "copyleaks",
+      "url": "https://copyleaks.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.411Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:31.678Z",
+      "error": "HTTP 403"
     },
     "vendor:counter-dev": {
       "toolSlug": "counter-dev",
@@ -7797,6 +8311,28 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:creative-fabrica": {
+      "toolSlug": "creative-fabrica",
+      "url": "https://www.creativefabrica.com/subscription/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:34.983Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:35.364Z",
+      "error": "HTTP 403"
+    },
+    "vendor:creative-market": {
+      "toolSlug": "creative-market",
+      "url": "https://creativemarket.com/membership",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:26.495Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:26.865Z",
+      "error": "HTTP 403"
+    },
     "vendor:crisp-chat": {
       "toolSlug": "crisp-chat",
       "url": "https://crisp.chat/en/",
@@ -7811,6 +8347,22 @@
       "contentHash": "47495331e16ce70f48d305c6ba12d571504cfdb1013c14ee490e7564b1b4bfd8",
       "etag": "W/\"524d9-M7NYRyMS+YOnKZWlZ21LtJUYLo4\"",
       "lastModified": "Fri, 25 Dec 2026 12:39:27 GMT",
+      "error": null
+    },
+    "vendor:crocoblock": {
+      "toolSlug": "crocoblock",
+      "url": "https://crocoblock.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:57.718Z",
+      "definitionHash": "2a6f7ece9f2c42182b72a65d32b0b86dbe6f1c85e08b41652eccda3951257ee8",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:57.718Z",
+      "contentHash": "17f1dce97a6372b60dcb25fa8c6ce031f2bc6ae4317a519b0780ddbd006f0db8",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:cryptio": {
@@ -7881,17 +8433,18 @@
       "toolSlug": "cyberghost",
       "url": "https://www.cyberghostvpn.com/",
       "kind": "vendor",
-      "status": "ok",
+      "status": "error",
       "checkedAt": "2026-12-27T06:28:05.418Z",
       "definitionHash": "6108d56e4b7db8c562380f6dde9a6bd938ce53d7e3ac709ac286d6d5b88f39f8",
-      "failureCount": 0,
-      "nextAttemptAt": null,
-      "httpStatus": 200,
+      "failureCount": 1,
+      "nextAttemptAt": "2026-12-28T10:49:24.371Z",
+      "httpStatus": 403,
       "changedAt": "2026-12-25T11:36:08.642Z",
       "contentHash": "4bffc522afa661cf2c0bf99fb4bc3384dabfcc04ea0827eda9fbc552755a20cb",
       "etag": null,
       "lastModified": null,
-      "error": null
+      "error": "HTTP 403",
+      "lastAttemptAt": "2026-12-27T10:49:24.010Z"
     },
     "vendor:cyberpanel": {
       "toolSlug": "cyberpanel",
@@ -7958,6 +8511,17 @@
       "error": "HTTP 403",
       "lastAttemptAt": "2026-12-26T20:11:30.601Z"
     },
+    "vendor:datacamp": {
+      "toolSlug": "datacamp",
+      "url": "https://www.datacamp.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.492Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:31.916Z",
+      "error": "HTTP 403"
+    },
     "vendor:datadog": {
       "toolSlug": "datadog",
       "url": "https://www.datadoghq.com/pricing/",
@@ -7972,6 +8536,22 @@
       "contentHash": "245da8e00829c17238356f4776dd034436ff5f2e1253f5903ad01daf6af2fca9",
       "etag": "W/\"6d92984151561e7c274dbf2655577b7a\"",
       "lastModified": "Fri, 25 Dec 2026 05:16:09 GMT",
+      "error": null
+    },
+    "vendor:datafast": {
+      "toolSlug": "datafast",
+      "url": "https://datafa.st/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:08.975Z",
+      "definitionHash": "5c41c68773fe0540d008b4a87b97150c3d53666746a3441a2aca6e111cecbcc9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:08.975Z",
+      "contentHash": "cf78d534dcc2577ee4bd5f5e87e972ebbd1fbca1a993e5151617aeb6162461a1",
+      "etag": "W/\"b2jn0c04f06ad5\"",
+      "lastModified": null,
       "error": null
     },
     "vendor:datocms": {
@@ -8350,6 +8930,38 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:dropcontact": {
+      "toolSlug": "dropcontact",
+      "url": "https://www.dropcontact.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:53.958Z",
+      "definitionHash": "34019b16c9eb0a5d9543738e1703a38c48b0ae95aa69d9fb1bae45c3ded34a26",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:53.958Z",
+      "contentHash": "3fc91e018f800a2658ecc53ac3ad95eb9176dbaab38612d1f4a7d11ca513c6bd",
+      "etag": null,
+      "lastModified": "Wed, 23 Dec 2026 17:03:14 GMT",
+      "error": null
+    },
+    "vendor:dropship-io": {
+      "toolSlug": "dropship-io",
+      "url": "https://www.dropship.io/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:57.724Z",
+      "definitionHash": "ad888a2f4f2a60b36579ae9b6de38ac3ff3078fbe11fe9908d202bdf533384d7",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:57.724Z",
+      "contentHash": "983ff936869b55ff171d079fa90208c2ca92920468c78a0a0204e6910a163c50",
+      "etag": null,
+      "lastModified": "Sun, 13 Dec 2026 13:17:46 GMT",
+      "error": null
+    },
     "vendor:dub-co": {
       "toolSlug": "dub-co",
       "url": "https://dub.co",
@@ -8399,6 +9011,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:duda": {
+      "toolSlug": "duda",
+      "url": "https://www.duda.co/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:31.676Z",
+      "definitionHash": "909520f5979facfd50e04bee8041f3c5e5f6880c325c41a34daa71e460455f11",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:31.676Z",
+      "contentHash": "ae4e98a0d4735f74ca2e6e2f234e03d72a85ffe01e4b0a1204c955036a2aad23",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:duplicator": {
       "toolSlug": "duplicator",
       "url": "https://duplicator.com/pricing/",
@@ -8411,6 +9039,22 @@
       "httpStatus": 200,
       "changedAt": "2026-11-19T23:08:00.828Z",
       "contentHash": "b41d52377068a1eb8512c72ae4a9c60eaa09af53498dfd57b2393f1534f85d87",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:durable": {
+      "toolSlug": "durable",
+      "url": "https://durable.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:47.492Z",
+      "definitionHash": "4f4375368a9007d265f628bc9e20d9e3e1944502a9da17f68ec539aeb3e45de8",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:47.492Z",
+      "contentHash": "7efdd5ac67ec6771596b113645ed8c49cf9aa064164705cafeacfd5e5795e411",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -8447,6 +9091,22 @@
       "lastModified": "Wed, 23 Dec 2026 20:49:24 GMT",
       "error": null
     },
+    "vendor:easeus": {
+      "toolSlug": "easeus",
+      "url": "https://www.easeus.com/datarecoverywizardpro/drw-pro-buy.html",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:31.678Z",
+      "definitionHash": "dce39c802743bbbe506b455225c004d769ca8b6e2c0e274f9fa084a22a0ee13f",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:31.678Z",
+      "contentHash": "9e27624d962d4f05b8a821974a49005f804fdb3c9405a30c0b6da31550d6659d",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 01:05:13 GMT",
+      "error": null
+    },
     "vendor:easy-digital-downloads": {
       "toolSlug": "easy-digital-downloads",
       "url": "https://easydigitaldownloads.com/pricing/",
@@ -8479,6 +9139,22 @@
       "lastModified": "Sun, 27 Dec 2026 09:14:32 GMT",
       "error": null
     },
+    "vendor:easywebinar": {
+      "toolSlug": "easywebinar",
+      "url": "https://easywebinar.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:42.256Z",
+      "definitionHash": "4d7af79dde6b00d02a05f06c95ad0ddb7d5befba903c58a5188a538ff9dd4e69",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:42.256Z",
+      "contentHash": "af9e289593a485de651f8f4c81ea426843bf1766ecf7d694d8c7e837bdac69c6",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:ecwid": {
       "toolSlug": "ecwid",
       "url": "https://www.ecwid.com/",
@@ -8505,6 +9181,38 @@
       "failureCount": 3,
       "httpStatus": null,
       "nextAttemptAt": "2026-10-22T10:26:19.804Z"
+    },
+    "vendor:edrawmind": {
+      "toolSlug": "edrawmind",
+      "url": "https://www.edrawmind.com/pricing.html",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:09.630Z",
+      "definitionHash": "f85d49e78a20e394137d82d039ecd4e6a1c5d2bda22050ab7a0f39121c2ff042",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:09.630Z",
+      "contentHash": "e88aaba82096c3867d5924cc2b7c2d2220d61ad549e91e63a3756e21eed25057",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:educative": {
+      "toolSlug": "educative",
+      "url": "https://www.educative.io/unlimited",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:31.916Z",
+      "definitionHash": "3ace95a36696f33f31695bea8cd43ea01f379b6e12382f6e1488f2fad4f833bd",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:31.916Z",
+      "contentHash": "603adbe7210eb9b7b6b0c26f30545fcb7b9310e952143d92ea489a805ec19c9f",
+      "etag": "W/\"f27plpqjri93oi\"",
+      "lastModified": null,
+      "error": null
     },
     "vendor:elastic-cloud": {
       "toolSlug": "elastic-cloud",
@@ -8584,6 +9292,22 @@
       "contentHash": "4c76a252254f1e0231ad1b0eaf5c754d400e5fe90376c2e83b9c50aa4e580be6",
       "etag": "\"e04e98935f295aa4dff40bb83427edce\"",
       "lastModified": "Thu, 19 Nov 2026 02:23:03 GMT",
+      "error": null
+    },
+    "vendor:emaillistverify": {
+      "toolSlug": "emaillistverify",
+      "url": "https://emaillistverify.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:53.963Z",
+      "definitionHash": "4c6fe3c0450b52761991e766f593a085bb3f8dd4fa2766d55109e094b43b08f7",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:53.963Z",
+      "contentHash": "40b9cda7b7ad2fb030544543b50f5b6922825c4bd9fe4ab2916334d8bf59e4ec",
+      "etag": null,
+      "lastModified": "Mon, 14 Dec 2026 22:30:53 GMT",
       "error": null
     },
     "vendor:emailoctopus": {
@@ -8763,13 +9487,29 @@
       "url": "https://www.expressvpn.com/pricing",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:28:05.376Z",
+      "checkedAt": "2026-12-27T10:49:23.925Z",
       "definitionHash": "f38770ec48c135e2702ae81acc018618a1f1e70c40f73ad10d7c5d23b4431c48",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-12-27T06:28:05.376Z",
-      "contentHash": "902bbf341154abea0c834d02a9cec6f0580b3b39f80126ebf35f6fde88206374",
+      "changedAt": "2026-12-27T10:49:23.925Z",
+      "contentHash": "4dc2ee781bc48f0aa2e92b155d3ed8ba7b600974aac86ff8b08fc25694d7bc35",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:ezycourse": {
+      "toolSlug": "ezycourse",
+      "url": "https://ezycourse.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:10.243Z",
+      "definitionHash": "0dc69cefec460f31f210920cea1da1e0a626df6167aa40bc421f9488cde1233b",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:10.243Z",
+      "contentHash": "9bad170ac12d04cfb96da148714523ad27779261d35ee129f4e1cdad8e44cc15",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -8804,6 +9544,22 @@
       "contentHash": "ef0e641d85a40dd77e7d16213740c245b5c43d54e3549d9b26ff31a89ca42a51",
       "etag": "W/\"4cbc1acda9457d124a2a6fab9c47fb62\"",
       "lastModified": "Tue, 22 Dec 2026 13:07:50 GMT",
+      "error": null
+    },
+    "vendor:fastbots": {
+      "toolSlug": "fastbots",
+      "url": "https://fastbots.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:54.151Z",
+      "definitionHash": "39b1af58a1d70723b2fe20e00b6c6cbad2f55f54371af27e4d63b2c79b2cf8c5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:54.151Z",
+      "contentHash": "1a603754ca088b8cfd7c8679aacf28cbf5cab050996dca0f282084d05d64c1c5",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:49:54 GMT",
       "error": null
     },
     "vendor:fastgpt": {
@@ -8870,7 +9626,7 @@
       "url": "https://usefathom.com",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:26:18.868Z",
+      "checkedAt": "2026-12-27T10:49:20.777Z",
       "definitionHash": "c0415c352b7205184c88a301011405a36a211b050e7ed63c5f8736d5e4909ca1",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -9341,6 +10097,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:fraud-blocker": {
+      "toolSlug": "fraud-blocker",
+      "url": "https://fraudblocker.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:58.221Z",
+      "definitionHash": "939d4544c0b4df16bc84accedcc82ffb9a13191c3bf80ad6dfa0ae90f1f1cd40",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:58.221Z",
+      "contentHash": "0db29d6918ea8cec833684954e273b1734bc2233c96e1dabf8f9ccbb84e17d37",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:freepik": {
       "toolSlug": "freepik",
       "url": "https://www.freepik.com/pricing",
@@ -9368,6 +10140,22 @@
       "lastModified": null,
       "error": "Host paused after HTTP 403; page request skipped",
       "lastSkippedAt": "2026-12-26T20:12:05.050Z"
+    },
+    "vendor:freshlearn": {
+      "toolSlug": "freshlearn",
+      "url": "https://freshlearn.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:58.227Z",
+      "definitionHash": "a80ea4cff13c8342ea5174364e8ab150f58618dcd43b6cf48c961998c38d2d65",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:58.227Z",
+      "contentHash": "b269a1d05b64df63197c36d1c338e7826214e1787a97792308842967c64eef47",
+      "etag": "W/\"a391dc973509eebba82b0a9ee356bef0\"",
+      "lastModified": "Fri, 25 Dec 2026 13:04:55 GMT",
+      "error": null
     },
     "vendor:freshsales": {
       "toolSlug": "freshsales",
@@ -9429,6 +10217,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:fullenrich": {
+      "toolSlug": "fullenrich",
+      "url": "https://fullenrich.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:54.847Z",
+      "definitionHash": "dbf1c778ddbfc086a14cbd40b5f250278fdb1d1e5d485a377e15f19b0e166769",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:54.847Z",
+      "contentHash": "306c9aec030ab1e6f9078f77843ce204c2697579bd190acdd9b4ca2314eb08e1",
+      "etag": "W/\"1sqz53t\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:fullstory": {
       "toolSlug": "fullstory",
       "url": "https://www.fullstory.com/",
@@ -9442,6 +10246,22 @@
       "changedAt": "2026-12-21T23:05:08.511Z",
       "contentHash": "4999dc0ec427f1f4c67bf0b25763f03a795c73b239c0b78e348df2cf7c9c9c91",
       "etag": "W/\"1d3cb2513b8b4dbcda2df11048124cbb-ssl\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:fyxer": {
+      "toolSlug": "fyxer",
+      "url": "https://www.fyxer.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:29.083Z",
+      "definitionHash": "a5aa12c1bd2e171f04dd4bac77525fc640a39719c8c7e8c05ea90f1a60718c68",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:29.083Z",
+      "contentHash": "482b90c63aa69e740b8cf6d2edc5ba096d423e4094b39f7a88847442279a5a3c",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -9504,6 +10324,49 @@
       "lastModified": "Sun, 20 Dec 2026 11:35:05 GMT",
       "error": null
     },
+    "vendor:gelato": {
+      "toolSlug": "gelato",
+      "url": "https://www.gelato.com/subscription-plans",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.928Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:32.298Z",
+      "error": "HTTP 403"
+    },
+    "vendor:generatepress": {
+      "toolSlug": "generatepress",
+      "url": "https://generatepress.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:10.295Z",
+      "definitionHash": "1c49ac8f4f9ccfcac7a6debec790fd8bc68064aefc2c7d1d9d5f207676498647",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:10.295Z",
+      "contentHash": "df01f57d842cc7c9299843331da91c4dbcb63ab6f20d20ace0bb39f57432167c",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:genspark": {
+      "toolSlug": "genspark",
+      "url": "https://www.genspark.ai/helpcenter/membership-plans",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:47.510Z",
+      "definitionHash": "175eefbd18a6ece5a4d67b3fcc4081348dd515c3ccd72b940561eb625d3e0f92",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:47.510Z",
+      "contentHash": "f3c4582aed1a69b2b97f68334c33d68c96d59ef25563d444a19fff7dd0b82ab6",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:geo-my-wp": {
       "toolSlug": "geo-my-wp",
       "url": "https://geomywp.com/pricing/",
@@ -9518,6 +10381,22 @@
       "contentHash": "c10539096f347e543a2561f2ffd6af27e0910ccb5892a04b7bb05cab502aa2c5",
       "etag": null,
       "lastModified": "Sat, 01 Feb 2025 10:17:58 GMT",
+      "error": null
+    },
+    "vendor:getgenie-ai": {
+      "toolSlug": "getgenie-ai",
+      "url": "https://getgenie.ai/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:42.394Z",
+      "definitionHash": "c8a3aa8540502714ffb25924d93021fa0991f0e00eef833dbe78f296015e58eb",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:42.394Z",
+      "contentHash": "3962d1f5fed4d308ed1dd54600512b032289459738766fcb76638b67436bbdbb",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:getguru": {
@@ -9675,6 +10554,17 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:gleam": {
+      "toolSlug": "gleam",
+      "url": "https://gleam.io/pricing/competitions",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:58.498Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:58.635Z",
+      "error": "HTTP 403"
+    },
     "vendor:glean": {
       "toolSlug": "glean",
       "url": "https://www.glean.com/",
@@ -9720,6 +10610,44 @@
       "changedAt": "2026-12-27T06:27:17.333Z",
       "contentHash": "b0a8f0b72351c24eb522710a1eecee1598a8dcee239e4740b97d363090eee4b7",
       "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:godaddy": {
+      "toolSlug": "godaddy",
+      "url": "https://www.godaddy.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.092Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:31.277Z",
+      "error": "HTTP 403"
+    },
+    "vendor:gohighlevel": {
+      "toolSlug": "gohighlevel",
+      "url": "https://www.gohighlevel.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:25.180Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:25.940Z",
+      "error": "HTTP 403"
+    },
+    "vendor:gologin": {
+      "toolSlug": "gologin",
+      "url": "https://gologin.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:54.915Z",
+      "definitionHash": "5b7ebf17cd3a56deafe95f6d48896dd7e050f2fc6c5463b2a3931f368981ed92",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:54.915Z",
+      "contentHash": "d19459e1ae0b406cb39d0f7ad42355edba6d4368d014b346788b9bc2bdd50f17",
+      "etag": "W/\"7b2415cb7ce3d0f85664489423830616\"",
       "lastModified": null,
       "error": null
     },
@@ -9963,6 +10891,22 @@
       "lastModified": "Tue, 22 Dec 2026 05:34:58 GMT",
       "error": null
     },
+    "vendor:gumlet": {
+      "toolSlug": "gumlet",
+      "url": "https://www.gumlet.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:11.018Z",
+      "definitionHash": "40097831fecc0611b5881d887310c54ac371b4b1514f08ffab9e3db53955cb30",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:11.018Z",
+      "contentHash": "604e74755b150da3ebf00b02ee57106be8c9732d690d6f18b42142e6da4132de",
+      "etag": "\"114heehkh35etuj\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:gumloop": {
       "toolSlug": "gumloop",
       "url": "https://www.gumloop.com/pricing",
@@ -10005,6 +10949,17 @@
       "failureCount": 24,
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:11:22.642Z"
+    },
+    "vendor:happyscribe": {
+      "toolSlug": "happyscribe",
+      "url": "https://www.happyscribe.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:47.523Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:48.282Z",
+      "error": "HTTP 403"
     },
     "vendor:harvest": {
       "toolSlug": "harvest",
@@ -10081,6 +11036,17 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:10:48.056Z"
     },
+    "vendor:helcim": {
+      "toolSlug": "helcim",
+      "url": "https://www.helcim.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:56.737Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:58.227Z",
+      "error": "HTTP 403"
+    },
     "vendor:helicone": {
       "toolSlug": "helicone",
       "url": "https://www.helicone.ai/pricing",
@@ -10112,6 +11078,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:hello-bar": {
+      "toolSlug": "hello-bar",
+      "url": "https://www.hellobar.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:58.635Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:58.686Z",
+      "error": "HTTP 403"
     },
     "vendor:help-scout": {
       "toolSlug": "help-scout",
@@ -10327,6 +11304,17 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:10:16.072Z"
     },
+    "vendor:hostgator": {
+      "toolSlug": "hostgator",
+      "url": "https://www.hostgator.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:25.678Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:25.753Z",
+      "error": "HTTP 403"
+    },
     "vendor:hostinger": {
       "toolSlug": "hostinger",
       "url": "https://www.hostinger.com/",
@@ -10342,6 +11330,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:hostpapa": {
+      "toolSlug": "hostpapa",
+      "url": "https://www.hostpapa.com/web-hosting-plan/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:26.702Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:27.023Z",
+      "error": "HTTP 403"
     },
     "vendor:hostwinds": {
       "toolSlug": "hostwinds",
@@ -10573,6 +11572,17 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:11:15.397Z"
     },
+    "vendor:icons8": {
+      "toolSlug": "icons8",
+      "url": "https://icons8.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:29.418Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:30.498Z",
+      "error": "HTTP 403"
+    },
     "vendor:ideogram": {
       "toolSlug": "ideogram",
       "url": "https://ideogram.ai",
@@ -10638,6 +11648,22 @@
       "lastModified": "Sun, 27 Dec 2026 00:14:05 GMT",
       "error": null
     },
+    "vendor:inboxally": {
+      "toolSlug": "inboxally",
+      "url": "https://www.inboxally.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:58.686Z",
+      "definitionHash": "6168ea56091a652ec99ba5758a105b3df8e54ddcf982b306d36a355920417089",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:58.686Z",
+      "contentHash": "29e0a7d2266e2d3ea33667b4571388407460902b5be15acff464686b79d2f536",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:49:59 GMT",
+      "error": null
+    },
     "vendor:incident-io": {
       "toolSlug": "incident-io",
       "url": "https://incident.io/pricing",
@@ -10650,6 +11676,22 @@
       "httpStatus": 200,
       "changedAt": "2026-12-18T20:35:17.767Z",
       "contentHash": "5c245344bbfded27935051f58052293dc7c178823acde8ebbd93b78700fe7398",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:infinity": {
+      "toolSlug": "infinity",
+      "url": "https://startinfinity.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:42.503Z",
+      "definitionHash": "54d485ff3761f352d27c4f833abcdb8ff10f715beb7808a8c140aa6969278808",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:42.503Z",
+      "contentHash": "914d3ebf329f3fc5048bea80b594dbc92187add86e15ce981a599521690b95d1",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -10685,6 +11727,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:inmotion-hosting": {
+      "toolSlug": "inmotion-hosting",
+      "url": "https://www.inmotionhosting.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:26.865Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:27.482Z",
+      "error": "HTTP 403"
     },
     "vendor:inngest": {
       "toolSlug": "inngest",
@@ -10787,13 +11840,13 @@
       "url": "https://invideo.io/pricing/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:52.937Z",
+      "checkedAt": "2026-12-27T10:49:22.776Z",
       "definitionHash": "0c7f4b040df762480b15244e0991baaf123ce1e5e417dfdbded22a64826bb547",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-12-24T07:01:31.230Z",
-      "contentHash": "723a09fcefc1354841252f9114189f95d4e5bdf52cd55d5a23757891023ed52c",
+      "changedAt": "2026-12-27T10:49:22.776Z",
+      "contentHash": "962974bfbfdec9fe5c717f3fa5c331e4d0aa6d94c955832b7f980fdb2249ac92",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -10803,7 +11856,7 @@
       "url": "https://invoiceninja.com",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:26:38.071Z",
+      "checkedAt": "2026-12-27T10:49:20.812Z",
       "definitionHash": "ffe662cc0a877e7392b696b18c88eb88b9b6f455969b90b6383c8af6ebf1c8b3",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -10811,7 +11864,23 @@
       "changedAt": "2026-12-24T06:39:42.812Z",
       "contentHash": "f2e4b61b996d2ebaaf34064a251ff3db85c6683a798a63410d1d150d989daa97",
       "etag": null,
-      "lastModified": "Sun, 27 Dec 2026 05:49:53 GMT",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:iproyal": {
+      "toolSlug": "iproyal",
+      "url": "https://iproyal.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:58.979Z",
+      "definitionHash": "d31189fbb146066f9fd9ba6f9f34ccd49a89f9a40ded6d3e36fabacedf80ed6c",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:58.979Z",
+      "contentHash": "f901e6347165ce711ee0221c6acb09910bc201c384499a29b47858f8772ec99b",
+      "etag": null,
+      "lastModified": "Thu, 24 Dec 2026 15:41:32 GMT",
       "error": null
     },
     "vendor:istock": {
@@ -10828,6 +11897,22 @@
       "contentHash": "245b743ea4c87fdf0b415519765270ceb9f81650e21c45b831f367c5676d434f",
       "etag": "W/\"7a100fb2e17a482cec2a9b6b564c5fc9\"",
       "lastModified": null,
+      "error": null
+    },
+    "vendor:iubenda": {
+      "toolSlug": "iubenda",
+      "url": "https://www.iubenda.com/en/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:59.473Z",
+      "definitionHash": "2584ba43d9ac6e30552f67fc748966e812e994fc323399bf8b055221d5acee9b",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:59.473Z",
+      "contentHash": "8ed04fa5d7a38949e25d9da11b5d1c9db1d475ba70b2f4f79f010b4d7a41ce9e",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 02:14:44 GMT",
       "error": null
     },
     "vendor:ivpn": {
@@ -10937,6 +12022,17 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:jobber": {
+      "toolSlug": "jobber",
+      "url": "https://www.getjobber.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:34.990Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:38.037Z",
+      "error": "HTTP 403"
+    },
     "vendor:jotform": {
       "toolSlug": "jotform",
       "url": "https://www.jotform.com/",
@@ -10952,6 +12048,33 @@
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 06:27:35 GMT",
       "error": null
+    },
+    "vendor:joturl": {
+      "toolSlug": "joturl",
+      "url": "https://joturl.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:59.872Z",
+      "definitionHash": "f681611a7910cf84e81f0390573bf5841e534f304ea9736c72db896750d28877",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:59.872Z",
+      "contentHash": "99ae48f069be4de3d895afd343035bee71f4d221405be09affbd330503bf2113",
+      "etag": "\"d21d9b8356ecf527b571ac715c890e3b\"",
+      "lastModified": "Thu, 29 Oct 2026 01:00:47 GMT",
+      "error": null
+    },
+    "vendor:judge-me": {
+      "toolSlug": "judge-me",
+      "url": "https://judge.me/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:48.100Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:49.504Z",
+      "error": "HTTP 403"
     },
     "vendor:julius-ai": {
       "toolSlug": "julius-ai",
@@ -10974,6 +12097,33 @@
       "failureCount": 35,
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:10:42.444Z"
+    },
+    "vendor:justworks": {
+      "toolSlug": "justworks",
+      "url": "https://www.justworks.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:48.283Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:48.359Z",
+      "error": "HTTP 403"
+    },
+    "vendor:kadence": {
+      "toolSlug": "kadence",
+      "url": "https://www.liquidweb.com/software/kadence/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:35.613Z",
+      "definitionHash": "5e858e43860b1b152b6a130e33006c6fcc805b629905b8f52fc571772e504c34",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:35.613Z",
+      "contentHash": "143937f27c46580692a49a2c9837f5128e024f095e9be0f14f19bd782c04d4a6",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:06:26 GMT",
+      "error": null
     },
     "vendor:kagi": {
       "toolSlug": "kagi",
@@ -11060,11 +12210,11 @@
       "url": "https://keap.com/pricing",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:28:07.413Z",
+      "checkedAt": "2026-12-27T10:49:24.371Z",
       "definitionHash": "69c04cbe6798cac3373339b06cdc4f2a27fe75afc0068bb5bf3c396de10c8d63",
       "failureCount": 0,
       "nextAttemptAt": null,
-      "httpStatus": 200,
+      "httpStatus": 304,
       "changedAt": "2026-12-17T11:01:42.341Z",
       "contentHash": "71e5e4328bcb19662afac04d31c73a5f69ca168a71b80ca746e46466b1a748a9",
       "etag": null,
@@ -11102,6 +12252,17 @@
       "etag": "W/\"ebfdd54ad7e4730dd54c236739274b0a\"",
       "lastModified": "Tue, 22 Dec 2026 23:34:39 GMT",
       "error": null
+    },
+    "vendor:kick": {
+      "toolSlug": "kick",
+      "url": "https://www.kick.co/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:38.706Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:39.068Z",
+      "error": "HTTP 403"
     },
     "vendor:kikote": {
       "toolSlug": "kikote",
@@ -11199,11 +12360,11 @@
       "url": "https://klingai.com/",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:46.491Z",
+      "lastAttemptAt": "2026-12-27T10:49:22.603Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:11:47.161Z"
+      "nextAttemptAt": "2026-12-27T22:49:23.681Z"
     },
     "vendor:knock": {
       "toolSlug": "knock",
@@ -11236,6 +12397,17 @@
       "etag": null,
       "lastModified": "Tue, 22 Dec 2026 00:00:00 GMT",
       "error": null
+    },
+    "vendor:koinly": {
+      "toolSlug": "koinly",
+      "url": "https://koinly.io/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:32.298Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:32.754Z",
+      "error": "HTTP 403"
     },
     "vendor:koyeb": {
       "toolSlug": "koyeb",
@@ -11283,6 +12455,38 @@
       "contentHash": "d105bcc185350d247e25b64fc3edd27d481d5888a286053c2a9f7b49f0aecb33",
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 06:18:03 GMT",
+      "error": null
+    },
+    "vendor:krispcall": {
+      "toolSlug": "krispcall",
+      "url": "https://krispcall.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:55.095Z",
+      "definitionHash": "394cc883d1d280dc54de15cf0a22fd8703bb7b786fd548d86b2daf15c0281b3f",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:55.095Z",
+      "contentHash": "35ed9b72317920740671c7dbf9b7af2a22d114133bbfdc30f5251bc76757f701",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:lalal-ai": {
+      "toolSlug": "lalal-ai",
+      "url": "https://www.lalal.ai/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:32.353Z",
+      "definitionHash": "63b044cbbfb391d0964a7241e1cacbde813dc14d958c0830e0a0179b533a7659",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:32.353Z",
+      "contentHash": "18fac20acf0a254d08ae5873be528df6db552f375349b2dc518ceb6b5990e857",
+      "etag": "W/\"1ac7cd68c52c347d80b3976b81986580\"",
+      "lastModified": null,
       "error": null
     },
     "vendor:landbot": {
@@ -11376,6 +12580,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:latenode": {
+      "toolSlug": "latenode",
+      "url": "https://latenode.com/pricing-plans",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:59.883Z",
+      "definitionHash": "24787c2d3b9b54033f81b0bbfaa8ad5c81b61e076b949cbb793dfda0cfa5b11e",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:59.883Z",
+      "contentHash": "6717db1e8ee509858762eca4cb1e460d0acff72745287312c90340efd62f0fe4",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:later-app": {
       "toolSlug": "later-app",
       "url": "https://later.com",
@@ -11424,6 +12644,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:learndash": {
+      "toolSlug": "learndash",
+      "url": "https://www.liquidweb.com/software/learndash/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:35.659Z",
+      "definitionHash": "6d3bb79dd9d693138bdd794854e6722c512a80d2694196368147aea6a8f278b8",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:35.659Z",
+      "contentHash": "e0bd2fb26c1b13ebcaaf8d6cfbb6c70e5d0c9f404f3fd94aa981d958e80f5639",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 08:06:50 GMT",
+      "error": null
+    },
     "vendor:ledgerzen": {
       "toolSlug": "ledgerzen",
       "url": "https://ledgerzen.com",
@@ -11434,6 +12670,22 @@
       "failureCount": 35,
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:09:54.741Z"
+    },
+    "vendor:legalzoom": {
+      "toolSlug": "legalzoom",
+      "url": "https://www.legalzoom.com/compare/legalzoom-vs-northwest-registered-agent",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:26.866Z",
+      "definitionHash": "4929b1baee9ff550b0cd46795a3954a2268cc72690aa91aa702c7f331f8fec73",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:26.866Z",
+      "contentHash": "db2678804d4a924e10afb8151408e1fe1d0a6fad247668aec14be9cc8d23ecff",
+      "etag": null,
+      "lastModified": null,
+      "error": null
     },
     "vendor:lemlist": {
       "toolSlug": "lemlist",
@@ -11558,6 +12810,28 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:link-whisper": {
+      "toolSlug": "link-whisper",
+      "url": "https://linkwhisper.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:32.754Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:34.983Z",
+      "error": "Insufficient visible source content"
+    },
+    "vendor:linktree": {
+      "toolSlug": "linktree",
+      "url": "https://linktr.ee/s/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.277Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:31.411Z",
+      "error": "Disallowed by robots.txt"
+    },
     "vendor:linode": {
       "toolSlug": "linode",
       "url": "https://www.linode.com/",
@@ -11633,6 +12907,17 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:11:04.496Z"
     },
+    "vendor:local-viking": {
+      "toolSlug": "local-viking",
+      "url": "https://localviking.com",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:50:00.151Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:05:01.340Z",
+      "error": "Unsupported content type"
+    },
     "vendor:loginpress": {
       "toolSlug": "loginpress",
       "url": "https://loginpress.pro/loginpress-coupon-code/",
@@ -11691,6 +12976,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:looka": {
+      "toolSlug": "looka",
+      "url": "https://looka.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:39.068Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:39.565Z",
+      "error": "HTTP 403"
     },
     "vendor:lookback": {
       "toolSlug": "lookback",
@@ -11772,11 +13068,11 @@
       "url": "https://lovo.ai",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:34.499Z",
+      "lastAttemptAt": "2026-12-27T10:49:22.292Z",
       "error": "HTTP 402",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": 402,
-      "nextAttemptAt": "2026-12-27T08:11:34.680Z"
+      "nextAttemptAt": "2026-12-27T22:49:22.603Z"
     },
     "vendor:lowfruits": {
       "toolSlug": "lowfruits",
@@ -11799,11 +13095,11 @@
       "url": "https://www.lucidchart.com/pages/pricing",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:12:19.671Z",
+      "lastAttemptAt": "2026-12-27T10:49:24.564Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:12:20.069Z"
+      "nextAttemptAt": "2026-12-27T22:49:25.678Z"
     },
     "vendor:lucky-orange": {
       "toolSlug": "lucky-orange",
@@ -11848,6 +13144,22 @@
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:10:38.659Z"
     },
+    "vendor:lusha": {
+      "toolSlug": "lusha",
+      "url": "https://www.lusha.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:35.940Z",
+      "definitionHash": "573e5c51e1c18354fbea5379c9502c178058e1b96d90b2aafa58dcf126ff9361",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:35.940Z",
+      "contentHash": "2572ee0eb856709a338e2dddff6a2453ee52dab14e29b1c6dd9357a15424f9c6",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:lyssna": {
       "toolSlug": "lyssna",
       "url": "https://www.lyssna.com/pricing/",
@@ -11864,6 +13176,22 @@
       "lastModified": "Wed, 23 Dec 2026 19:10:27 GMT",
       "error": null
     },
+    "vendor:magai": {
+      "toolSlug": "magai",
+      "url": "https://magai.co/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:00.288Z",
+      "definitionHash": "8a658f94c58692014c0db7843ef86aabd65ed42a5a3adf33822ce8b1b862e205",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:00.288Z",
+      "contentHash": "2184a4bb6d23b4f13fd5d0c327f48a585deaef1ae471a071cc9df600d1104672",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:magic-link": {
       "toolSlug": "magic-link",
       "url": "https://magic.link",
@@ -11877,6 +13205,22 @@
       "changedAt": "2026-12-15T08:56:14.194Z",
       "contentHash": "501d3d2b4b07e6438b3b9f29363eb35838376c59bc6b66da89dabedb16fbf560",
       "etag": "W/\"cfe00f784cfe288c2957f3a68dce8735\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:magnific": {
+      "toolSlug": "magnific",
+      "url": "https://www.magnific.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:30.243Z",
+      "definitionHash": "5b51b669fb59498a24e3ac007871d665949993f84d4022c8b93e95a002b26c2a",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:30.243Z",
+      "contentHash": "9a09b1a0a41d39a4dc3ffddc75a694d8ee91371f0e1f4cee66c7238d47ebaccb",
+      "etag": "W/\"7u2f2fx02mjm5w\"",
       "lastModified": null,
       "error": null
     },
@@ -11969,6 +13313,22 @@
       "contentHash": "7737b27d7b95841b957940b11aa2dcbc3dd57ee3a2df6d114bf2112e4548f368",
       "etag": null,
       "lastModified": "Wed, 09 Dec 2026 15:24:47 GMT",
+      "error": null
+    },
+    "vendor:mailivery": {
+      "toolSlug": "mailivery",
+      "url": "https://mailivery.io/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:00.572Z",
+      "definitionHash": "5b35b74da380293314b9324cd16777308a9648b25f718aa6838e36fd1f3f5af5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:00.572Z",
+      "contentHash": "18287b52e06826b89279522e05f988e5bd9385cac278f8396ee16cf2277a1715",
+      "etag": "W/\"293939cd2e0260f785da486b7966c279-ssl\"",
+      "lastModified": null,
       "error": null
     },
     "vendor:mailmeteor": {
@@ -12081,6 +13441,22 @@
       "contentHash": "5d30a6c79b08a3c68665388787b0ee63bb48bd70539cd135712ad7d127ad81e5",
       "etag": null,
       "lastModified": "Sat, 26 Dec 2026 14:00:25 GMT",
+      "error": null
+    },
+    "vendor:makeugc": {
+      "toolSlug": "makeugc",
+      "url": "https://makeugc.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:43.516Z",
+      "definitionHash": "61a8431286fdb0f6495395c0819b37ca66ad03a6948b8751655c9928a6eeb2a1",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:43.516Z",
+      "contentHash": "ff190942862f1bd62d1e83060201c2fcf3a46e4365600497ce5d611197085f56",
+      "etag": "W/\"6b202564-2259a\"",
+      "lastModified": "Mon, 14 Dec 2026 17:20:36 GMT",
       "error": null
     },
     "vendor:mangools": {
@@ -12223,6 +13599,17 @@
       "lastModified": "Thu, 17 Dec 2026 04:24:04 GMT",
       "error": null
     },
+    "vendor:memberpress": {
+      "toolSlug": "memberpress",
+      "url": "https://memberpress.com/plans/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:32.862Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:33.379Z",
+      "error": "HTTP 403"
+    },
     "vendor:mercury-bank": {
       "toolSlug": "mercury-bank",
       "url": "https://mercury.com",
@@ -12238,6 +13625,17 @@
       "etag": "W/\"xctx88h3jjinj5\"",
       "lastModified": null,
       "error": null
+    },
+    "vendor:merlin-ai": {
+      "toolSlug": "merlin-ai",
+      "url": "https://www.getmerlin.in/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:50:01.340Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:50:01.579Z",
+      "error": "HTTP 403"
     },
     "vendor:metricool": {
       "toolSlug": "metricool",
@@ -12673,6 +14071,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:multilogin": {
+      "toolSlug": "multilogin",
+      "url": "https://multilogin.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:01.579Z",
+      "definitionHash": "3eb9d13139eede822f462fa4ee04408e5512c916a3f53b039cb2e2bf9e0447c9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:01.579Z",
+      "contentHash": "2b49d0a3c961f147b5f602b66fc1683abb2c78f16d75f0d8c1a285307c86d55b",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:mural": {
       "toolSlug": "mural",
       "url": "https://www.mural.co/pricing",
@@ -12935,6 +14349,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:nitropack": {
+      "toolSlug": "nitropack",
+      "url": "https://nitropack.io/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:01.920Z",
+      "definitionHash": "18d826d28009340ceedeee64c60a095189adc04048d57107ce869175331fba36",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:01.920Z",
+      "contentHash": "66ac279c78839523abbe612c6a97db8883c618dbfbb1f5e83c416c8a2915d2ad",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:50:02 GMT",
+      "error": null
+    },
     "vendor:nocodb": {
       "toolSlug": "nocodb",
       "url": "https://nocodb.com/pricing",
@@ -12988,6 +14418,33 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:northwest-registered-agent": {
+      "toolSlug": "northwest-registered-agent",
+      "url": "https://www.northwestregisteredagent.com/registered-agent",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:32.920Z",
+      "definitionHash": "eba59005e9dce3f11b745d8d230d3f27ebfab5ed0c32da395f597a149502d9d4",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:32.920Z",
+      "contentHash": "4a0eb74be322706ad18f2cf527b5cab6841beecd31e751f995b0ae0b258e6b50",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:norton": {
+      "toolSlug": "norton",
+      "url": "https://us.norton.com/products",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:29.364Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:29.820Z",
+      "error": "HTTP 403"
     },
     "vendor:notesnook": {
       "toolSlug": "notesnook",
@@ -13128,7 +14585,7 @@
       "url": "https://www.omnisend.com/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:33.983Z",
+      "checkedAt": "2026-12-27T10:49:22.142Z",
       "definitionHash": "3e12df9e10c5e5a5afebd3d60b9ef49ee63f582b47c3a3180d39af574041b462",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -13136,7 +14593,7 @@
       "changedAt": "2026-12-24T21:20:59.219Z",
       "contentHash": "8af9bb64ff41da1591e279ee8113622969bd29c343b364359efaaae6d76740b6",
       "etag": null,
-      "lastModified": "Sat, 26 Dec 2026 16:00:39 GMT",
+      "lastModified": "Sat, 26 Dec 2026 17:29:06 GMT",
       "error": null
     },
     "vendor:oncehub": {
@@ -13187,6 +14644,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:onestream-live": {
+      "toolSlug": "onestream-live",
+      "url": "https://onestream.live/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:01.946Z",
+      "definitionHash": "07c99f269d2860b991c578151bd4a60c7a052142d43d0cfc6a63bb25565b3462",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:01.946Z",
+      "contentHash": "e28fd43b80ff0dc6bce92fc1df7b5a1c122a536613ac9a642f691feaf7b0e3bf",
+      "etag": null,
+      "lastModified": "Thu, 24 Dec 2026 15:14:28 GMT",
+      "error": null
+    },
     "vendor:onetap": {
       "toolSlug": "onetap",
       "url": "https://wponetap.com/pricing/",
@@ -13233,6 +14706,22 @@
       "contentHash": "ff2049d60ebc7e0a5a7a08ee890955d548652268076b80aae54b7c5af45e4d1a",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "vendor:optery": {
+      "toolSlug": "optery",
+      "url": "https://www.optery.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:25.753Z",
+      "definitionHash": "8dee857f765380acb753f3454e664f75a56b8221b6893999863570d79f3a5241",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:25.753Z",
+      "contentHash": "289b71c08b6d6d75a821348cd8d7aec05f03d3c91bfbd27316cc3551477c7b5c",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:25:25 GMT",
       "error": null
     },
     "vendor:optimal-workshop": {
@@ -13370,6 +14859,22 @@
       "lastModified": "Wed, 23 Dec 2026 18:46:31 GMT",
       "error": null
     },
+    "vendor:outrank": {
+      "toolSlug": "outrank",
+      "url": "https://www.outrank.so/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:55.133Z",
+      "definitionHash": "f2a95537be80332485711dc004a1ba4915eafb4a52a9f2b05dd129e8d95cbfbc",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:55.133Z",
+      "contentHash": "042895298dd8c5feef897ec4d30a5eb68fffb5ff848016ea51795df113a892d4",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:ovhcloud": {
       "toolSlug": "ovhcloud",
       "url": "https://ovhcloud.com",
@@ -13420,6 +14925,33 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:pageoptimizer-pro": {
+      "toolSlug": "pageoptimizer-pro",
+      "url": "https://www.pageoptimizer.pro/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:02.451Z",
+      "definitionHash": "7101327075a868585488a38c30ed8b024e847dcce8223b02d881c0b6740d2ef4",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:02.451Z",
+      "contentHash": "aef77544490854254b7a0457c5f3967cf3f693f56393dd8f010ba51fbc91dbe8",
+      "etag": null,
+      "lastModified": "Tue, 22 Dec 2026 06:41:07 GMT",
+      "error": null
+    },
+    "vendor:paperbell": {
+      "toolSlug": "paperbell",
+      "url": "https://paperbell.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:55.814Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:56.975Z",
+      "error": "HTTP 403"
+    },
     "vendor:paperform": {
       "toolSlug": "paperform",
       "url": "https://paperform.co",
@@ -13452,11 +14984,11 @@
       "url": "https://www.papermark.io",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:10:52.877Z",
+      "lastAttemptAt": "2026-12-27T10:49:21.548Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:10:53.305Z"
+      "nextAttemptAt": "2026-12-27T22:49:22.057Z"
     },
     "vendor:paperpal": {
       "toolSlug": "paperpal",
@@ -13474,6 +15006,22 @@
       "lastModified": "Thu, 24 Dec 2026 14:49:01 GMT",
       "error": null
     },
+    "vendor:parallels": {
+      "toolSlug": "parallels",
+      "url": "https://www.parallels.com/products/desktop/buy/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:33.379Z",
+      "definitionHash": "73768a42e02376bfa13e1b47bbc27dfc530297a148eecb64659aa2b9503a75d2",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:33.379Z",
+      "contentHash": "4a362c62fda390b7b25bcc084f73241f19b251efea6925fe4547cb181cf2dfee",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:49:34 GMT",
+      "error": null
+    },
     "vendor:passbolt": {
       "toolSlug": "passbolt",
       "url": "https://www.passbolt.com/pricing/pro",
@@ -13489,6 +15037,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:patriot-software": {
+      "toolSlug": "patriot-software",
+      "url": "https://www.patriotsoftware.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:25.940Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:26.137Z",
+      "error": "HTTP 403"
     },
     "vendor:payhip": {
       "toolSlug": "payhip",
@@ -13593,6 +15152,17 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:09:58.071Z"
     },
+    "vendor:phantombuster": {
+      "toolSlug": "phantombuster",
+      "url": "https://phantombuster.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:48.360Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:50.118Z",
+      "error": "Insufficient visible source content"
+    },
     "vendor:phind": {
       "toolSlug": "phind",
       "url": "https://phind.com",
@@ -13634,6 +15204,22 @@
       "contentHash": "11d48728e7955690cb699ebe3cc59493bf49883394b30c95db0b0fab84a109f9",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "vendor:picwish": {
+      "toolSlug": "picwish",
+      "url": "https://picwish.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:02.719Z",
+      "definitionHash": "278484de373ab56b90bff2f93fe89c1f9b2b450ed229256ea069ea98e00613ef",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:02.719Z",
+      "contentHash": "9ff4f41c9d63e1a77ab9a5b057c226cafd5163d9e31ec4bbf2b6d52357523f9d",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 06:50:40 GMT",
       "error": null
     },
     "vendor:pika": {
@@ -14007,6 +15593,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:podbean": {
+      "toolSlug": "podbean",
+      "url": "https://www.podbean.com/podcast-hosting-pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:49.056Z",
+      "definitionHash": "2809cefec987d29988814afb69d2c67ddd98f3cc8fd7898ea50cb69054750216",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:49.056Z",
+      "contentHash": "2d21e7636c833b12f6600c575f8e164a99cc80e64f58a413a96c8c2eca99007a",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:podcastle-ai": {
       "toolSlug": "podcastle-ai",
       "url": "https://podcastle.ai",
@@ -14017,6 +15619,22 @@
       "failureCount": 35,
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:11:34.831Z"
+    },
+    "vendor:podpage": {
+      "toolSlug": "podpage",
+      "url": "https://www.podpage.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:03.134Z",
+      "definitionHash": "f99fb79cfe32a6f7d3117589dd871c408b2d4ba9bcf7b925d3df14b7b94bf586",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:03.134Z",
+      "contentHash": "9fb9fdb95698e5004265ec9b79fedb411c3a42d6e1dfdc698352db30254489e1",
+      "etag": null,
+      "lastModified": null,
+      "error": null
     },
     "vendor:poe": {
       "toolSlug": "poe",
@@ -14044,6 +15662,17 @@
       "etag": "W/\"1cab49c4ed25f2f397acd952ff54dbe9\"",
       "lastModified": null,
       "error": null
+    },
+    "vendor:pollo-ai": {
+      "toolSlug": "pollo-ai",
+      "url": "https://pollo.ai/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:39.565Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:40.209Z",
+      "error": "HTTP 403"
     },
     "vendor:popup-maker": {
       "toolSlug": "popup-maker",
@@ -14212,6 +15841,22 @@
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:11:07.920Z"
     },
+    "vendor:powr": {
+      "toolSlug": "powr",
+      "url": "https://www.powr.io/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:03.632Z",
+      "definitionHash": "2c758116153fbb9bf90fcc1a2076c73825eb9e5e35c1b7816b0138ad4f42f35d",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:03.632Z",
+      "contentHash": "33b7e7d2d4c8e489505f2bd983157844204b971dd2173ba7258a3f02f3ebb7da",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:predis-ai": {
       "toolSlug": "predis-ai",
       "url": "https://predis.ai/pricing/",
@@ -14226,6 +15871,22 @@
       "contentHash": "4da7cf2d2c6e37663423e126e9c5275e869e8ce8037fcb7b7ae1d4ebe7c37924",
       "etag": null,
       "lastModified": "Wed, 23 Dec 2026 12:45:29 GMT",
+      "error": null
+    },
+    "vendor:pretty-links": {
+      "toolSlug": "pretty-links",
+      "url": "https://prettylinks.com/pricing/plans/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:03.835Z",
+      "definitionHash": "aa2399b9ce84d1342e152224753623ad540068c1daf3191eef11cc8ef62e80fb",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:03.835Z",
+      "contentHash": "c38f33e014c523f741f1f1f3d316b66dbc56fe1f811fff025f6bde9942c9b7f6",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:previewed": {
@@ -14292,6 +15953,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:private-internet-access": {
+      "toolSlug": "private-internet-access",
+      "url": "https://www.privateinternetaccess.com/buy-vpn-online",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:27.023Z",
+      "definitionHash": "4bf4690dba39872d9d8badf0283581354ea120a6035d503894d6fba46eeb3b92",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:27.023Z",
+      "contentHash": "e7e1f8ea65e7902a9bb9fe46f5d49ae513db0904903d4be88c3adc310b8aa53e",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:productboard": {
       "toolSlug": "productboard",
       "url": "https://www.productboard.com/",
@@ -14305,6 +15982,38 @@
       "changedAt": "2026-12-15T08:57:00.550Z",
       "contentHash": "d1b23c647847f21343ba57578cfb10d4543ddfd6172a209d356d56afa41a354d",
       "etag": "W/\"13fd3da8fa96dececbad1c699481e7cd\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:promptwatch": {
+      "toolSlug": "promptwatch",
+      "url": "https://promptwatch.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:11.381Z",
+      "definitionHash": "31a5b721632f6d917cc5c375065a5c8cc0db41874541da10826da337f7e28dd0",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:11.381Z",
+      "contentHash": "f4e798dd8274c4193df5a03bf115284a9230907456393e0c3b51217dc0dfe263",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:proprofs": {
+      "toolSlug": "proprofs",
+      "url": "https://www.proprofs.com/quiz-school/signup/business/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:03.933Z",
+      "definitionHash": "4432b2457c74dd903821e961fcc2ceea61347e05dce13696acd7486e394cc2ed",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:03.933Z",
+      "contentHash": "44022d1bde11ac8c5379219b8f2962d9c6a61f96b08baa9c71d70473e8c891de",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -14393,11 +16102,11 @@
       "url": "https://publer.io",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:10:20.285Z",
+      "lastAttemptAt": "2026-12-27T10:49:20.811Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:10:20.363Z"
+      "nextAttemptAt": "2026-12-27T22:49:21.768Z"
     },
     "vendor:pulsemail-pro": {
       "toolSlug": "pulsemail-pro",
@@ -14424,6 +16133,22 @@
       "contentHash": "e38e8dc7c11ed417b8045d1cc09f38087b0ee61cd8d29e38f9cb6d6ebedb2d12",
       "etag": "W/\"8cef22d8f81e236b09635d8424ce7765\"",
       "lastModified": "Mon, 21 Dec 2026 20:28:04 GMT",
+      "error": null
+    },
+    "vendor:purevpn": {
+      "toolSlug": "purevpn",
+      "url": "https://www.purevpn.com/order",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:27.482Z",
+      "definitionHash": "74cf3b9e220634152545acaef7d953722fd3d60bc3c2ea9f17de250412735db9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:27.482Z",
+      "contentHash": "a5cf9f45aadc8880f987d254d99cfc3e24bbbee419afc3c37a9a4974a58ba25b",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:43:45 GMT",
       "error": null
     },
     "vendor:pusher": {
@@ -14619,6 +16344,38 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:rankability": {
+      "toolSlug": "rankability",
+      "url": "https://www.rankability.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:03.947Z",
+      "definitionHash": "886ad58827f9f27041a049b024ae402a89cb7a18ef7ab1c6d86ff5509345bfe9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:03.947Z",
+      "contentHash": "9f099f2993a6435b9fa533ff3d9a397703d4414873ac1e6fae87f9934974b4d5",
+      "etag": null,
+      "lastModified": "Sat, 26 Dec 2026 22:47:49 GMT",
+      "error": null
+    },
+    "vendor:rankscale": {
+      "toolSlug": "rankscale",
+      "url": "https://rankscale.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:04.307Z",
+      "definitionHash": "b366b33e79c52f9de79814806f31d6573ba57d467d1263f54340d5bc434231a5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:04.307Z",
+      "contentHash": "b96cc4b60aa2cacc36d5ab797759ae6ae6803ac42cad42b203e0b41b7e3a7f33",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:ranktracker": {
       "toolSlug": "ranktracker",
       "url": "https://www.ranktracker.com/pricing/",
@@ -14731,6 +16488,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:redtrack": {
+      "toolSlug": "redtrack",
+      "url": "https://www.redtrack.io/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:05.845Z",
+      "definitionHash": "541ac8305c498987caa5d1ef74fa38b82091542340f3ce7fff110ba38159c4a8",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:05.845Z",
+      "contentHash": "3a48e831cc2d62b6100f94995564c618513404b4f6d17eb282edf46704ac8ece",
+      "etag": null,
+      "lastModified": "Wed, 23 Dec 2026 17:23:27 GMT",
+      "error": null
+    },
     "vendor:reflect-notes": {
       "toolSlug": "reflect-notes",
       "url": "https://reflect.app/",
@@ -14777,6 +16550,22 @@
       "contentHash": "ca448b90c3258f2fb607fe1bc817448ac09c2f6b0118c0ac4aa1bff17f3cba12",
       "etag": "W/\"9f9ed6ab23f7b28ddc3a22632a4a0c8a\"",
       "lastModified": "Sat, 19 Dec 2026 05:36:16 GMT",
+      "error": null
+    },
+    "vendor:relume": {
+      "toolSlug": "relume",
+      "url": "https://www.relume.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:40.538Z",
+      "definitionHash": "cc085f75534291c5a7db224f387dcad9cf4e7adc7e1575dd0f6782717b8cd125",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:40.538Z",
+      "contentHash": "aabe2644c45e52b062d2c7aaa30377057604c78622c5d7e3553daf545334e104",
+      "etag": "W/\"6bf9d26f1a0879a31db7cd9d26637277baf5e9a6\"",
+      "lastModified": null,
       "error": null
     },
     "vendor:render": {
@@ -14832,11 +16621,11 @@
       "url": "https://replit.com/pricing",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:56.777Z",
+      "lastAttemptAt": "2026-12-27T10:49:23.681Z",
       "error": "Disallowed by robots.txt",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:11:56.993Z"
+      "nextAttemptAt": "2026-12-27T22:49:24.680Z"
     },
     "vendor:reply-io": {
       "toolSlug": "reply-io",
@@ -14853,6 +16642,17 @@
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 00:44:41 GMT",
       "error": null
+    },
+    "vendor:repurpose-io": {
+      "toolSlug": "repurpose-io",
+      "url": "https://repurpose.io/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:29.820Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:31.337Z",
+      "error": "HTTP 403"
     },
     "vendor:rescuetime": {
       "toolSlug": "rescuetime",
@@ -15026,6 +16826,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:rocket-lawyer": {
+      "toolSlug": "rocket-lawyer",
+      "url": "https://www.rocketlawyer.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:49.504Z",
+      "definitionHash": "0b4386ff951455632281727916c968452033dad864892886d12dbd58d52afad5",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:49.504Z",
+      "contentHash": "9a355c568e350c3e009807fd057c9b30c7ae177baafddc0ce575d83a8203d611",
+      "etag": "\"cxfbagwxlcbaq6\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:rocket-net": {
       "toolSlug": "rocket-net",
       "url": "https://rocket.net/pricing/",
@@ -15072,6 +16888,22 @@
       "contentHash": "88dba3b6554c9ab336f3f7061c596a07134efa9a9edc497240f914edef746256",
       "etag": null,
       "lastModified": "Thu, 24 Dec 2026 12:16:19 GMT",
+      "error": null
+    },
+    "vendor:rosie-ai": {
+      "toolSlug": "rosie-ai",
+      "url": "https://heyrosie.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:51.693Z",
+      "definitionHash": "2299dfee673352ca14fbf3c88b51fa995083967e42bbc7a75573371d2eb3097d",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:51.693Z",
+      "contentHash": "54806b9878f503e9e5e38e62e71a4c253a6a3ab0015dc259a2e0b6b1eaf8ecab",
+      "etag": null,
+      "lastModified": "Fri, 11 Dec 2026 08:30:38 GMT",
       "error": null
     },
     "vendor:rotato": {
@@ -15139,6 +16971,22 @@
       "lastModified": "Fri, 18 Dec 2026 17:04:51 GMT",
       "error": "HTTP 503",
       "lastAttemptAt": "2026-12-27T06:27:14.871Z"
+    },
+    "vendor:rss-com": {
+      "toolSlug": "rss-com",
+      "url": "https://rss.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:43.914Z",
+      "definitionHash": "fa4fb657a18a3616dd83aa5a3dd0851cf57a402ad5ad89531c3d271a3a9a0939",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:43.914Z",
+      "contentHash": "a90053a4be9266df253f0cc1304c6da88b1a7a7690387d7a793a1712652f60e9",
+      "etag": null,
+      "lastModified": null,
+      "error": null
     },
     "vendor:rudderstack": {
       "toolSlug": "rudderstack",
@@ -15971,6 +17819,28 @@
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:11:12.794Z"
     },
+    "vendor:shutterstock": {
+      "toolSlug": "shutterstock",
+      "url": "https://www.shutterstock.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:28.010Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:28.214Z",
+      "error": "HTTP 403"
+    },
+    "vendor:sider": {
+      "toolSlug": "sider",
+      "url": "https://sider.ai/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:33.773Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:34.459Z",
+      "error": "HTTP 403"
+    },
     "vendor:signoz": {
       "toolSlug": "signoz",
       "url": "https://signoz.io",
@@ -16147,16 +18017,43 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:skillshare": {
+      "toolSlug": "skillshare",
+      "url": "https://www.skillshare.com/en/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:33.822Z",
+      "definitionHash": "f69364974b46f57f4f7cc1274d6b23d18fa0d30103586b4daaa516b3ac41ff67",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:33.822Z",
+      "contentHash": "820f00f60c83ab2716f67c2090545f1a0aa3dddb0f39d1fdcf92086fba968a26",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:skool-community": {
       "toolSlug": "skool-community",
       "url": "https://skool.com",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:20.197Z",
+      "lastAttemptAt": "2026-12-27T10:49:22.058Z",
       "error": "Insufficient visible source content",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:11:21.445Z"
+      "nextAttemptAt": "2026-12-27T22:49:23.925Z"
+    },
+    "vendor:skylum": {
+      "toolSlug": "skylum",
+      "url": "https://skylum.com/luminar/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:28.214Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:28.350Z",
+      "error": "HTTP 403"
     },
     "vendor:slab": {
       "toolSlug": "slab",
@@ -16204,6 +18101,22 @@
       "contentHash": "7c8047be6776140a6a0eb0329ae1a0a5fa709da4154c6c9bdc355720ecdfe43e",
       "etag": "W/\"7e5c243fffc3ad645b0a46f4dd0ade48\"",
       "lastModified": "Sat, 26 Dec 2026 18:02:10 GMT",
+      "error": null
+    },
+    "vendor:slidemodel": {
+      "toolSlug": "slidemodel",
+      "url": "https://slidemodel.com/account/plans/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:11.903Z",
+      "definitionHash": "23c47a4cab8df52d929ef73245ada9a4f2397603e26261918620e0a30d7adda9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:11.903Z",
+      "contentHash": "0e27f5842ddabbb4560374fecff77340aae393b228edeae81d194cd1434d3ec6",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:slite": {
@@ -16478,6 +18391,17 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:spaceship": {
+      "toolSlug": "spaceship",
+      "url": "https://www.spaceship.com/domain-search/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:34.459Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:35.613Z",
+      "error": "HTTP 403"
+    },
     "vendor:spark-mail": {
       "toolSlug": "spark-mail",
       "url": "https://sparkmailapp.com",
@@ -16746,6 +18670,17 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:storyblocks": {
+      "toolSlug": "storyblocks",
+      "url": "https://www.storyblocks.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:49.961Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:51.693Z",
+      "error": "HTTP 403"
+    },
     "vendor:storyblok": {
       "toolSlug": "storyblok",
       "url": "https://www.storyblok.com/",
@@ -16986,6 +18921,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:supercut": {
+      "toolSlug": "supercut",
+      "url": "https://supercut.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:39.659Z",
+      "definitionHash": "c4cfadde4077924039945a9b8b0787d3c5620d4ae2312490a0ca8de234c7c124",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:39.659Z",
+      "contentHash": "1460a1f3b63a6e5aa10fe75ca5c218d4d684cc94e8c055f20e2f4123afe6febf",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:superhuman": {
       "toolSlug": "superhuman",
       "url": "https://superhuman.com",
@@ -17088,7 +19039,7 @@
       "url": "https://surfshark.com",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:26:18.108Z",
+      "checkedAt": "2026-12-27T10:49:20.775Z",
       "definitionHash": "6bdac5fd33fcdd01867c1dbe2ca411333b2b6b59550a51777560cbad609eac08",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -17131,6 +19082,22 @@
       "lastModified": "Thu, 17 Dec 2026 21:17:02 GMT",
       "error": null
     },
+    "vendor:sweetprocess": {
+      "toolSlug": "sweetprocess",
+      "url": "https://www.sweetprocess.com/sweetprocess-pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:12.570Z",
+      "definitionHash": "1e60976853e8f7f157be007480e90aa180a86b27ac39a8ec1e2aeb6f3e4b4f30",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:12.570Z",
+      "contentHash": "6c0462d23051e5f784925b4225c1ddf7f92c137da088a486f9925850e6c7a777",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:swell-commerce": {
       "toolSlug": "swell-commerce",
       "url": "https://www.swell.is/",
@@ -17162,6 +19129,17 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:synder": {
+      "toolSlug": "synder",
+      "url": "https://synder.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:50:05.968Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:50:06.288Z",
+      "error": "HTTP 403"
     },
     "vendor:syntaxai": {
       "toolSlug": "syntaxai",
@@ -17236,6 +19214,22 @@
       "contentHash": "a76fb8ef123a401e5860ee04da2aa1c3838cf64b8d87dd6fc8c170f41cc8165f",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "vendor:tagembed": {
+      "toolSlug": "tagembed",
+      "url": "https://tagembed.com/price/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:06.013Z",
+      "definitionHash": "875aeba49fa23b1fbe4cedd9b9d57b931fb32c2ec40bfcd3ec2e2f42cac0dd0b",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:06.013Z",
+      "contentHash": "1f5792c960e608ab95da04dec0594f1af7a2e7e60deee99d27738c390227b2c3",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 07:55:09 GMT",
       "error": null
     },
     "vendor:taiga": {
@@ -17425,11 +19419,11 @@
       "url": "https://tella.tv",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:10:21.568Z",
+      "lastAttemptAt": "2026-12-27T10:49:20.812Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:10:21.897Z"
+      "nextAttemptAt": "2026-12-27T22:49:21.782Z"
     },
     "vendor:temporal-cloud": {
       "toolSlug": "temporal-cloud",
@@ -17444,6 +19438,22 @@
       "changedAt": "2026-12-27T06:27:09.459Z",
       "contentHash": "bbd518801ba9c945444273ff5eb67e71e8acb43610344127bf6f1efd3930168f",
       "etag": "W/\"1ahfiy4\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:termly": {
+      "toolSlug": "termly",
+      "url": "https://termly.io/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:26.093Z",
+      "definitionHash": "0b14386b2548b09347bcf0dd69c91db34f7499a8efafe0d036e3fb89c4bb7791",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:26.093Z",
+      "contentHash": "8b59dc77efde19be61b728aec15ecfb8c787def2df0bd16ec63c41f41fc714cd",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -17506,6 +19516,22 @@
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:10:34.277Z"
     },
+    "vendor:textexpander": {
+      "toolSlug": "textexpander",
+      "url": "https://textexpander.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:36.268Z",
+      "definitionHash": "74776487cf568e1dd854638a1d41873dc5db0fc9c71a6b6dbafcc92ffc0f6f85",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:36.268Z",
+      "contentHash": "68b1a9d3bc6b9fe6a873555b63b85ad83075b00e800d0cbf17f5bff050118d1d",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:24:06 GMT",
+      "error": null
+    },
     "vendor:themeselection": {
       "toolSlug": "themeselection",
       "url": "https://themeselection.com/discounts-coupons/",
@@ -17520,6 +19546,33 @@
       "contentHash": "a23c0b430b8a87a9c75334b15f896d81af40919c7b1caf33ee1db9b3b89cb1af",
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 02:48:56 GMT",
+      "error": null
+    },
+    "vendor:thinkific": {
+      "toolSlug": "thinkific",
+      "url": "https://www.thinkific.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:31.337Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:32.862Z",
+      "error": "HTTP 403"
+    },
+    "vendor:thirstyaffiliates": {
+      "toolSlug": "thirstyaffiliates",
+      "url": "https://thirstyaffiliates.com/plans/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:06.114Z",
+      "definitionHash": "2a415a0498f46bdff13f31ae6941687f6e71895f279409b6a4e2101d4c99bc09",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:06.114Z",
+      "contentHash": "925ba6e8b96db291666f927c8fa0dcc1d74a76948f980bf434bdcc3311ea35ce",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:thrive-themes": {
@@ -17785,6 +19838,17 @@
       "lastModified": "Thu, 24 Dec 2026 09:23:07 GMT",
       "error": null
     },
+    "vendor:topview": {
+      "toolSlug": "topview",
+      "url": "https://www.topview.ai/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:44.122Z",
+      "failureCount": 1,
+      "httpStatus": null,
+      "nextAttemptAt": "2026-12-27T11:04:45.704Z",
+      "error": "Insufficient visible source content"
+    },
     "vendor:tradingview": {
       "toolSlug": "tradingview",
       "url": "https://www.tradingview.com/pricing/",
@@ -17797,6 +19861,22 @@
       "httpStatus": 200,
       "changedAt": "2026-12-27T06:28:50.895Z",
       "contentHash": "9000d6c1dfe1587b862ee9a1877fc05f1311c9bd75bbd23dde554335710c0ddd",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:trafft": {
+      "toolSlug": "trafft",
+      "url": "https://trafft.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:44.950Z",
+      "definitionHash": "93a3557c43afa29cf029b2b320c06370fe4d934064ceda99977a2ad147968738",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:44.950Z",
+      "contentHash": "6e1730da7bd7f5a5a3dee9347634f12d7dea17d8ef8565b4f2b12efbe8cc5857",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -17849,6 +19929,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:trendspider": {
+      "toolSlug": "trendspider",
+      "url": "https://trendspider.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:28.350Z",
+      "definitionHash": "d79a19f72d8eac81e278e1fa1d12634e0bfb17a0c731afc5244ec954c9f351df",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:28.350Z",
+      "contentHash": "9b0780ac8d818a3947f95da29c234165a57ac21cc7ca8398142a1a5e7363b64c",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:trigger-dev": {
       "toolSlug": "trigger-dev",
       "url": "https://trigger.dev",
@@ -17862,6 +19958,33 @@
       "changedAt": "2026-12-24T06:40:23.054Z",
       "contentHash": "b2b2c61ffc5b809602e123ad6ba45b5925a21847b30c458e47a9ba0d60f4e17a",
       "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:triple-whale": {
+      "toolSlug": "triple-whale",
+      "url": "https://www.triplewhale.com/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:50.118Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:50.604Z",
+      "error": "HTTP 403"
+    },
+    "vendor:trulyinbox": {
+      "toolSlug": "trulyinbox",
+      "url": "https://www.trulyinbox.com/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:44.967Z",
+      "definitionHash": "1d409d72964d0767b5f23c830cfe6c6239cd957f7a1c1f7b4171c827462dd800",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:44.967Z",
+      "contentHash": "988f85164eb2248b550e46344fc4048fe62e40de12b1521e29d2fbef8cc1c204",
+      "etag": "W/\"3c437b0281d3eabbbbe4e83d28c9c6ac\"",
       "lastModified": null,
       "error": null
     },
@@ -17912,6 +20035,33 @@
       "etag": null,
       "lastModified": null,
       "error": null
+    },
+    "vendor:tubebuddy": {
+      "toolSlug": "tubebuddy",
+      "url": "https://www.tubebuddy.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:50.604Z",
+      "definitionHash": "5edbc0fe051e0e29a1308b66556c6e787a2a1c41a66ec14c3cfd542434e77f12",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:50.604Z",
+      "contentHash": "996677f8d6424baeaa36db4868c8c4b5a5de24d412d917b39c538e1e7c8fe7dd",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:turboscribe": {
+      "toolSlug": "turboscribe",
+      "url": "https://turboscribe.ai/pricing",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:49:40.209Z",
+      "failureCount": 1,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:41.351Z",
+      "error": "HTTP 403"
     },
     "vendor:turso": {
       "toolSlug": "turso",
@@ -18047,11 +20197,11 @@
       "url": "https://neilpatel.com/ubersuggest",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:15.118Z",
-      "error": "Source redirected outside its allowed hosts",
-      "failureCount": 33,
-      "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:11:15.347Z"
+      "lastAttemptAt": "2026-12-27T10:49:21.782Z",
+      "error": "HTTP 403",
+      "failureCount": 34,
+      "httpStatus": 403,
+      "nextAttemptAt": "2026-12-28T10:49:22.142Z"
     },
     "vendor:udio": {
       "toolSlug": "udio",
@@ -18063,6 +20213,22 @@
       "failureCount": 35,
       "httpStatus": null,
       "nextAttemptAt": "2026-12-27T08:11:47.364Z"
+    },
+    "vendor:ultahost": {
+      "toolSlug": "ultahost",
+      "url": "https://ultahost.com/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:45.510Z",
+      "definitionHash": "f4d3ccaba117d4a09b1d58463c093086e7f761c88d430458c33764b1335f47cf",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:45.510Z",
+      "contentHash": "c7e24059e6a46e9e588fc7cb1b3776fff1a89fffdb90bf432bf89837be8cd8b0",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:49:46 GMT",
+      "error": null
     },
     "vendor:ultimate-addons-beaver-builder": {
       "toolSlug": "ultimate-addons-beaver-builder",
@@ -18221,6 +20387,33 @@
       "failureCount": 24,
       "httpStatus": 403,
       "nextAttemptAt": "2026-12-27T20:10:50.054Z"
+    },
+    "vendor:updf": {
+      "toolSlug": "updf",
+      "url": "https://updf.com",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:28.548Z",
+      "definitionHash": "c7ad91659b2e61d5276cb7cc06be3d111ef4d05f737995bfd27be74e6f99e684",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:28.548Z",
+      "contentHash": "0b3308016a0566edba493c8ef86bd2c930ddb040790bde45ef30e14bdfdf4379",
+      "etag": null,
+      "lastModified": "Fri, 25 Dec 2026 06:40:51 GMT",
+      "error": null
+    },
+    "vendor:upfluence": {
+      "toolSlug": "upfluence",
+      "url": "https://www.upfluence.com/pricing/",
+      "kind": "vendor",
+      "status": "error",
+      "lastAttemptAt": "2026-12-27T10:50:06.288Z",
+      "failureCount": 1,
+      "httpStatus": 429,
+      "nextAttemptAt": "2026-12-27T11:05:06.611Z",
+      "error": "HTTP 429"
     },
     "vendor:uploadthing": {
       "toolSlug": "uploadthing",
@@ -18570,6 +20763,38 @@
       "lastModified": "Thu, 02 May 2024 07:51:43 GMT",
       "error": null
     },
+    "vendor:videoscribe": {
+      "toolSlug": "videoscribe",
+      "url": "https://www.videoscribe.co/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:12.694Z",
+      "definitionHash": "8e9c225e954bb57f1bd9692991965f9ed653684ccce7aaf5d12f695135b03b98",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:12.694Z",
+      "contentHash": "19d97b5725c423a8c94a2d6f9d87c40d10d76cbcabf2cbc1fe19b13125d7f9a7",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:vidiq": {
+      "toolSlug": "vidiq",
+      "url": "https://vidiq.com/plans/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:25.517Z",
+      "definitionHash": "881331988dd47170e6c3a8f91353079024eeb6f73cc7b92b288317911b487180",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:25.517Z",
+      "contentHash": "6f1b3bcc6dc9ab1f19be15091b2a9a19d65c44954c95a9e583152bc96821aaee",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:vidyard": {
       "toolSlug": "vidyard",
       "url": "https://www.vidyard.com/pricing/",
@@ -18586,12 +20811,28 @@
       "lastModified": "Sat, 26 Dec 2026 22:51:11 GMT",
       "error": null
     },
+    "vendor:viktor": {
+      "toolSlug": "viktor",
+      "url": "https://viktor.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:28.621Z",
+      "definitionHash": "fa04294539d4b381cbf52ede23abfa7bcfd99394b0c9d55e0e55e1f4ce532e58",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:28.621Z",
+      "contentHash": "e4b91bcb5237a264fec17cd791f30c8f0970f158b2424a9c9c664171f6f028a2",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:vimeo": {
       "toolSlug": "vimeo",
       "url": "https://vimeo.com/upgrade-plan",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:28:15.618Z",
+      "checkedAt": "2026-12-27T10:49:24.476Z",
       "definitionHash": "ffd107b215bc9399fb63824dc8731a3ff9590f6188f8ba2a0a5150bc356f415f",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -18682,11 +20923,11 @@
       "url": "https://www.voiceflow.com/pricing",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:12:26.568Z",
+      "lastAttemptAt": "2026-12-27T10:49:24.680Z",
       "error": "Unsupported content type",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:12:26.923Z"
+      "nextAttemptAt": "2026-12-27T22:49:25.517Z"
     },
     "vendor:voicemaker": {
       "toolSlug": "voicemaker",
@@ -18775,6 +21016,38 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:warmy": {
+      "toolSlug": "warmy",
+      "url": "https://www.warmy.io/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:06.611Z",
+      "definitionHash": "e88eade1e50249bb994133ef4bff887d2772c229e508eb3e5d56eed811887b75",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:06.611Z",
+      "contentHash": "b4c0ae9af5b69d3945ba6a1ef25388ed773b33663a467161832cc94c4f4567cc",
+      "etag": "W/\"ba1835de03f2b23451601e3d85ff7bdf\"",
+      "lastModified": "Wed, 23 Dec 2026 11:59:00 GMT",
+      "error": null
+    },
+    "vendor:watermelon": {
+      "toolSlug": "watermelon",
+      "url": "https://watermelon.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:39.662Z",
+      "definitionHash": "e0e37086e3b0d4dcec28864280d3bce1fd38f9b722c7c042a97b74e6b17ce595",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:39.662Z",
+      "contentHash": "dd709d686fac774b50555e94b773aacae4d9bcbef750c88b81260c07679c7e95",
+      "etag": "\"a32adb8f03faaaf0f95ada84d65620a0\"",
+      "lastModified": "Sat, 26 Dec 2026 23:54:00 GMT",
+      "error": null
+    },
     "vendor:wave-invoicing": {
       "toolSlug": "wave-invoicing",
       "url": "https://www.waveapps.com/",
@@ -18824,6 +21097,38 @@
       "error": "fetch failed",
       "lastAttemptAt": "2026-12-27T06:26:17.233Z"
     },
+    "vendor:webinarkit": {
+      "toolSlug": "webinarkit",
+      "url": "https://getwebinarkit.com/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:39.692Z",
+      "definitionHash": "2d3599596f3e9725bd24f3e760d9f57142793ee2f10d5af664829fb82556a42d",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:39.692Z",
+      "contentHash": "8316434740098d5e2aaa80f3650e62b4219446725cd0443188cb2d452c5b3d49",
+      "etag": null,
+      "lastModified": "Tue, 01 Dec 2026 14:49:21 GMT",
+      "error": null
+    },
+    "vendor:webshare": {
+      "toolSlug": "webshare",
+      "url": "https://www.webshare.io/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:55.848Z",
+      "definitionHash": "074610954e91523b2b43fa5529493f85422bf86f80c0936d46cc6232cf873a05",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:55.848Z",
+      "contentHash": "260ac48349641e3cc3c0cd01cdfe43f3ffb01455c408c6621df50289a78a2ba1",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:webvizio": {
       "toolSlug": "webvizio",
       "url": "https://webvizio.com/pricing/",
@@ -18838,6 +21143,22 @@
       "contentHash": "6e08934feabc2a8a8d425fc96eee7f027078528d9f2ecdac6574af4e89efaf9c",
       "etag": null,
       "lastModified": null,
+      "error": null
+    },
+    "vendor:whatconverts": {
+      "toolSlug": "whatconverts",
+      "url": "https://www.whatconverts.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:06.829Z",
+      "definitionHash": "95feebb57ef606fde2f9615be0856ba7bf8d5b48ddface7082e304463694a1d3",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:06.829Z",
+      "contentHash": "e35b87068fd71f99f54037475eccf5bd34f4f4476a4fdd506614c0ecba1b0515",
+      "etag": null,
+      "lastModified": "Sun, 27 Dec 2026 10:24:22 GMT",
       "error": null
     },
     "vendor:whatfix": {
@@ -19027,6 +21348,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:wondercraft": {
+      "toolSlug": "wondercraft",
+      "url": "https://www.wondercraft.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:52.142Z",
+      "definitionHash": "ce81c1415f86928f3ab6eca1467f39aa9114a5ab9e97012368ce92fa66438c02",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:52.142Z",
+      "contentHash": "c2824e19cd9933e0e116174d6165ab747dc4551c3f5bd834ac070523f6919aa3",
+      "etag": null,
+      "lastModified": "Wed, 23 Dec 2026 02:30:31 GMT",
+      "error": null
+    },
     "vendor:woodpecker": {
       "toolSlug": "woodpecker",
       "url": "https://woodpecker.co",
@@ -19055,6 +21392,22 @@
       "httpStatus": 200,
       "changedAt": "2026-12-27T06:37:26.768Z",
       "contentHash": "a3b31bfcb220f4388f17eed8d68e674052230e6f323f2e65f6b7d122bf286356",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:woorise": {
+      "toolSlug": "woorise",
+      "url": "https://woorise.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:07.022Z",
+      "definitionHash": "bfb53d6970f079eef5b44d25ae8be66313d7e1fa17ef3a7e6a1f0f71419c70d4",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:07.022Z",
+      "contentHash": "30b630d5f93aa098b9b98e32041c15ad90aac4002d022be6c04db94c5a031c23",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -19331,6 +21684,22 @@
       "lastModified": "Sun, 27 Dec 2026 00:30:00 GMT",
       "error": null
     },
+    "vendor:wpml": {
+      "toolSlug": "wpml",
+      "url": "https://app.wpml.org/purchase",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:50.636Z",
+      "definitionHash": "e8e7658a86da766f60402bb83fe71209dfbeff69d24ccd9a85fa9dd570acabf2",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:50.636Z",
+      "contentHash": "c678bf419998c4bcf7e1fcef604f0494d19bb673d4b9282615fae91a025239c3",
+      "etag": "W/\"23a699c6cf9a73fc65578f8d40de62ca\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:wpmu-dev": {
       "toolSlug": "wpmu-dev",
       "url": "https://wpmudev.com/pricing/",
@@ -19443,6 +21812,22 @@
       "lastModified": "Fri, 25 Dec 2026 13:39:53 GMT",
       "error": null
     },
+    "vendor:yomu-ai": {
+      "toolSlug": "yomu-ai",
+      "url": "https://www.yomu.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:39.951Z",
+      "definitionHash": "2b3bd15c2fce1402017e93e97030dab3e9e54636856ce41fd5c41fa1bcf89bf3",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:39.951Z",
+      "contentHash": "652703d916223bb799d5822753f4f482d1beff225d82b299b21ee19a4f92bac0",
+      "etag": "W/\"6f60a9613cde0afd949f325850f0b4b6\"",
+      "lastModified": null,
+      "error": null
+    },
     "vendor:you-com": {
       "toolSlug": "you-com",
       "url": "https://you.com/pricing/web-search-apis",
@@ -19475,6 +21860,22 @@
       "lastModified": "Tue, 22 Dec 2026 18:32:24 GMT",
       "error": null
     },
+    "vendor:yourgpt": {
+      "toolSlug": "yourgpt",
+      "url": "https://yourgpt.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:07.457Z",
+      "definitionHash": "a94b9c9a9981ae5b1740847ef6607565d709c034c14106a3c5a5e326808da048",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:07.457Z",
+      "contentHash": "d56998a9451053fadd126ec1b1c6f9e155345f2a2388e96e97f9812785fa686a",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:zapier": {
       "toolSlug": "zapier",
       "url": "https://zapier.com",
@@ -19491,6 +21892,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:zapmail": {
+      "toolSlug": "zapmail",
+      "url": "https://zapmail.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:45.704Z",
+      "definitionHash": "f5fe8c0e39806dc1bea449ba8d73c3591d0c92e855d82ed9c5d1c76bfbf63af9",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:45.704Z",
+      "contentHash": "66836ada89ff30cfc60e18569976b8538d8fe2e9a36649771b3de569e46b9f60",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:zeabur": {
       "toolSlug": "zeabur",
       "url": "https://zeabur.com",
@@ -19504,6 +21921,38 @@
       "changedAt": "2026-10-23T09:22:43.294Z",
       "contentHash": "d74341ffd6eaf9422fda5fe6ad44958c23b9411e4fe0f2020dbd09ea6c31eec4",
       "etag": "W/\"sybjrb5ixv2tr8\"",
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:zebracat": {
+      "toolSlug": "zebracat",
+      "url": "https://www.zebracat.ai/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:45.916Z",
+      "definitionHash": "913bc94b206cc237e4e8dd2b4023e35a59c941c7af8fc23e79e7d1ebdb2f26db",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:45.916Z",
+      "contentHash": "bc73497350c794dc058871848fc1fc75179339fad42cec2c7201d94b8fb58594",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "vendor:zenbusiness": {
+      "toolSlug": "zenbusiness",
+      "url": "https://www.zenbusiness.com/pricing-formation-plans/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:49:35.269Z",
+      "definitionHash": "49e8bdb59050112d22d87d5f19ef8a6d6e409ab36ab9744d82499d3a3cc01d42",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:49:35.269Z",
+      "contentHash": "8b5cfe182a4bdec44c4d8d8479c7cd920aa1768a2d6261422080c4e58feb89a6",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -19651,6 +22100,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:zoviz": {
+      "toolSlug": "zoviz",
+      "url": "https://zoviz.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-27T10:50:08.396Z",
+      "definitionHash": "03fa3842a4b15af4bbb84d94bffd4994059193939f3cd34d6249e9fe99f3269a",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-27T10:50:08.396Z",
+      "contentHash": "f6c6b9dbcda1b6bf349674dac47b56ae0e280cefd7641a3dd9f7ef05e7f375df",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "wethrift:jenni-ai": {
       "toolSlug": "jenni-ai",
       "url": "https://www.wethrift.com/jenni-ai",
@@ -19729,6 +22194,36 @@
     }
   },
   "offers": [
+    {
+      "slug": "10web-free-plan",
+      "toolSlug": "10web",
+      "title": "10Web free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://10web.io/pricing-platform/",
+      "destinationUrl": "https://10web.io/pricing-platform/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:10web",
+      "evidence": "main, more credits or projects. What's included in the free plan? The free plan includes 1 project, 15 one-time AI credits (10 in some countries), a free 10web.site address you can rename, and hosting. Free sites show a 10Web badge. Need ",
+      "checkedAt": "2026-12-27T10:49:36.932Z",
+      "updatedAt": "2026-12-27T10:49:36.932Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "accessibe-free-trial",
+      "toolSlug": "accessibe",
+      "title": "accessiBe free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://accessibe.com/pricing/accesswidget",
+      "destinationUrl": "https://accessibe.com/pricing/accesswidget",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:accessibe",
+      "evidence": "mped accessiBe Partner Program. Explore now Pricing Login Book a demo Start Free Trial Home Pricing accessWidget accessWidget pricing and plans Show prices for: Billed monthly Billed yearly SAVE 30% How monthly visits are calculated Mic",
+      "checkedAt": "2026-12-27T10:49:41.351Z",
+      "updatedAt": "2026-12-27T10:49:41.351Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
     {
       "slug": "activecampaign-free-trial",
       "toolSlug": "activecampaign",
@@ -20914,6 +23409,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "blotato-free-trial",
+      "toolSlug": "blotato",
+      "title": "Blotato free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.blotato.com/pricing",
+      "destinationUrl": "https://www.blotato.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:blotato",
+      "evidence": " hidden tax on your soul. Solo $29 /mo Solo creators getting started. Start Free Trial → 58 languages Mobile friendly Social media API Unlimited threads Unlimited sources Unlimited AI writing AI image generation AI videos generation AI ",
+      "checkedAt": "2026-12-27T10:50:13.632Z",
+      "updatedAt": "2026-12-27T10:50:13.632Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "booking-activities-initial30-code",
       "toolSlug": "booking-activities",
       "title": "Booking Activities Essentials Pass: €30 off code",
@@ -21063,6 +23573,21 @@
       "evidence": "ls Recommended $5 /month 1 channel $ 60 billed yearly (save 2 months) Start 14-day free trial What's included Unlimited scheduled posts per channel Unlimited scheduled posts per channel description Unlimited ideas Unlimited ideas description 1",
       "checkedAt": "2026-12-27T06:28:53.305Z",
       "updatedAt": "2026-12-24T21:22:25.378Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "callhippo-free-trial",
+      "toolSlug": "callhippo",
+      "title": "CallHippo free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://callhippo.com/pricing/",
+      "destinationUrl": "https://callhippo.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:callhippo",
+      "evidence": "Book a Demo Integrations Pricing Sign In Dashboard Dialer Book a Demo Start Free Trial Transparent pricing · No hidden fees The complete communication platform for every team Six products. One platform. Pick what fits — or stack them al",
+      "checkedAt": "2026-12-27T10:49:56.992Z",
+      "updatedAt": "2026-12-27T10:49:56.992Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -21665,6 +24190,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "cookieyes-free-trial",
+      "toolSlug": "cookieyes",
+      "title": "CookieYes free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.cookieyes.com/pricing/",
+      "destinationUrl": "https://www.cookieyes.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:cookieyes",
+      "evidence": "omisation Basic For small businesses and startups $ 10 /month /domain Start free trial 600 pages per scan 100,000 pageviews/month + $0.30 per 1,000 extra pageviews Advanced customisations Most Popular Pro For medium businesses with grow",
+      "checkedAt": "2026-12-27T10:49:26.427Z",
+      "updatedAt": "2026-12-27T10:49:26.427Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "crazy-egg-free-trial",
       "toolSlug": "crazy-egg",
       "title": "Crazy Egg free trial",
@@ -22152,6 +24692,21 @@
       "updatedAt": "2026-12-15T08:59:45.639Z"
     },
     {
+      "slug": "dropship-io-free-trial",
+      "toolSlug": "dropship-io",
+      "title": "Dropship.io free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.dropship.io/pricing",
+      "destinationUrl": "https://www.dropship.io/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:dropship-io",
+      "evidence": "Save anything. Saving a store or product tracks it. Explore the tools Start Free Trial New Dropship 3.0 is live: a new look and new tools Dropship 3.0 is live See what’s new Tools Back Shopify Stores Revenue and sales Products What alre",
+      "checkedAt": "2026-12-27T10:49:57.724Z",
+      "updatedAt": "2026-12-27T10:49:57.724Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "dubb-free-trial",
       "toolSlug": "dubb",
       "title": "Dubb free trial",
@@ -22164,6 +24719,21 @@
       "evidence": "t AI sales agent Dubb Studio Video messaging, pages & CRM Book a demo Get Free Trial Dubb About Use Cases Features Contact Marketplace Testimonials Case Studies Pricing Industries SaaS Mortgage Real Estate Agencies Coaching More Indus",
       "checkedAt": "2026-12-24T06:42:28.104Z",
       "updatedAt": "2026-12-24T06:42:28.104Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "duda-free-trial",
+      "toolSlug": "duda",
+      "title": "Duda free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.duda.co/pricing",
+      "destinationUrl": "https://www.duda.co/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:duda",
+      "evidence": "ns Resources Pricing Enterprise Log in Building at scale? Book a demo Start free trial Start free trial Platform Build Website builder Create high-performing sites at scale Vibe Generate client-ready sites & web apps AI Widget Builder B",
+      "checkedAt": "2026-12-27T10:49:31.676Z",
+      "updatedAt": "2026-12-27T10:49:31.676Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -22227,6 +24797,21 @@
       "evidence": "Easy WP SMTP",
       "checkedAt": "2026-12-27T09:15:58.386Z",
       "updatedAt": "2026-12-27T09:15:58.386Z"
+    },
+    {
+      "slug": "easywebinar-free-trial",
+      "toolSlug": "easywebinar",
+      "title": "EasyWebinar free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://easywebinar.com/pricing/",
+      "destinationUrl": "https://easywebinar.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:easywebinar",
+      "evidence": ",094 /yr Tap a plan to see what's included and buy. Not ready to buy? Start your 7-day free trial Full access. Card required. Cancel anytime. Watch the 100-sec demo See the cost difference 4.5/5 on G2 Used by 25,000+ businesses EasyWebinar AI draf",
+      "checkedAt": "2026-12-27T10:49:42.256Z",
+      "updatedAt": "2026-12-27T10:49:42.256Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "elastic-cloud-free-trial",
@@ -22488,6 +25073,36 @@
       "updatedAt": "2026-12-27T06:37:42.791Z"
     },
     {
+      "slug": "ezycourse-free-trial",
+      "toolSlug": "ezycourse",
+      "title": "EzyCourse free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://ezycourse.com/pricing",
+      "destinationUrl": "https://ezycourse.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:ezycourse",
+      "evidence": ", free. Success stories How migration works Get EzySuite SALE Sign in Start free trial Start here EzyAI Mobile Apps Pricing For organizations Get EzySuite Sign in Teach Courses Community Appointments Native meeting Quizzes Sell B2B and ",
+      "checkedAt": "2026-12-27T10:50:10.243Z",
+      "updatedAt": "2026-12-27T10:50:10.243Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "fastbots-free-trial",
+      "toolSlug": "fastbots",
+      "title": "FastBots free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://fastbots.ai/pricing",
+      "destinationUrl": "https://fastbots.ai/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:fastbots",
+      "evidence": "ures Solutions Pricing Demos Customers Case Studies Reviews FAQ Login Start Free Trial Voice Chatbots New Let visitors speak to your AI chatbot. Industries Dentists Schools Hotels & B&Bs E-commerce Stores SaaS Companies View All Integra",
+      "checkedAt": "2026-12-27T10:49:54.151Z",
+      "updatedAt": "2026-12-27T10:49:54.151Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "fasting-host-first20-code",
       "toolSlug": "fasting-host",
       "title": "Fasting Host: 20% off code",
@@ -22529,7 +25144,7 @@
       "sourceKind": "vendor",
       "sourceKey": "vendor:fathom-analytics",
       "evidence": "des, agreements and policies Status Check how our systems are running Start free trial Sign in Start free trial Pricing View a live demo Sign in Features: What you can do with Fathom How Fathom works EU data isolation Our data journey S",
-      "checkedAt": "2026-12-27T06:26:18.868Z",
+      "checkedAt": "2026-12-27T10:49:20.777Z",
       "updatedAt": "2026-12-15T08:54:34.555Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
@@ -22791,6 +25406,66 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "fraud-blocker-free-trial",
+      "toolSlug": "fraud-blocker",
+      "title": "Fraud Blocker free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://fraudblocker.com/pricing",
+      "destinationUrl": "https://fraudblocker.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:fraud-blocker",
+      "evidence": "y questions. Affiliate Program Earn money with Fraud Blocker. Sign In Start Free Trial Sign in Start Free Trial Superior fraud protection with transparent, scalable pricing Save 20% with annual payment Monthly Quarterly Annual Starter $",
+      "checkedAt": "2026-12-27T10:49:58.221Z",
+      "updatedAt": "2026-12-27T10:49:58.221Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "freshlearn-free-trial",
+      "toolSlug": "freshlearn",
+      "title": "FreshLearn free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://freshlearn.com/pricing",
+      "destinationUrl": "https://freshlearn.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:freshlearn",
+      "evidence": "rses, learners or enrollments. FreshLearn takes no cut of your sales. Start Your Free Trial Talk to Sales 15,000+ creators & academies $240M+ earned by creators Used in 80+ countries 0% Transaction Fees | You keep 100% of your revenue Bi-Ann",
+      "checkedAt": "2026-12-27T10:49:58.227Z",
+      "updatedAt": "2026-12-27T10:49:58.227Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "fullenrich-free-trial",
+      "toolSlug": "fullenrich",
+      "title": "FullEnrich free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://fullenrich.com/pricing",
+      "destinationUrl": "https://fullenrich.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:fullenrich",
+      "evidence": "cing: talk to sales Free trial Ideal for testing our data quality. $0 Start Free Trial Everything in Pro, plus: 50 credits to start No credit card Earn additional credits by inviting team members Pro Selected Ideal for teams that want d",
+      "checkedAt": "2026-12-27T10:49:54.847Z",
+      "updatedAt": "2026-12-27T10:49:54.847Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "fyxer-free-trial",
+      "toolSlug": "fyxer",
+      "title": "Fyxer free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.fyxer.com/pricing",
+      "destinationUrl": "https://www.fyxer.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:fyxer",
+      "evidence": "icrosoft Free 7-day trial • Cancel anytime Speak to sales Get started Start free trial Pricing Log in Speak to sales How it works Flows Spaces Inbox organizer Email draft writer Meeting notetaker AI chat Scheduling assistant For teams E",
+      "checkedAt": "2026-12-27T10:49:29.083Z",
+      "updatedAt": "2026-12-27T10:49:29.083Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "gamipress-save50-code",
       "toolSlug": "gamipress",
       "title": "GamiPress: 50% off code",
@@ -22904,6 +25579,28 @@
       "evidence": "for the first year",
       "checkedAt": "2026-12-27T06:38:05.718Z",
       "updatedAt": "2026-12-27T06:38:05.718Z"
+    },
+    {
+      "slug": "getgenie-ai-get20-code",
+      "toolSlug": "getgenie-ai",
+      "title": "GetGenie AI: 20% off code",
+      "dealType": "coupon",
+      "code": "GET20",
+      "discountPercentage": 20,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://getgenie.ai/coupon-code/",
+      "destinationUrl": "https://getgenie.ai/pricing/",
+      "terms": "Published on GetGenie's own coupon page for any plan, all year. We tested it in a guest cart on the monthly Writer plan, where it saved 20%. Compare it with yearly billing, which can cost less.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Writer, monthly",
+        "before": "$19.00",
+        "after": "$15.20"
+      },
+      "sourceKey": "reviewed:getgenie-ai-get20-code",
+      "evidence": "GET20; 20% OFF",
+      "checkedAt": "2026-12-27T10:50:15.307Z",
+      "updatedAt": "2026-12-27T10:50:15.307Z"
     },
     {
       "slug": "getresponse-free-trial",
@@ -23428,6 +26125,21 @@
       "updatedAt": "2026-12-15T08:59:54.030Z"
     },
     {
+      "slug": "inboxally-free-trial",
+      "toolSlug": "inboxally",
+      "title": "InboxAlly free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.inboxally.com/pricing",
+      "destinationUrl": "https://www.inboxally.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:inboxally",
+      "evidence": "dedicated deliverability experts. Q10 Is there a free trial? Yes. You get a 10-day free trial , and you don't need a credit card. Use it to see how the platform works. Try Adaptive Autowarmup, the dashboard, the IA Assistant and the free tools",
+      "checkedAt": "2026-12-27T10:49:58.686Z",
+      "updatedAt": "2026-12-27T10:49:58.686Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "incident-io-annual-team",
       "toolSlug": "incident-io",
       "title": "incident.io annual Team incident-response pricing",
@@ -23528,7 +26240,7 @@
       "sourceKind": "vendor",
       "sourceKey": "vendor:invoiceninja",
       "evidence": "terprise as your business grows. 30-day money back guarantee. Free $0 Forever free · Yes, really 🙂 5 Clients + Unlimited Invoicing 4 Professional Invoice Templates (Bold, Clean, Modern, Plain) Brand Invoices with Your Logo Accept P",
-      "checkedAt": "2026-12-27T06:26:38.071Z",
+      "checkedAt": "2026-12-27T10:49:20.812Z",
       "updatedAt": "2026-12-24T06:39:42.812Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
@@ -23813,6 +26525,29 @@
       "updatedAt": "2026-12-24T06:43:38.660Z"
     },
     {
+      "slug": "link-whisper-off25-code",
+      "toolSlug": "link-whisper",
+      "title": "Link Whisper: 25% off code",
+      "dealType": "coupon",
+      "code": "OFF25",
+      "discountPercentage": 25,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://linkwhisper.com/pricing-lp2/",
+      "destinationUrl": "https://linkwhisper.com/pricing-lp2/",
+      "terms": "Published on Link Whisper's own offer page as 25% off with double AI credits. We tested it in a guest cart on the yearly Starter plan, shown in Indian rupees. Check the renewal price before you pay.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Starter, annual",
+        "before": "₹6,999.00",
+        "after": "₹4,661.88",
+        "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:link-whisper-off25-code",
+      "evidence": "Coupon Code - OFF25; Save 25%",
+      "checkedAt": "2026-12-27T10:50:14.937Z",
+      "updatedAt": "2026-12-27T10:50:14.937Z"
+    },
+    {
       "slug": "litellm-free-plan",
       "toolSlug": "litellm",
       "title": "LiteLLM free plan",
@@ -23880,6 +26615,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "lusha-free-plan",
+      "toolSlug": "lusha",
+      "title": "Lusha free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.lusha.com/pricing/",
+      "destinationUrl": "https://www.lusha.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:lusha",
+      "evidence": "mbers or a combination of both. What is included in my Free plan? The Free plan provides you with up to 40 credits per month. You’ll also have access to basic prospecting features as listed above, our browser extension and CRM integration",
+      "checkedAt": "2026-12-27T10:49:35.940Z",
+      "updatedAt": "2026-12-27T10:49:35.940Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "mailchimp-free-trial",
       "toolSlug": "mailchimp",
       "title": "Mailchimp free trial",
@@ -23907,6 +26657,21 @@
       "evidence": "erful email marketing tools to effortlessly grow, connect and convert Start 14-day free trial No credit card required I’ve used SendGrid, Mailchimp & Mandrill. Nothing compares to Mailcoach , 100/100. Brent Roose Developer Advocate, PhpStorm M",
       "checkedAt": "2026-12-27T06:26:47.776Z",
       "updatedAt": "2026-11-17T23:32:54.721Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "mailivery-free-trial",
+      "toolSlug": "mailivery",
+      "title": "Mailivery free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://mailivery.io/pricing",
+      "destinationUrl": "https://mailivery.io/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:mailivery",
+      "evidence": "tch to yearly billing and save 25% once you know the volume you need. Start your free trial ★★★★★ “The best part of my experience using Mailivery is that it works. After just a few weeks using Mailivery email warmup, I'm already seeing a dra",
+      "checkedAt": "2026-12-27T10:50:00.572Z",
+      "updatedAt": "2026-12-27T10:50:00.572Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -24191,6 +26956,21 @@
       "evidence": "n Try Motion for free Try Motion for free Pricing A plan for everyone Start your free trial. Risk free. Cancel anytime. Individuals For solo professionals Teams For teams and organizations Pay monthly Pay annually (Save 33%) Most Popular Pro",
       "checkedAt": "2026-12-27T06:27:14.611Z",
       "updatedAt": "2026-10-26T04:20:54.232Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "multilogin-free-plan",
+      "toolSlug": "multilogin",
+      "title": "Multilogin free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://multilogin.com/pricing/",
+      "destinationUrl": "https://multilogin.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:multilogin",
+      "evidence": "uired, making it easier to explore the platform before upgrading. The Free plan includes 5 profiles that you can use for cloud Android phones or browser profiles, plus 30 mobile minutes to try cloud phones. It has no time limit and doesn’",
+      "checkedAt": "2026-12-27T10:50:01.579Z",
+      "updatedAt": "2026-12-27T10:50:01.579Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -25081,6 +27861,21 @@
       "updatedAt": "2026-12-20T20:09:38.731Z"
     },
     {
+      "slug": "podpage-free-trial",
+      "toolSlug": "podpage",
+      "title": "Podpage free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.podpage.com/pricing/",
+      "destinationUrl": "https://www.podpage.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:podpage",
+      "evidence": "on Google. Rated 5 out of 5 7 Reviews $12 per month Save 37% annually Start Free Trial , Basic 14 days free, cancel anytime Includes: Unlimited Traffic Unlimited Episode Imports Key Features Beautiful podcaster-focused design Your own c",
+      "checkedAt": "2026-12-27T10:50:03.134Z",
+      "updatedAt": "2026-12-27T10:50:03.134Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "popup-maker-intro40-code",
       "toolSlug": "popup-maker",
       "title": "Popup Maker: 40% off code",
@@ -25127,6 +27922,29 @@
       "updatedAt": "2026-12-27T06:37:48.424Z"
     },
     {
+      "slug": "pretty-links-welcome-code",
+      "toolSlug": "pretty-links",
+      "title": "Pretty Links: 60% off code",
+      "dealType": "coupon",
+      "code": "WELCOME",
+      "discountPercentage": 60,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://prettylinks.com/pretty-links-coupon-code/",
+      "destinationUrl": "https://prettylinks.com/pricing/",
+      "terms": "Published on Pretty Links's own coupon page as 50% off. The cart applied it at 60% when we tested the Beginner plan. It covers the first year only, and renewals are at the full price.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Beginner, annual",
+        "before": "$249.00",
+        "after": "$99.60",
+        "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:pretty-links-welcome-code",
+      "evidence": "Use code WELCOME; 50% off",
+      "checkedAt": "2026-12-27T10:50:16.416Z",
+      "updatedAt": "2026-12-27T10:50:16.416Z"
+    },
+    {
       "slug": "prezi-free-trial",
       "toolSlug": "prezi",
       "title": "Prezi free trial",
@@ -25139,6 +27957,36 @@
       "evidence": "Start your 14-day FREE trial today Get Prezi's most powerful features Afrikaans বাংলা Català Čeština Dansk Deutsch Ελληνικά English Español Suomi Français हिंदी Magyar Bahasa Ind",
       "checkedAt": "2026-12-27T06:27:51.652Z",
       "updatedAt": "2026-12-18T10:37:18.431Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "promptwatch-free-trial",
+      "toolSlug": "promptwatch",
+      "title": "Promptwatch free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://promptwatch.com/pricing",
+      "destinationUrl": "https://promptwatch.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:promptwatch",
+      "evidence": "Pricing | Promptwatch - AI Visibility & GEO Platform Start Free Trial Platform Solutions Resources Pricing Book a Demo Start Free Trial 4.7/5 stars on G2 Turn AI search into growth See how AI finds your brand, why it re",
+      "checkedAt": "2026-12-27T10:50:11.381Z",
+      "updatedAt": "2026-12-27T10:50:11.381Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "proprofs-free-trial",
+      "toolSlug": "proprofs",
+      "title": "ProProfs free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.proprofs.com/quiz-school/signup/business/",
+      "destinationUrl": "https://www.proprofs.com/quiz-school/signup/business/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:proprofs",
+      "evidence": "00 active quiz takers/month $239.88 billed annually per month Buy Now Start Free Trial Max 300 active quiz takers/month Essentials includes the following: AI - Create 5x Faster AI Quizzes from PDFs & URLs Upload any document (PDFs, Word",
+      "checkedAt": "2026-12-27T10:50:03.933Z",
+      "updatedAt": "2026-12-27T10:50:03.933Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -25178,6 +28026,28 @@
       "evidence": "Proton VPN",
       "checkedAt": "2026-12-27T09:15:57.534Z",
       "updatedAt": "2026-12-27T09:15:57.534Z"
+    },
+    {
+      "slug": "purevpn-pure10-code",
+      "toolSlug": "purevpn",
+      "title": "PureVPN monthly plans: 10% off code",
+      "dealType": "coupon",
+      "code": "PURE10",
+      "discountPercentage": 10,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://www.purevpn.com/vpn-deals/coupons",
+      "destinationUrl": "https://www.purevpn.com/order",
+      "terms": "Published on PureVPN's own coupon page for monthly plans. We tested it in a guest cart on monthly Plus, where it saved 10%. Longer plans cost less per month and did not accept a code.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Plus, monthly",
+        "before": "$17.95",
+        "after": "$16.15"
+      },
+      "sourceKey": "reviewed:purevpn-pure10-code",
+      "evidence": "PURE10; 10% off",
+      "checkedAt": "2026-12-27T10:50:16.879Z",
+      "updatedAt": "2026-12-27T10:50:16.879Z"
     },
     {
       "slug": "racknerd-15offdedi-code",
@@ -25263,6 +28133,21 @@
       "evidence": "Radius Booking",
       "checkedAt": "2026-12-27T09:15:22.787Z",
       "updatedAt": "2026-12-27T09:15:22.787Z"
+    },
+    {
+      "slug": "rankscale-free-trial",
+      "toolSlug": "rankscale",
+      "title": "Rankscale free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://rankscale.ai/pricing",
+      "destinationUrl": "https://rankscale.ai/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:rankscale",
+      "evidence": "0 /year Up to 4,800 AI answers a month = 1,200 credits · every engine Start free trial Cancel anytime Everything to get started: MCP Sentiment radar Brand dashboards : 10 Add more for € 9 $ 9 /mo each Page audits included : 50 AI visibi",
+      "checkedAt": "2026-12-27T10:50:04.307Z",
+      "updatedAt": "2026-12-27T10:50:04.307Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "really-simple-ssl-21423f3c97-code",
@@ -25365,6 +28250,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "redtrack-free-trial",
+      "toolSlug": "redtrack",
+      "title": "RedTrack free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.redtrack.io/pricing/",
+      "destinationUrl": "https://www.redtrack.io/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:redtrack",
+      "evidence": "vents / mo 5M MCP & API 20 req/min $141 /mo $169 $1,690 billed yearly Start free trial Solo includes: Unlimited campaigns, landers and offers Send conversions back with CAPI Ad-level spend sync every 60 min Cut losing ads with Stop Rule",
+      "checkedAt": "2026-12-27T10:50:05.845Z",
+      "updatedAt": "2026-12-27T10:50:05.845Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "reply-io-free-trial",
       "toolSlug": "reply-io",
       "title": "Reply.io free trial",
@@ -25407,6 +28307,21 @@
       "evidence": "Mac & Windows Solutions Product Resources Pricing Sign in Book a demo Start free trial Start free trial Solutions Agencies Accounting firms Law firms Professional services Enterprise Product Resources Pricing Book a demo Sign in MCP Get",
       "checkedAt": "2026-12-27T06:28:20.407Z",
       "updatedAt": "2026-12-15T08:58:33.639Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "rocket-lawyer-free-trial",
+      "toolSlug": "rocket-lawyer",
+      "title": "Rocket Lawyer free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.rocketlawyer.com/pricing",
+      "destinationUrl": "https://www.rocketlawyer.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:rocket-lawyer",
+      "evidence": "nthly Standard $ 12 . 41 / month Billed yearly after free 7-day trial Start a free trial AI and documents: Unlimited AI legal Q&A Unlimited contract reviews Unlimited documents & e-signatures Attorney services: 12 Ask an Attorney Access t",
+      "checkedAt": "2026-12-27T10:49:49.504Z",
+      "updatedAt": "2026-12-27T10:49:49.504Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -25463,6 +28378,21 @@
       "evidence": "RoseHosting",
       "checkedAt": "2026-12-27T09:15:13.491Z",
       "updatedAt": "2026-12-27T09:15:13.491Z"
+    },
+    {
+      "slug": "rosie-ai-free-trial",
+      "toolSlug": "rosie-ai",
+      "title": "Rosie AI free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://heyrosie.com/pricing",
+      "destinationUrl": "https://heyrosie.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:rosie-ai",
+      "evidence": "ing Rosie to answer calls, book appointments, and capture leads 24/7. Start your 7-day free trial. Join 2,500+ small businesses using Rosie to answer calls, book appointments, and capture leads 24/7. Start your 7-day free trial. Join 2,500+ small ",
+      "checkedAt": "2026-12-27T10:49:51.693Z",
+      "updatedAt": "2026-12-27T10:49:51.693Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "schema-pro-give1asp-code",
@@ -26530,6 +29460,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "supercut-free-trial",
+      "toolSlug": "supercut",
+      "title": "Supercut free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://supercut.ai/pricing",
+      "destinationUrl": "https://supercut.ai/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:supercut",
+      "evidence": "chapters & summaries Editor, Auto-Edit and Zooms MCP See all features Start your free trial ENTERPRISE Custom Annual billing only All Pro features + SSO & SCIM provisioning Granular role based permissions PII detection Custom SLA & agreement",
+      "checkedAt": "2026-12-27T10:49:39.659Z",
+      "updatedAt": "2026-12-27T10:49:39.659Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "supportcandy-promo-code",
       "toolSlug": "supportcandy",
       "title": "SupportCandy: 20% off code",
@@ -26584,6 +29529,21 @@
       "updatedAt": "2026-12-27T09:18:32.002Z"
     },
     {
+      "slug": "sweetprocess-free-trial",
+      "toolSlug": "sweetprocess",
+      "title": "SweetProcess free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.sweetprocess.com/sweetprocess-pricing/",
+      "destinationUrl": "https://www.sweetprocess.com/sweetprocess-pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:sweetprocess",
+      "evidence": "ustomer satisfaction. Besides a 30-day money-back guarantee, you also get a 14-day free trial . Sign up now with no credit card. SweetProcess Pricing vs. Other Competitors: How We Stand Out Overspending on a workflow application isn’t cost-eff",
+      "checkedAt": "2026-12-27T10:50:12.570Z",
+      "updatedAt": "2026-12-27T10:50:12.570Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "swetrix-free-trial",
       "toolSlug": "swetrix",
       "title": "Swetrix free trial",
@@ -26611,6 +29571,21 @@
       "evidence": "ing Billing period Monthly Annual (Save up to 33%) Free For 1 user $0 Free forever. No credit card. Start for free 5 AI credits / mo 10 transcripts / mo AI generated insights Share & export transcripts In-meeting AI Pro For 1 pro $8",
       "checkedAt": "2026-12-27T06:28:32.608Z",
       "updatedAt": "2026-12-20T20:09:12.918Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "tagembed-free-plan",
+      "toolSlug": "tagembed",
+      "title": "Tagembed free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://tagembed.com/price/",
+      "destinationUrl": "https://tagembed.com/price/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:tagembed",
+      "evidence": "y Annually Save up to 25% Free Best for testing on a small site 0 /mo Free forever Start Free Feeds 1 Views / month 300 Posts 100 Updates Manual, Once / day Instagram & Facebook Pages Google, Facebook, Yelp & Amazon reviews Basic cu",
+      "checkedAt": "2026-12-27T10:50:06.013Z",
+      "updatedAt": "2026-12-27T10:50:06.013Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
@@ -26751,6 +29726,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "textexpander-free-plan",
+      "toolSlug": "textexpander",
+      "title": "TextExpander free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://textexpander.com/pricing",
+      "destinationUrl": "https://textexpander.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:textexpander",
+      "evidence": "your most-typed content into Snippets and start typing less today. $0 Free forever, no credit card required. Sign up for free Pro Communicate faster with unlimited expansions so you can type less and improve accuracy. /user/mo Price",
+      "checkedAt": "2026-12-27T10:49:36.268Z",
+      "updatedAt": "2026-12-27T10:49:36.268Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "themeselection-10percentoff-code",
       "toolSlug": "themeselection",
       "title": "ThemeSelection: 10% off code",
@@ -26765,6 +29755,29 @@
       "evidence": "Use coupon code 10PERCENTOFF",
       "checkedAt": "2026-12-27T09:18:36.020Z",
       "updatedAt": "2026-12-27T09:16:04.089Z"
+    },
+    {
+      "slug": "thirstyaffiliates-welcome-code",
+      "toolSlug": "thirstyaffiliates",
+      "title": "ThirstyAffiliates: 60% off code",
+      "dealType": "coupon",
+      "code": "WELCOME",
+      "discountPercentage": 60,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://thirstyaffiliates.com/thirstyaffiliates-coupon-code/",
+      "destinationUrl": "https://thirstyaffiliates.com/pricing/",
+      "terms": "Published on ThirstyAffiliates's own coupon page as 50% off. The cart applied it at 60% when we tested the Basic plan. It covers the first year only, and renewals are at the full price.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Basic, annual",
+        "before": "$249.00",
+        "after": "$99.60",
+        "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:thirstyaffiliates-welcome-code",
+      "evidence": "Use code WELCOME; 50% off",
+      "checkedAt": "2026-12-27T10:50:16.864Z",
+      "updatedAt": "2026-12-27T10:50:16.864Z"
     },
     {
       "slug": "thrive-themes-suite-yearly-50off-code",
@@ -26899,6 +29912,21 @@
       "updatedAt": "2026-12-27T06:29:20.113Z"
     },
     {
+      "slug": "trafft-free-plan",
+      "toolSlug": "trafft",
+      "title": "Trafft free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://trafft.com/pricing/",
+      "destinationUrl": "https://trafft.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:trafft",
+      "evidence": "ments Unlimited Locations 15 users Try for free Monthly Annually Free Free Forever Get started Mini /monthly Try for free Growth /monthly Try for free Professional /monthly Try for free Business /monthly Try for free Appointments & ",
+      "checkedAt": "2026-12-27T10:49:44.950Z",
+      "updatedAt": "2026-12-27T10:49:44.950Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "transistor-fm-free-trial",
       "toolSlug": "transistor-fm",
       "title": "Transistor fm free trial",
@@ -26927,6 +29955,21 @@
       "evidence": "75% off; eligible nonprofits",
       "checkedAt": "2026-12-27T06:29:11.812Z",
       "updatedAt": "2026-12-24T11:33:50.394Z"
+    },
+    {
+      "slug": "trulyinbox-free-trial",
+      "toolSlug": "trulyinbox",
+      "title": "TrulyInbox free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.trulyinbox.com/pricing/",
+      "destinationUrl": "https://www.trulyinbox.com/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:trulyinbox",
+      "evidence": "or solo senders $22 /mo Billed yearly: $264 Or $29 /mo billed monthly Start 7-Day Free Trial 200 warm-up emails/day Fully warms about 3 inboxes Reputation Reputation score A daily 0 to 100 score for each inbox, from its last 15 days of inbox,",
+      "checkedAt": "2026-12-27T10:49:44.967Z",
+      "updatedAt": "2026-12-27T10:49:44.967Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "trupeer-free-trial",
@@ -27296,6 +30339,28 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "updf-enarticle-code",
+      "toolSlug": "updf",
+      "title": "UPDF: 10% off code",
+      "dealType": "coupon",
+      "code": "ENARTICLE",
+      "discountPercentage": 10,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://updf.com/knowledge/updf-coupon/",
+      "destinationUrl": "https://updf.com/pricing-individuals/",
+      "terms": "Published by UPDF for its products. We tested it in a guest cart on the lifetime Pro licence, where it saved $10. Only one code works per order. The AI Assistant is a separate yearly subscription.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "UPDF Pro, lifetime",
+        "before": "$94.99",
+        "after": "$84.99"
+      },
+      "sourceKey": "reviewed:updf-enarticle-code",
+      "evidence": "ENARTICLE; 10% off",
+      "checkedAt": "2026-12-27T10:50:17.200Z",
+      "updatedAt": "2026-12-27T10:50:17.200Z"
+    },
+    {
       "slug": "upsellwp-save30-code",
       "toolSlug": "upsellwp",
       "title": "UpsellWP Single site: 30% off code",
@@ -27432,6 +30497,21 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "videoscribe-free-trial",
+      "toolSlug": "videoscribe",
+      "title": "VideoScribe free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.videoscribe.co/pricing/",
+      "destinationUrl": "https://www.videoscribe.co/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:videoscribe",
+      "evidence": " storyboard, voiceover and music Whiteboard, 2D or mixed-media styles Start your free trial today Enjoy VideoScribe for 7 days. No credit card details needed, no commitment. Get started Contact us for a quote or to pay by Purchase Order Clos",
+      "checkedAt": "2026-12-27T10:50:12.694Z",
+      "updatedAt": "2026-12-27T10:50:12.694Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "vidyard-free-trial",
       "toolSlug": "vidyard",
       "title": "Vidyard free trial",
@@ -27477,6 +30557,82 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "warmy-free-trial",
+      "toolSlug": "warmy",
+      "title": "Warmy free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.warmy.io/pricing/",
+      "destinationUrl": "https://www.warmy.io/pricing/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:warmy",
+      "evidence": " Product Free Tools Resources Product Tour Pricing Get a Demo Sign In Start Free Trial Talk to an expert Products & Tech Explore All Products Adeline AI SendNova Email Warm-Up Email Seed List Email Validation DMARC Monitoring Placement ",
+      "checkedAt": "2026-12-27T10:50:06.611Z",
+      "updatedAt": "2026-12-27T10:50:06.611Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "webinarkit-wkhome-code",
+      "toolSlug": "webinarkit",
+      "title": "WebinarKit: 30% off code",
+      "dealType": "coupon",
+      "code": "WKHOME",
+      "discountPercentage": 30,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://getwebinarkit.com/",
+      "destinationUrl": "https://getwebinarkit.com/",
+      "terms": "Published on WebinarKit's homepage, which describes the saving as lasting for life. We tested it in a guest cart on the yearly plan, where it saved 30%. The plan starts with a 7-day trial for $1. The banner has a countdown, so the code may end.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "WebinarKit, annual",
+        "before": "$297.00",
+        "after": "$207.90",
+        "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:webinarkit-wkhome-code",
+      "evidence": "WebinarKit; WKHOME",
+      "checkedAt": "2026-12-27T10:50:13.677Z",
+      "updatedAt": "2026-12-27T10:50:13.677Z"
+    },
+    {
+      "slug": "webinarkit-wklive-code",
+      "toolSlug": "webinarkit",
+      "title": "WebinarKit Live: 30% off code",
+      "dealType": "coupon",
+      "code": "WKLIVE",
+      "discountPercentage": 30,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://getwebinarkit.com/live/",
+      "destinationUrl": "https://getwebinarkit.com/live/",
+      "terms": "Used in WebinarKit's own purchase link for WebinarKit Live. We tested it in a guest cart on Live Starter, where it saved 30% on the monthly price after the $1 trial. A sale countdown was showing, so the code may end.",
+      "cartTest": {
+        "date": "2026-12-27",
+        "plan": "Live Starter, monthly",
+        "before": "$67.00",
+        "after": "$46.90",
+        "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+      },
+      "sourceKey": "reviewed:webinarkit-wklive-code",
+      "evidence": "WebinarKit; 30% off coupon",
+      "checkedAt": "2026-12-27T10:50:14.648Z",
+      "updatedAt": "2026-12-27T10:50:14.648Z"
+    },
+    {
+      "slug": "webshare-free-plan",
+      "toolSlug": "webshare",
+      "title": "Webshare free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.webshare.io/pricing",
+      "destinationUrl": "https://www.webshare.io/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:webshare",
+      "evidence": "available, no credit card required. Is Webshare free? Yes. Webshare’s free plan includes 10 shared proxies and 1GB of monthly bandwidth, with HTTP and SOCKS5 support. There’s no time limit and no credit card required. When you need more p",
+      "checkedAt": "2026-12-27T10:49:55.848Z",
+      "updatedAt": "2026-12-27T10:49:55.848Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "webvizio-extra40-code",
       "toolSlug": "webvizio",
       "title": "Webvizio: 40% off code",
@@ -27491,6 +30647,21 @@
       "evidence": "with Code EXTRA40",
       "checkedAt": "2026-12-27T09:18:30.828Z",
       "updatedAt": "2026-12-27T09:16:00.052Z"
+    },
+    {
+      "slug": "whatconverts-free-trial",
+      "toolSlug": "whatconverts",
+      "title": "WhatConverts free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.whatconverts.com/pricing",
+      "destinationUrl": "https://www.whatconverts.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:whatconverts",
+      "evidence": " for your business Call Tracking Single Account $ 40 /mo + $ 0 /usage Start 14 Day Free Trial Key Features: $30 Free Usage Credit Credit included with the plan & used for tracking leads Track Phone Calls and Text Messages Capture all phone cal",
+      "checkedAt": "2026-12-27T10:50:06.829Z",
+      "updatedAt": "2026-12-27T10:50:06.829Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "whimsical-free-plan",
@@ -27643,6 +30814,21 @@
       "evidence": "Special introductory pricing",
       "checkedAt": "2026-12-27T06:38:58.942Z",
       "updatedAt": "2026-12-27T06:37:50.747Z"
+    },
+    {
+      "slug": "woorise-free-plan",
+      "toolSlug": "woorise",
+      "title": "Woorise free plan",
+      "dealType": "free_plan",
+      "discountPercentage": 0,
+      "sourceUrl": "https://woorise.com/pricing",
+      "destinationUrl": "https://woorise.com/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:woorise",
+      "evidence": "l, you can choose the plan that best fits your needs or continue with our Free plan. How do you measure Entries? Every form submission counts as an entry. Entries count reset every month. Are there discounts for non-profits, startups",
+      "checkedAt": "2026-12-27T10:50:07.022Z",
+      "updatedAt": "2026-12-27T10:50:07.022Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "wp-adminify-reset50-code",
@@ -28378,6 +31564,21 @@
       "updatedAt": "2026-12-26T20:13:11.639Z"
     },
     {
+      "slug": "yourgpt-free-trial",
+      "toolSlug": "yourgpt",
+      "title": "YourGPT free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://yourgpt.ai/pricing",
+      "destinationUrl": "https://yourgpt.ai/pricing",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:yourgpt",
+      "evidence": "thly content update 3 Team Members Unlimited Integrations Get Started Start Your Free Trial Most Valued Professional For professional use-cases with enhanced features $ 79 $ 129 per month , billed annually 5 Chatbots 500 Webpages 100 Documen",
+      "checkedAt": "2026-12-27T10:50:07.457Z",
+      "updatedAt": "2026-12-27T10:50:07.457Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
       "slug": "zapier-annual-billing",
       "toolSlug": "zapier",
       "title": "Zapier 33% annual prepaid plan savings",
@@ -28391,6 +31592,21 @@
       "evidence": "33% discount; annual plan; prepay",
       "checkedAt": "2026-12-27T06:29:14.331Z",
       "updatedAt": "2026-12-15T08:59:49.840Z"
+    },
+    {
+      "slug": "zenbusiness-free-trial",
+      "toolSlug": "zenbusiness",
+      "title": "ZenBusiness free trial",
+      "dealType": "free_trial",
+      "discountPercentage": 0,
+      "sourceUrl": "https://www.zenbusiness.com/pricing-formation-plans/",
+      "destinationUrl": "https://www.zenbusiness.com/pricing-formation-plans/",
+      "sourceKind": "vendor",
+      "sourceKey": "vendor:zenbusiness",
+      "evidence": "s when you need extra support. Special offer Business Website Builder Try free for 30 days. Cancel anytime † Build a custom, professional website with the AI website builder. Renews monthly after the trial and can be canceled at any time. S",
+      "checkedAt": "2026-12-27T10:49:35.269Z",
+      "updatedAt": "2026-12-27T10:49:35.269Z",
+      "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
       "slug": "zencastr-free-plan",
@@ -28654,5 +31870,5 @@
       "observedAt": "2026-12-27T06:40:31.908Z"
     }
   ],
-  "lastRun": "2026-12-27T09:18:41.168Z"
+  "lastRun": "2026-12-27T10:50:19.762Z"
 }
