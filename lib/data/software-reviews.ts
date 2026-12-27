@@ -1,6 +1,6 @@
 import { brandGuideHref } from "@/lib/canonical-pages";
 import type { DetailedArticle } from "./articles-data";
-import { comparisonHeroPhoto, hostingCoverPhotos, type ResearchPhoto } from "./research-photography";
+import { guideCover } from "./guide-photography";
 
 interface SoftwareReview {
   toolSlug: string;
@@ -9,7 +9,6 @@ interface SoftwareReview {
   title: string;
   summary: string;
   audience: string;
-  cover: ResearchPhoto;
   tags: string[];
   sections: [heading: string, content: string][];
   strengths: string[];
@@ -27,7 +26,7 @@ const reviews: SoftwareReview[] = [
     title: "CodeRabbit review for small GitHub teams",
     summary: "Evaluate CodeRabbit for GitHub pull request reviews. Test repository instructions, architectural feedback and reviewer effort before buying seats.",
     audience: "For maintainers who want an automated reviewer alongside human approval and existing CI.",
-    cover: hostingCoverPhotos["application-deployment"], tags: ["CodeRabbit", "GitHub", "AI code review", "Pull requests"],
+    tags: ["CodeRabbit", "GitHub", "AI code review", "Pull requests"],
     sections: [
       ["Is CodeRabbit worth trying for GitHub pull requests?", "Try it if your maintainers repeatedly explain the same repository conventions or need an extra pass over unfamiliar changes. Its documentable advantage is configurable review guidance scoped to files and workflows. The pilot should show whether the guidance produces correct, actionable comments. If your immediate need is enforcing a deterministic lint rule, put that rule in CI first and use the bot for the checks that require context."],
       ["Set rules that fit your configuration version", "CodeRabbit’s instructions guide distinguishes classic path instructions from GitHub Cloud V3 instruction documents. Confirm which format your repository uses before starting. Give the tool one precise rule, such as asking reviewers to flag a new write path that bypasses the owner of a shared domain model, and explain where that rule applies. Add a legitimate exception as a separate example. Compare the comments with your own review notes rather than relying on the presence of a summary."],
@@ -46,7 +45,7 @@ const reviews: SoftwareReview[] = [
     title: "Checkly review for API and Playwright monitoring",
     summary: "Evaluate Checkly for scheduled API assertions, Playwright journeys and job heartbeats. Compare alert usefulness and check-run usage.",
     audience: "For a small SaaS team measuring customer-facing availability and scheduled jobs.",
-    cover: hostingCoverPhotos["page-performance"], tags: ["Checkly", "Synthetic monitoring", "Playwright", "API monitoring"],
+    tags: ["Checkly", "Synthetic monitoring", "Playwright", "API monitoring"],
     sections: [
       ["When does Checkly fit?", "Evaluate Checkly when the answer to “is it up?” depends on a response body, a browser journey or a scheduled job. Its product documentation describes synthetic API and Playwright monitoring plus heartbeat checks. Start with a high-value workflow and a well-defined failure. If you only need to know whether a batch job completed, a narrower heartbeat service can be easier to configure and budget."],
       ["Pick the least expensive check that detects the outage", "Use an API check when an endpoint can prove the relevant behavior without a browser. An HTTP success alone can conceal an application error, so check a meaningful response property. Use a browser journey when a real navigation, sign-in step or browser interaction is essential to the outcome. Keep test accounts and inputs separate from customer activity. A production health check should be designed to avoid changing real orders, records or messages."],
@@ -65,7 +64,7 @@ const reviews: SoftwareReview[] = [
     title: "Supabase review for multi-tenant SaaS",
     summary: "Evaluate Supabase for a multi-tenant SaaS app. Plan Postgres row-level access, shared file permissions and recovery before launch.",
     audience: "For a Postgres-oriented team preparing an app whose customers share infrastructure.",
-    cover: hostingCoverPhotos["database-recovery"], tags: ["Supabase", "Postgres", "SaaS backend", "Row-level security"],
+    tags: ["Supabase", "Postgres", "SaaS backend", "Row-level security"],
     sections: [
       ["Is Supabase a fit for a multi-tenant app?", "Evaluate Supabase when a relational model suits the app and the team can own authorization policies and database migrations. It gives you Postgres with an API and related services, but each application still has to decide who can view and modify its records. Start with two sample customer accounts and prove the separation before connecting actual customer data."],
       ["Choose the boundary before using the data API", "Supabase exposes a REST API over Postgres using PostgREST. Its row-level security documentation explains how permissions can be expressed as database policies. Plan the tenant identifier and membership model together, including a user who belongs to more than one account. Write down the permitted reads, writes and deletes for each role. Use staging fixtures to confirm that a change in one related table does not grant broader access in another."],
@@ -84,7 +83,7 @@ const reviews: SoftwareReview[] = [
     title: "Baserow review for PostgreSQL operations teams",
     summary: "Review Baserow as an operations workspace over PostgreSQL. Test one-way sync, editor roles and when two-way writes make sense.",
     audience: "For operations teams adding a spreadsheet-style editing layer without replacing their source system.",
-    cover: hostingCoverPhotos["application-deployment"], tags: ["Baserow", "PostgreSQL", "Data sync", "Internal tools"],
+    tags: ["Baserow", "PostgreSQL", "Data sync", "Internal tools"],
     sections: [
       ["When does Baserow fit a PostgreSQL workflow?", "Consider Baserow when operators need views and editing workflows over a defined dataset. Start with one table and a read-only feed. This establishes what staff need from the workspace and what they still do in the source system. Expand to two-way writes only after you can explain which edits belong in Baserow and which must remain in the application that owns the database."],
       ["Choose one-way sync first for reporting", "Baserow documents optional two-way sync for PostgreSQL, with read-only synced tables as the usual starting point. Use a scoped read-only account when the workspace should display records without changing them. Run a pilot against the columns operators actually use. Record how inserts and corrections appear after sync and how a missing upstream field is presented. An operational view needs a visible freshness expectation if people use it to make daily decisions."],
@@ -103,7 +102,7 @@ const reviews: SoftwareReview[] = [
     title: "Fireflies.ai review for client meetings",
     summary: "Evaluate Fireflies.ai for client meetings by testing calendar auto-join, recap recipients and actual recording access with guest accounts.",
     audience: "For a client-facing team deciding which meetings to capture and who receives the output.",
-    cover: comparisonHeroPhoto, tags: ["Fireflies.ai", "Meeting notes", "Recording access", "Client meetings"],
+    tags: ["Fireflies.ai", "Meeting notes", "Recording access", "Client meetings"],
     sections: [
       ["Is Fireflies useful for client calls?", "Fireflies is worth evaluating if your team wants calendar-driven meeting notes and can define which calls may be captured. Get the client workflow right before scoring generated notes. Test whether the tool joins only when intended, what participants see and whether recap and recording access match your agreement with the client. A missed exclusion can matter more than a small improvement in transcription quality."],
       ["Use your calendar policy as the pilot scope", "Fireflies’ calendar documentation explains how auto-join settings and invite details affect whether it attends. Make one recurring internal meeting, one client event and one event that should be excluded. Use authorized test accounts and check each case with the calendar owner and an attendee. Document who can override the setting before a call starts. Include forwarded invitations or events that change organizers if these are common in your team."],
@@ -122,7 +121,7 @@ const reviews: SoftwareReview[] = [
     title: "Buttondown review for an independent paid newsletter",
     summary: "Evaluate Buttondown for a paid newsletter on an existing site. Check Stripe setup, archive visibility and export needs before moving readers.",
     audience: "For independent publishers who already manage a website or want an email-first workflow.",
-    cover: hostingCoverPhotos["editorial-publishing"], tags: ["Buttondown", "Paid newsletters", "Stripe", "Email archives"],
+    tags: ["Buttondown", "Paid newsletters", "Stripe", "Email archives"],
     sections: [
       ["When should a publisher choose Buttondown?", "Evaluate Buttondown when email is the primary product and your site can stay where it is. Its paid subscriptions and web archives can support a public and paid issue workflow. If you also need the publisher platform to operate the site and gate multiple content types, compare a fuller membership system such as Ghost before splitting that work across tools."],
       ["Map the reader’s path from signup to renewal", "Draft one public issue and one paid issue on a controlled list. Start from the signup page you expect readers to use, then follow the upgrade, confirmation and archive links. Buttondown documents paid subscriptions using Stripe and visibility settings for archived issues. Verify what a free reader sees on the archive and what a paid reader can see when signed out. Record who handles billing support when a subscriber’s access and payment status diverge."],
@@ -141,7 +140,7 @@ const reviews: SoftwareReview[] = [
     title: "Fluent Forms review for WordPress lead routing",
     summary: "Evaluate Fluent Forms for routing WordPress leads. Rehearse conditional emails, fallback recipients and delivery failures on a staging site.",
     audience: "For a site owner or agency assigning incoming WordPress inquiries to different teams.",
-    cover: hostingCoverPhotos["wordpress-store"], tags: ["Fluent Forms", "WordPress", "Lead routing", "Conditional email"],
+    tags: ["Fluent Forms", "WordPress", "Lead routing", "Conditional email"],
     sections: [
       ["Is Fluent Forms a fit for department routing?", "Evaluate Fluent Forms when one form has to send inquiries to different departments according to submitted fields. Its conditional email routing documentation gives you a starting point for such a workflow. Prioritize the support needed for the fallback case and confirm that an operator can identify and recover a submission when delivery fails. Start on staging with dedicated inboxes."],
       ["Build a routing table before configuring the form", "Write down a normal request for each department and show the recipient, any acknowledgment to the sender and what may be included in the message. Include unmatched and overlapping rules. Then configure the form against that table. Change one answer on a nearly identical test request and check the result. If routing depends on a label that editors often change, document its operational impact next to the form settings."],
@@ -181,7 +180,7 @@ export const SOFTWARE_REVIEWS: DetailedArticle[] = reviews.map(review => {
     },
     featured: review.toolSlug === "coderabbit",
     coverAccent: "#C6FF3D",
-    coverImage: review.cover,
+    coverImage: guideCover(review.slug),
     tags: review.tags,
     tableOfContents: sections.map(section => ({ id: section.id, title: section.heading })),
     sections: [...sections.slice(0, -1), {

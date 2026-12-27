@@ -1,6 +1,6 @@
 import { EDITOR_ARTICLE_AUTHOR } from "./authors";
 import { SOFTWARE_REVIEWS } from "./software-reviews";
-import { comparisonHeroPhoto, hostingCoverPhotos, type ResearchPhoto } from "./research-photography";
+import { guideCover } from "./guide-photography";
 import type { DetailedArticle } from "./articles-data";
 import { SAVINGS_BUYING_GUIDES } from "./savings-buying-guides";
 import { getArticleWorkbook } from "./article-workbooks";
@@ -128,23 +128,6 @@ const relatedSoftwareReviews: Partial<Record<string, string>> = {
   "ghost-self-hosted-vs-managed-publishing": "buttondown-review-paid-newsletter",
 };
 
-const editorialCoverPhotos: Partial<Record<string, ResearchPhoto>> = {
-  "build-a-saas-budget-before-buying": hostingCoverPhotos["hosting-costs"],
-  "compare-saas-pricing-limits": comparisonHeroPhoto,
-  "saas-coupon-renewal-price-checklist": hostingCoverPhotos["hosting-costs"],
-  "evaluate-ai-software-free-trials": hostingCoverPhotos["application-deployment"],
-  "compare-saas-team-seat-costs": hostingCoverPhotos["hosting-costs"],
-  "lifetime-software-deal-checklist": hostingCoverPhotos["hosting-reliability"],
-  "compare-saas-deal-membership-fees": hostingCoverPhotos["hosting-costs"],
-  "verify-software-privacy-claims": hostingCoverPhotos["hosting-reliability"],
-  "find-and-use-saas-coupon-codes": hostingCoverPhotos["hosting-costs"],
-  "startup-software-credits-and-renewal-costs": hostingCoverPhotos["hosting-costs"],
-  "student-software-discounts-after-graduation": hostingCoverPhotos["editorial-publishing"],
-  "hostinger-hosting-review": hostingCoverPhotos["vps-comparison"],
-  "cloudflare-pages-review": hostingCoverPhotos["hosting-network"],
-  "digitalocean-app-platform-review": hostingCoverPhotos["application-deployment"],
-};
-
 const highLevelVoiceGuide: DetailedArticle = {
   "id": "art-gohighlevel-voice-ai-receptionist-test",
   "slug": "gohighlevel-voice-ai-receptionist-test",
@@ -157,10 +140,6 @@ const highLevelVoiceGuide: DetailedArticle = {
   "updatedAt": "2026-11-26",
   "author": EDITOR_ARTICLE_AUTHOR,
   "coverAccent": "#C6FF3D",
-  "coverImage": {
-    "src": "/images/hosting/publisher-workflow.webp",
-    "alt": "Conceptual illustration of a documented workflow"
-  },
   "tags": [
     "GoHighLevel",
     "Voice AI",
@@ -335,7 +314,7 @@ export const EDITORIAL_ARTICLES: DetailedArticle[] = [highLevelVoiceGuide, ...gu
     ...article,
     // Every guide is published under its named editor (see lib/data/authors.ts).
     author: EDITOR_ARTICLE_AUTHOR,
-    coverImage: article.coverImage || editorialCoverPhotos[article.slug],
+    coverImage: guideCover(article.slug),
     relatedArticlesSlugs: [...new Set([relatedFlagshipGuides[article.slug], relatedReview, ...article.relatedArticlesSlugs].filter((slug): slug is string => Boolean(slug)))],
     sections,
     updatedAt: workbook.length && article.updatedAt < "2026-11-05" ? "2026-11-05" : article.updatedAt,

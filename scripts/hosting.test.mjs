@@ -34,3 +34,12 @@ test('hosting reading journeys resolve to published profiles, related articles a
  }
  assert.ok(!readFileSync('app/layout.tsx', 'utf8').includes('google-adsense-account'));
 });
+test('every guide has its own cover picture', () => {
+ const { DETAILED_ARTICLES } = loadCatalogModule('lib/data/articles-data.ts');
+ const { GUIDE_COVERS } = loadCatalogModule('lib/data/guide-photography.ts');
+ const covers = DETAILED_ARTICLES.map(article => article.coverImage);
+ assert.equal(new Set(covers.map(cover => cover.src)).size, covers.length, 'no picture file is shared');
+ assert.equal(new Set(covers.map(cover => cover.credit.sourceUrl)).size, covers.length, 'no picture is reused under another name');
+ for (const cover of covers) for (const src of [cover.src, cover.photo]) assert.ok(existsSync(`public${src}`), src);
+ assert.deepEqual(Object.keys(GUIDE_COVERS).sort(), DETAILED_ARTICLES.map(article => article.slug).sort(), 'no unused covers');
+});

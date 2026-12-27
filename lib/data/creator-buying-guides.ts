@@ -1,4 +1,4 @@
-import { guideCovers } from "@/lib/data/guide-photography";
+import { guideCover } from "@/lib/data/guide-photography";
 import type { DetailedArticle } from "./articles-data";
 
 const taplioPricing = { title: "Taplio pricing and feature comparison", url: "https://taplio.com/pricing" };
@@ -29,7 +29,7 @@ const guides: CreatorGuide[] = [
     brandSlugs: ["taplio"],
     featured: true,
     coverAccent: "#C6FF3D",
-    coverImage: guideCovers["taplio-pricing"],
+    coverImage: guideCover("taplio-pricing-starter-vs-growth-vs-pro"),
     sections: [
       {
         id: "which-taplio-plan",
@@ -97,7 +97,7 @@ const guides: CreatorGuide[] = [
     tags: ["Taplio", "AuthoredUp", "LinkedIn publishing"],
     brandSlugs: ["taplio", "authoredup"],
     coverAccent: "#82c7ff",
-    coverImage: guideCovers["taplio-vs-authoredup"],
+    coverImage: guideCover("taplio-vs-authoredup"),
     sections: [
       {
         id: "quick-pick",
@@ -166,7 +166,7 @@ const guides: CreatorGuide[] = [
     brandSlugs: ["beehiiv", "convertkit"],
     featured: true,
     coverAccent: "#b3a2ff",
-    coverImage: guideCovers["beehiiv-vs-kit"],
+    coverImage: guideCover("beehiiv-vs-kit-newsletter"),
     sections: [
       {
         id: "quick-pick",
@@ -240,7 +240,7 @@ const guides: CreatorGuide[] = [
     publishedAt: "2026-11-22",
     featured: true,
     coverAccent: "#c6ff3d",
-    coverImage: guideCovers["systeme-io-free-plan-limits"],
+    coverImage: guideCover("systeme-io-free-plan-limits"),
     sections: [
       {
         id: "free-plan-answer",
@@ -320,7 +320,7 @@ const guides: CreatorGuide[] = [
     publishedAt: "2026-11-22",
     featured: true,
     coverAccent: "#9ec8ff",
-    coverImage: guideCovers["streamyard-vs-riverside"],
+    coverImage: guideCover("streamyard-vs-riverside-video-podcast"),
     sections: [
       {
         id: "choose-by-deliverable",
