@@ -2555,5 +2555,1359 @@
       "first purchase only"
     ],
     "terms": "For any plan for the first year, on a first purchase only. The code names 2026, so it may be replaced. SaaSFolio has not tested the code at checkout."
+  },
+  {
+    "slug": "popup-maker-intro40-code",
+    "toolSlug": "popup-maker",
+    "title": "Popup Maker: 40% off code",
+    "dealType": "coupon",
+    "code": "INTRO40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wppopupmaker.com/pricing/",
+    "destinationUrl": "https://wppopupmaker.com/pricing/",
+    "evidence": [
+      "40% off your first year"
+    ],
+    "terms": "Used in Popup Maker's own purchase link. We tested it in a guest cart on Pro, one site, annual, where it saved $39.60. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=INTRO40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Pro, one site, annual",
+      "before": "$99.00",
+      "after": "$59.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "pixelyoursite-20foryou-code",
+    "toolSlug": "pixelyoursite",
+    "title": "PixelYourSite: $20 off code",
+    "dealType": "coupon",
+    "code": "20FORYOU",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.pixelyoursite.com/plugins/pixelyoursite-professional#pricing",
+    "destinationUrl": "https://www.pixelyoursite.com/plugins/pixelyoursite-professional",
+    "evidence": [
+      "14-day refund policy"
+    ],
+    "terms": "Used in PixelYourSite's own purchase link. We tested it in a guest cart on Pro, annual, where it saved $20 before tax. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=20FORYOU",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Pro, annual, before tax",
+      "before": "$249.00",
+      "after": "$229.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "nextgen-gallery-intro50-code",
+    "toolSlug": "nextgen-gallery",
+    "title": "NextGEN Gallery Starter: 50% off code",
+    "dealType": "coupon",
+    "code": "INTRO50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.imagely.com/pricing/",
+    "destinationUrl": "https://www.imagely.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $69.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=INTRO50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$139.00",
+      "after": "$69.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "nextgen-gallery-plus50off-code",
+    "toolSlug": "nextgen-gallery",
+    "title": "NextGEN Gallery Plus: 50% off code",
+    "dealType": "coupon",
+    "code": "PLUS50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.imagely.com/pricing/",
+    "destinationUrl": "https://www.imagely.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Plus, annual, where it saved $99.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=PLUS50OFF",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, annual",
+      "before": "$199.00",
+      "after": "$99.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "nextgen-gallery-pro50off-code",
+    "toolSlug": "nextgen-gallery",
+    "title": "NextGEN Gallery Pro: 50% off code",
+    "dealType": "coupon",
+    "code": "PRO50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.imagely.com/pricing/",
+    "destinationUrl": "https://www.imagely.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally $279.00"
+    ],
+    "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Pro, annual, where it saved $139.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=PRO50OFF",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Pro, annual",
+      "before": "$279.00",
+      "after": "$139.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "nextgen-gallery-ultra50off-code",
+    "toolSlug": "nextgen-gallery",
+    "title": "NextGEN Gallery Ultra: 50% off code",
+    "dealType": "coupon",
+    "code": "ULTRA50OFF",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.imagely.com/pricing/",
+    "destinationUrl": "https://www.imagely.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally $399.00"
+    ],
+    "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Ultra, annual, where it saved $199.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=ULTRA50OFF",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Ultra, annual",
+      "before": "$399.00",
+      "after": "$199.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "loginpress-welcome50-code",
+    "toolSlug": "loginpress",
+    "title": "LoginPress: 50% off code",
+    "dealType": "coupon",
+    "code": "WELCOME50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://loginpress.pro/loginpress-coupon-code/",
+    "destinationUrl": "https://loginpress.pro/loginpress-coupon-code/",
+    "evidence": [
+      "WELCOME50",
+      "50% off"
+    ],
+    "terms": "Published by LoginPress on its own site. We tested it in a guest cart on a $199 license, where it saved $99.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "a $199 license",
+      "before": "$199.00",
+      "after": "$99.50"
+    }
+  },
+  {
+    "slug": "pdf-embedder-save50-code",
+    "toolSlug": "pdf-embedder",
+    "title": "PDF Embedder: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wp-pdf.com/pdf-embedder-coupon-code/",
+    "destinationUrl": "https://wp-pdf.com/pricing/",
+    "evidence": [
+      "SAVE50",
+      "50% off any of our plans"
+    ],
+    "terms": "Published on PDF Embedder's official coupon page. We tested it in a guest cart on Elite, annual, where it saved $129.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Elite, annual",
+      "before": "$259.00",
+      "after": "$129.50"
+    }
+  },
+  {
+    "slug": "exactmetrics-intro50-code",
+    "toolSlug": "exactmetrics",
+    "title": "ExactMetrics: 50% off code",
+    "dealType": "coupon",
+    "code": "INTRO50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.exactmetrics.com/exactmetrics-coupon-code/",
+    "destinationUrl": "https://www.exactmetrics.com/pricing/",
+    "evidence": [
+      "INTRO50",
+      "50% off any of our plans"
+    ],
+    "terms": "Published on ExactMetrics's official coupon page. We tested it in a guest cart on Agency, 25 sites, annual, where it saved $399.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, 25 sites, annual",
+      "before": "$799.00",
+      "after": "$399.50"
+    }
+  },
+  {
+    "slug": "churchthemes-save20-code",
+    "toolSlug": "churchthemes",
+    "title": "ChurchThemes.com: 20% off code",
+    "dealType": "coupon",
+    "code": "SAVE20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://churchthemes.com/coupons/",
+    "destinationUrl": "https://churchthemes.com/pricing/",
+    "evidence": [
+      "SAVE20",
+      "20% discount"
+    ],
+    "terms": "Published by ChurchThemes.com on its own site. We tested it in a guest cart on Starter, annual, where it saved $25.80. Check the renewal price before you pay, because the saving covers this license term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$129.00",
+      "after": "$103.20"
+    }
+  },
+  {
+    "slug": "userfeedback-intro50-code",
+    "toolSlug": "userfeedback",
+    "title": "UserFeedback: 50% off code",
+    "dealType": "coupon",
+    "code": "INTRO50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://userfeedback.com/coupon-code/",
+    "destinationUrl": "https://userfeedback.com/coupon-code/",
+    "evidence": [
+      "INTRO50",
+      "50% off any of our plans"
+    ],
+    "terms": "Published by UserFeedback on its own site. We tested it in a guest cart on Elite, annual, where it saved $149.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Elite, annual",
+      "before": "$299.00",
+      "after": "$149.50"
+    }
+  },
+  {
+    "slug": "everest-forms-evf20off-code",
+    "toolSlug": "everest-forms",
+    "title": "Everest Forms Personal: $20 off code",
+    "dealType": "coupon",
+    "code": "EVF20OFF",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://everestforms.net/pricing/",
+    "destinationUrl": "https://everestforms.net/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Everest Forms's own purchase link. We tested it in a guest cart on Personal, annual, where it saved $20 before tax. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=EVF20OFF",
+    "linkHost": "wpeverest.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, annual, before tax",
+      "before": "$69.00",
+      "after": "$49.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "everest-forms-evf100off-code",
+    "toolSlug": "everest-forms",
+    "title": "Everest Forms Agency: $100 off code",
+    "dealType": "coupon",
+    "code": "EVF100OFF",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://everestforms.net/pricing/",
+    "destinationUrl": "https://everestforms.net/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Everest Forms's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $100 before tax. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=EVF100OFF",
+    "linkHost": "wpeverest.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual, before tax",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "everest-forms-evfplt100off-code",
+    "toolSlug": "everest-forms",
+    "title": "Everest Forms Personal: $100 off code",
+    "dealType": "coupon",
+    "code": "EVFPLT100OFF",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://everestforms.net/pricing/",
+    "destinationUrl": "https://everestforms.net/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Everest Forms's own purchase link. We tested it in a guest cart on Personal, lifetime, where it saved $100 before tax. The saving applies to this license and is paid once.",
+    "linkEvidence": "discount=EVFPLT100OFF",
+    "linkHost": "wpeverest.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, lifetime, before tax",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "everest-forms-evflt200off-code",
+    "toolSlug": "everest-forms",
+    "title": "Everest Forms Plus: $200 off code",
+    "dealType": "coupon",
+    "code": "EVFLT200OFF",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://everestforms.net/pricing/",
+    "destinationUrl": "https://everestforms.net/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Everest Forms's own purchase link. We tested it in a guest cart on Plus, lifetime, where it saved $200 before tax. The saving applies to this license and is paid once.",
+    "linkEvidence": "discount=EVFLT200OFF",
+    "linkHost": "wpeverest.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, lifetime, before tax",
+      "before": "$599.00",
+      "after": "$399.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "post-views-counter-first50-code",
+    "toolSlug": "post-views-counter",
+    "title": "Post Views Counter: 50% off code",
+    "dealType": "coupon",
+    "code": "FIRST50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://postviewscounter.com/pricing/",
+    "destinationUrl": "https://postviewscounter.com/pricing/",
+    "evidence": [
+      "50% off first year"
+    ],
+    "terms": "Used in Post Views Counter's own purchase link. We tested it in a guest cart on Plus, one site, annual, where it saved $29.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=FIRST50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, one site, annual",
+      "before": "$59.00",
+      "after": "$29.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-dashboard-10off-code",
+    "toolSlug": "ultimate-dashboard",
+    "title": "Ultimate Dashboard: 10% off code",
+    "dealType": "coupon",
+    "code": "10off",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimatedashboard.io/pricing/",
+    "destinationUrl": "https://ultimatedashboard.io/pricing/",
+    "evidence": [
+      "20% renewal discount"
+    ],
+    "terms": "Used in Ultimate Dashboard's own purchase link. We tested it in a guest cart on Unlimited sites, annual, where it saved $19.80. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=10off",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited sites, annual",
+      "before": "$198.00",
+      "after": "$178.20",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "woody-code-snippets-woodysave40-code",
+    "toolSlug": "woody-code-snippets",
+    "title": "Woody Code Snippets Personal: $40 off code",
+    "dealType": "coupon",
+    "code": "WOODYSAVE40",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://woodysnippet.com/",
+    "destinationUrl": "https://woodysnippet.com/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Woody Code Snippets's own purchase link. We tested it in a guest cart on Personal, annual, where it saved $40. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=WOODYSAVE40",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, annual",
+      "before": "$79.00",
+      "after": "$39.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "woody-code-snippets-woodysave60-code",
+    "toolSlug": "woody-code-snippets",
+    "title": "Woody Code Snippets Business: $60 off code",
+    "dealType": "coupon",
+    "code": "WOODYSAVE60",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://woodysnippet.com/",
+    "destinationUrl": "https://woodysnippet.com/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Woody Code Snippets's own purchase link. We tested it in a guest cart on Business, annual, where it saved $60. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=WOODYSAVE60",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business, annual",
+      "before": "$119.00",
+      "after": "$59.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "woody-code-snippets-woodysave100-code",
+    "toolSlug": "woody-code-snippets",
+    "title": "Woody Code Snippets Agency: $100 off code",
+    "dealType": "coupon",
+    "code": "WOODYSAVE100",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://woodysnippet.com/",
+    "destinationUrl": "https://woodysnippet.com/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in Woody Code Snippets's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $100. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=WOODYSAVE100",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$199.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "simply-schedule-appointments-plus1fy-code",
+    "toolSlug": "simply-schedule-appointments",
+    "title": "Simply Schedule Appointments Plus: $30 off code",
+    "dealType": "coupon",
+    "code": "plus1fy",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://simplyscheduleappointments.com/",
+    "destinationUrl": "https://simplyscheduleappointments.com/pricing/",
+    "evidence": [
+      "$30 savings"
+    ],
+    "terms": "Used in Simply Schedule Appointments's own purchase link. We tested it in a guest cart on Plus, annual, where it saved $30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=plus1fy",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, annual",
+      "before": "$129.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "simply-schedule-appointments-pro1fy-code",
+    "toolSlug": "simply-schedule-appointments",
+    "title": "Simply Schedule Appointments Professional: $50 off code",
+    "dealType": "coupon",
+    "code": "pro1fy",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://simplyscheduleappointments.com/",
+    "destinationUrl": "https://simplyscheduleappointments.com/pricing/",
+    "evidence": [
+      "$50 savings"
+    ],
+    "terms": "Used in Simply Schedule Appointments's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=pro1fy",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Professional, annual",
+      "before": "$249.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "simply-schedule-appointments-business1fy-code",
+    "toolSlug": "simply-schedule-appointments",
+    "title": "Simply Schedule Appointments Business: $100 off code",
+    "dealType": "coupon",
+    "code": "business1fy",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://simplyscheduleappointments.com/",
+    "destinationUrl": "https://simplyscheduleappointments.com/pricing/",
+    "evidence": [
+      "$100 savings"
+    ],
+    "terms": "Used in Simply Schedule Appointments's own purchase link. We tested it in a guest cart on Business, annual, where it saved $100. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=business1fy",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business, annual",
+      "before": "$499.00",
+      "after": "$399.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-popups-50-off-welcome-code",
+    "toolSlug": "wp-popups",
+    "title": "WP Popups: 50% off code",
+    "dealType": "coupon",
+    "code": "50-OFF-WELCOME",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wppopups.com/pricing/",
+    "destinationUrl": "https://wppopups.com/pricing/",
+    "evidence": [
+      "Special introductory pricing",
+      "normally $599"
+    ],
+    "terms": "Used in WP Popups's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $299.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=50-OFF-WELCOME",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$599.00",
+      "after": "$299.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "media-library-organizer-mlosave30usd-code",
+    "toolSlug": "media-library-organizer",
+    "title": "Media Library Organizer Single Site: $30 off code",
+    "dealType": "coupon",
+    "code": "MLOSAVE30USD",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpmedialibrary.com/",
+    "destinationUrl": "https://wpmedialibrary.com/",
+    "evidence": [
+      "You save $30"
+    ],
+    "terms": "Used in Media Library Organizer's own purchase link. We tested it in a guest cart on Single Site, annual, where it saved $30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=MLOSAVE30USD",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, annual",
+      "before": "$79.00",
+      "after": "$49.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "media-library-organizer-mlosave30eur-code",
+    "toolSlug": "media-library-organizer",
+    "title": "Media Library Organizer Single Site: €30 off code",
+    "dealType": "coupon",
+    "code": "MLOSAVE30EUR",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpmedialibrary.com/",
+    "destinationUrl": "https://wpmedialibrary.com/",
+    "evidence": [
+      "You save € 30"
+    ],
+    "terms": "Used in Media Library Organizer's own purchase link. We tested it in a guest cart on Single Site, annual, where it saved €30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=MLOSAVE30EUR",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, annual",
+      "before": "€79.00",
+      "after": "€49.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-form-save25-code",
+    "toolSlug": "bit-form",
+    "title": "Bit Form Starter: 25% off code",
+    "dealType": "coupon",
+    "code": "save25",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-form.com/",
+    "destinationUrl": "https://bit-form.com/pricing",
+    "evidence": [
+      "25% OFF Starter (Lifetime)"
+    ],
+    "terms": "Used in Bit Form's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved $33. The saving applies to this license and is paid once.",
+    "linkEvidence": "coupon=save25",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, lifetime",
+      "before": "$132.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-form-newcombo-code",
+    "toolSlug": "bit-form",
+    "title": "Bit Form Bit Apps Bundle: 66% off code",
+    "dealType": "coupon",
+    "code": "newcombo",
+    "discountPercentage": 66,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-form.com/",
+    "destinationUrl": "https://bit-form.com/pricing",
+    "evidence": [
+      "Lifetime Deal Bundle"
+    ],
+    "terms": "Used in Bit Form's own purchase link. We tested it in a guest cart on Bit Apps Bundle, lifetime, where it saved $2,477. The saving applies to this license and is paid once.",
+    "linkEvidence": "coupon=newcombo",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Bit Apps Bundle, lifetime",
+      "before": "$3,726.00",
+      "after": "$1,249.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "gamipress-save50-code",
+    "toolSlug": "gamipress",
+    "title": "GamiPress: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://gamipress.com/",
+    "destinationUrl": "https://gamipress.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in GamiPress's own purchase link. We tested it in a guest cart on Personal pass, annual, where it saved $99.50 before tax. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=SAVE50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal pass, annual, before tax",
+      "before": "$199.00",
+      "after": "$99.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "automatorwp-save40-code",
+    "toolSlug": "automatorwp",
+    "title": "AutomatorWP: 40% off code",
+    "dealType": "coupon",
+    "code": "SAVE40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://automatorwp.com/",
+    "destinationUrl": "https://automatorwp.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in AutomatorWP's own purchase link. We tested it in a guest cart on Personal pass, annual, where it saved $59.60. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=SAVE40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal pass, annual",
+      "before": "$149.00",
+      "after": "$89.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "social-snap-get30-code",
+    "toolSlug": "social-snap",
+    "title": "Social Snap: 30% off code",
+    "dealType": "coupon",
+    "code": "GET30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://socialsnap.com/",
+    "destinationUrl": "https://socialsnap.com/pricing/",
+    "evidence": [
+      "30% off",
+      "30-day money-back guarantee"
+    ],
+    "terms": "Used in Social Snap's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $89.70. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=GET30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$299.00",
+      "after": "$209.30"
+    }
+  },
+  {
+    "slug": "wpchat-50percent-code",
+    "toolSlug": "wpchat",
+    "title": "WPChat: 50% off code",
+    "dealType": "coupon",
+    "code": "50PERCENT",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchat.com/pricing/",
+    "destinationUrl": "https://wpchat.com/pricing/",
+    "evidence": [
+      "Normally $398",
+      "50% Off"
+    ],
+    "terms": "Used in WPChat's own purchase link. We tested it in a guest cart on Elite, annual, where it saved $199. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=50PERCENT",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Elite, annual",
+      "before": "$398.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-full-pay-wpfpwelcome50-code",
+    "toolSlug": "wp-full-pay",
+    "title": "WP Full Pay: 50% off code",
+    "dealType": "coupon",
+    "code": "WPFPWELCOME50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://paymentsplugin.com/pricing/",
+    "destinationUrl": "https://paymentsplugin.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in WP Full Pay's own purchase link. We tested it in a guest cart on Basic, annual, where it saved €79.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=WPFPWELCOME50",
+    "linkHost": "themeisle.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Basic, annual",
+      "before": "€159.00",
+      "after": "€79.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-adminify-reset50-code",
+    "toolSlug": "wp-adminify",
+    "title": "WP Adminify: 50% off code",
+    "dealType": "coupon",
+    "code": "RESET50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpadminify.com/",
+    "destinationUrl": "https://wpadminify.com/pricing",
+    "evidence": [
+      "RESET50",
+      "applied at checkout"
+    ],
+    "terms": "Published by WP Adminify on its own site. We tested it in a guest cart on Lifetime Bundle, where it saved $799. The saving applies to this license and is paid once.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Lifetime Bundle",
+      "before": "$1,598.00",
+      "after": "$799.00"
+    }
+  },
+  {
+    "slug": "firebox-nvstr-code",
+    "toolSlug": "firebox",
+    "title": "FireBox: 15% off code",
+    "dealType": "coupon",
+    "code": "NVSTR",
+    "discountPercentage": 15,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.fireplugins.com/pricing/",
+    "destinationUrl": "https://www.fireplugins.com/pricing/",
+    "evidence": [
+      "15% OFF",
+      "Pay yearly"
+    ],
+    "terms": "Used in FireBox's own purchase link. We tested it in a guest cart on Basic, annual, where it saved €8.85. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=NVSTR",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Basic, annual",
+      "before": "€59.00",
+      "after": "€50.15",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "upsellwp-save30-code",
+    "toolSlug": "upsellwp",
+    "title": "UpsellWP Single site: 30% off code",
+    "dealType": "coupon",
+    "code": "save30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://upsellwp.com/pricing/",
+    "destinationUrl": "https://upsellwp.com/pricing/",
+    "evidence": [
+      "1 Year (30% OFF)"
+    ],
+    "terms": "Used in UpsellWP's own purchase link. We tested it in a guest cart on Single site, 1 year, where it saved $22.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=save30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, 1 year",
+      "before": "$75.00",
+      "after": "$52.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "upsellwp-save40-code",
+    "toolSlug": "upsellwp",
+    "title": "UpsellWP Single site: 40% off code",
+    "dealType": "coupon",
+    "code": "save40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://upsellwp.com/pricing/",
+    "destinationUrl": "https://upsellwp.com/pricing/",
+    "evidence": [
+      "3 Years (40% OFF)"
+    ],
+    "terms": "Used in UpsellWP's own purchase link. We tested it in a guest cart on Single site, 3 years, where it saved $90. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=save40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, 3 years",
+      "before": "$225.00",
+      "after": "$135.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "upsellwp-save50-code",
+    "toolSlug": "upsellwp",
+    "title": "UpsellWP Single site: 50% off code",
+    "dealType": "coupon",
+    "code": "save50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://upsellwp.com/pricing/",
+    "destinationUrl": "https://upsellwp.com/pricing/",
+    "evidence": [
+      "5 Years (50% OFF)"
+    ],
+    "terms": "Used in UpsellWP's own purchase link. We tested it in a guest cart on Single site, 5 years, where it saved $187.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=save50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, 5 years",
+      "before": "$375.00",
+      "after": "$187.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wployalty-save30-code",
+    "toolSlug": "wployalty",
+    "title": "WPLoyalty Starter: 30% off code",
+    "dealType": "coupon",
+    "code": "SAVE30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wployalty.net/pricing/",
+    "destinationUrl": "https://wployalty.net/pricing/",
+    "evidence": [
+      "1 Year (30% OFF)"
+    ],
+    "terms": "Used in WPLoyalty's own purchase link. We tested it in a guest cart on Starter, 1 year, where it saved $31.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=SAVE30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, 1 year",
+      "before": "$105.00",
+      "after": "$73.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wployalty-save40-code",
+    "toolSlug": "wployalty",
+    "title": "WPLoyalty Starter: 40% off code",
+    "dealType": "coupon",
+    "code": "SAVE40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wployalty.net/pricing/",
+    "destinationUrl": "https://wployalty.net/pricing/",
+    "evidence": [
+      "3 Years (40% OFF)"
+    ],
+    "terms": "Used in WPLoyalty's own purchase link. We tested it in a guest cart on Starter, 3 years, where it saved $126. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=SAVE40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, 3 years",
+      "before": "$315.00",
+      "after": "$189.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wployalty-save50-code",
+    "toolSlug": "wployalty",
+    "title": "WPLoyalty Starter: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wployalty.net/pricing/",
+    "destinationUrl": "https://wployalty.net/pricing/",
+    "evidence": [
+      "5 Years (50% OFF)"
+    ],
+    "terms": "Used in WPLoyalty's own purchase link. We tested it in a guest cart on Starter, 5 years, where it saved $262.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=SAVE50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, 5 years",
+      "before": "$525.00",
+      "after": "$262.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "herothemes-intro50-code",
+    "toolSlug": "herothemes",
+    "title": "HeroThemes: 50% off code",
+    "dealType": "coupon",
+    "code": "INTRO50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://herothemes.com/pricing/",
+    "destinationUrl": "https://herothemes.com/pricing/",
+    "evidence": [
+      "Special introductory pricing"
+    ],
+    "terms": "Used in HeroThemes's own purchase link. We tested it in a guest cart on a $169 license, where it saved $84.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=INTRO50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "a $169 license",
+      "before": "$169.00",
+      "after": "$84.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "booking-activities-initial30-code",
+    "toolSlug": "booking-activities",
+    "title": "Booking Activities Essentials Pass: €30 off code",
+    "dealType": "coupon",
+    "code": "INITIAL30",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://booking-activities.fr/en/pricing/",
+    "destinationUrl": "https://booking-activities.fr/en/pricing/",
+    "evidence": [
+      "the first year and then 129"
+    ],
+    "terms": "Used in Booking Activities's own purchase link. We tested it in a guest cart on Essentials Pass, annual, where it saved €30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=INITIAL30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essentials Pass, annual",
+      "before": "€129.00",
+      "after": "€99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "booking-activities-initial60-code",
+    "toolSlug": "booking-activities",
+    "title": "Booking Activities Advanced Pass: €60 off code",
+    "dealType": "coupon",
+    "code": "INITIAL60",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://booking-activities.fr/en/pricing/",
+    "destinationUrl": "https://booking-activities.fr/en/pricing/",
+    "evidence": [
+      "the first year and then 259"
+    ],
+    "terms": "Used in Booking Activities's own purchase link. We tested it in a guest cart on Advanced Pass, annual, where it saved €60. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=INITIAL60",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Advanced Pass, annual",
+      "before": "€259.00",
+      "after": "€199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "geo-my-wp-epsave20-code",
+    "toolSlug": "geo-my-wp",
+    "title": "GEO my WP Essentials: $20 off code",
+    "dealType": "coupon",
+    "code": "EPSAVE20",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://geomywp.com/pricing/",
+    "destinationUrl": "https://geomywp.com/pricing/",
+    "evidence": [
+      "for the first year"
+    ],
+    "terms": "Used in GEO my WP's own purchase link. We tested it in a guest cart on Essentials, annual, where it saved $20. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=EPSAVE20",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essentials, annual",
+      "before": "$69.00",
+      "after": "$49.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "geo-my-wp-acsave30-code",
+    "toolSlug": "geo-my-wp",
+    "title": "GEO my WP All Access: $30 off code",
+    "dealType": "coupon",
+    "code": "ACSAVE30",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://geomywp.com/pricing/",
+    "destinationUrl": "https://geomywp.com/pricing/",
+    "evidence": [
+      "for the first year"
+    ],
+    "terms": "Used in GEO my WP's own purchase link. We tested it in a guest cart on All Access, one site, annual, where it saved $30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=ACSAVE30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "All Access, one site, annual",
+      "before": "$99.00",
+      "after": "$69.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "geo-my-wp-acsave50-code",
+    "toolSlug": "geo-my-wp",
+    "title": "GEO my WP All Access: $50 off code",
+    "dealType": "coupon",
+    "code": "ACSAVE50",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://geomywp.com/pricing/",
+    "destinationUrl": "https://geomywp.com/pricing/",
+    "evidence": [
+      "for the first year"
+    ],
+    "terms": "Used in GEO my WP's own purchase link. We tested it in a guest cart on All Access, larger license, annual, where it saved $50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=ACSAVE50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "All Access, larger license, annual",
+      "before": "$149.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "chathelp-26mega30-code",
+    "toolSlug": "chathelp",
+    "title": "ChatHelp Single site: 30% off code",
+    "dealType": "coupon",
+    "code": "26MEGA30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchathelp.com/",
+    "destinationUrl": "https://wpchathelp.com/",
+    "evidence": [
+      "Single Site"
+    ],
+    "terms": "Used in ChatHelp's own purchase link. We tested it in a guest cart on Single site, annual, where it saved $11.70. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=26MEGA30",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, annual",
+      "before": "$39.00",
+      "after": "$27.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "chathelp-26mega40-code",
+    "toolSlug": "chathelp",
+    "title": "ChatHelp Five sites: 40% off code",
+    "dealType": "coupon",
+    "code": "26MEGA40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchathelp.com/",
+    "destinationUrl": "https://wpchathelp.com/",
+    "evidence": [
+      "40% off",
+      "14-day money-back guarantee"
+    ],
+    "terms": "Used in ChatHelp's own purchase link. We tested it in a guest cart on Five sites, annual, where it saved $31.60. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=26MEGA40",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five sites, annual",
+      "before": "$79.00",
+      "after": "$47.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "chathelp-26mega50-code",
+    "toolSlug": "chathelp",
+    "title": "ChatHelp Unlimited sites: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchathelp.com/",
+    "destinationUrl": "https://wpchathelp.com/",
+    "evidence": [
+      "14-day money-back guarantee"
+    ],
+    "terms": "Used in ChatHelp's own purchase link. We tested it in a guest cart on Unlimited sites, annual, where it saved $69.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=26MEGA50",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited sites, annual",
+      "before": "$139.00",
+      "after": "$69.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "chathelp-26mega50lt-code",
+    "toolSlug": "chathelp",
+    "title": "ChatHelp Single site: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50LT",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchathelp.com/",
+    "destinationUrl": "https://wpchathelp.com/",
+    "evidence": [
+      "14-day money-back guarantee"
+    ],
+    "terms": "Used in ChatHelp's own purchase link. We tested it in a guest cart on Single site, lifetime, where it saved $59.50. The saving applies to this license and is paid once.",
+    "linkEvidence": "discount=26MEGA50LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, lifetime",
+      "before": "$119.00",
+      "after": "$59.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "chathelp-26mega60lt-code",
+    "toolSlug": "chathelp",
+    "title": "ChatHelp Five sites: 60% off code",
+    "dealType": "coupon",
+    "code": "26MEGA60LT",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpchathelp.com/",
+    "destinationUrl": "https://wpchathelp.com/",
+    "evidence": [
+      "14-day money-back guarantee"
+    ],
+    "terms": "Used in ChatHelp's own purchase link. We tested it in a guest cart on Five sites, lifetime, where it saved $119.40. The saving applies to this license and is paid once.",
+    "linkEvidence": "discount=26MEGA60LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five sites, lifetime",
+      "before": "$199.00",
+      "after": "$79.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "booktics-wpdeal30-code",
+    "toolSlug": "booktics",
+    "title": "Booktics Starter: 30% off code",
+    "dealType": "coupon",
+    "code": "wpdeal30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://arraytics.com/booktics/pricing/",
+    "destinationUrl": "https://arraytics.com/booktics/pricing/",
+    "evidence": [
+      "Save 30%"
+    ],
+    "terms": "Used in Booktics's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $23.70. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=wpdeal30",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$79.00",
+      "after": "$55.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "booktics-wpdeal50-code",
+    "toolSlug": "booktics",
+    "title": "Booktics Professional: 50% off code",
+    "dealType": "coupon",
+    "code": "wpdeal50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://arraytics.com/booktics/pricing/",
+    "destinationUrl": "https://arraytics.com/booktics/pricing/",
+    "evidence": [
+      "Save 50%"
+    ],
+    "terms": "Used in Booktics's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $109.50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "discount=wpdeal50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Professional, annual",
+      "before": "$219.00",
+      "after": "$109.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "hydra-booking-single-savings-code",
+    "toolSlug": "hydra-booking",
+    "title": "Hydra Booking Starter: $10 off code",
+    "dealType": "coupon",
+    "code": "single-savings",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://hydrabooking.com/",
+    "destinationUrl": "https://hydrabooking.com/pricing/",
+    "evidence": [
+      "30 Days Money Back Guarantee"
+    ],
+    "terms": "Used in Hydra Booking's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $10. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=single-savings",
+    "linkHost": "portal.themefic.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$39.00",
+      "after": "$29.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "hydra-booking-five-fiesta-code",
+    "toolSlug": "hydra-booking",
+    "title": "Hydra Booking Business: $30 off code",
+    "dealType": "coupon",
+    "code": "five-fiesta",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://hydrabooking.com/",
+    "destinationUrl": "https://hydrabooking.com/pricing/",
+    "evidence": [
+      "30 Days Money Back Guarantee"
+    ],
+    "terms": "Used in Hydra Booking's own purchase link. We tested it in a guest cart on Business, annual, where it saved $30. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=five-fiesta",
+    "linkHost": "portal.themefic.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business, annual",
+      "before": "$99.00",
+      "after": "$69.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "hydra-booking-ultimate-unlimited-code",
+    "toolSlug": "hydra-booking",
+    "title": "Hydra Booking Ultimate: $50 off code",
+    "dealType": "coupon",
+    "code": "ultimate-unlimited",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://hydrabooking.com/",
+    "destinationUrl": "https://hydrabooking.com/pricing/",
+    "evidence": [
+      "30 Days Money Back Guarantee"
+    ],
+    "terms": "Used in Hydra Booking's own purchase link. We tested it in a guest cart on Ultimate, annual, where it saved $50. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon_code=ultimate-unlimited",
+    "linkHost": "portal.themefic.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Ultimate, annual",
+      "before": "$149.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "kikote-25offspecial-code",
+    "toolSlug": "kikote",
+    "title": "Kikote: 25% off code",
+    "dealType": "coupon",
+    "code": "25OFFSPECIAL",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://lpacwp.com/",
+    "destinationUrl": "https://lpacwp.com/pricing/",
+    "evidence": [
+      "Kikote",
+      "Shipping"
+    ],
+    "terms": "Used in Kikote's own purchase link. We tested it in a guest cart on Single site, annual, where it saved $15. Check the renewal price before you pay, because the saving covers this license term only.",
+    "linkEvidence": "coupon=25OFFSPECIAL",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single site, annual",
+      "before": "$60.00",
+      "after": "$45.00"
+    }
   }
 ]

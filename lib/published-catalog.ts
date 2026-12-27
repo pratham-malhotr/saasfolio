@@ -50,10 +50,10 @@ export function getPublishedOffers(deals: SaaSDeal[] = getAllDeals()): SaaSDeal[
 
 export function getPublicSearchCatalog(): PublicSearchCatalog {
   return {
-    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref }) => ({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref })),
+    tools: getPublishedTools().map(({ id, slug, name, category, tagline, bestFor, logoLetter, profileHref }) => ({ id, slug, name, category, tagline, bestFor: bestFor === tagline ? "" : bestFor, logoLetter, profileHref })),
     // Search matches and shows titles, descriptions and codes. The long terms and the
     // recorded evidence stay on the pages, which keeps this download small.
-    offers: getPublishedOffers().map(offer => ({ ...offer, terms: "", evidence: undefined, sourceKey: undefined })),
-    articles: DETAILED_ARTICLES.map(({ id, slug, title, summary, category, readTime, author, tags, featured }) => ({ id, slug, title, summary, category, readTime, author, tags, featured })),
+    offers: getPublishedOffers().map(offer => ({ ...offer, terms: "", evidence: undefined, sourceKey: undefined, cartTest: undefined })),
+    articles: DETAILED_ARTICLES.map(({ id, slug, title, summary, category, readTime, author, tags, featured }) => ({ id, slug, title, summary, category, readTime, author: { ...author, bio: "" }, tags, featured })),
   };
 }

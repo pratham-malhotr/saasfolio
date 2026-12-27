@@ -71,6 +71,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "automatorwp": {
+    "src": "/brand-logos/automatorwp.webp",
+    "source": "https://automatorwp.com/wp-content/uploads/2020/03/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "aws": {
     "src": "/brand-logos/aws.webp",
     "source": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png",
@@ -107,11 +113,29 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "bit-form": {
+    "src": "/brand-logos/bit-form.webp",
+    "source": "https://bit-form.com/wp-content/uploads/2024/08/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "bitwarden": {
     "src": "/brand-logos/bitwarden.webp",
     "source": "https://bitwarden.com/icons/icon-512x512.png",
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
+  },
+  "booking-activities": {
+    "src": "/brand-logos/booking-activities.webp",
+    "source": "https://booking-activities.fr/wp-content/uploads/Logo_Booking_Activities_favicon_light_bg.png",
+    "sourceWidth": 150,
+    "fetchedAt": "2026-12-27"
+  },
+  "booktics": {
+    "src": "/brand-logos/booktics.webp",
+    "source": "https://arraytics.com/wp-content/uploads/2023/03/favicon-1.png",
+    "sourceWidth": 221,
+    "fetchedAt": "2026-12-27"
   },
   "box": {
     "src": "/brand-logos/box.webp",
@@ -161,11 +185,23 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "chathelp": {
+    "src": "/brand-logos/chathelp.webp",
+    "source": "https://wpchathelp.com/wp-content/uploads/2025/06/cropped-Chat_Help-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "checkly": {
     "src": "/brand-logos/checkly.webp",
     "source": "https://www.checklyhq.com/safari-pinned-tab.svg",
     "sourceWidth": 12153,
     "fetchedAt": "2026-11-27"
+  },
+  "churchthemes": {
+    "src": "/brand-logos/churchthemes.webp",
+    "source": "https://churchthemes.com/wp-content/uploads/2018/10/cropped-logo-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "clickup": {
     "src": "/brand-logos/clickup.webp",
@@ -293,6 +329,18 @@
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
   },
+  "everest-forms": {
+    "src": "/brand-logos/everest-forms.webp",
+    "source": "https://everestforms.net/wp-content/uploads/2023/08/cropped-Everest-Forms-Favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "exactmetrics": {
+    "src": "/brand-logos/exactmetrics.webp",
+    "source": "https://www.exactmetrics.com/wp-content/themes/exactmetricsv1/assets/img/mascot@2x.png",
+    "sourceWidth": 340,
+    "fetchedAt": "2026-12-27"
+  },
   "fabric": {
     "src": "/brand-logos/fabric.webp",
     "source": "https://framerusercontent.com/images/T7YRHwXka5lty9DPsHt6fbzEctc.png",
@@ -328,6 +376,12 @@
     "source": "https://static.figma.com/app/icon/2/favicon.svg",
     "sourceWidth": 267,
     "fetchedAt": "2026-11-27"
+  },
+  "firebox": {
+    "src": "/brand-logos/firebox.webp",
+    "source": "https://www.fireplugins.com/wp-content/uploads/2024/01/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "firecrawl": {
     "src": "/brand-logos/firecrawl.webp",
@@ -376,6 +430,18 @@
     "source": "https://framerusercontent.com/images/aXvo6HfUhqvR7oFjFL8b4AcyGfg.png",
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
+  },
+  "gamipress": {
+    "src": "/brand-logos/gamipress.webp",
+    "source": "https://gamipress.com/wp-content/uploads/2017/07/cropped-gamipress-512x512-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "geo-my-wp": {
+    "src": "/brand-logos/geo-my-wp.webp",
+    "source": "https://geomywp.com/wp-content/uploads/2026/12/geo-my-wp-site-icon-512-atlas-1-256x256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
   },
   "ghost": {
     "src": "/brand-logos/ghost.webp",
@@ -539,6 +605,12 @@
     "sourceWidth": 57,
     "fetchedAt": "2026-12-03"
   },
+  "kikote": {
+    "src": "/brand-logos/kikote.webp",
+    "source": "https://lpacwp.com/wp-content/uploads/2023/03/Kikote-Profile-V6-256-x-256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
+  },
   "kinsta": {
     "src": "/brand-logos/kinsta.webp",
     "source": "https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png",
@@ -563,6 +635,12 @@
     "sourceWidth": 417,
     "fetchedAt": "2026-11-27"
   },
+  "loginpress": {
+    "src": "/brand-logos/loginpress.webp",
+    "source": "https://loginpress.pro/wp-content/uploads/2025/11/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "loom": {
     "src": "/brand-logos/loom.webp",
     "source": "https://cdn.loom.com/assets/favicons-loom/safari-pinned-tab.svg",
@@ -586,6 +664,12 @@
     "source": "https://mainwp.com/wp-content/uploads/2025/10/cropped-favicon-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
+  },
+  "media-library-organizer": {
+    "src": "/brand-logos/media-library-organizer.webp",
+    "source": "https://wpmedialibrary.com/wp-content/uploads/2025/10/cropped-media-library-organizer-logo-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "meetgeek": {
     "src": "/brand-logos/meetgeek.webp",
@@ -658,6 +742,12 @@
     "source": "https://docs.netlify.com/favicon/v2/favicon.svg",
     "sourceWidth": 133,
     "fetchedAt": "2026-11-27"
+  },
+  "nextgen-gallery": {
+    "src": "/brand-logos/nextgen-gallery.webp",
+    "source": "https://www.imagely.com/wp-content/uploads/2019/04/cropped-imagely-logo-icon-2019-300x300.png",
+    "sourceWidth": 300,
+    "fetchedAt": "2026-12-27"
   },
   "nifty": {
     "src": "/brand-logos/nifty.webp",
@@ -737,6 +827,12 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "pdf-embedder": {
+    "src": "/brand-logos/pdf-embedder.webp",
+    "source": "https://wp-pdf.com/wp-content/uploads/2024/11/wp-pdf-favicon-200x200.png",
+    "sourceWidth": 200,
+    "fetchedAt": "2026-12-27"
+  },
   "photoroom": {
     "src": "/brand-logos/photoroom.webp",
     "source": "https://www.photoroom.com/favicons/safari-pinned-tab.svg",
@@ -748,6 +844,12 @@
     "source": "https://www.pixelcut.ai/logo512.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
+  },
+  "pixelyoursite": {
+    "src": "/brand-logos/pixelyoursite.webp",
+    "source": "https://www.pixelyoursite.com/wp-content/uploads/2018/08/cropped-cropped-logo-square-big-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "pixpa": {
     "src": "/brand-logos/pixpa.webp",
@@ -772,6 +874,18 @@
     "source": "https://pocketbase.io/images/favicon/safari-pinned-tab.svg",
     "sourceWidth": 12153,
     "fetchedAt": "2026-11-27"
+  },
+  "popup-maker": {
+    "src": "/brand-logos/popup-maker.webp",
+    "source": "https://wppopupmaker.com/favicon.svg",
+    "sourceWidth": 746,
+    "fetchedAt": "2026-12-27"
+  },
+  "post-views-counter": {
+    "src": "/brand-logos/post-views-counter.webp",
+    "source": "https://postviewscounter.com/wp-content/uploads/2022/10/cropped-Logo_color_favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "posthog": {
     "src": "/brand-logos/posthog.webp",
@@ -911,6 +1025,12 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-12-26"
   },
+  "simply-schedule-appointments": {
+    "src": "/brand-logos/simply-schedule-appointments.webp",
+    "source": "https://simplyscheduleappointments.com/wp-content/uploads/2017/03/cropped-favicon-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "sketch": {
     "src": "/brand-logos/sketch.webp",
     "source": "https://www.sketch.com/images/metadata/icon-16.svg",
@@ -952,6 +1072,12 @@
     "source": "https://snov.io/images/favicon/android-icon-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "social-snap": {
+    "src": "/brand-logos/social-snap.webp",
+    "source": "https://socialsnap.com/wp-content/uploads/2026/12/social-snap-dark-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "soliloquy": {
     "src": "/brand-logos/soliloquy.webp",
@@ -1091,11 +1217,29 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
   },
+  "ultimate-dashboard": {
+    "src": "/brand-logos/ultimate-dashboard.webp",
+    "source": "https://ultimatedashboard.io/wp-content/uploads/favicon.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
+  },
   "umami": {
     "src": "/brand-logos/umami.webp",
     "source": "https://umami.is/safari-pinned-tab.svg",
     "sourceWidth": 12153,
     "fetchedAt": "2026-11-27"
+  },
+  "upsellwp": {
+    "src": "/brand-logos/upsellwp.webp",
+    "source": "https://upsellwp.com/wp-content/uploads/2023/12/Favicon-Dark.png",
+    "sourceWidth": 230,
+    "fetchedAt": "2026-12-27"
+  },
+  "userfeedback": {
+    "src": "/brand-logos/userfeedback.webp",
+    "source": "https://userfeedback.com/wp-content/uploads/2025/01/cropped-512-512-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "vercel": {
     "src": "/brand-logos/vercel.webp",
@@ -1121,17 +1265,41 @@
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
   },
+  "woody-code-snippets": {
+    "src": "/brand-logos/woody-code-snippets.webp",
+    "source": "https://woodysnippet.com/wp-content/uploads/2026/01/woody-favicon.png",
+    "sourceWidth": 144,
+    "fetchedAt": "2026-12-27"
+  },
+  "wp-adminify": {
+    "src": "/brand-logos/wp-adminify.webp",
+    "source": "https://wpadminify.com/favicon.ico",
+    "sourceWidth": 64,
+    "fetchedAt": "2026-12-27"
+  },
   "wp-all-import": {
     "src": "/brand-logos/wp-all-import.webp",
     "source": "https://www.wpallimport.com/wp-content/uploads/2020/02/cropped-favicon-1-192x192.webp",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "wp-full-pay": {
+    "src": "/brand-logos/wp-full-pay.webp",
+    "source": "https://paymentsplugin.com/wp-content/uploads/2024/01/cropped-android-chrome-256x256-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "wp-mail-smtp": {
     "src": "/brand-logos/wp-mail-smtp.webp",
     "source": "https://wpmailsmtp.com/wp-content/uploads/2019/05/cropped-favicon-smtp-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "wp-popups": {
+    "src": "/brand-logos/wp-popups.webp",
+    "source": "https://wppopups.com/wp-content/uploads/2019/09/wppopups-logo-150.png",
+    "sourceWidth": 151,
+    "fetchedAt": "2026-12-27"
   },
   "wp-rocket": {
     "src": "/brand-logos/wp-rocket.webp",
@@ -1145,6 +1313,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "wpchat": {
+    "src": "/brand-logos/wpchat.webp",
+    "source": "https://wpchat.com/wp-content/uploads/2025/10/cropped-wpchat-small-logo-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "wpcode": {
     "src": "/brand-logos/wpcode.webp",
     "source": "https://wpcode.com/wp-content/uploads/2022/06/favicon.png",
@@ -1156,6 +1330,12 @@
     "source": "https://wpforms.com/wp-content/uploads/2016/02/cropped-sullie-favicon-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "wployalty": {
+    "src": "/brand-logos/wployalty.webp",
+    "source": "https://wployalty.net/wp-content/uploads/2022/01/wployalty-icon.png",
+    "sourceWidth": 216,
+    "fetchedAt": "2026-12-27"
   },
   "wpx-hosting": {
     "src": "/brand-logos/wpx-hosting.webp",
