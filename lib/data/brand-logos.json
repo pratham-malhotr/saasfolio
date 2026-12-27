@@ -11,6 +11,12 @@
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
   },
+  "adtribes": {
+    "src": "/brand-logos/adtribes.webp",
+    "source": "https://adtribes.io/wp-content/uploads/favicon-1-270x270.png",
+    "sourceWidth": 270,
+    "fetchedAt": "2026-12-27"
+  },
   "affine": {
     "src": "/brand-logos/affine.webp",
     "source": "https://affine.pro/favicon-96.png",
@@ -41,6 +47,12 @@
     "sourceWidth": 146,
     "fetchedAt": "2026-11-27"
   },
+  "alertondown": {
+    "src": "/brand-logos/alertondown.webp",
+    "source": "https://alertondown.com/icon.svg",
+    "sourceWidth": 2133,
+    "fetchedAt": "2026-12-27"
+  },
   "amplitude": {
     "src": "/brand-logos/amplitude.webp",
     "source": "https://amplitude.com/nextjs-public/favicon/android-chrome-512x512.png",
@@ -53,17 +65,35 @@
     "sourceWidth": 163,
     "fetchedAt": "2026-11-27"
   },
+  "apxy": {
+    "src": "/brand-logos/apxy.webp",
+    "source": "https://apxy.dev/android-chrome-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-27"
+  },
   "asana": {
     "src": "/brand-logos/asana.webp",
     "source": "https://asana.com/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "astra": {
+    "src": "/brand-logos/astra.webp",
+    "source": "https://wpastra.com/safari-pinned-tab.svg",
+    "sourceWidth": 8889,
+    "fetchedAt": "2026-12-27"
+  },
   "auth0": {
     "src": "/brand-logos/auth0.webp",
     "source": "https://cdn.auth0.com/website/website/favicons/auth0-favicon.svg",
     "sourceWidth": 133,
     "fetchedAt": "2026-12-03"
+  },
+  "auto-install-free-ssl": {
+    "src": "/brand-logos/auto-install-free-ssl.webp",
+    "source": "https://freessl.tech/wp-content/uploads/2020/11/cropped-favicon-v2-small-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "autods": {
     "src": "/brand-logos/autods.webp",
@@ -107,15 +137,45 @@
     "sourceWidth": 999,
     "fetchedAt": "2026-11-27"
   },
+  "better-chat-support": {
+    "src": "/brand-logos/better-chat-support.webp",
+    "source": "https://betterchatsupport.com/wp-content/uploads/2026/12/bcs-logo-300x300.png",
+    "sourceWidth": 300,
+    "fetchedAt": "2026-12-27"
+  },
   "bigin": {
     "src": "/brand-logos/bigin.webp",
     "source": "https://oweb.zohowebstatic.com/sites/oweb/images/zohobigin/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "bit-assist": {
+    "src": "/brand-logos/bit-assist.webp",
+    "source": "https://bitapps.pro/wp-content/uploads/2025/05/cropped-favicon-bit-apps-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "bit-connect": {
+    "src": "/brand-logos/bit-connect.webp",
+    "source": "https://bitapps.pro/wp-content/uploads/2025/05/cropped-favicon-bit-apps-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "bit-crm": {
+    "src": "/brand-logos/bit-crm.webp",
+    "source": "https://bit-crm.com/wp-content/uploads/2026/09/latest-favicon-300x300.png",
+    "sourceWidth": 300,
+    "fetchedAt": "2026-12-27"
+  },
   "bit-form": {
     "src": "/brand-logos/bit-form.webp",
     "source": "https://bit-form.com/wp-content/uploads/2024/08/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "bit-integrations": {
+    "src": "/brand-logos/bit-integrations.webp",
+    "source": "https://bit-integrations.com/wp-content/uploads/2025/04/cropped-favicon-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
   },
@@ -245,6 +305,12 @@
     "sourceWidth": 1060,
     "fetchedAt": "2026-11-27"
   },
+  "convert-pro": {
+    "src": "/brand-logos/convert-pro.webp",
+    "source": "https://convertpro.net/wp-content/uploads/2018/08/faviconpro01.png",
+    "sourceWidth": 60,
+    "fetchedAt": "2026-12-27"
+  },
   "coolify": {
     "src": "/brand-logos/coolify.webp",
     "source": "https://coolify.io/android-launchericon-512-512.png",
@@ -262,6 +328,12 @@
     "source": "https://cyberpanel.net/site-assets/76ce97e4f792a317/brand-20260909/favicon.svg",
     "sourceWidth": 417,
     "fetchedAt": "2026-12-26"
+  },
+  "darklup": {
+    "src": "/brand-logos/darklup.webp",
+    "source": "https://darklup.com/wp-content/uploads/2026/05/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "deadline-funnel": {
     "src": "/brand-logos/deadline-funnel.webp",
@@ -299,6 +371,12 @@
     "sourceWidth": 133,
     "fetchedAt": "2026-11-27"
   },
+  "domain-for-sale": {
+    "src": "/brand-logos/domain-for-sale.webp",
+    "source": "https://wpdomainforsale.com/wp-content/uploads/2025/09/cropped-domain-for-sale-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "dreamhost": {
     "src": "/brand-logos/dreamhost.webp",
     "source": "https://www.dreamhost.com/icon.svg?icon.003t-algmmvru.svg",
@@ -323,11 +401,29 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "easy-wp-smtp": {
+    "src": "/brand-logos/easy-wp-smtp.webp",
+    "source": "https://easywpsmtp.com/wp-content/uploads/2023/03/cropped-easy-wp-smtp-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "elevenreader": {
+    "src": "/brand-logos/elevenreader.webp",
+    "source": "https://elevenreader.io/android-chrome-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-27"
+  },
   "elicit": {
     "src": "/brand-logos/elicit.webp",
     "source": "https://framerusercontent.com/images/GWXKVhGBLC34aTLlmLIMsRVb4.png",
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
+  },
+  "essential-classy": {
+    "src": "/brand-logos/essential-classy.webp",
+    "source": "https://ecaddons.com/wp-content/uploads/2022/01/cropped-icon-256x256-1-180x180.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-27"
   },
   "everest-forms": {
     "src": "/brand-logos/everest-forms.webp",
@@ -352,6 +448,12 @@
     "source": "https://famewall.io/android-icon-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "fasting-host": {
+    "src": "/brand-logos/fasting-host.webp",
+    "source": "https://fasting.host/favicon.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "fathom": {
     "src": "/brand-logos/fathom.webp",
@@ -437,6 +539,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
   },
+  "gatevo": {
+    "src": "/brand-logos/gatevo.webp",
+    "source": "https://gatevo.idievo.com/assets/icon.svg",
+    "sourceWidth": 1067,
+    "fetchedAt": "2026-12-27"
+  },
   "geo-my-wp": {
     "src": "/brand-logos/geo-my-wp.webp",
     "source": "https://geomywp.com/wp-content/uploads/2026/12/geo-my-wp-site-icon-512-atlas-1-256x256.png",
@@ -448,6 +556,12 @@
     "source": "https://ghost.org/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
+  },
+  "glasswire": {
+    "src": "/brand-logos/glasswire.webp",
+    "source": "https://www.glasswire.com/img/safari-pinned-tab.svg",
+    "sourceWidth": 4444,
+    "fetchedAt": "2026-12-27"
   },
   "google-cloud": {
     "src": "/brand-logos/google-cloud.webp",
@@ -466,6 +580,12 @@
     "source": "https://www.gravityforms.com/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
+  },
+  "gsheetconnector": {
+    "src": "/brand-logos/gsheetconnector.webp",
+    "source": "https://www.gsheetconnector.com/wp-content/uploads/2025/10/android-chrome-192x192-1.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "guideflow": {
     "src": "/brand-logos/guideflow.webp",
@@ -490,6 +610,12 @@
     "source": "https://imagedelivery.net/yn_JX_LzJpQI9TTynGwR_Q/brand/favicon-20261020/android-chrome-512x512.png/public",
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
+  },
+  "helium-10": {
+    "src": "/brand-logos/helium-10.webp",
+    "source": "https://www.helium10.com/app/themes/helium10/assets/favicon/android-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "help-scout": {
     "src": "/brand-logos/help-scout.webp",
@@ -550,6 +676,12 @@
     "source": "https://cdn.prod.website-files.com/63fcd79d410b22ddf397e1b8/654272554402410a71c84ab9_6405c1cabdf9c69f05b1080e_otherside_logo_symbol.webp",
     "sourceWidth": 256,
     "fetchedAt": "2026-12-26"
+  },
+  "imageseo": {
+    "src": "/brand-logos/imageseo.webp",
+    "source": "https://imageseo.io/wp-content/themes/imageseo/dist/images/logo/imageseo.svg",
+    "sourceWidth": 250,
+    "fetchedAt": "2026-12-27"
   },
   "imagify": {
     "src": "/brand-logos/imagify.webp",
@@ -617,6 +749,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
   },
+  "kivicare": {
+    "src": "/brand-logos/kivicare.webp",
+    "source": "https://kivicare.io/wp-content/uploads/2025/04/cropped-kivicare-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "lifterlms": {
     "src": "/brand-logos/lifterlms.webp",
     "source": "https://lifterlms.com/wp-content/uploads/2019/02/cropped-lifterlms_icon-square-e1550951572396-192x192.png",
@@ -653,6 +791,12 @@
     "sourceWidth": 9028,
     "fetchedAt": "2026-11-27"
   },
+  "mailmeteor": {
+    "src": "/brand-logos/mailmeteor.webp",
+    "source": "https://mailmeteor.com/assets/img/brand/favicon-256x256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
+  },
   "mailpoet": {
     "src": "/brand-logos/mailpoet.webp",
     "source": "https://i0.wp.com/www.mailpoet.com/wp-content/uploads/2016/04/favicon.png?fit=192%2C192&#038;ssl=1",
@@ -682,6 +826,12 @@
     "source": "https://www.microsoft.com/apple-touch-icon.png",
     "sourceWidth": 57,
     "fetchedAt": "2026-11-27"
+  },
+  "mindmac": {
+    "src": "/brand-logos/mindmac.webp",
+    "source": "https://mindmac.app/img/favicon/favicon-96x96.png",
+    "sourceWidth": 96,
+    "fetchedAt": "2026-12-27"
   },
   "miro": {
     "src": "/brand-logos/miro.webp",
@@ -797,6 +947,12 @@
     "sourceWidth": 1067,
     "fetchedAt": "2026-11-27"
   },
+  "onetap": {
+    "src": "/brand-logos/onetap.webp",
+    "source": "https://wponetap.com/wp-content/uploads/2025/08/cropped-onetap-accessibility-plugin-wordpres-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "optinmonster": {
     "src": "/brand-logos/optinmonster.webp",
     "source": "https://cdn.optinmonster.com/wp-content/uploads/2024/05/cropped-archie-1-192x192.png",
@@ -838,6 +994,12 @@
     "source": "https://www.photoroom.com/favicons/safari-pinned-tab.svg",
     "sourceWidth": 4167,
     "fetchedAt": "2026-11-27"
+  },
+  "pinboostr": {
+    "src": "/brand-logos/pinboostr.webp",
+    "source": "https://pinboostr.com/wp-content/uploads/2026/03/cropped-pinboostr-logo-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "pixelcut": {
     "src": "/brand-logos/pixelcut.webp",
@@ -899,6 +1061,12 @@
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
   },
+  "proton-vpn": {
+    "src": "/brand-logos/proton-vpn.webp",
+    "source": "https://protonvpn.com/favicons/safari-pinned-tab.svg",
+    "sourceWidth": 12153,
+    "fetchedAt": "2026-12-27"
+  },
   "racknerd": {
     "src": "/brand-logos/racknerd.webp",
     "source": "https://www.racknerd.com/favicon.ico",
@@ -916,6 +1084,12 @@
     "source": "https://www.ranktracker.com/icons/icon-512x512.png?v=ce97a4c81773c4cbaa17d7749f0a7d1d",
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
+  },
+  "really-simple-ssl": {
+    "src": "/brand-logos/really-simple-ssl.webp",
+    "source": "https://really-simple-ssl.com/wp-content/uploads/2022/10/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   },
   "reclaim-ai": {
     "src": "/brand-logos/reclaim-ai.webp",
@@ -940,6 +1114,12 @@
     "source": "https://rootly.com/brand/favicon.svg",
     "sourceWidth": 133,
     "fetchedAt": "2026-11-27"
+  },
+  "rosehosting": {
+    "src": "/brand-logos/rosehosting.webp",
+    "source": "https://www.rosehosting.com/apple-touch-icon.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-27"
   },
   "scaleway": {
     "src": "/brand-logos/scaleway.webp",
@@ -1019,6 +1199,12 @@
     "sourceWidth": 114,
     "fetchedAt": "2026-11-27"
   },
+  "simplefill": {
+    "src": "/brand-logos/simplefill.webp",
+    "source": "https://simplefill.app/icon.png?icon.0-mpws9p6b4me.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-27"
+  },
   "simplified-app": {
     "src": "/brand-logos/simplified-app.webp",
     "source": "https://simplified.com/favicon.ico",
@@ -1091,6 +1277,12 @@
     "sourceWidth": 4321,
     "fetchedAt": "2026-11-27"
   },
+  "spectra": {
+    "src": "/brand-logos/spectra.webp",
+    "source": "https://wpspectra.com/wp-content/uploads/2022/07/spectra-favicon.png",
+    "sourceWidth": 72,
+    "fetchedAt": "2026-12-27"
+  },
   "sprout-social": {
     "src": "/brand-logos/sprout-social.webp",
     "source": "https://media.sproutsocial.com/uploads/favicon_browser.svg",
@@ -1127,6 +1319,18 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
   },
+  "supportcandy": {
+    "src": "/brand-logos/supportcandy.webp",
+    "source": "https://supportcandy.net/wp-content/uploads/2022/07/cropped-logo-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
+  "surfacedby": {
+    "src": "/brand-logos/surfacedby.webp",
+    "source": "https://surfacedby.com/favicon.ico",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
+  },
   "systeme-io": {
     "src": "/brand-logos/systeme-io.webp",
     "source": "https://systeme.io/161/60a777c6b6c23_60a777c6b6c22_favicon.png",
@@ -1157,6 +1361,12 @@
     "sourceWidth": 64,
     "fetchedAt": "2026-11-27"
   },
+  "themeselection": {
+    "src": "/brand-logos/themeselection.webp",
+    "source": "https://themeselection.com/wp-content/uploads/2026/07/cropped-android-chrome-512x512-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "thrive-themes": {
     "src": "/brand-logos/thrive-themes.webp",
     "source": "https://mlpxhq8ztvyc.i.optimole.com/cb:p0Z2.44bbf/w:260/h:260/q:mauto/g:sm/f:best/https://thrivethemes.com/wp-content/uploads/2022/05/Favicon_TT_new.png",
@@ -1174,6 +1384,12 @@
     "source": "https://cdn.prod.website-files.com/69d5a66e796fcbe57f498e94/69f33041c3cd5f4319432537_webClip.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-12-03"
+  },
+  "topaz-labs": {
+    "src": "/brand-logos/topaz-labs.webp",
+    "source": "https://cdn.prod.website-files.com/6005fac27a49a9cd477afb63/66207d48d19641ced6ae4796_tnb-favicon-256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-27"
   },
   "tradingview": {
     "src": "/brand-logos/tradingview.webp",
@@ -1217,6 +1433,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
   },
+  "ultimate-addons-elementor": {
+    "src": "/brand-logos/ultimate-addons-elementor.webp",
+    "source": "https://ultimateelementor.com/wp-content/uploads/2020/03/favicon-300x300.png",
+    "sourceWidth": 300,
+    "fetchedAt": "2026-12-27"
+  },
   "ultimate-dashboard": {
     "src": "/brand-logos/ultimate-dashboard.webp",
     "source": "https://ultimatedashboard.io/wp-content/uploads/favicon.png",
@@ -1259,6 +1481,18 @@
     "sourceWidth": 256,
     "fetchedAt": "2026-12-03"
   },
+  "webvizio": {
+    "src": "/brand-logos/webvizio.webp",
+    "source": "https://cdn-eklii.nitrocdn.com/KVHXKXgwmvWMTOllOAZOHwtzwJHLmioi/assets/images/optimized/rev-3ee6ca7/webvizio.com/wp-content/uploads/2022/02/Property-11.png",
+    "sourceWidth": 96,
+    "fetchedAt": "2026-12-27"
+  },
+  "wishlist-member": {
+    "src": "/brand-logos/wishlist-member.webp",
+    "source": "https://wishlistmember.com/wp-content/uploads/2020/03/cropped-WishList-Member-logomark-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "wispr-flow": {
     "src": "/brand-logos/wispr-flow.webp",
     "source": "https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/68d27d1a8a10f417b5644527_flow-wc-v2.png",
@@ -1283,6 +1517,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "wp-eventful": {
+    "src": "/brand-logos/wp-eventful.webp",
+    "source": "https://wpeventful.com/wp-content/uploads/2026/07/cropped-eventful-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "wp-full-pay": {
     "src": "/brand-logos/wp-full-pay.webp",
     "source": "https://paymentsplugin.com/wp-content/uploads/2024/01/cropped-android-chrome-256x256-1-192x192.png",
@@ -1295,10 +1535,22 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
   },
+  "wp-payment-pal": {
+    "src": "/brand-logos/wp-payment-pal.webp",
+    "source": "https://wppaymentpal.com/wp-content/uploads/2026/02/cropped-icon-color-blue-on-white-192x192.jpg",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
+  },
   "wp-popups": {
     "src": "/brand-logos/wp-popups.webp",
     "source": "https://wppopups.com/wp-content/uploads/2019/09/wppopups-logo-150.png",
     "sourceWidth": 151,
+    "fetchedAt": "2026-12-27"
+  },
+  "wp-portfolio": {
+    "src": "/brand-logos/wp-portfolio.webp",
+    "source": "https://wpportfolio.net/wp-content/uploads/2018/01/wpfavicon.png",
+    "sourceWidth": 64,
     "fetchedAt": "2026-12-27"
   },
   "wp-rocket": {
@@ -1325,6 +1577,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-12-26"
   },
+  "wpconsent": {
+    "src": "/brand-logos/wpconsent.webp",
+    "source": "https://wpconsent.com/wp-content/uploads/2025/01/wpconsent-icon-1.png",
+    "sourceWidth": 150,
+    "fetchedAt": "2026-12-27"
+  },
   "wpforms": {
     "src": "/brand-logos/wpforms.webp",
     "source": "https://wpforms.com/wp-content/uploads/2016/02/cropped-sullie-favicon-192x192.png",
@@ -1335,6 +1593,12 @@
     "src": "/brand-logos/wployalty.webp",
     "source": "https://wployalty.net/wp-content/uploads/2022/01/wployalty-icon.png",
     "sourceWidth": 216,
+    "fetchedAt": "2026-12-27"
+  },
+  "wpmu-dev": {
+    "src": "/brand-logos/wpmu-dev.webp",
+    "source": "https://wpmudev.com/wp-content/themes/wpmudev-2015-1/assets/img/favicon/favicon-196x196.png?v=1",
+    "sourceWidth": 196,
     "fetchedAt": "2026-12-27"
   },
   "wpx-hosting": {
@@ -1360,5 +1624,11 @@
     "source": "https://zencastr.com/static/favicon/favicon-dark.svg?v=4",
     "sourceWidth": 750,
     "fetchedAt": "2026-11-27"
+  },
+  "zenfolio": {
+    "src": "/brand-logos/zenfolio.webp",
+    "source": "https://zenfolio.com/wp-content/uploads/2024/10/cropped-Zen-Rings-Orange-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-27"
   }
 }

@@ -47,6 +47,26 @@
       "https://www.adobe.com/creativecloud/plans.html"
     ]
   },
+  "adtribes": {
+    "verifiedAt": "2026-12-27T09:14:35.104Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:35.104Z",
+    "tokens": [
+      "$179.50",
+      "$199",
+      "$249.50",
+      "$359",
+      "$499",
+      "$99.50",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://adtribes.io/pricing/",
+      "https://adtribes.io/adtribes-coupon-code/"
+    ]
+  },
   "affiliatewp": {
     "verifiedAt": "2026-12-27T06:31:48.060Z",
     "status": "verified",
@@ -134,6 +154,24 @@
       "https://product.akiflow.com/help/articles/8417992-your-account"
     ]
   },
+  "alertondown": {
+    "verifiedAt": "2026-12-27T09:14:39.126Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:39.126Z",
+    "tokens": [
+      "$24",
+      "$59",
+      "$7",
+      "14day",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://alertondown.com/coupons",
+      "https://alertondown.com/pricing"
+    ]
+  },
   "alitu": {
     "status": "error",
     "method": "savings-terms",
@@ -190,6 +228,20 @@
       "https://www.apollo.io/startups"
     ]
   },
+  "apxy": {
+    "verifiedAt": "2026-12-27T09:18:04.308Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:18:04.308Z",
+    "tokens": [
+      "$69.30",
+      "$99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://apxy.dev/"
+    ]
+  },
   "asana": {
     "verifiedAt": "2026-12-27T06:30:16.522Z",
     "status": "verified",
@@ -202,6 +254,25 @@
     "sources": [
       "https://asana.com/pricing",
       "https://asana.com/industry/nonprofit"
+    ]
+  },
+  "astra": {
+    "verifiedAt": "2026-12-27T09:18:04.307Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:18:04.307Z",
+    "tokens": [
+      "$149",
+      "$199",
+      "$279",
+      "$299",
+      "$429",
+      "$99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpastra.com/pricing/",
+      "https://wpastra.com/compare-pricing-plans/"
     ]
   },
   "auth0": {
@@ -218,6 +289,21 @@
     "sources": [
       "https://auth0.com/pricing",
       "https://auth0.com/startups"
+    ]
+  },
+  "auto-install-free-ssl": {
+    "verifiedAt": "2026-12-27T09:14:26.574Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:26.574Z",
+    "tokens": [
+      "$258.99",
+      "$299",
+      "$44.99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://freessl.tech/"
     ]
   },
   "autods": {
@@ -348,6 +434,26 @@
       "https://www.beehiiv.com/support/article/23874462928663-plan-types-and-subscriber-plan-tier-pricing"
     ]
   },
+  "better-chat-support": {
+    "verifiedAt": "2026-12-27T09:14:17.133Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:17.133Z",
+    "tokens": [
+      "$0",
+      "$139",
+      "$27.30",
+      "$39",
+      "$47.40",
+      "$69.50",
+      "$79",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://betterchatsupport.com/pricing/"
+    ]
+  },
   "bigin": {
     "verifiedAt": "2026-12-27T06:29:58.021Z",
     "status": "verified",
@@ -357,6 +463,57 @@
     "missing": [],
     "sources": [
       "https://www.bigin.com/pricing.html"
+    ]
+  },
+  "bit-assist": {
+    "verifiedAt": "2026-12-27T09:14:14.550Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.550Z",
+    "tokens": [
+      "$19",
+      "$209",
+      "$59",
+      "$99",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://bitapps.pro/bit-assist/",
+      "https://bitapps.pro/special-discount/"
+    ]
+  },
+  "bit-connect": {
+    "verifiedAt": "2026-12-27T09:14:14.550Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.550Z",
+    "tokens": [
+      "$1249"
+    ],
+    "missing": [],
+    "sources": [
+      "https://bitapps.pro/special-discount/",
+      "https://wordpress.org/plugins/bit-connect/"
+    ]
+  },
+  "bit-crm": {
+    "verifiedAt": "2026-12-27T09:14:14.550Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.550Z",
+    "tokens": [
+      "$149",
+      "$159",
+      "$199",
+      "$269",
+      "$309",
+      "$79",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://bit-crm.com/pricing/"
     ]
   },
   "bit-form": {
@@ -376,6 +533,41 @@
     "missing": [],
     "sources": [
       "https://bit-form.com/pricing"
+    ]
+  },
+  "bit-integrations": {
+    "verifiedAt": "2026-12-27T09:14:14.549Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.549Z",
+    "tokens": [
+      "$299",
+      "$35",
+      "$99",
+      "12month",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://bit-integrations.com/pricing",
+      "https://bit-integrations.com/pricing/"
+    ]
+  },
+  "bit-social": {
+    "verifiedAt": "2026-12-27T09:14:14.550Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.550Z",
+    "tokens": [
+      "$149",
+      "$49",
+      "$89",
+      "$99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://bit-social.com/pricing",
+      "https://bit-social.com/pricing/"
     ]
   },
   "bitwarden": {
@@ -937,6 +1129,24 @@
       "https://help.consensus.app/en/articles/10087865-subscription-plans"
     ]
   },
+  "convert-pro": {
+    "verifiedAt": "2026-12-27T09:14:29.544Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:29.544Z",
+    "tokens": [
+      "$349",
+      "$399",
+      "$89",
+      "$99",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.convertpro.net/pricing/",
+      "https://convertpro.net/pricing/"
+    ]
+  },
   "convertkit": {
     "verifiedAt": "2026-12-24T06:46:24.178Z",
     "status": "error",
@@ -1064,6 +1274,24 @@
       "https://customer.io/pricing"
     ]
   },
+  "cyberchimps": {
+    "verifiedAt": "2026-12-27T09:14:20.207Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:20.207Z",
+    "tokens": [
+      "$149",
+      "$27",
+      "$59",
+      "$69",
+      "30%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://cyberchimps.com/pricing/",
+      "https://cyberchimps.com/cyberchimps-coupon-code/"
+    ]
+  },
   "cyberpanel": {
     "verifiedAt": "2026-12-27T06:31:58.183Z",
     "status": "verified",
@@ -1079,6 +1307,28 @@
     "missing": [],
     "sources": [
       "https://cyberpanel.net/pricing"
+    ]
+  },
+  "darklup": {
+    "verifiedAt": "2026-12-27T09:14:22.694Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:22.694Z",
+    "tokens": [
+      "$107.4",
+      "$19.50",
+      "$199.50",
+      "$209.4",
+      "$259.8",
+      "$32.50",
+      "$399",
+      "$69.30",
+      "$99",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://darklup.com/pricing/"
     ]
   },
   "datadog": {
@@ -1265,6 +1515,24 @@
       "https://directus.com/pricing"
     ]
   },
+  "domain-for-sale": {
+    "verifiedAt": "2026-12-27T09:14:19.244Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:19.244Z",
+    "tokens": [
+      "$179",
+      "$99",
+      "0%",
+      "14day",
+      "40%",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpdomainforsale.com/"
+    ]
+  },
   "dropbox": {
     "verifiedAt": "2026-12-27T06:30:15.528Z",
     "status": "verified",
@@ -1322,6 +1590,23 @@
       "https://easydigitaldownloads.com/pricing/"
     ]
   },
+  "easy-wp-smtp": {
+    "verifiedAt": "2026-12-27T09:14:35.291Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:35.291Z",
+    "tokens": [
+      "$199.50",
+      "$299.50",
+      "$49.50",
+      "$99.50",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://easywpsmtp.com/pricing/"
+    ]
+  },
   "elevenlabs": {
     "verifiedAt": "2026-12-27T06:30:33.647Z",
     "status": "verified",
@@ -1337,6 +1622,22 @@
       "https://elevenlabs.io/startup-grants"
     ]
   },
+  "elevenreader": {
+    "verifiedAt": "2026-12-27T09:14:38.577Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:38.577Z",
+    "tokens": [
+      "$11",
+      "$8.25",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://elevenreader.io/pricing",
+      "https://elevenreader.io/"
+    ]
+  },
   "elicit": {
     "verifiedAt": "2026-12-27T06:30:07.564Z",
     "status": "verified",
@@ -1347,6 +1648,23 @@
     "sources": [
       "https://elicit.com/pricing",
       "https://support.elicit.com/en/articles/16631472-academic-and-nonprofit-pricing"
+    ]
+  },
+  "essential-classy": {
+    "verifiedAt": "2026-12-27T09:14:22.154Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:22.154Z",
+    "tokens": [
+      "$21",
+      "$39",
+      "$9",
+      "14day",
+      "80%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://ecaddons.com/pricing/"
     ]
   },
   "everest-forms": {
@@ -1411,6 +1729,22 @@
     "missing": [],
     "sources": [
       "https://famewall.io/pricing/"
+    ]
+  },
+  "fasting-host": {
+    "verifiedAt": "2026-12-27T09:14:43.912Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:43.912Z",
+    "tokens": [
+      "$4.99",
+      "$5.99",
+      "$6.99",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://fasting.host/"
     ]
   },
   "fathom": {
@@ -1668,6 +2002,22 @@
       "https://gamipress.com/pricing/"
     ]
   },
+  "gatevo": {
+    "verifiedAt": "2026-12-27T09:14:25.249Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:25.249Z",
+    "tokens": [
+      "$29",
+      "$49",
+      "14day",
+      "40%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://gatevo.idievo.com/"
+    ]
+  },
   "geo-my-wp": {
     "verifiedAt": "2026-12-27T06:43:33.744Z",
     "status": "verified",
@@ -1732,6 +2082,22 @@
       "https://about.gitlab.com/solutions/startups/",
       "https://about.gitlab.com/solutions/education/join/",
       "https://about.gitlab.com/solutions/open-source/join/"
+    ]
+  },
+  "glasswire": {
+    "verifiedAt": "2026-12-27T09:14:37.238Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:37.238Z",
+    "tokens": [
+      "$2",
+      "$2.99",
+      "30%",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.glasswire.com/pricing/"
     ]
   },
   "google-cloud": {
@@ -1808,6 +2174,26 @@
       "https://www.gravityforms.com/nonprofit-license/"
     ]
   },
+  "gsheetconnector": {
+    "verifiedAt": "2026-12-27T09:14:42.007Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:42.007Z",
+    "tokens": [
+      "$139.50",
+      "$249.50",
+      "$279",
+      "$39.50",
+      "$499",
+      "$79",
+      "14day",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.gsheetconnector.com/pricing"
+    ]
+  },
   "guideflow": {
     "verifiedAt": "2026-12-27T06:29:55.490Z",
     "status": "verified",
@@ -1876,6 +2262,27 @@
     "missing": [],
     "sources": [
       "https://www.hedra.com/pricing"
+    ]
+  },
+  "helium-10": {
+    "verifiedAt": "2026-12-27T09:14:31.155Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:31.155Z",
+    "tokens": [
+      "$129",
+      "$279",
+      "$359",
+      "$99",
+      "10%",
+      "1year",
+      "20%",
+      "6month"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.helium10.com/coupons/",
+      "https://www.helium10.com/pricing/"
     ]
   },
   "help-scout": {
@@ -2117,6 +2524,25 @@
     "missing": [],
     "sources": [
       "https://www.hyperwriteai.com/pricing"
+    ]
+  },
+  "imageseo": {
+    "verifiedAt": "2026-12-27T09:14:38.922Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:38.922Z",
+    "tokens": [
+      "14day",
+      "20%",
+      "70%",
+      "€115",
+      "€239.99",
+      "€47.99",
+      "€575.99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://imageseo.io/pricing/"
     ]
   },
   "imagify": {
@@ -2364,6 +2790,19 @@
       "https://kinsta.com/docs/service-information/money-back-guarantee/"
     ]
   },
+  "kivicare": {
+    "verifiedAt": "2026-12-27T09:14:25.365Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:25.365Z",
+    "tokens": [
+      "10%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://kivicare.io/"
+    ]
+  },
   "koyeb": {
     "verifiedAt": "2026-12-27T06:31:14.011Z",
     "status": "verified",
@@ -2596,6 +3035,21 @@
       "https://www.mailerlite.com/help/nonprofit-discount"
     ]
   },
+  "mailmeteor": {
+    "verifiedAt": "2026-12-27T09:14:35.979Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:35.979Z",
+    "tokens": [
+      "20%",
+      "€50"
+    ],
+    "missing": [],
+    "sources": [
+      "https://mailmeteor.com/coupon",
+      "https://mailmeteor.com/pricing"
+    ]
+  },
   "mailpoet": {
     "verifiedAt": "2026-12-27T06:32:01.701Z",
     "status": "verified",
@@ -2759,6 +3213,25 @@
     "missing": [],
     "sources": [
       "https://milanote.com/plans"
+    ]
+  },
+  "mindmac": {
+    "verifiedAt": "2026-12-27T09:14:42.977Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:42.977Z",
+    "tokens": [
+      "$29",
+      "$49",
+      "$69",
+      "14day",
+      "1year",
+      "40%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://mindmac.app/",
+      "https://mindmac.app/awesome-mac-coupon-code/"
     ]
   },
   "mintlify": {
@@ -3222,6 +3695,26 @@
       "https://1password.com/pricing/personal"
     ]
   },
+  "onetap": {
+    "verifiedAt": "2026-12-27T09:14:14.550Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:14.550Z",
+    "tokens": [
+      "$118",
+      "$129",
+      "$169",
+      "$199",
+      "$69",
+      "14day",
+      "1year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wponetap.com/pricing/",
+      "https://wponetap.com/agency-pricing/"
+    ]
+  },
   "optinmonster": {
     "verifiedAt": "2026-12-27T06:31:53.003Z",
     "status": "verified",
@@ -3383,6 +3876,23 @@
     "missing": [],
     "sources": [
       "https://www.photoroom.com/pricing"
+    ]
+  },
+  "pinboostr": {
+    "verifiedAt": "2026-12-27T09:14:24.877Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:24.877Z",
+    "tokens": [
+      "$8.99",
+      "14day",
+      "15%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://pinboostr.com/pricing",
+      "https://pinboostr.com/pricing/",
+      "https://pinboostr.com/"
     ]
   },
   "pipedrive": {
@@ -3591,6 +4101,28 @@
       "https://proton.me/student"
     ]
   },
+  "proton-vpn": {
+    "status": "changed",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:18:04.308Z",
+    "tokens": [
+      "$119.88",
+      "$191.76",
+      "$83.76",
+      "$83.88",
+      "12month",
+      "24month",
+      "30day"
+    ],
+    "missing": [
+      "$119.88",
+      "$191.76",
+      "$83.76",
+      "$83.88",
+      "12month",
+      "24month"
+    ]
+  },
   "racknerd": {
     "verifiedAt": "2026-12-27T06:31:58.810Z",
     "status": "verified",
@@ -3604,6 +4136,25 @@
     "missing": [],
     "sources": [
       "https://www.racknerd.com/dedicated-servers"
+    ]
+  },
+  "radius-booking": {
+    "verifiedAt": "2026-12-27T09:14:22.107Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:22.107Z",
+    "tokens": [
+      "$149",
+      "$249",
+      "$39",
+      "$74",
+      "$79",
+      "$99",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://radiusbooking.co/"
     ]
   },
   "railway": {
@@ -3634,6 +4185,25 @@
     "missing": [],
     "sources": [
       "https://www.ranktracker.com/pricing/"
+    ]
+  },
+  "really-simple-ssl": {
+    "verifiedAt": "2026-12-27T09:14:17.092Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:17.092Z",
+    "tokens": [
+      "$119",
+      "$199",
+      "$209",
+      "$49",
+      "$69",
+      "$99",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://really-simple-ssl.com/pro/"
     ]
   },
   "reclaim-ai": {
@@ -3695,6 +4265,29 @@
       "https://support.riverside.com/hc/en-us/articles/7781140196381-Apply-a-discount-code: HTTP 403"
     ]
   },
+  "rocket-net": {
+    "verifiedAt": "2026-12-27T09:14:41.735Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:41.735Z",
+    "tokens": [
+      "$1",
+      "$100",
+      "$166",
+      "$200",
+      "$25",
+      "$30",
+      "$50",
+      "$60",
+      "$83",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://rocket.net/pricing/",
+      "https://rocket.net/"
+    ]
+  },
   "rootly": {
     "verifiedAt": "2026-12-27T06:30:15.360Z",
     "status": "verified",
@@ -3706,6 +4299,19 @@
     "missing": [],
     "sources": [
       "https://rootly.com/pricing"
+    ]
+  },
+  "rosehosting": {
+    "verifiedAt": "2026-12-27T09:14:19.794Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:19.794Z",
+    "tokens": [
+      "100%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.rosehosting.com/"
     ]
   },
   "runwayml": {
@@ -3774,6 +4380,23 @@
     "missing": [],
     "sources": [
       "https://savvycal.com/pricing"
+    ]
+  },
+  "schema-pro": {
+    "verifiedAt": "2026-12-27T09:14:30.290Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:30.290Z",
+    "tokens": [
+      "$229",
+      "$249",
+      "$69",
+      "$79",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpschema.com/pricing/"
     ]
   },
   "scholarcy": {
@@ -3849,6 +4472,27 @@
     "sources": [
       "https://screen.studio/pricing",
       "https://screen.studio/license/request-educational-discount"
+    ]
+  },
+  "screenshotengine": {
+    "verifiedAt": "2026-12-27T09:14:41.683Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:41.683Z",
+    "tokens": [
+      "$12",
+      "$149.5",
+      "$24",
+      "$299",
+      "$44.5",
+      "$89",
+      "3month",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.screenshotengine.com/pricing",
+      "https://www.screenshotengine.com/"
     ]
   },
   "scribe": {
@@ -4050,6 +4694,21 @@
     "missing": [],
     "sources": [
       "https://shortpixel.com/pricing"
+    ]
+  },
+  "simplefill": {
+    "verifiedAt": "2026-12-27T09:18:04.308Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:18:04.308Z",
+    "tokens": [
+      "$19",
+      "$39",
+      "25%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://simplefill.app/"
     ]
   },
   "simplified-app": {
@@ -4284,6 +4943,25 @@
       "https://www.sourcery.ai/pricing"
     ]
   },
+  "spectra": {
+    "verifiedAt": "2026-12-27T09:14:27.191Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:27.191Z",
+    "tokens": [
+      "$199",
+      "$299",
+      "$319",
+      "$349",
+      "$549",
+      "$69",
+      "$899"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpspectra.com/pricing/"
+    ]
+  },
   "spline": {
     "verifiedAt": "2026-12-27T06:31:18.914Z",
     "status": "verified",
@@ -4470,6 +5148,45 @@
       "https://superwhisper.com/#pricing"
     ]
   },
+  "supportcandy": {
+    "verifiedAt": "2026-12-27T09:14:23.296Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:23.296Z",
+    "tokens": [
+      "$119",
+      "$149",
+      "$199",
+      "$239",
+      "$299",
+      "$399",
+      "$63",
+      "$79",
+      "$799",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://supportcandy.net/pricing/"
+    ]
+  },
+  "surfacedby": {
+    "verifiedAt": "2026-12-27T09:14:39.106Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:39.106Z",
+    "tokens": [
+      "$290",
+      "$990",
+      "10%",
+      "12month",
+      "7day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://surfacedby.com/pricing"
+    ]
+  },
   "surfer-seo": {
     "verifiedAt": "2026-12-27T06:30:44.391Z",
     "status": "verified",
@@ -4631,6 +5348,22 @@
       "https://blaze.today/plans/"
     ]
   },
+  "themeselection": {
+    "verifiedAt": "2026-12-27T09:14:43.914Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:43.914Z",
+    "tokens": [
+      "$50",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://themeselection.com/discounts-coupons/"
+    ]
+  },
   "thrive-themes": {
     "verifiedAt": "2026-12-27T06:31:52.463Z",
     "status": "verified",
@@ -4719,6 +5452,22 @@
     "sources": [
       "https://toggl.com/track/pricing/",
       "https://support.toggl.com/en-us/article/discounts-6rlr1t/"
+    ]
+  },
+  "topaz-labs": {
+    "verifiedAt": "2026-12-27T09:14:35.922Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:35.922Z",
+    "tokens": [
+      "$19",
+      "$29",
+      "$499"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.topazlabs.com/",
+      "https://www.topazlabs.com/pricing"
     ]
   },
   "tradingview": {
@@ -4858,6 +5607,39 @@
       "https://www.typingmind.com/",
       "https://docs.typingmind.com/quickstart/typingmind-license-plans",
       "https://docs.typingmind.com/support/referral-program"
+    ]
+  },
+  "ultimate-addons-beaver-builder": {
+    "verifiedAt": "2026-12-27T09:14:21.425Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:21.425Z",
+    "tokens": [
+      "$199",
+      "$299",
+      "$319",
+      "$69",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.ultimatebeaver.com/pricing/"
+    ]
+  },
+  "ultimate-addons-elementor": {
+    "verifiedAt": "2026-12-27T09:14:27.910Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:27.910Z",
+    "tokens": [
+      "$319",
+      "$349",
+      "$69",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://ultimateelementor.com/pricing/"
     ]
   },
   "ultimate-dashboard": {
@@ -5022,6 +5804,42 @@
       "https://help.webflow.com/hc/en-us/articles/33961217659923-How-to-redeem-your-Webflow-for-startups-discount: HTTP 403"
     ]
   },
+  "webvizio": {
+    "verifiedAt": "2026-12-27T09:18:04.308Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:18:04.308Z",
+    "tokens": [
+      "$28",
+      "$45",
+      "$76",
+      "$8",
+      "40%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://webvizio.com/pricing/"
+    ]
+  },
+  "wishlist-member": {
+    "verifiedAt": "2026-12-27T09:14:24.875Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:24.875Z",
+    "tokens": [
+      "$149.50",
+      "$249.50",
+      "$299",
+      "$349.50",
+      "$499",
+      "$699",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wishlistmember.com/pricing/"
+    ]
+  },
   "wispr-flow": {
     "verifiedAt": "2026-12-27T06:29:56.538Z",
     "status": "verified",
@@ -5108,6 +5926,24 @@
       "https://www.wpallimport.com/pricing/"
     ]
   },
+  "wp-eventful": {
+    "verifiedAt": "2026-12-27T09:14:19.112Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:19.112Z",
+    "tokens": [
+      "$149",
+      "$179",
+      "$99",
+      "14day",
+      "40%",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpeventful.com/"
+    ]
+  },
   "wp-full-pay": {
     "verifiedAt": "2026-12-27T06:43:30.330Z",
     "status": "verified",
@@ -5133,6 +5969,28 @@
       "https://wpmailsmtp.com/wp-mail-smtp-coupon/"
     ]
   },
+  "wp-payment-pal": {
+    "verifiedAt": "2026-12-27T09:14:22.788Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:22.788Z",
+    "tokens": [
+      "$199",
+      "$199.50",
+      "$299.50",
+      "$399",
+      "$49.50",
+      "$599",
+      "$99",
+      "$99.50",
+      "50%"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wppaymentpal.com/pricing/",
+      "https://wppaymentpal.com/coupon-code/"
+    ]
+  },
   "wp-popups": {
     "verifiedAt": "2026-12-27T06:43:27.507Z",
     "status": "verified",
@@ -5153,6 +6011,23 @@
     "missing": [],
     "sources": [
       "https://wppopups.com/pricing/"
+    ]
+  },
+  "wp-portfolio": {
+    "verifiedAt": "2026-12-27T09:14:30.781Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:30.781Z",
+    "tokens": [
+      "$229",
+      "$249",
+      "$39",
+      "$49",
+      "1year"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpportfolio.net/pricing/"
     ]
   },
   "wp-rocket": {
@@ -5214,6 +6089,24 @@
       "https://wpcode.com/wpcode-coupon-code/"
     ]
   },
+  "wpconsent": {
+    "verifiedAt": "2026-12-27T09:14:33.219Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:33.219Z",
+    "tokens": [
+      "$199",
+      "$399",
+      "$599",
+      "$99",
+      "14day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpconsent.com/pricing/",
+      "https://wpconsent.com/wpconsent-coupon/"
+    ]
+  },
   "wpforms": {
     "verifiedAt": "2026-12-27T06:30:20.132Z",
     "status": "verified",
@@ -5249,6 +6142,26 @@
     "missing": [],
     "sources": [
       "https://wployalty.net/pricing/"
+    ]
+  },
+  "wpmu-dev": {
+    "verifiedAt": "2026-12-27T09:14:36.369Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:36.369Z",
+    "tokens": [
+      "$100",
+      "$495",
+      "$50",
+      "$75",
+      "$990",
+      "50%",
+      "7day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://wpmudev.com/pricing/",
+      "https://wpmudev.com/"
     ]
   },
   "wpx-hosting": {
@@ -5360,6 +6273,25 @@
     "sources": [
       "https://www.zendesk.com/pricing/",
       "https://www.zendesk.com/startups/"
+    ]
+  },
+  "zenfolio": {
+    "verifiedAt": "2026-12-27T09:14:32.139Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-27T09:14:32.139Z",
+    "tokens": [
+      "$11.50",
+      "$20",
+      "$23",
+      "$40",
+      "$7",
+      "$9",
+      "30day"
+    ],
+    "missing": [],
+    "sources": [
+      "https://zenfolio.com/plans-pricing/"
     ]
   },
   "zeplin": {

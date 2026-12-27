@@ -54,6 +54,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent generative tools"
     ]
   },
+  "adtribes": {
+    "name": "AdTribes",
+    "website": "https://adtribes.io",
+    "pricingUrl": "https://adtribes.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "AdTribes creates WooCommerce product feeds for Google, Meta, TikTok and other sales channels.",
+    "description": "AdTribes creates WooCommerce product feeds for Google, Meta, TikTok and other sales channels.",
+    "longDescription": "AdTribes creates WooCommerce product feeds for Google, Meta, TikTok and other sales channels.\n\nCompare unlimited product feeds, 250+ feed templates, rules and filters, category and field mapping, custom refresh intervals against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Unlimited product feeds",
+      "250+ feed templates",
+      "Rules and filters",
+      "Category and field mapping",
+      "Custom refresh intervals"
+    ]
+  },
   "affiliatewp": {
     "name": "AffiliateWP",
     "website": "https://affiliatewp.com",
@@ -156,6 +173,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team billing"
     ]
   },
+  "alertondown": {
+    "name": "AlertOnDown",
+    "website": "https://alertondown.com",
+    "pricingUrl": "https://alertondown.com/coupons",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "AlertOnDown monitors websites, ports, SSL certificates and cron jobs, sends alerts and hosts public status pages.",
+    "description": "AlertOnDown monitors websites, ports, SSL certificates and cron jobs, sends alerts and hosts public status pages.",
+    "longDescription": "AlertOnDown monitors websites, ports, SSL certificates and cron jobs, sends alerts and hosts public status pages.\n\nCompare uptime monitoring, cron and heartbeat checks, status pages, on-call escalations, sms and whatsapp credits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Uptime monitoring",
+      "Cron and heartbeat checks",
+      "Status pages",
+      "On-call escalations",
+      "SMS and WhatsApp credits"
+    ]
+  },
   "alitu": {
     "name": "Alitu",
     "website": "https://alitu.com",
@@ -207,6 +241,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Credit-based data enrichment"
     ]
   },
+  "apxy": {
+    "name": "APXY",
+    "website": "https://apxy.dev",
+    "pricingUrl": "https://apxy.dev/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "APXY captures an app's HTTP and HTTPS traffic on your machine so that developers and AI coding agents can inspect and mock requests.",
+    "description": "APXY captures an app's HTTP and HTTPS traffic on your machine so that developers and AI coding agents can inspect and mock requests.",
+    "longDescription": "APXY captures an app's HTTP and HTTPS traffic on your machine so that developers and AI coding agents can inspect and mock requests.\n\nCompare local traffic capture, mcp server, mock rules, command line checks, mobile capture against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Local traffic capture",
+      "MCP server",
+      "Mock rules",
+      "Command line checks",
+      "Mobile capture"
+    ]
+  },
   "asana": {
     "name": "Asana",
     "website": "https://asana.com",
@@ -224,6 +275,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent reporting"
     ]
   },
+  "astra": {
+    "name": "Astra",
+    "website": "https://wpastra.com",
+    "pricingUrl": "https://wpastra.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Astra is a WordPress theme with a free version and a Pro add-on for layouts, typography, colors and header and footer design.",
+    "description": "Astra is a WordPress theme with a free version and a Pro add-on for layouts, typography, colors and header and footer design.",
+    "longDescription": "Astra is a WordPress theme with a free version and a Pro add-on for layouts, typography, colors and header and footer design.\n\nCompare free wordpress theme, header and footer builder, typography and color control, advanced layouts, ai site generation in bundles against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Free WordPress theme",
+      "Header and footer builder",
+      "Typography and color control",
+      "Advanced layouts",
+      "AI site generation in bundles"
+    ]
+  },
   "auth0": {
     "name": "Auth0",
     "website": "https://auth0.com",
@@ -239,6 +307,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Multi-factor authentication",
       "Enterprise connections",
       "Organizations for B2B"
+    ]
+  },
+  "auto-install-free-ssl": {
+    "name": "Auto-Install Free SSL",
+    "website": "https://freessl.tech",
+    "pricingUrl": "https://freessl.tech/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Auto-Install Free SSL gets, installs and renews free Let's Encrypt certificates for WordPress sites, including sites on shared hosting.",
+    "description": "Auto-Install Free SSL gets, installs and renews free Let's Encrypt certificates for WordPress sites, including sites on shared hosting.",
+    "longDescription": "Auto-Install Free SSL gets, installs and renews free Let's Encrypt certificates for WordPress sites, including sites on shared hosting.\n\nCompare let's encrypt certificates, automatic renewal, one-click https redirect, cpanel support, email notices against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Let's Encrypt certificates",
+      "Automatic renewal",
+      "One-click HTTPS redirect",
+      "cPanel support",
+      "Email notices"
     ]
   },
   "autods": {
@@ -343,6 +428,74 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted deployment"
     ]
   },
+  "better-chat-support": {
+    "name": "Better Chat Support",
+    "website": "https://betterchatsupport.com",
+    "pricingUrl": "https://betterchatsupport.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Better Chat Support adds live chat to WordPress, with an inbox in the dashboard and links to Messenger, WhatsApp and Telegram.",
+    "description": "Better Chat Support adds live chat to WordPress, with an inbox in the dashboard and links to Messenger, WhatsApp and Telegram.",
+    "longDescription": "Better Chat Support adds live chat to WordPress, with an inbox in the dashboard and links to Messenger, WhatsApp and Telegram.\n\nCompare live chat, inbox in wp-admin, ai assistant in pro, woocommerce orders in chat, messenger, whatsapp and telegram buttons against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Live chat",
+      "Inbox in wp-admin",
+      "AI assistant in Pro",
+      "WooCommerce orders in chat",
+      "Messenger, WhatsApp and Telegram buttons"
+    ]
+  },
+  "bit-assist": {
+    "name": "Bit Assist",
+    "website": "https://bitapps.pro",
+    "pricingUrl": "https://bitapps.pro/bit-assist/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bit Assist is a WordPress plugin for customer contact, with separate setup steps for each contact channel.",
+    "description": "Bit Assist is a WordPress plugin for customer contact, with separate setup steps for each contact channel.",
+    "longDescription": "Bit Assist is a WordPress plugin for customer contact, with separate setup steps for each contact channel.\n\nCompare customer contact channels, setup tutorials, custom css, gdpr compliance statement, annual or lifetime license against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Customer contact channels",
+      "Setup tutorials",
+      "Custom CSS",
+      "GDPR compliance statement",
+      "Annual or lifetime license"
+    ]
+  },
+  "bit-connect": {
+    "name": "Bit Connect",
+    "website": "https://bitapps.pro",
+    "pricingUrl": "https://bitapps.pro/special-discount/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bit Connect builds discussion forums, customer communities, feedback portals and public roadmaps on a WordPress site.",
+    "description": "Bit Connect builds discussion forums, customer communities, feedback portals and public roadmaps on a WordPress site.",
+    "longDescription": "Bit Connect builds discussion forums, customer communities, feedback portals and public roadmaps on a WordPress site.\n\nCompare front-end community portal, threaded discussions, upvotes and feature requests, public roadmap, groups and polls in pro against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Front-end community portal",
+      "Threaded discussions",
+      "Upvotes and feature requests",
+      "Public roadmap",
+      "Groups and polls in Pro"
+    ]
+  },
+  "bit-crm": {
+    "name": "Bit CRM",
+    "website": "https://bit-crm.com",
+    "pricingUrl": "https://bit-crm.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Bit CRM manages leads, deals, invoices and client communication inside a WordPress dashboard.",
+    "description": "Bit CRM manages leads, deals, invoices and client communication inside a WordPress dashboard.",
+    "longDescription": "Bit CRM manages leads, deals, invoices and client communication inside a WordPress dashboard.\n\nCompare visual sales pipelines, invoice builder, client portal, woocommerce sync, field-level permissions against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Visual sales pipelines",
+      "Invoice builder",
+      "Client portal",
+      "WooCommerce sync",
+      "Field-level permissions"
+    ]
+  },
   "bit-form": {
     "name": "Bit Form",
     "website": "https://bit-form.com",
@@ -358,6 +511,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Conditional logic",
       "Calculations",
       "PDF attachments"
+    ]
+  },
+  "bit-integrations": {
+    "name": "Bit Integrations",
+    "website": "https://bit-integrations.com",
+    "pricingUrl": "https://bit-integrations.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bit Integrations is a no-code WordPress automation plugin that sends data between plugins, webhooks and outside platforms.",
+    "description": "Bit Integrations is a no-code WordPress automation plugin that sends data between plugins, webhooks and outside platforms.",
+    "longDescription": "Bit Integrations is a no-code WordPress automation plugin that sends data between plugins, webhooks and outside platforms.\n\nCompare no-code automation, incoming and outgoing webhooks, conditional logic, field mapping, integration logs against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "No-code automation",
+      "Incoming and outgoing webhooks",
+      "Conditional logic",
+      "Field mapping",
+      "Integration logs"
+    ]
+  },
+  "bit-social": {
+    "name": "Bit Social",
+    "website": "https://bit-social.com",
+    "pricingUrl": "https://bit-social.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Bit Social publishes and schedules WordPress posts and WooCommerce products to social media accounts from your own site.",
+    "description": "Bit Social publishes and schedules WordPress posts and WooCommerce products to social media accounts from your own site.",
+    "longDescription": "Bit Social publishes and schedules WordPress posts and WooCommerce products to social media accounts from your own site.\n\nCompare wordpress auto posting, social media calendar, reshare older content, custom post templates, ai caption generation against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "WordPress auto posting",
+      "Social media calendar",
+      "Reshare older content",
+      "Custom post templates",
+      "AI caption generation"
     ]
   },
   "bitwarden": {
@@ -836,6 +1023,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team subscriptions"
     ]
   },
+  "convert-pro": {
+    "name": "Convert Pro",
+    "website": "https://www.convertpro.net",
+    "pricingUrl": "https://www.convertpro.net/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Convert Pro is a WordPress plugin for building popups, info bars, slide-ins and inline forms that collect email signups.",
+    "description": "Convert Pro is a WordPress plugin for building popups, info bars, slide-ins and inline forms that collect email signups.",
+    "longDescription": "Convert Pro is a WordPress plugin for building popups, info bars, slide-ins and inline forms that collect email signups.\n\nCompare drag and drop editor, exit intent popups, a/b testing, page level targeting, 30+ mailer integrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Drag and drop editor",
+      "Exit intent popups",
+      "A/B testing",
+      "Page level targeting",
+      "30+ mailer integrations"
+    ]
+  },
   "convertkit": {
     "name": "Kit (ConvertKit)",
     "website": "https://kit.com",
@@ -955,6 +1159,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Journeys and A/B testing"
     ]
   },
+  "cyberchimps": {
+    "name": "CyberChimps",
+    "website": "https://cyberchimps.com",
+    "pricingUrl": "https://cyberchimps.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "CyberChimps makes Responsive Pro, a WordPress theme product with website templates, layout controls and WooCommerce settings.",
+    "description": "CyberChimps makes Responsive Pro, a WordPress theme product with website templates, layout controls and WooCommerce settings.",
+    "longDescription": "CyberChimps makes Responsive Pro, a WordPress theme product with website templates, layout controls and WooCommerce settings.\n\nCompare website templates, header and footer settings, woocommerce settings, elementor widgets, ai content writer for blocks against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Website templates",
+      "Header and footer settings",
+      "WooCommerce settings",
+      "Elementor widgets",
+      "AI content writer for blocks"
+    ]
+  },
   "cyberpanel": {
     "name": "CyberPanel",
     "website": "https://cyberpanel.net",
@@ -970,6 +1191,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Email hosting",
       "Backups",
       "Docker management"
+    ]
+  },
+  "darklup": {
+    "name": "Darklup",
+    "website": "https://darklup.com",
+    "pricingUrl": "https://darklup.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Darklup adds a dark mode and a visitor switch to WordPress websites, with color presets and page builder widgets.",
+    "description": "Darklup adds a dark mode and a visitor switch to WordPress websites, with color presets and page builder widgets.",
+    "longDescription": "Darklup adds a dark mode and a visitor switch to WordPress websites, with color presets and page builder widgets.\n\nCompare dark mode switch, color presets, elementor and gutenberg widgets, woocommerce support, custom css support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Dark mode switch",
+      "Color presets",
+      "Elementor and Gutenberg widgets",
+      "WooCommerce support",
+      "Custom CSS support"
     ]
   },
   "datadog": {
@@ -1158,6 +1396,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Self-hosted or Directus Cloud"
     ]
   },
+  "domain-for-sale": {
+    "name": "Domain For Sale",
+    "website": "https://wpdomainforsale.com",
+    "pricingUrl": "https://wpdomainforsale.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Domain For Sale is a WordPress plugin for listing domain names with fixed prices, offers, auctions and Escrow.com checkout.",
+    "description": "Domain For Sale is a WordPress plugin for listing domain names with fixed prices, offers, auctions and Escrow.com checkout.",
+    "longDescription": "Domain For Sale is a WordPress plugin for listing domain names with fixed prices, offers, auctions and Escrow.com checkout.\n\nCompare fixed-price listings, offer forms, domain auctions in pro, escrow.com checkout in pro, csv export of offers against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Fixed-price listings",
+      "Offer forms",
+      "Domain auctions in Pro",
+      "Escrow.com checkout in Pro",
+      "CSV export of offers"
+    ]
+  },
   "dropbox": {
     "name": "Dropbox",
     "website": "https://www.dropbox.com",
@@ -1209,6 +1464,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Abandoned cart recovery"
     ]
   },
+  "easy-wp-smtp": {
+    "name": "Easy WP SMTP",
+    "website": "https://easywpsmtp.com",
+    "pricingUrl": "https://easywpsmtp.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Easy WP SMTP sends WordPress emails through a mail service, with logs, reports and failure alerts.",
+    "description": "Easy WP SMTP sends WordPress emails through a mail service, with logs, reports and failure alerts.",
+    "longDescription": "Easy WP SMTP sends WordPress emails through a mail service, with logs, reports and failure alerts.\n\nCompare setup wizard, email logging, failure alerts, backup connection, smart conditional routing against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Setup wizard",
+      "Email logging",
+      "Failure alerts",
+      "Backup connection",
+      "Smart conditional routing"
+    ]
+  },
   "elevenlabs": {
     "name": "ElevenLabs",
     "website": "https://elevenlabs.io",
@@ -1226,6 +1498,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "API access"
     ]
   },
+  "elevenreader": {
+    "name": "ElevenReader",
+    "website": "https://elevenreader.io",
+    "pricingUrl": "https://elevenreader.io/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ElevenReader reads books, PDFs and articles aloud with AI voices from ElevenLabs, on the web and on mobile.",
+    "description": "ElevenReader reads books, PDFs and articles aloud with AI voices from ElevenLabs, on the web and on mobile.",
+    "longDescription": "ElevenReader reads books, PDFs and articles aloud with AI voices from ElevenLabs, on the web and on mobile.\n\nCompare ai voices, pdf and epub upload, audiobook library, offline listening, web and mobile sync against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI voices",
+      "PDF and ePub upload",
+      "Audiobook library",
+      "Offline listening",
+      "Web and mobile sync"
+    ]
+  },
   "elicit": {
     "name": "Elicit",
     "website": "https://elicit.com",
@@ -1241,6 +1530,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Evidence extraction",
       "Systematic review workflows",
       "Reference exports"
+    ]
+  },
+  "essential-classy": {
+    "name": "Essential Classy Addons",
+    "website": "https://ecaddons.com",
+    "pricingUrl": "https://ecaddons.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Essential Classy Addons adds widgets, menus, popups and motion effects to websites built with Elementor.",
+    "description": "Essential Classy Addons adds widgets, menus, popups and motion effects to websites built with Elementor.",
+    "longDescription": "Essential Classy Addons adds widgets, menus, popups and motion effects to websites built with Elementor.\n\nCompare pro elementor widgets, woocommerce widgets, popups and offcanvas panels, mega and mobile menus, white label branding against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Pro Elementor widgets",
+      "WooCommerce widgets",
+      "Popups and offcanvas panels",
+      "Mega and mobile menus",
+      "White label branding"
     ]
   },
   "everest-forms": {
@@ -1292,6 +1598,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Canvas workspace",
       "Voice and meeting notes",
       "Personal and team plans"
+    ]
+  },
+  "fasting-host": {
+    "name": "Fasting Host",
+    "website": "https://fasting.host",
+    "pricingUrl": "https://fasting.host/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Fasting Host sells cloud VPS plans in the Netherlands, cPanel hosting, domains and certificates.",
+    "description": "Fasting Host sells cloud VPS plans in the Netherlands, cPanel hosting, domains and certificates.",
+    "longDescription": "Fasting Host sells cloud VPS plans in the Netherlands, cPanel hosting, domains and certificates.\n\nCompare cloud vps, cpanel hosting, ddos protection, domain names, ssl certificates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Cloud VPS",
+      "cPanel hosting",
+      "DDoS protection",
+      "Domain names",
+      "SSL certificates"
     ]
   },
   "fathom": {
@@ -1530,6 +1853,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Badge builder"
     ]
   },
+  "gatevo": {
+    "name": "Gatevo",
+    "website": "https://gatevo.idievo.com",
+    "pricingUrl": "https://gatevo.idievo.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Gatevo lets WordPress owners review, approve, block and log the changes that AI agents make to a site or WooCommerce store.",
+    "description": "Gatevo lets WordPress owners review, approve, block and log the changes that AI agents make to a site or WooCommerce store.",
+    "longDescription": "Gatevo lets WordPress owners review, approve, block and log the changes that AI agents make to a site or WooCommerce store.\n\nCompare approval requests, activity log, one-click undo, rules for each action, emergency pause against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Approval requests",
+      "Activity log",
+      "One-click undo",
+      "Rules for each action",
+      "Emergency pause"
+    ]
+  },
   "geo-my-wp": {
     "name": "GEO my WP",
     "website": "https://geomywp.com",
@@ -1596,6 +1936,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Security scanning",
       "Issue and planning tools",
       "SaaS or self-managed"
+    ]
+  },
+  "glasswire": {
+    "name": "GlassWire",
+    "website": "https://www.glasswire.com",
+    "pricingUrl": "https://www.glasswire.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GlassWire shows which apps on your computer use the network, with alerts, usage history and a firewall in the Premium version.",
+    "description": "GlassWire shows which apps on your computer use the network, with alerts, usage history and a firewall in the Premium version.",
+    "longDescription": "GlassWire shows which apps on your computer use the network, with alerts, usage history and a firewall in the Premium version.\n\nCompare traffic monitoring, click-to-block firewall, network scanner, new device alerts, data usage history against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Traffic monitoring",
+      "Click-to-block firewall",
+      "Network scanner",
+      "New device alerts",
+      "Data usage history"
     ]
   },
   "google-cloud": {
@@ -1666,6 +2023,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent workflow extensions"
     ]
   },
+  "gsheetconnector": {
+    "name": "GSheetConnector",
+    "website": "https://www.gsheetconnector.com",
+    "pricingUrl": "https://www.gsheetconnector.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "GSheetConnector makes WordPress plugins that send form entries and store orders to Google Sheets.",
+    "description": "GSheetConnector makes WordPress plugins that send form entries and store orders to Google Sheets.",
+    "longDescription": "GSheetConnector makes WordPress plugins that send form entries and store orders to Google Sheets.\n\nCompare form entries to google sheets, woocommerce connector, elementor and divi connectors, multisite compatible, annual or lifetime license against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Form entries to Google Sheets",
+      "WooCommerce connector",
+      "Elementor and Divi connectors",
+      "Multisite compatible",
+      "Annual or lifetime license"
+    ]
+  },
   "harvest": {
     "name": "Harvest",
     "website": "https://www.getharvest.com",
@@ -1715,6 +2089,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Courses",
       "Paid memberships",
       "Email campaigns"
+    ]
+  },
+  "helium-10": {
+    "name": "Helium 10",
+    "website": "https://www.helium10.com",
+    "pricingUrl": "https://www.helium10.com/coupons/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Helium 10 gives Amazon, Walmart and TikTok Shop sellers tools for product research, keywords, listings, ads and profit tracking.",
+    "description": "Helium 10 gives Amazon, Walmart and TikTok Shop sellers tools for product research, keywords, listings, ads and profit tracking.",
+    "longDescription": "Helium 10 gives Amazon, Walmart and TikTok Shop sellers tools for product research, keywords, listings, ads and profit tracking.\n\nCompare product research, keyword research, chrome extension, profit tracking, ad automation on diamond against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Product research",
+      "Keyword research",
+      "Chrome extension",
+      "Profit tracking",
+      "Ad automation on Diamond"
     ]
   },
   "help-scout": {
@@ -1936,6 +2327,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Citations",
       "Custom personas",
       "Library of AI tools"
+    ]
+  },
+  "imageseo": {
+    "name": "Image SEO",
+    "website": "https://imageseo.io",
+    "pricingUrl": "https://imageseo.io/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Image SEO is a WordPress plugin that writes alt text and image filenames automatically with AI.",
+    "description": "Image SEO is a WordPress plugin that writes alt text and image filenames automatically with AI.",
+    "longDescription": "Image SEO is a WordPress plugin that writes alt text and image filenames automatically with AI.\n\nCompare ai alt text, filename rewriting, bulk generation, multilingual alt text, wordpress plugin against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI alt text",
+      "Filename rewriting",
+      "Bulk generation",
+      "Multilingual alt text",
+      "WordPress plugin"
     ]
   },
   "imagify": {
@@ -2210,6 +2618,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "24/7 support"
     ]
   },
+  "kivicare": {
+    "name": "KiviCare",
+    "website": "https://kivicare.io",
+    "pricingUrl": "https://kivicare.io/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "KiviCare is a self-hosted clinic and patient management system for WordPress, with add-ons for labs, pharmacy and body charts.",
+    "description": "KiviCare is a self-hosted clinic and patient management system for WordPress, with add-ons for labs, pharmacy and body charts.",
+    "longDescription": "KiviCare is a self-hosted clinic and patient management system for WordPress, with add-ons for labs, pharmacy and body charts.\n\nCompare appointment booking, encounter management, multi-clinic setup, telemedicine add-ons, online payments against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Appointment booking",
+      "Encounter management",
+      "Multi-clinic setup",
+      "Telemedicine add-ons",
+      "Online payments"
+    ]
+  },
   "koyeb": {
     "name": "Koyeb",
     "website": "https://www.koyeb.com",
@@ -2397,6 +2822,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent reporting"
     ]
   },
+  "mailmeteor": {
+    "name": "Mailmeteor",
+    "website": "https://mailmeteor.com",
+    "pricingUrl": "https://mailmeteor.com/coupon",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Mailmeteor sends personalized email campaigns with mail merge from Google Sheets, Docs and Gmail.",
+    "description": "Mailmeteor sends personalized email campaigns with mail merge from Google Sheets, Docs and Gmail.",
+    "longDescription": "Mailmeteor sends personalized email campaigns with mail merge from Google Sheets, Docs and Gmail.\n\nCompare mail merge from sheets, open and click tracking, scheduled sending, automatic follow-ups, email verification against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Mail merge from Sheets",
+      "Open and click tracking",
+      "Scheduled sending",
+      "Automatic follow-ups",
+      "Email verification"
+    ]
+  },
   "mailpoet": {
     "name": "MailPoet",
     "website": "https://www.mailpoet.com",
@@ -2548,6 +2990,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Unlimited shared boards",
       "Templates for briefs and moodboards",
       "Web clipper, mobile and desktop apps"
+    ]
+  },
+  "mindmac": {
+    "name": "MindMac",
+    "website": "https://mindmac.app",
+    "pricingUrl": "https://mindmac.app/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "MindMac is a macOS chat app that connects to AI models through your own API key or to models running locally.",
+    "description": "MindMac is a macOS chat app that connects to AI models through your own API key or to models running locally.",
+    "longDescription": "MindMac is a macOS chat app that connects to AI models through your own API key or to models running locally.\n\nCompare many ai providers, local model support, prompt library, inline mode, conversation folders against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Many AI providers",
+      "Local model support",
+      "Prompt library",
+      "Inline mode",
+      "Conversation folders"
     ]
   },
   "mintlify": {
@@ -2991,6 +3450,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Breach monitoring"
     ]
   },
+  "onetap": {
+    "name": "OneTap",
+    "website": "https://wponetap.com",
+    "pricingUrl": "https://wponetap.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "OneTap adds an accessibility toolbar to WordPress sites, with display modules, ready profiles and a statement generator.",
+    "description": "OneTap adds an accessibility toolbar to WordPress sites, with display modules, ready profiles and a statement generator.",
+    "longDescription": "OneTap adds an accessibility toolbar to WordPress sites, with display modules, ready profiles and a statement generator.\n\nCompare 24 accessibility modules, 5 ready-made profiles, accessibility statement generator, 40+ languages, keyboard navigation against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "24 accessibility modules",
+      "5 ready-made profiles",
+      "Accessibility statement generator",
+      "40+ languages",
+      "Keyboard navigation"
+    ]
+  },
   "optinmonster": {
     "name": "OptinMonster",
     "website": "https://optinmonster.com",
@@ -3124,6 +3600,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "WordPress performance settings",
       "Database optimization",
       "Caching-plugin compatibility"
+    ]
+  },
+  "pinboostr": {
+    "name": "PinBoostr",
+    "website": "https://pinboostr.com",
+    "pricingUrl": "https://pinboostr.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "PinBoostr creates and schedules Pinterest pins from your posts, products, images and videos, with keyword research included.",
+    "description": "PinBoostr creates and schedules Pinterest pins from your posts, products, images and videos, with keyword research included.",
+    "longDescription": "PinBoostr creates and schedules Pinterest pins from your posts, products, images and videos, with keyword research included.\n\nCompare ai pin generator, pinterest scheduler, keyword research, account health alerts, linkedin scheduling against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI pin generator",
+      "Pinterest scheduler",
+      "Keyword research",
+      "Account Health alerts",
+      "LinkedIn scheduling"
     ]
   },
   "pipedrive": {
@@ -3313,6 +3806,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Dark Web Monitoring"
     ]
   },
+  "proton-vpn": {
+    "name": "Proton VPN",
+    "website": "https://protonvpn.com",
+    "pricingUrl": "https://protonvpn.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Proton VPN encrypts your internet connection and offers a free plan, open source apps and paid servers in many countries.",
+    "description": "Proton VPN encrypts your internet connection and offers a free plan, open source apps and paid servers in many countries.",
+    "longDescription": "Proton VPN encrypts your internet connection and offers a free plan, open source apps and paid servers in many countries.\n\nCompare free plan, open source apps, no activity logs, kill switch, netshield ad blocker against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Free plan",
+      "Open source apps",
+      "No activity logs",
+      "Kill switch",
+      "NetShield ad blocker"
+    ]
+  },
   "racknerd": {
     "name": "RackNerd",
     "website": "https://www.racknerd.com",
@@ -3328,6 +3838,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Windows VPS",
       "Shared hosting",
       "Multiple locations"
+    ]
+  },
+  "radius-booking": {
+    "name": "Radius Booking",
+    "website": "https://radiusbooking.co",
+    "pricingUrl": "https://radiusbooking.co/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Radius Booking is a WordPress plugin for appointments, events and meetings, with an AI booking assistant and online payments.",
+    "description": "Radius Booking is a WordPress plugin for appointments, events and meetings, with an AI booking assistant and online payments.",
+    "longDescription": "Radius Booking is a WordPress plugin for appointments, events and meetings, with an AI booking assistant and online payments.\n\nCompare appointments, events and meetings, ai booking assistant, paypal, stripe and woocommerce payments, recurring appointments, multi-location support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Appointments, events and meetings",
+      "AI booking assistant",
+      "PayPal, Stripe and WooCommerce payments",
+      "Recurring appointments",
+      "Multi-location support"
     ]
   },
   "railway": {
@@ -3362,6 +3889,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "SERP analysis",
       "Backlink monitoring",
       "Website Audit"
+    ]
+  },
+  "really-simple-ssl": {
+    "name": "Really Simple Security",
+    "website": "https://really-simple-ssl.com",
+    "pricingUrl": "https://really-simple-ssl.com/pro/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Really Simple Security is a WordPress security plugin with a firewall, login protection, vulnerability scans and SSL tools.",
+    "description": "Really Simple Security is a WordPress security plugin with a firewall, login protection, vulnerability scans and SSL tools.",
+    "longDescription": "Really Simple Security is a WordPress security plugin with a firewall, login protection, vulnerability scans and SSL tools.\n\nCompare wordpress firewall, two-factor authentication, limit login attempts, vulnerability scans, https and let's encrypt ssl against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "WordPress firewall",
+      "Two-factor authentication",
+      "Limit login attempts",
+      "Vulnerability scans",
+      "HTTPS and Let's Encrypt SSL"
     ]
   },
   "resend": {
@@ -3414,6 +3958,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Podcast, livestream and webinar packages"
     ]
   },
+  "rocket-net": {
+    "name": "Rocket.net",
+    "website": "https://rocket.net",
+    "pricingUrl": "https://rocket.net/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Rocket.net provides managed WordPress hosting with a CDN, a website firewall, daily backups and free migrations.",
+    "description": "Rocket.net provides managed WordPress hosting with a CDN, a website firewall, daily backups and free migrations.",
+    "longDescription": "Rocket.net provides managed WordPress hosting with a CDN, a website firewall, daily backups and free migrations.\n\nCompare managed wordpress hosting, enterprise cdn, website firewall, daily backups, free migrations against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed WordPress hosting",
+      "Enterprise CDN",
+      "Website firewall",
+      "Daily backups",
+      "Free migrations"
+    ]
+  },
   "rootly": {
     "name": "Rootly",
     "website": "https://rootly.com",
@@ -3429,6 +3990,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Alert routing",
       "Retrospectives",
       "AI-assisted investigation"
+    ]
+  },
+  "rosehosting": {
+    "name": "RoseHosting",
+    "website": "https://www.rosehosting.com",
+    "pricingUrl": "https://www.rosehosting.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "RoseHosting sells fully managed Linux VPS hosting and dedicated servers with support available at all hours.",
+    "description": "RoseHosting sells fully managed Linux VPS hosting and dedicated servers with support available at all hours.",
+    "longDescription": "RoseHosting sells fully managed Linux VPS hosting and dedicated servers with support available at all hours.\n\nCompare managed nvme vps, dedicated linux servers, 24/7 support, free migrations, free weekly backup against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed NVMe VPS",
+      "Dedicated Linux servers",
+      "24/7 support",
+      "Free migrations",
+      "Free weekly backup"
     ]
   },
   "runwayml": {
@@ -3497,6 +4075,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Round robin and collective links",
       "Meeting polls",
       "Custom booking domains"
+    ]
+  },
+  "schema-pro": {
+    "name": "Schema Pro",
+    "website": "https://wpschema.com",
+    "pricingUrl": "https://wpschema.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Schema Pro adds structured data to WordPress pages so search engines can read details such as courses, FAQs and vehicles.",
+    "description": "Schema Pro adds structured data to WordPress pages so search engines can read details such as courses, FAQs and vehicles.",
+    "longDescription": "Schema Pro adds structured data to WordPress pages so search engines can read details such as courses, FAQs and vehicles.\n\nCompare advanced schema types, display rules, acf compatibility, live schema testing, unlimited website usage against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Advanced schema types",
+      "Display rules",
+      "ACF compatibility",
+      "Live schema testing",
+      "Unlimited website usage"
     ]
   },
   "scholarcy": {
@@ -3582,6 +4177,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "4K export at 60 fps",
       "Shareable links",
       "Cloud transcripts"
+    ]
+  },
+  "screenshotengine": {
+    "name": "ScreenshotEngine",
+    "website": "https://www.screenshotengine.com",
+    "pricingUrl": "https://www.screenshotengine.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ScreenshotEngine is an API that turns web pages into images, PDF files and scrolling videos.",
+    "description": "ScreenshotEngine is an API that turns web pages into images, PDF files and scrolling videos.",
+    "longDescription": "ScreenshotEngine is an API that turns web pages into images, PDF files and scrolling videos.\n\nCompare screenshot api, html to pdf, scrolling video, ad and cookie banner blocking, mcp server for ai agents against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Screenshot API",
+      "HTML to PDF",
+      "Scrolling video",
+      "Ad and cookie banner blocking",
+      "MCP server for AI agents"
     ]
   },
   "scribe": {
@@ -3821,6 +4433,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Subscription and one-time options"
     ]
   },
+  "simplefill": {
+    "name": "SimpleFill",
+    "website": "https://simplefill.app",
+    "pricingUrl": "https://simplefill.app/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "SimpleFill is a browser extension that fills forms and inserts saved text, with shortcuts and ready-made templates.",
+    "description": "SimpleFill is a browser extension that fills forms and inserts saved text, with shortcuts and ready-made templates.",
+    "longDescription": "SimpleFill is a browser extension that fills forms and inserts saved text, with shortcuts and ready-made templates.\n\nCompare form filling, text shortcuts, template marketplace, data kept in the browser, cloud or local ai models against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Form filling",
+      "Text shortcuts",
+      "Template marketplace",
+      "Data kept in the browser",
+      "Cloud or local AI models"
+    ]
+  },
   "simplified-app": {
     "name": "Simplified",
     "website": "https://simplified.com",
@@ -4025,6 +4654,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Assigned developer seats"
     ]
   },
+  "spectra": {
+    "name": "Spectra",
+    "website": "https://wpspectra.com",
+    "pricingUrl": "https://wpspectra.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Spectra is a page builder for WordPress that adds design blocks and patterns to the native block editor.",
+    "description": "Spectra is a page builder for WordPress that adds design blocks and patterns to the native block editor.",
+    "longDescription": "Spectra is a page builder for WordPress that adds design blocks and patterns to the native block editor.\n\nCompare works in the wordpress editor, drag and drop design, premium patterns and kits, no coding needed, annual or lifetime license against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Works in the WordPress editor",
+      "Drag and drop design",
+      "Premium patterns and kits",
+      "No coding needed",
+      "Annual or lifetime license"
+    ]
+  },
   "spline": {
     "name": "Spline",
     "website": "https://spline.design",
@@ -4178,6 +4824,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Realtime and pgvector support"
     ]
   },
+  "supportcandy": {
+    "name": "SupportCandy",
+    "website": "https://supportcandy.net",
+    "pricingUrl": "https://supportcandy.net/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "SupportCandy is a help desk plugin that lets a team receive and answer support tickets inside WordPress.",
+    "description": "SupportCandy is a help desk plugin that lets a team receive and answer support tickets inside WordPress.",
+    "longDescription": "SupportCandy is a help desk plugin that lets a team receive and answer support tickets inside WordPress.\n\nCompare support tickets in wordpress, all extensions included, all integrations included, priority support, yearly or lifetime license against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Support tickets in WordPress",
+      "All extensions included",
+      "All integrations included",
+      "Priority support",
+      "Yearly or lifetime license"
+    ]
+  },
+  "surfacedby": {
+    "name": "SurfacedBy",
+    "website": "https://surfacedby.com",
+    "pricingUrl": "https://surfacedby.com/pricing",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "SurfacedBy tracks how AI assistants such as ChatGPT, Perplexity and Gemini mention your brand, and suggests what to fix on your site.",
+    "description": "SurfacedBy tracks how AI assistants such as ChatGPT, Perplexity and Gemini mention your brand, and suggests what to fix on your site.",
+    "longDescription": "SurfacedBy tracks how AI assistants such as ChatGPT, Perplexity and Gemini mention your brand, and suggests what to fix on your site.\n\nCompare ai mention tracking, ai visibility score, page-by-page fixes, reddit monitoring, competitor analysis against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "AI mention tracking",
+      "AI Visibility Score",
+      "Page-by-page fixes",
+      "Reddit monitoring",
+      "Competitor analysis"
+    ]
+  },
   "surfer-seo": {
     "name": "Surfer",
     "website": "https://surfer.ai",
@@ -4297,6 +4977,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent team management"
     ]
   },
+  "themeselection": {
+    "name": "ThemeSelection",
+    "website": "https://themeselection.com",
+    "pricingUrl": "https://themeselection.com/discounts-coupons/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ThemeSelection sells admin dashboard templates, UI components and starter kits for web developers.",
+    "description": "ThemeSelection sells admin dashboard templates, UI components and starter kits for web developers.",
+    "longDescription": "ThemeSelection sells admin dashboard templates, UI components and starter kits for web developers.\n\nCompare admin templates, shadcn components, tailwind css blocks, figma ui components, free starter kits against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Admin templates",
+      "Shadcn components",
+      "Tailwind CSS blocks",
+      "Figma UI components",
+      "Free starter kits"
+    ]
+  },
   "thrive-themes": {
     "name": "Thrive Themes",
     "website": "https://thrivethemes.com",
@@ -4379,6 +5076,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Project and client reports",
       "Team timesheets",
       "Integrations"
+    ]
+  },
+  "topaz-labs": {
+    "name": "Topaz Labs",
+    "website": "https://www.topazlabs.com",
+    "pricingUrl": "https://www.topazlabs.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Topaz Labs makes AI tools that sharpen, denoise, restore and upscale photos and video on the web and desktop.",
+    "description": "Topaz Labs makes AI tools that sharpen, denoise, restore and upscale photos and video on the web and desktop.",
+    "longDescription": "Topaz Labs makes AI tools that sharpen, denoise, restore and upscale photos and video on the web and desktop.\n\nCompare image upscaling, sharpen and denoise, photo restoration, video frame interpolation, background remover against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Image upscaling",
+      "Sharpen and denoise",
+      "Photo restoration",
+      "Video frame interpolation",
+      "Background remover"
     ]
   },
   "tradingview": {
@@ -4498,6 +5212,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Prompt and agent tools",
       "Conversation organization",
       "Client license options"
+    ]
+  },
+  "ultimate-addons-beaver-builder": {
+    "name": "Ultimate Addons for Beaver Builder",
+    "website": "https://www.ultimatebeaver.com",
+    "pricingUrl": "https://www.ultimatebeaver.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Ultimate Addons for Beaver Builder adds creative modules, templates and extensions to sites made with the Beaver Builder page builder.",
+    "description": "Ultimate Addons for Beaver Builder adds creative modules, templates and extensions to sites made with the Beaver Builder page builder.",
+    "longDescription": "Ultimate Addons for Beaver Builder adds creative modules, templates and extensions to sites made with the Beaver Builder page builder.\n\nCompare 60+ creative modules, 300+ templates, advanced extensions, yearly or lifetime license, priority support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "60+ creative modules",
+      "300+ templates",
+      "Advanced extensions",
+      "Yearly or lifetime license",
+      "Priority support"
+    ]
+  },
+  "ultimate-addons-elementor": {
+    "name": "Ultimate Addons for Elementor",
+    "website": "https://ultimateelementor.com",
+    "pricingUrl": "https://ultimateelementor.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Ultimate Addons for Elementor adds more than 70 widgets to the Elementor page builder for WordPress.",
+    "description": "Ultimate Addons for Elementor adds more than 70 widgets to the Elementor page builder for WordPress.",
+    "longDescription": "Ultimate Addons for Elementor adds more than 70 widgets to the Elementor page builder for WordPress.\n\nCompare 70+ elementor widgets, header widgets, timelines, countdown timers, google maps widget against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "70+ Elementor widgets",
+      "Header widgets",
+      "Timelines",
+      "Countdown timers",
+      "Google Maps widget"
     ]
   },
   "ultimate-dashboard": {
@@ -4636,6 +5384,40 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI site building"
     ]
   },
+  "webvizio": {
+    "name": "Webvizio",
+    "website": "https://webvizio.com",
+    "pricingUrl": "https://webvizio.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Webvizio collects visual feedback and bug reports on websites, web apps and files, and turns them into tasks for developers and AI coding tools.",
+    "description": "Webvizio collects visual feedback and bug reports on websites, web apps and files, and turns them into tasks for developers and AI coding tools.",
+    "longDescription": "Webvizio collects visual feedback and bug reports on websites, web apps and files, and turns them into tasks for developers and AI coding tools.\n\nCompare screenshot annotations, console and network logs, kanban task boards, mcp server for coding agents, guest access against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Screenshot annotations",
+      "Console and network logs",
+      "Kanban task boards",
+      "MCP server for coding agents",
+      "Guest access"
+    ]
+  },
+  "wishlist-member": {
+    "name": "WishList Member",
+    "website": "https://wishlistmember.com",
+    "pricingUrl": "https://wishlistmember.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "WishList Member is a WordPress membership plugin that protects content, sells access and releases lessons on a schedule.",
+    "description": "WishList Member is a WordPress membership plugin that protects content, sells access and releases lessons on a schedule.",
+    "longDescription": "WishList Member is a WordPress membership plugin that protects content, sells access and releases lessons on a schedule.\n\nCompare content protection rules, scheduled content, unlimited memberships, coursecure courses, stripe and paypal checkout against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Content protection rules",
+      "Scheduled content",
+      "Unlimited memberships",
+      "CourseCure courses",
+      "Stripe and PayPal checkout"
+    ]
+  },
   "wix": {
     "name": "Wix",
     "website": "https://www.wix.com",
@@ -4704,6 +5486,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Data export"
     ]
   },
+  "wp-eventful": {
+    "name": "Eventful",
+    "website": "https://wpeventful.com",
+    "pricingUrl": "https://wpeventful.com/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Eventful displays WordPress events in reusable layouts with live filters, for the block editor, Elementor and shortcodes.",
+    "description": "Eventful displays WordPress events in reusable layouts with live filters, for the block editor, Elementor and shortcodes.",
+    "longDescription": "Eventful displays WordPress events in reusable layouts with live filters, for the block editor, Elementor and shortcodes.\n\nCompare reusable event layouts, live event filters, block and elementor widget, shortcodes, phone and tablet preview against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Reusable event layouts",
+      "Live event filters",
+      "Block and Elementor widget",
+      "Shortcodes",
+      "Phone and tablet preview"
+    ]
+  },
   "wp-full-pay": {
     "name": "WP Full Pay",
     "website": "https://paymentsplugin.com",
@@ -4738,6 +5537,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Plan-dependent setup assistance"
     ]
   },
+  "wp-payment-pal": {
+    "name": "WP Payment Pal",
+    "website": "https://wppaymentpal.com",
+    "pricingUrl": "https://wppaymentpal.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "WP Payment Pal adds PayPal payment forms, subscriptions and donations to WordPress without a developer.",
+    "description": "WP Payment Pal adds PayPal payment forms, subscriptions and donations to WordPress without a developer.",
+    "longDescription": "WP Payment Pal adds PayPal payment forms, subscriptions and donations to WordPress without a developer.\n\nCompare on-site paypal forms, drag and drop form builder, recurring payments, cart abandonment emails, installment plans against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "On-site PayPal forms",
+      "Drag and drop form builder",
+      "Recurring payments",
+      "Cart abandonment emails",
+      "Installment plans"
+    ]
+  },
   "wp-popups": {
     "name": "WP Popups",
     "website": "https://wppopups.com",
@@ -4753,6 +5569,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "A/B tests",
       "Geolocation rules",
       "Age verification"
+    ]
+  },
+  "wp-portfolio": {
+    "name": "WP Portfolio",
+    "website": "https://wpportfolio.net",
+    "pricingUrl": "https://wpportfolio.net/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "WP Portfolio is a WordPress plugin for showing projects in a sortable portfolio with categories, tags and ready-made examples.",
+    "description": "WP Portfolio is a WordPress plugin for showing projects in a sortable portfolio with categories, tags and ready-made examples.",
+    "longDescription": "WP Portfolio is a WordPress plugin for showing projects in a sortable portfolio with categories, tags and ready-made examples.\n\nCompare sortable categories, tag support, shortcode layout, 48+ sample portfolio sites, design options against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Sortable categories",
+      "Tag support",
+      "Shortcode layout",
+      "48+ sample portfolio sites",
+      "Design options"
     ]
   },
   "wp-rocket": {
@@ -4823,6 +5656,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Header and footer scripts"
     ]
   },
+  "wpconsent": {
+    "name": "WPConsent",
+    "website": "https://wpconsent.com",
+    "pricingUrl": "https://wpconsent.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "WPConsent adds a self-hosted cookie banner, cookie scanner, script blocking and consent records to WordPress sites.",
+    "description": "WPConsent adds a self-hosted cookie banner, cookie scanner, script blocking and consent records to WordPress sites.",
+    "longDescription": "WPConsent adds a self-hosted cookie banner, cookie scanner, script blocking and consent records to WordPress sites.\n\nCompare cookie banner, cookie scanner, automatic script blocking, consent logs, google consent mode v2 against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Cookie banner",
+      "Cookie scanner",
+      "Automatic script blocking",
+      "Consent logs",
+      "Google Consent Mode v2"
+    ]
+  },
   "wpforms": {
     "name": "WPForms",
     "website": "https://wpforms.com",
@@ -4855,6 +5705,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Customer reward page",
       "VIP levels",
       "Points to coupons"
+    ]
+  },
+  "wpmu-dev": {
+    "name": "WPMU DEV",
+    "website": "https://wpmudev.com",
+    "pricingUrl": "https://wpmudev.com/pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "WPMU DEV combines WordPress plugins, managed hosting, site management and white-label client tools.",
+    "description": "WPMU DEV combines WordPress plugins, managed hosting, site management and white-label client tools.",
+    "longDescription": "WPMU DEV combines WordPress plugins, managed hosting, site management and white-label client tools.\n\nCompare pro wordpress plugins, site management dashboard, managed hosting, white-label reselling, 24/7 wordpress support against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Pro WordPress plugins",
+      "Site management dashboard",
+      "Managed hosting",
+      "White-label reselling",
+      "24/7 WordPress support"
     ]
   },
   "wpx-hosting": {
@@ -4957,6 +5824,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI agents and Copilot",
       "Workflow automation",
       "Reporting"
+    ]
+  },
+  "zenfolio": {
+    "name": "Zenfolio",
+    "website": "https://zenfolio.com",
+    "pricingUrl": "https://zenfolio.com/plans-pricing/",
+    "updatedAt": "2026-12-27T00:00:00.000Z",
+    "pricingModel": "Free Trial",
+    "tagline": "Zenfolio gives photographers a website, client galleries, proofing, print and digital sales, and booking tools.",
+    "description": "Zenfolio gives photographers a website, client galleries, proofing, print and digital sales, and booking tools.",
+    "longDescription": "Zenfolio gives photographers a website, client galleries, proofing, print and digital sales, and booking tools.\n\nCompare client galleries, photographer websites, proofing and delivery, print and digital sales, booking and scheduling against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Client galleries",
+      "Photographer websites",
+      "Proofing and delivery",
+      "Print and digital sales",
+      "Booking and scheduling"
     ]
   },
   "zeplin": {

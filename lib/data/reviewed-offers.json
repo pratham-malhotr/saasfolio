@@ -3909,5 +3909,2539 @@
       "before": "$60.00",
       "after": "$45.00"
     }
+  },
+  {
+    "slug": "bit-integrations-bia32-code",
+    "toolSlug": "bit-integrations",
+    "title": "Bit Integrations Agency: 25% off code",
+    "dealType": "coupon",
+    "code": "bia32",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-integrations.com/pricing",
+    "destinationUrl": "https://bit-integrations.com/pricing",
+    "evidence": [
+      "Bit Integrations"
+    ],
+    "terms": "Used in Bit Integrations's own purchase link. We tested it in a guest cart on Agency, annual, where it saved 25%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=bia32",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$132.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-integrations-bis10-code",
+    "toolSlug": "bit-integrations",
+    "title": "Bit Integrations Starter: $4 off code",
+    "dealType": "coupon",
+    "code": "bis10",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-integrations.com/pricing",
+    "destinationUrl": "https://bit-integrations.com/pricing",
+    "evidence": [
+      "Bit Integrations"
+    ],
+    "terms": "Used in Bit Integrations's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $4. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=bis10",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$39.00",
+      "after": "$35.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-integrations-bisltd-code",
+    "toolSlug": "bit-integrations",
+    "title": "Bit Integrations Starter lifetime: 25% off code",
+    "dealType": "coupon",
+    "code": "bisltd",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-integrations.com/pricing",
+    "destinationUrl": "https://bit-integrations.com/pricing",
+    "evidence": [
+      "Bit Integrations"
+    ],
+    "terms": "Used in Bit Integrations's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved 25%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=bisltd",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, lifetime",
+      "before": "$132.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-integrations-bialtd-code",
+    "toolSlug": "bit-integrations",
+    "title": "Bit Integrations Agency lifetime: 55% off code",
+    "dealType": "coupon",
+    "code": "bialtd",
+    "discountPercentage": 55,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-integrations.com/pricing",
+    "destinationUrl": "https://bit-integrations.com/pricing",
+    "evidence": [
+      "Bit Integrations"
+    ],
+    "terms": "Used in Bit Integrations's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved 55%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=bialtd",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, lifetime",
+      "before": "$665.00",
+      "after": "$299.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-social-bsayearly-code",
+    "toolSlug": "bit-social",
+    "title": "Bit Social Agency: $21 off code",
+    "dealType": "coupon",
+    "code": "bsayearly",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-social.com/pricing",
+    "destinationUrl": "https://bit-social.com/pricing",
+    "evidence": [
+      "Bit Social"
+    ],
+    "terms": "Used in Bit Social's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $21. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=bsayearly",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$120.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-social-bss17-code",
+    "toolSlug": "bit-social",
+    "title": "Bit Social Starter lifetime: $31 off code",
+    "dealType": "coupon",
+    "code": "bss17",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-social.com/pricing",
+    "destinationUrl": "https://bit-social.com/pricing",
+    "evidence": [
+      "Bit Social"
+    ],
+    "terms": "Used in Bit Social's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved $31. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=bss17",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, lifetime",
+      "before": "$120.00",
+      "after": "$89.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-social-bsaltd-code",
+    "toolSlug": "bit-social",
+    "title": "Bit Social Agency lifetime: $250 off code",
+    "dealType": "coupon",
+    "code": "bsaltd",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-social.com/pricing",
+    "destinationUrl": "https://bit-social.com/pricing",
+    "evidence": [
+      "Bit Social"
+    ],
+    "terms": "Used in Bit Social's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $250. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=bsaltd",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, lifetime",
+      "before": "$399.00",
+      "after": "$149.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-assist-bas51-code",
+    "toolSlug": "bit-assist",
+    "title": "Bit Assist Starter: $20 off code",
+    "dealType": "coupon",
+    "code": "bas51",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/bit-assist/",
+    "destinationUrl": "https://bitapps.pro/bit-assist/",
+    "evidence": [
+      "Bit Assist"
+    ],
+    "terms": "Used in Bit Assist's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $20. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=bas51",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$39.00",
+      "after": "$19.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-assist-baa55-code",
+    "toolSlug": "bit-assist",
+    "title": "Bit Assist Agency: $73 off code",
+    "dealType": "coupon",
+    "code": "baa55",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/bit-assist/",
+    "destinationUrl": "https://bitapps.pro/bit-assist/",
+    "evidence": [
+      "Bit Assist"
+    ],
+    "terms": "Used in Bit Assist's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $73. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=baa55",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$132.00",
+      "after": "$59.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-assist-baal25-code",
+    "toolSlug": "bit-assist",
+    "title": "Bit Assist Agency lifetime: $190 off code",
+    "dealType": "coupon",
+    "code": "baal25",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/bit-assist/",
+    "destinationUrl": "https://bitapps.pro/bit-assist/",
+    "evidence": [
+      "Bit Assist"
+    ],
+    "terms": "Used in Bit Assist's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $190. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=baal25",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, lifetime",
+      "before": "$399.00",
+      "after": "$209.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crms47-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Starter: 47% off code",
+    "dealType": "coupon",
+    "code": "CRMS47",
+    "discountPercentage": 47,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 47%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=CRMS47",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$149.00",
+      "after": "$79.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crmsl46-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Starter lifetime: $140 off code",
+    "dealType": "coupon",
+    "code": "CRMSL46",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved $140. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=CRMSL46",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, lifetime",
+      "before": "$299.00",
+      "after": "$159.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crmp40-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Plus: $100 off code",
+    "dealType": "coupon",
+    "code": "CRMP40",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Plus, annual, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=CRMP40",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, annual",
+      "before": "$249.00",
+      "after": "$149.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crma50-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Agency: $200 off code",
+    "dealType": "coupon",
+    "code": "CRMA50",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $200. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=CRMA50",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$399.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crmpl46-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Plus lifetime: $230 off code",
+    "dealType": "coupon",
+    "code": "CRMPL46",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Plus, lifetime, where it saved $230. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=CRMPL46",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Plus, lifetime",
+      "before": "$499.00",
+      "after": "$269.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-crm-crmal46-code",
+    "toolSlug": "bit-crm",
+    "title": "Bit CRM Agency lifetime: $290 off code",
+    "dealType": "coupon",
+    "code": "CRMAL46",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bit-crm.com/pricing/",
+    "destinationUrl": "https://bit-crm.com/pricing/",
+    "evidence": [
+      "Bit CRM",
+      "money back guarantee"
+    ],
+    "terms": "Used in Bit CRM's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $290. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=CRMAL46",
+    "linkHost": "subscription.bitapps.pro",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, lifetime",
+      "before": "$599.00",
+      "after": "$309.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-connect-bcsy45-code",
+    "toolSlug": "bit-connect",
+    "title": "Bit Connect Starter: 45% off code",
+    "dealType": "coupon",
+    "code": "BCSY45",
+    "discountPercentage": 45,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/special-discount/",
+    "destinationUrl": "https://bitapps.pro/special-discount/",
+    "evidence": [
+      "Bit Connect"
+    ],
+    "terms": "Used in Bit Connect's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 45%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=BCSY45",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$89.00",
+      "after": "$49.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-connect-bcsl40-code",
+    "toolSlug": "bit-connect",
+    "title": "Bit Connect Starter lifetime: $60 off code",
+    "dealType": "coupon",
+    "code": "BCSL40",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/special-discount/",
+    "destinationUrl": "https://bitapps.pro/special-discount/",
+    "evidence": [
+      "Bit Connect"
+    ],
+    "terms": "Used in Bit Connect's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved $60. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=BCSL40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, lifetime",
+      "before": "$149.00",
+      "after": "$89.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "bit-connect-bcal40-code",
+    "toolSlug": "bit-connect",
+    "title": "Bit Connect Agency lifetime: $100 off code",
+    "dealType": "coupon",
+    "code": "BCAL40",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://bitapps.pro/special-discount/",
+    "destinationUrl": "https://bitapps.pro/special-discount/",
+    "evidence": [
+      "Bit Connect"
+    ],
+    "terms": "Used in Bit Connect's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $100. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "coupon=BCAL40",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, lifetime",
+      "before": "$249.00",
+      "after": "$149.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "onetap-f634d4b207-code",
+    "toolSlug": "onetap",
+    "title": "OneTap 3 Websites: $50.20 off code",
+    "dealType": "coupon",
+    "code": "F634D4B207",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wponetap.com/pricing/",
+    "destinationUrl": "https://wponetap.com/pricing/",
+    "evidence": [
+      "OneTap",
+      "money-back guarantee"
+    ],
+    "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 3 Websites, where it saved $50.20. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=F634D4B207",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "3 Websites",
+      "before": "$169.00",
+      "after": "$118.80",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "onetap-48113139c8-code",
+    "toolSlug": "onetap",
+    "title": "OneTap 5 Websites: $60 off code",
+    "dealType": "coupon",
+    "code": "48113139C8",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wponetap.com/agency-pricing/",
+    "destinationUrl": "https://wponetap.com/pricing/",
+    "evidence": [
+      "OneTap",
+      "money-back guarantee"
+    ],
+    "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 5 Websites, where it saved $60. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=48113139C8",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "5 Websites",
+      "before": "$259.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "onetap-45cf7429f8-code",
+    "toolSlug": "onetap",
+    "title": "OneTap 25 Websites: $100 off code",
+    "dealType": "coupon",
+    "code": "45CF7429F8",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wponetap.com/agency-pricing/",
+    "destinationUrl": "https://wponetap.com/pricing/",
+    "evidence": [
+      "OneTap",
+      "money-back guarantee"
+    ],
+    "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 25 Websites, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=45CF7429F8",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "25 Websites",
+      "before": "$599.00",
+      "after": "$499.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "onetap-2253f1e4d3-code",
+    "toolSlug": "onetap",
+    "title": "OneTap 1 Website: $60 off code",
+    "dealType": "coupon",
+    "code": "2253F1E4D3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wponetap.com/pricing/",
+    "destinationUrl": "https://wponetap.com/pricing/",
+    "evidence": [
+      "OneTap",
+      "money-back guarantee"
+    ],
+    "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 1 Website, where it saved $60. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=2253F1E4D3",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "1 Website",
+      "before": "$129.00",
+      "after": "$69.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "onetap-4f20925206-code",
+    "toolSlug": "onetap",
+    "title": "OneTap Unlimited PRO: 25% off code",
+    "dealType": "coupon",
+    "code": "4F20925206",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wponetap.com/agency-pricing/",
+    "destinationUrl": "https://wponetap.com/pricing/",
+    "evidence": [
+      "OneTap",
+      "money-back guarantee"
+    ],
+    "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on Unlimited PRO, where it saved 25%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=4F20925206",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited PRO",
+      "before": "$799.00",
+      "after": "$599.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "really-simple-ssl-21423f3c97-code",
+    "toolSlug": "really-simple-ssl",
+    "title": "Really Simple Security Agency: $10 off code",
+    "dealType": "coupon",
+    "code": "21423F3C97",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://really-simple-ssl.com/pro/",
+    "destinationUrl": "https://really-simple-ssl.com/pro/",
+    "evidence": [
+      "Really Simple Security"
+    ],
+    "terms": "Used in Really Simple Security's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $10. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=21423F3C97",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency, annual",
+      "before": "$209",
+      "after": "$198.99",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "really-simple-ssl-da3ea2ca4d-code",
+    "toolSlug": "really-simple-ssl",
+    "title": "Really Simple Security Professional: $20 off code",
+    "dealType": "coupon",
+    "code": "DA3EA2CA4D",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://really-simple-ssl.com/pro/",
+    "destinationUrl": "https://really-simple-ssl.com/pro/",
+    "evidence": [
+      "Really Simple Security"
+    ],
+    "terms": "Used in Really Simple Security's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $20. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=DA3EA2CA4D",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Professional, annual",
+      "before": "$119",
+      "after": "$99.01",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "really-simple-ssl-81c0680fb2-code",
+    "toolSlug": "really-simple-ssl",
+    "title": "Really Simple Security Personal: 29% off code",
+    "dealType": "coupon",
+    "code": "81C0680FB2",
+    "discountPercentage": 29,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://really-simple-ssl.com/pro/",
+    "destinationUrl": "https://really-simple-ssl.com/pro/",
+    "evidence": [
+      "Really Simple Security"
+    ],
+    "terms": "Used in Really Simple Security's own purchase link. We tested it in a guest cart on Personal, annual, where it saved 29%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=81C0680FB2",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, annual",
+      "before": "$69",
+      "after": "$48.99",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega50-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Unlimited Sites: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Unlimited Sites, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA50",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, annual",
+      "before": "$139.00",
+      "after": "$69.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega30-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Single Site: 30% off code",
+    "dealType": "coupon",
+    "code": "26MEGA30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Single Site, annual, where it saved 30%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA30",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, annual",
+      "before": "$39.00",
+      "after": "$27.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega40-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Five Sites: 40% off code",
+    "dealType": "coupon",
+    "code": "26MEGA40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Five Sites, annual, where it saved 40%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA40",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, annual",
+      "before": "$79.00",
+      "after": "$47.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega50lt-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Single Site lifetime: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50LT",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Single Site, lifetime, where it saved 50%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA50LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, lifetime",
+      "before": "$119.00",
+      "after": "$59.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega60lt-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Five Sites lifetime: 60% off code",
+    "dealType": "coupon",
+    "code": "26MEGA60LT",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Five Sites, lifetime, where it saved 60%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA60LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, lifetime",
+      "before": "$199.00",
+      "after": "$79.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "better-chat-support-26mega70lt-code",
+    "toolSlug": "better-chat-support",
+    "title": "Better Chat Support Unlimited Sites lifetime: 70% off code",
+    "dealType": "coupon",
+    "code": "26MEGA70LT",
+    "discountPercentage": 70,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://betterchatsupport.com/pricing/",
+    "destinationUrl": "https://betterchatsupport.com/pricing/",
+    "evidence": [
+      "Better Chat Support"
+    ],
+    "terms": "Used in Better Chat Support's own purchase link. We tested it in a guest cart on Unlimited Sites, lifetime, where it saved 70%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA70LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, lifetime",
+      "before": "$399.00",
+      "after": "$119.70",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega40-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Five Sites: 40% off code",
+    "dealType": "coupon",
+    "code": "26MEGA40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Five Sites, annual, where it saved 40%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA40",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, annual",
+      "before": "$99.00",
+      "after": "$59.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega30-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Single Site: 30% off code",
+    "dealType": "coupon",
+    "code": "26MEGA30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Single Site, annual, where it saved 30%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA30",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, annual",
+      "before": "$49.00",
+      "after": "$34.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega50-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Unlimited Sites: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Unlimited Sites, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA50",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, annual",
+      "before": "$179.00",
+      "after": "$89.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega60lt-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Five Sites lifetime: 60% off code",
+    "dealType": "coupon",
+    "code": "26MEGA60LT",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Five Sites, lifetime, where it saved 60%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA60LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, lifetime",
+      "before": "$249.00",
+      "after": "$99.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega50lt-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Single Site lifetime: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50LT",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Single Site, lifetime, where it saved 50%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA50LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, lifetime",
+      "before": "$149.00",
+      "after": "$74.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-eventful-26mega70lt-code",
+    "toolSlug": "wp-eventful",
+    "title": "Eventful Unlimited Sites lifetime: 70% off code",
+    "dealType": "coupon",
+    "code": "26MEGA70LT",
+    "discountPercentage": 70,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpeventful.com/",
+    "destinationUrl": "https://wpeventful.com/",
+    "evidence": [
+      "Eventful"
+    ],
+    "terms": "Used in Eventful's own purchase link. We tested it in a guest cart on Unlimited Sites, lifetime, where it saved 70%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA70LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, lifetime",
+      "before": "$499.00",
+      "after": "$149.70",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega30-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Single Site: 30% off code",
+    "dealType": "coupon",
+    "code": "26MEGA30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Single Site, annual, where it saved 30%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA30",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, annual",
+      "before": "$49.00",
+      "after": "$34.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega50lt-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Single Site lifetime: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50LT",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Single Site, lifetime, where it saved 50%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA50LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Single Site, lifetime",
+      "before": "$149.00",
+      "after": "$74.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega50-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Unlimited Sites: 50% off code",
+    "dealType": "coupon",
+    "code": "26MEGA50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Unlimited Sites, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA50",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, annual",
+      "before": "$179.00",
+      "after": "$89.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega40-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Five Sites: 40% off code",
+    "dealType": "coupon",
+    "code": "26MEGA40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Five Sites, annual, where it saved 40%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=26MEGA40",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, annual",
+      "before": "$99.00",
+      "after": "$59.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega60lt-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Five Sites lifetime: 60% off code",
+    "dealType": "coupon",
+    "code": "26MEGA60LT",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Five Sites, lifetime, where it saved 60%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA60LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Five Sites, lifetime",
+      "before": "$249.00",
+      "after": "$99.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "domain-for-sale-26mega70lt-code",
+    "toolSlug": "domain-for-sale",
+    "title": "Domain For Sale Unlimited Sites lifetime: 70% off code",
+    "dealType": "coupon",
+    "code": "26MEGA70LT",
+    "discountPercentage": 70,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpdomainforsale.com/",
+    "destinationUrl": "https://wpdomainforsale.com/",
+    "evidence": [
+      "Domain For Sale"
+    ],
+    "terms": "Used in Domain For Sale's own purchase link. We tested it in a guest cart on Unlimited Sites, lifetime, where it saved 70%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=26MEGA70LT",
+    "linkHost": "themeatelier.net",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Unlimited Sites, lifetime",
+      "before": "$499.00",
+      "after": "$149.70",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "rosehosting-22ra10-code",
+    "toolSlug": "rosehosting",
+    "title": "RoseHosting: 10% off code",
+    "dealType": "coupon",
+    "code": "22RA10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.rosehosting.com/",
+    "destinationUrl": "https://www.rosehosting.com/",
+    "evidence": [
+      "RoseHosting"
+    ],
+    "terms": "Used in RoseHosting's own purchase link. We tested it in a guest cart on NVMe 2GB VPS, where it saved 10%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "promocode=22RA10",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "NVMe 2GB VPS",
+      "before": "$527.88",
+      "after": "$475.09",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "cyberchimps-extra20-code",
+    "toolSlug": "cyberchimps",
+    "title": "CyberChimps: 20% off code",
+    "dealType": "coupon",
+    "code": "EXTRA20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://cyberchimps.com/cyberchimps-coupon-code/",
+    "destinationUrl": "https://cyberchimps.com/pricing/",
+    "evidence": [
+      "any of our plans: EXTRA20"
+    ],
+    "terms": "Printed on CyberChimps's own page. We tested it in a guest cart on Personal, where it saved 20%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal",
+      "before": "$99.00",
+      "after": "$79.20"
+    }
+  },
+  {
+    "slug": "ultimate-addons-beaver-builder-give3li-code",
+    "toolSlug": "ultimate-addons-beaver-builder",
+    "title": "Ultimate Addons for Beaver Builder lifetime: $30 off code",
+    "dealType": "coupon",
+    "code": "GIVE3LI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.ultimatebeaver.com/pricing/",
+    "destinationUrl": "https://www.ultimatebeaver.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Beaver Builder"
+    ],
+    "terms": "Used in Ultimate Addons for Beaver Builder's own purchase link. We tested it in a guest cart on Ultimate Addons, lifetime, where it saved $30. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE3LI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Ultimate Addons, lifetime",
+      "before": "$349.00",
+      "after": "$319.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-beaver-builder-giveaietli-code",
+    "toolSlug": "ultimate-addons-beaver-builder",
+    "title": "Ultimate Addons for Beaver Builder Essential Toolkit + AI lifetime: $350 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIETLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.ultimatebeaver.com/pricing/",
+    "destinationUrl": "https://www.ultimatebeaver.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Beaver Builder"
+    ],
+    "terms": "Used in Ultimate Addons for Beaver Builder's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, lifetime, where it saved $350. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIETLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, lifetime",
+      "before": "$899.00",
+      "after": "$549.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-beaver-builder-giveaiet3-code",
+    "toolSlug": "ultimate-addons-beaver-builder",
+    "title": "Ultimate Addons for Beaver Builder Essential Toolkit + AI: $100 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIET3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.ultimatebeaver.com/pricing/",
+    "destinationUrl": "https://www.ultimatebeaver.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Beaver Builder"
+    ],
+    "terms": "Used in Ultimate Addons for Beaver Builder's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, annual, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIET3",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, annual",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-beaver-builder-giveaibt-code",
+    "toolSlug": "ultimate-addons-beaver-builder",
+    "title": "Ultimate Addons for Beaver Builder Business Toolkit + AI: 35% off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBT",
+    "discountPercentage": 35,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.ultimatebeaver.com/pricing/",
+    "destinationUrl": "https://www.ultimatebeaver.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Beaver Builder"
+    ],
+    "terms": "Used in Ultimate Addons for Beaver Builder's own purchase link. We tested it in a guest cart on Business Toolkit + AI, annual, where it saved 35%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIBT",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, annual",
+      "before": "$429.00",
+      "after": "$279.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-beaver-builder-giveaibtli-code",
+    "toolSlug": "ultimate-addons-beaver-builder",
+    "title": "Ultimate Addons for Beaver Builder Business Toolkit + AI lifetime: $500 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBTLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.ultimatebeaver.com/pricing/",
+    "destinationUrl": "https://www.ultimatebeaver.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Beaver Builder"
+    ],
+    "terms": "Used in Ultimate Addons for Beaver Builder's own purchase link. We tested it in a guest cart on Business Toolkit + AI, lifetime, where it saved $500. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIBTLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, lifetime",
+      "before": "$1,299.00",
+      "after": "$799.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "radius-booking-50rbebd-code",
+    "toolSlug": "radius-booking",
+    "title": "Radius Booking 1 Site: 50% off code",
+    "dealType": "coupon",
+    "code": "50RBEBD",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://radiusbooking.co/",
+    "destinationUrl": "https://radiusbooking.co/",
+    "evidence": [
+      "Radius Booking"
+    ],
+    "terms": "Used in Radius Booking's own purchase link. We tested it in a guest cart on 1 Site, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=50RBEBD",
+    "linkHost": "www.radiustheme.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "1 Site, annual",
+      "before": "$79.00",
+      "after": "$39.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "radius-booking-60rbebd-code",
+    "toolSlug": "radius-booking",
+    "title": "Radius Booking 5 Sites: 60% off code",
+    "dealType": "coupon",
+    "code": "60RBEBD",
+    "discountPercentage": 60,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://radiusbooking.co/",
+    "destinationUrl": "https://radiusbooking.co/",
+    "evidence": [
+      "Radius Booking"
+    ],
+    "terms": "Used in Radius Booking's own purchase link. We tested it in a guest cart on 5 Sites, annual, where it saved 60%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=60RBEBD",
+    "linkHost": "www.radiustheme.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "5 Sites, annual",
+      "before": "$249.00",
+      "after": "$99.60",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "radius-booking-70rbebd-code",
+    "toolSlug": "radius-booking",
+    "title": "Radius Booking: 70% off code",
+    "dealType": "coupon",
+    "code": "70RBEBD",
+    "discountPercentage": 70,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://radiusbooking.co/",
+    "destinationUrl": "https://radiusbooking.co/",
+    "evidence": [
+      "Radius Booking"
+    ],
+    "terms": "Used in Radius Booking's own purchase link. We tested it in a guest cart on 10 Sites, lifetime, where it saved 70%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=70RBEBD",
+    "linkHost": "www.radiustheme.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "10 Sites, lifetime",
+      "before": "$499.00",
+      "after": "$149.70",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "essential-classy-just21-code",
+    "toolSlug": "essential-classy",
+    "title": "Essential Classy Addons Growth: $38 off code",
+    "dealType": "coupon",
+    "code": "just21",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ecaddons.com/pricing/",
+    "destinationUrl": "https://ecaddons.com/pricing/",
+    "evidence": [
+      "Essential Classy Addons"
+    ],
+    "terms": "Used in Essential Classy Addons's own purchase link. We tested it in a guest cart on Growth, annual, where it saved $38. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=just21",
+    "linkHost": "store.kapasias.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Growth, annual",
+      "before": "$59.00",
+      "after": "$21.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "essential-classy-just9-code",
+    "toolSlug": "essential-classy",
+    "title": "Essential Classy Addons Starter: 69% off code",
+    "dealType": "coupon",
+    "code": "just9",
+    "discountPercentage": 69,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ecaddons.com/pricing/",
+    "destinationUrl": "https://ecaddons.com/pricing/",
+    "evidence": [
+      "Essential Classy Addons"
+    ],
+    "terms": "Used in Essential Classy Addons's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 69%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=just9",
+    "linkHost": "store.kapasias.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$29.00",
+      "after": "$9.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "essential-classy-just39-code",
+    "toolSlug": "essential-classy",
+    "title": "Essential Classy Addons Agency / Unlimited: $90 off code",
+    "dealType": "coupon",
+    "code": "just39",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ecaddons.com/pricing/",
+    "destinationUrl": "https://ecaddons.com/pricing/",
+    "evidence": [
+      "Essential Classy Addons"
+    ],
+    "terms": "Used in Essential Classy Addons's own purchase link. We tested it in a guest cart on Agency / Unlimited, annual, where it saved $90. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=just39",
+    "linkHost": "store.kapasias.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Agency / Unlimited, annual",
+      "before": "$129.00",
+      "after": "$39.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "darklup-darklup4940-code",
+    "toolSlug": "darklup",
+    "title": "Darklup: 40% off code",
+    "dealType": "coupon",
+    "code": "darklup4940",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://darklup.com/pricing/",
+    "destinationUrl": "https://darklup.com/pricing/",
+    "evidence": [
+      "Darklup",
+      "money back guarantee"
+    ],
+    "terms": "Used in Darklup's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 40%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=darklup4940",
+    "linkHost": "account.wpcommerz.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$32.50",
+      "after": "$19.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-payment-pal-save50-code",
+    "toolSlug": "wp-payment-pal",
+    "title": "WP Payment Pal: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wppaymentpal.com/pricing/",
+    "destinationUrl": "https://wppaymentpal.com/pricing/",
+    "evidence": [
+      "WP Payment Pal"
+    ],
+    "terms": "Used in WP Payment Pal's own purchase link. We tested it in a guest cart on Personal, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=SAVE50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, annual",
+      "before": "$99.00",
+      "after": "$49.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "supportcandy-promo-code",
+    "toolSlug": "supportcandy",
+    "title": "SupportCandy: 20% off code",
+    "dealType": "coupon",
+    "code": "PROMO",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://supportcandy.net/pricing/",
+    "destinationUrl": "https://supportcandy.net/pricing/",
+    "evidence": [
+      "SupportCandy"
+    ],
+    "terms": "Used in SupportCandy's own purchase link. We tested it in a guest cart on Personal, annual, where it saved 20%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=PROMO",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Personal, annual",
+      "before": "₹7,333.75",
+      "after": "₹5,867.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wishlist-member-welcome50-code",
+    "toolSlug": "wishlist-member",
+    "title": "WishList Member: 50% off code",
+    "dealType": "coupon",
+    "code": "WELCOME50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wishlistmember.com/pricing/",
+    "destinationUrl": "https://wishlistmember.com/pricing/",
+    "evidence": [
+      "WishList Member"
+    ],
+    "terms": "Used in WishList Member's own purchase link. We tested it in a guest cart on Pro, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=WELCOME50",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Pro, annual",
+      "before": "$699.00",
+      "after": "$349.50",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "pinboostr-pin15-code",
+    "toolSlug": "pinboostr",
+    "title": "PinBoostr: 15% off code",
+    "dealType": "coupon",
+    "code": "PIN15",
+    "discountPercentage": 15,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://pinboostr.com/pricing",
+    "destinationUrl": "https://pinboostr.com/pricing",
+    "evidence": [
+      "PinBoostr"
+    ],
+    "terms": "Used in PinBoostr's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 15%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=PIN15",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$199.00",
+      "after": "$169.15",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "gatevo-founding40-code",
+    "toolSlug": "gatevo",
+    "title": "Gatevo: 40% off code",
+    "dealType": "coupon",
+    "code": "FOUNDING40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://gatevo.idievo.com/",
+    "destinationUrl": "https://gatevo.idievo.com/",
+    "evidence": [
+      "Gatevo",
+      "money-back guarantee"
+    ],
+    "terms": "Used in Gatevo's own purchase link. We tested it in a guest cart on Starter, annual, where it saved 40%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=FOUNDING40",
+    "linkHost": "checkout.freemius.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Starter, annual",
+      "before": "$49.00",
+      "after": "$29.40",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "kivicare-welcome10-code",
+    "toolSlug": "kivicare",
+    "title": "KiviCare: 10% off code",
+    "dealType": "coupon",
+    "code": "WELCOME10",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://kivicare.io/",
+    "destinationUrl": "https://kivicare.io/",
+    "evidence": [
+      "KiviCare"
+    ],
+    "terms": "Used in KiviCare's own purchase link. We tested it in a guest cart on Encounter Body Chart add-on, where it saved 10%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=WELCOME10",
+    "linkHost": "iqonic.design",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Encounter Body Chart add-on",
+      "before": "$89.00",
+      "after": "$80.10",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "auto-install-free-ssl-wp-plugin-code",
+    "toolSlug": "auto-install-free-ssl",
+    "title": "Auto-Install Free SSL: 20% off code",
+    "dealType": "coupon",
+    "code": "WP_Plugin",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://freessl.tech/",
+    "destinationUrl": "https://freessl.tech/",
+    "evidence": [
+      "Auto-Install Free SSL"
+    ],
+    "terms": "Used in Auto-Install Free SSL's own purchase link. We tested it in a guest cart on Premium plugin, annual, where it saved 20%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=WP_Plugin",
+    "linkHost": "checkout.freemius.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Premium plugin, annual",
+      "before": "$26.99",
+      "after": "$21.59",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "astra-giveai3-code",
+    "toolSlug": "astra",
+    "title": "Astra Pro + AI: $50 off code",
+    "dealType": "coupon",
+    "code": "GIVEAI3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "destinationUrl": "https://wpastra.com/pricing/",
+    "evidence": [
+      "Astra",
+      "Pricing"
+    ],
+    "terms": "Used in Astra's own purchase link. We tested it in a guest cart on Astra Pro + AI, annual, where it saved $50. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAI3",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Astra Pro + AI, annual",
+      "before": "$149.00",
+      "after": "$99.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "astra-giveaiet3-code",
+    "toolSlug": "astra",
+    "title": "Astra Essential Toolkit + AI: $100 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIET3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "destinationUrl": "https://wpastra.com/pricing/",
+    "evidence": [
+      "Astra",
+      "Pricing"
+    ],
+    "terms": "Used in Astra's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, annual, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIET3",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, annual",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "astra-giveaibt-code",
+    "toolSlug": "astra",
+    "title": "Astra Business Toolkit + AI: 35% off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBT",
+    "discountPercentage": 35,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "destinationUrl": "https://wpastra.com/pricing/",
+    "evidence": [
+      "Astra",
+      "Pricing"
+    ],
+    "terms": "Used in Astra's own purchase link. We tested it in a guest cart on Business Toolkit + AI, annual, where it saved 35%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIBT",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, annual",
+      "before": "$429.00",
+      "after": "$279.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "spectra-give3li-code",
+    "toolSlug": "spectra",
+    "title": "Spectra Pro lifetime: $30 off code",
+    "dealType": "coupon",
+    "code": "GIVE3LI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpspectra.com/pricing/",
+    "destinationUrl": "https://wpspectra.com/pricing/",
+    "evidence": [
+      "Spectra",
+      "money back guarantee"
+    ],
+    "terms": "Used in Spectra's own purchase link. We tested it in a guest cart on Spectra Pro, lifetime, where it saved $30. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE3LI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Spectra Pro, lifetime",
+      "before": "$349.00",
+      "after": "$319.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "spectra-giveaiet3-code",
+    "toolSlug": "spectra",
+    "title": "Spectra Essential Toolkit + AI: $100 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIET3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpspectra.com/pricing/",
+    "destinationUrl": "https://wpspectra.com/pricing/",
+    "evidence": [
+      "Spectra",
+      "money back guarantee"
+    ],
+    "terms": "Used in Spectra's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, annual, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIET3",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, annual",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "spectra-giveaietli-code",
+    "toolSlug": "spectra",
+    "title": "Spectra Essential Toolkit + AI lifetime: $350 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIETLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpspectra.com/pricing/",
+    "destinationUrl": "https://wpspectra.com/pricing/",
+    "evidence": [
+      "Spectra",
+      "money back guarantee"
+    ],
+    "terms": "Used in Spectra's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, lifetime, where it saved $350. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIETLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, lifetime",
+      "before": "$899.00",
+      "after": "$549.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "spectra-giveaibt-code",
+    "toolSlug": "spectra",
+    "title": "Spectra Business Toolkit + AI: 35% off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBT",
+    "discountPercentage": 35,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpspectra.com/pricing/",
+    "destinationUrl": "https://wpspectra.com/pricing/",
+    "evidence": [
+      "Spectra",
+      "money back guarantee"
+    ],
+    "terms": "Used in Spectra's own purchase link. We tested it in a guest cart on Business Toolkit + AI, annual, where it saved 35%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIBT",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, annual",
+      "before": "$429.00",
+      "after": "$279.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "spectra-giveaibtli-code",
+    "toolSlug": "spectra",
+    "title": "Spectra Business Toolkit + AI lifetime: $500 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBTLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpspectra.com/pricing/",
+    "destinationUrl": "https://wpspectra.com/pricing/",
+    "evidence": [
+      "Spectra",
+      "money back guarantee"
+    ],
+    "terms": "Used in Spectra's own purchase link. We tested it in a guest cart on Business Toolkit + AI, lifetime, where it saved $500. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIBTLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, lifetime",
+      "before": "$1,299.00",
+      "after": "$799.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-give3li-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Pro lifetime: $30 off code",
+    "dealType": "coupon",
+    "code": "GIVE3LI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Ultimate Addons Pro, lifetime, where it saved $30. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE3LI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Ultimate Addons Pro, lifetime",
+      "before": "$349.00",
+      "after": "$319.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-giveaiet3-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Essential Toolkit + AI: $100 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIET3",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, annual, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIET3",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, annual",
+      "before": "$299.00",
+      "after": "$199.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-giveaietli-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Essential Toolkit + AI lifetime: $350 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIETLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Essential Toolkit + AI, lifetime, where it saved $350. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIETLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Essential Toolkit + AI, lifetime",
+      "before": "$899.00",
+      "after": "$549.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-giveaibt-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Business Toolkit + AI: 35% off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBT",
+    "discountPercentage": 35,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Business Toolkit + AI, annual, where it saved 35%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVEAIBT",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, annual",
+      "before": "$429.00",
+      "after": "$279.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-giveaibtli-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Business Toolkit + AI lifetime: $500 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIBTLI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Business Toolkit + AI, lifetime, where it saved $500. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIBTLI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Business Toolkit + AI, lifetime",
+      "before": "$1,299.00",
+      "after": "$799.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "ultimate-addons-elementor-giveaip3li-code",
+    "toolSlug": "ultimate-addons-elementor",
+    "title": "Ultimate Addons for Elementor Pro addon-only lifetime: $100 off code",
+    "dealType": "coupon",
+    "code": "GIVEAIP3LI",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://ultimateelementor.com/pricing/",
+    "destinationUrl": "https://ultimateelementor.com/pricing/",
+    "evidence": [
+      "Ultimate Addons for Elementor"
+    ],
+    "terms": "Used in Ultimate Addons for Elementor's own purchase link. We tested it in a guest cart on Ultimate Addons Pro (addon only), lifetime, where it saved $100. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVEAIP3LI",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Ultimate Addons Pro (addon only), lifetime",
+      "before": "$349.00",
+      "after": "$249.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "convert-pro-give1lcp-code",
+    "toolSlug": "convert-pro",
+    "title": "Convert Pro lifetime: $50 off code",
+    "dealType": "coupon",
+    "code": "GIVE1LCP",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.convertpro.net/pricing/",
+    "destinationUrl": "https://www.convertpro.net/pricing/",
+    "evidence": [
+      "Convert Pro"
+    ],
+    "terms": "Used in Convert Pro's own purchase link. We tested it in a guest cart on Lifetime, where it saved $50. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE1LCP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Lifetime",
+      "before": "$399.00",
+      "after": "$349.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "convert-pro-give1acp-code",
+    "toolSlug": "convert-pro",
+    "title": "Convert Pro annual: $10 off code",
+    "dealType": "coupon",
+    "code": "GIVE1ACP",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.convertpro.net/pricing/",
+    "destinationUrl": "https://www.convertpro.net/pricing/",
+    "evidence": [
+      "Convert Pro"
+    ],
+    "terms": "Used in Convert Pro's own purchase link. We tested it in a guest cart on Annual, where it saved $10. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVE1ACP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Annual",
+      "before": "$99.00",
+      "after": "$89.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "schema-pro-give1asp-code",
+    "toolSlug": "schema-pro",
+    "title": "Schema Pro annual: $10 off code",
+    "dealType": "coupon",
+    "code": "GIVE1ASP",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpschema.com/pricing/",
+    "destinationUrl": "https://wpschema.com/pricing/",
+    "evidence": [
+      "Schema Pro"
+    ],
+    "terms": "Used in Schema Pro's own purchase link. We tested it in a guest cart on Annual, where it saved $10. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVE1ASP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Annual",
+      "before": "$79.00",
+      "after": "$69.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "schema-pro-give1lsp-code",
+    "toolSlug": "schema-pro",
+    "title": "Schema Pro lifetime: 8% off code",
+    "dealType": "coupon",
+    "code": "GIVE1LSP",
+    "discountPercentage": 8,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpschema.com/pricing/",
+    "destinationUrl": "https://wpschema.com/pricing/",
+    "evidence": [
+      "Schema Pro"
+    ],
+    "terms": "Used in Schema Pro's own purchase link. We tested it in a guest cart on Lifetime, where it saved 8%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE1LSP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Lifetime",
+      "before": "$249.00",
+      "after": "$229.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-portfolio-give1awp-code",
+    "toolSlug": "wp-portfolio",
+    "title": "WP Portfolio annual: $10 off code",
+    "dealType": "coupon",
+    "code": "GIVE1AWP",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpportfolio.net/pricing/",
+    "destinationUrl": "https://wpportfolio.net/pricing/",
+    "evidence": [
+      "WP Portfolio"
+    ],
+    "terms": "Used in WP Portfolio's own purchase link. We tested it in a guest cart on Annual, where it saved $10. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "discount=GIVE1AWP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Annual",
+      "before": "$49.00",
+      "after": "$39.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wp-portfolio-give1lwp-code",
+    "toolSlug": "wp-portfolio",
+    "title": "WP Portfolio lifetime: 8% off code",
+    "dealType": "coupon",
+    "code": "GIVE1LWP",
+    "discountPercentage": 8,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpportfolio.net/pricing/",
+    "destinationUrl": "https://wpportfolio.net/pricing/",
+    "evidence": [
+      "WP Portfolio"
+    ],
+    "terms": "Used in WP Portfolio's own purchase link. We tested it in a guest cart on Lifetime, where it saved 8%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount=GIVE1LWP",
+    "linkHost": "store.brainstormforce.com",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Lifetime",
+      "before": "$249.00",
+      "after": "$229.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "helium-10-helium2026-code",
+    "toolSlug": "helium-10",
+    "title": "Helium 10: 10% off code",
+    "dealType": "coupon",
+    "code": "HELIUM2026",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.helium10.com/coupons/",
+    "destinationUrl": "https://www.helium10.com/coupons/",
+    "evidence": [
+      "Helium 10"
+    ],
+    "terms": "Used in Helium 10's own purchase link. We tested it in a guest cart on Platinum, annual, where it saved 10%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=HELIUM2026",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Platinum, annual",
+      "before": "$1,188",
+      "after": "$1,069.20",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "zenfolio-ppint-code",
+    "toolSlug": "zenfolio",
+    "title": "Zenfolio Portfolio Plus (international): $90 off code",
+    "dealType": "coupon",
+    "code": "PPINT",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://zenfolio.com/plans-pricing/",
+    "destinationUrl": "https://zenfolio.com/plans-pricing/",
+    "evidence": [
+      "Zenfolio"
+    ],
+    "terms": "Used in Zenfolio's own purchase link. We tested it in a guest cart on Portfolio Plus (international), annual, where it saved $90. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=PPINT",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Portfolio Plus (international), annual",
+      "before": "$228.00",
+      "after": "$138.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "zenfolio-proint-code",
+    "toolSlug": "zenfolio",
+    "title": "Zenfolio ProSuite (international): $156 off code",
+    "dealType": "coupon",
+    "code": "PROINT",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://zenfolio.com/plans-pricing/",
+    "destinationUrl": "https://zenfolio.com/plans-pricing/",
+    "evidence": [
+      "Zenfolio"
+    ],
+    "terms": "Used in Zenfolio's own purchase link. We tested it in a guest cart on ProSuite (international), annual, where it saved $156. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=PROINT",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "ProSuite (international), annual",
+      "before": "$396.00",
+      "after": "$240.00",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "wpconsent-save50-code",
+    "toolSlug": "wpconsent",
+    "title": "WPConsent: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpconsent.com/wpconsent-coupon/",
+    "destinationUrl": "https://wpconsent.com/pricing/",
+    "evidence": [
+      "any of our plans: SAVE50"
+    ],
+    "terms": "Printed on WPConsent's own page. We tested it in a guest cart on Basic, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Basic, annual",
+      "before": "$99.00",
+      "after": "$49.50"
+    }
+  },
+  {
+    "slug": "apxy-apxy2026-code",
+    "toolSlug": "apxy",
+    "title": "APXY: 30% off code",
+    "dealType": "coupon",
+    "code": "APXY2026",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://apxy.dev/",
+    "destinationUrl": "https://apxy.dev/",
+    "evidence": [
+      "APXY",
+      "Pricing"
+    ],
+    "terms": "Used in APXY's own purchase link. We tested it in a guest cart on Pro, lifetime, where it saved 30%. A one-time license does not renew, so check what support and updates include.",
+    "linkEvidence": "discount_code=APXY2026",
+    "linkHost": "buy.polar.sh",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Pro, lifetime",
+      "before": "$99",
+      "after": "$69.30",
+      "note": "The vendor's own buttons already apply this saving, so expect the same price rather than an extra discount."
+    }
+  },
+  {
+    "slug": "simplefill-launch-code",
+    "toolSlug": "simplefill",
+    "title": "SimpleFill: 25% off code",
+    "dealType": "coupon",
+    "code": "LAUNCH",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://simplefill.app/",
+    "destinationUrl": "https://simplefill.app/",
+    "evidence": [
+      "Use the code LAUNCH"
+    ],
+    "terms": "Printed on SimpleFill's own page. We tested it in a guest cart on Standard, one-time, where it saved 25%. A one-time license does not renew, so check what support and updates include.",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "Standard, one-time",
+      "before": "$19.00",
+      "after": "$14.25"
+    }
+  },
+  {
+    "slug": "proton-vpn-vpnintro449349-code",
+    "toolSlug": "proton-vpn",
+    "title": "Proton VPN: 55% off code",
+    "dealType": "coupon",
+    "code": "VPNINTRO449349",
+    "discountPercentage": 55,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://protonvpn.com/pricing",
+    "destinationUrl": "https://protonvpn.com/pricing",
+    "evidence": [
+      "Proton VPN"
+    ],
+    "terms": "Used in Proton VPN's own purchase link. We tested it in a guest cart on VPN Plus, first 12 months, where it saved 55%. Check the renewal price before you pay, because the saving may cover the first term only.",
+    "linkEvidence": "coupon=VPNINTRO449349",
+    "cartTest": {
+      "date": "2026-12-27",
+      "plan": "VPN Plus, first 12 months",
+      "before": "$9.99 a month",
+      "after": "$4.49 a month",
+      "note": "This is an introductory price. The checkout said it renews at $83.88 a year."
+    }
+  },
+  {
+    "slug": "adtribes-save50-code",
+    "toolSlug": "adtribes",
+    "title": "AdTribes: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://adtribes.io/adtribes-coupon-code/",
+    "destinationUrl": "https://adtribes.io/pricing/",
+    "evidence": [
+      "to get a 50% discount on the first year",
+      "SAVE50"
+    ],
+    "terms": "Printed on AdTribes's own page. The cart already showed the reduced price when we opened it, so expect no extra saving from typing the code. Check the renewal price too."
+  },
+  {
+    "slug": "easy-wp-smtp-save50-code",
+    "toolSlug": "easy-wp-smtp",
+    "title": "Easy WP SMTP: 50% off code",
+    "dealType": "coupon",
+    "code": "SAVE50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://easywpsmtp.com/pricing/",
+    "destinationUrl": "https://easywpsmtp.com/pricing/",
+    "evidence": [
+      "Easy WP SMTP"
+    ],
+    "terms": "Used in Easy WP SMTP's own purchase link. The cart already showed the reduced price when we opened it, so expect no extra saving from typing the code. Check the renewal price too.",
+    "linkEvidence": "discount=SAVE50"
+  },
+  {
+    "slug": "topaz-labs-topazweb2026-code",
+    "toolSlug": "topaz-labs",
+    "title": "Topaz Labs: web image plan code",
+    "dealType": "coupon",
+    "code": "topazweb2026",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.topazlabs.com/",
+    "destinationUrl": "https://www.topazlabs.com/",
+    "evidence": [
+      "Topaz Labs"
+    ],
+    "terms": "Used in Topaz Labs's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon_code=topazweb2026"
+  },
+  {
+    "slug": "topaz-labs-topazwebpro2026-code",
+    "toolSlug": "topaz-labs",
+    "title": "Topaz Labs: web Pro plan code",
+    "dealType": "coupon",
+    "code": "topazwebpro2026",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.topazlabs.com/",
+    "destinationUrl": "https://www.topazlabs.com/",
+    "evidence": [
+      "Topaz Labs"
+    ],
+    "terms": "Used in Topaz Labs's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon_code=topazwebpro2026"
+  },
+  {
+    "slug": "topaz-labs-adobe50offmonth-code",
+    "toolSlug": "topaz-labs",
+    "title": "Topaz Labs: Topaz Photo monthly code",
+    "dealType": "coupon",
+    "code": "ADOBE50OFFMONTH",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.topazlabs.com/",
+    "destinationUrl": "https://www.topazlabs.com/",
+    "evidence": [
+      "Topaz Labs"
+    ],
+    "terms": "Used in Topaz Labs's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon_code=ADOBE50OFFMONTH"
+  },
+  {
+    "slug": "mailmeteor-off20-code",
+    "toolSlug": "mailmeteor",
+    "title": "Mailmeteor: 20% off code",
+    "dealType": "coupon",
+    "code": "OFF20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://mailmeteor.com/coupon",
+    "destinationUrl": "https://mailmeteor.com/coupon",
+    "evidence": [
+      "Mailmeteor"
+    ],
+    "terms": "Used in Mailmeteor's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon=OFF20"
+  },
+  {
+    "slug": "wpmu-dev-new-premium-50off-2026-c-code",
+    "toolSlug": "wpmu-dev",
+    "title": "WPMU DEV: 50% off code",
+    "dealType": "coupon",
+    "code": "NEW-PREMIUM-50OFF-2026-C",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://wpmudev.com/pricing/",
+    "destinationUrl": "https://wpmudev.com/pricing/",
+    "evidence": [
+      "WPMU DEV"
+    ],
+    "terms": "Used in WPMU DEV's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon=NEW-PREMIUM-50OFF-2026-C"
+  },
+  {
+    "slug": "webvizio-extra40-code",
+    "toolSlug": "webvizio",
+    "title": "Webvizio: 40% off code",
+    "dealType": "coupon",
+    "code": "EXTRA40",
+    "discountPercentage": 40,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://webvizio.com/pricing/",
+    "destinationUrl": "https://webvizio.com/pricing/",
+    "evidence": [
+      "with Code EXTRA40"
+    ],
+    "terms": "Printed on Webvizio's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "glasswire-duo30-code",
+    "toolSlug": "glasswire",
+    "title": "GlassWire: 30% off code",
+    "dealType": "coupon",
+    "code": "DUO30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.glasswire.com/pricing/",
+    "destinationUrl": "https://www.glasswire.com/pricing/",
+    "evidence": [
+      "30% discount code DUO30"
+    ],
+    "terms": "Printed on GlassWire's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "elevenreader-ultra20-code",
+    "toolSlug": "elevenreader",
+    "title": "ElevenReader: 20% off code",
+    "dealType": "coupon",
+    "code": "ULTRA20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://elevenreader.io/pricing",
+    "destinationUrl": "https://elevenreader.io/pricing",
+    "evidence": [
+      "ElevenReader"
+    ],
+    "terms": "Used in ElevenReader's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "prefilled_promo_code=ULTRA20"
+  },
+  {
+    "slug": "imageseo-save20-code",
+    "toolSlug": "imageseo",
+    "title": "Image SEO: 20% off code",
+    "dealType": "coupon",
+    "code": "SAVE20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://imageseo.io/pricing/",
+    "destinationUrl": "https://imageseo.io/pricing/",
+    "evidence": [
+      "Image SEO"
+    ],
+    "terms": "Used in Image SEO's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "promo=SAVE20"
+  },
+  {
+    "slug": "surfacedby-welcome-code",
+    "toolSlug": "surfacedby",
+    "title": "SurfacedBy: 10% off code",
+    "dealType": "coupon",
+    "code": "WELCOME",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://surfacedby.com/pricing",
+    "destinationUrl": "https://surfacedby.com/pricing",
+    "evidence": [
+      "with code WELCOME"
+    ],
+    "terms": "Printed on SurfacedBy's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "alertondown-switch30-code",
+    "toolSlug": "alertondown",
+    "title": "AlertOnDown: 30% off code",
+    "dealType": "coupon",
+    "code": "SWITCH30",
+    "discountPercentage": 30,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://alertondown.com/coupons",
+    "destinationUrl": "https://alertondown.com/coupons",
+    "evidence": [
+      "SWITCH30",
+      "Apply Automatically"
+    ],
+    "terms": "Printed on AlertOnDown's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "alertondown-save25-code",
+    "toolSlug": "alertondown",
+    "title": "AlertOnDown: 25% off code",
+    "dealType": "coupon",
+    "code": "SAVE25",
+    "discountPercentage": 25,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://alertondown.com/coupons",
+    "destinationUrl": "https://alertondown.com/coupons",
+    "evidence": [
+      "SAVE25",
+      "25% OFF Recurring Plans"
+    ],
+    "terms": "Printed on AlertOnDown's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "screenshotengine-early50-code",
+    "toolSlug": "screenshotengine",
+    "title": "ScreenshotEngine: 50% off code",
+    "dealType": "coupon",
+    "code": "EARLY50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.screenshotengine.com/pricing",
+    "destinationUrl": "https://www.screenshotengine.com/pricing",
+    "evidence": [
+      "Use code EARLY50"
+    ],
+    "terms": "Printed on ScreenshotEngine's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "rocket-net-launch-code",
+    "toolSlug": "rocket-net",
+    "title": "Rocket.net: $1 first month code",
+    "dealType": "coupon",
+    "code": "launch",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://rocket.net/pricing/",
+    "destinationUrl": "https://rocket.net/pricing/",
+    "evidence": [
+      "Rocket.net"
+    ],
+    "terms": "Used in Rocket.net's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
+    "linkEvidence": "coupon=launch"
+  },
+  {
+    "slug": "gsheetconnector-connect50-code",
+    "toolSlug": "gsheetconnector",
+    "title": "GSheetConnector: 50% off code",
+    "dealType": "coupon",
+    "code": "CONNECT50",
+    "discountPercentage": 50,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.gsheetconnector.com/pricing",
+    "destinationUrl": "https://www.gsheetconnector.com/pricing",
+    "evidence": [
+      "Use code CONNECT50"
+    ],
+    "terms": "Printed on GSheetConnector's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "mindmac-welcome20-code",
+    "toolSlug": "mindmac",
+    "title": "MindMac: 20% off code",
+    "dealType": "coupon",
+    "code": "WELCOME20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://mindmac.app/",
+    "destinationUrl": "https://mindmac.app/",
+    "evidence": [
+      "Use code WELCOME20"
+    ],
+    "terms": "Printed on MindMac's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "fasting-host-first20-code",
+    "toolSlug": "fasting-host",
+    "title": "Fasting Host: 20% off code",
+    "dealType": "coupon",
+    "code": "FIRST20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://fasting.host/",
+    "destinationUrl": "https://fasting.host/",
+    "evidence": [
+      "Enter FIRST20"
+    ],
+    "terms": "Printed on Fasting Host's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
+  },
+  {
+    "slug": "themeselection-10percentoff-code",
+    "toolSlug": "themeselection",
+    "title": "ThemeSelection: 10% off code",
+    "dealType": "coupon",
+    "code": "10PERCENTOFF",
+    "discountPercentage": 10,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://themeselection.com/discounts-coupons/",
+    "destinationUrl": "https://themeselection.com/discounts-coupons/",
+    "evidence": [
+      "Use coupon code 10PERCENTOFF"
+    ],
+    "terms": "Printed on ThemeSelection's own page. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too."
   }
 ]

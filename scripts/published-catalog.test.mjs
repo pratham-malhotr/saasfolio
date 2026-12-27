@@ -77,8 +77,8 @@ test("browser search receives only public projections rather than the generated 
   assert.ok(catalog.tools.length && Array.isArray(catalog.offers) && catalog.articles.length);
   assert.ok(catalog.tools.every(tool => published.hasPublishedToolProfile(tool.slug) && !Object.hasOwn(tool, "longDescription") && !Object.hasOwn(tool, "reviews")));
   assert.ok(catalog.articles.every(article => !Object.hasOwn(article, "sections") && !Object.hasOwn(article, "sources")));
-  // Grows by roughly 0.4 KB per published brand; at 262 brands (22 Dec 2026) it is ~361 KB raw,
-  // ~67 KB gzipped. Revisit the offer projection before raising this again.
+  // Offers carry only what the search box reads (27 Dec 2026).
+  assert.ok(catalog.offers.every(offer => !["terms", "evidence", "cartTest", "sourceUrl", "destinationUrl", "affiliateUrl"].some(field => Object.hasOwn(offer, field))));
   assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 400000, "Search projection remains compact enough for the lazily loaded search index");
 });
 

@@ -121,7 +121,7 @@ export function linkCarriesCode(html, pageUrl, parameter, checkoutHost) {
       const url = new URL(href, pageUrl);
       // Some themes append "#" or a second query to the code; compare the clean value.
       const trusted = url.protocol === "https:" && site(url.href) === site(pageUrl) || Boolean(checkoutHost) && url.hostname === checkoutHost;
-      if (trusted && url.searchParams.get(name)?.toLowerCase() === code.toLowerCase()) found = true;
+      if (trusted && url.searchParams.get(name)?.trim().toLowerCase() === code.toLowerCase()) found = true;
     }
     (node.childNodes || []).forEach(visit);
   };
