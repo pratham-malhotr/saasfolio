@@ -64,6 +64,10 @@ body:has([data-analytics-banner]) .chat-window { right: auto; left: 0; }
   .chat[data-open="true"] .chat-launcher { display: none; }
   .chat-window, body:has([data-analytics-banner]) .chat-window { position: fixed; inset: 0; width: auto; height: 100dvh; border: 0; border-radius: 0; padding-bottom: env(safe-area-inset-bottom, 0px); }
   body:has(.chat[data-open="true"]) { overflow: hidden; }
+  /* The privacy banner spans the screen on phones, so the button waits above it. */
+  body:has([data-analytics-banner]) .chat[data-open="false"] { right: 1rem; bottom: calc(9.25rem + env(safe-area-inset-bottom, 0px)); left: auto; }
+  /* A full-screen chat covers the banner, which returns when the chat closes. */
+  .chat[data-open="true"] { z-index: 95; }
   .chat-launcher span { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); }
   .chat-launcher { width: 56px; min-height: 56px; justify-content: center; padding: 0; }
 }
