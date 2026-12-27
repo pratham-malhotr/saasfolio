@@ -18,7 +18,7 @@ import {
 import { getComparisonHref } from "@/lib/catalog-links";
 import { getPublishedOffers, getPublishedTool, hasPublishedToolProfile } from "@/lib/published-catalog";
 import { hasBrandDiscountPage, getBrandDiscountData, brandDiscountTitle, brandDiscountDescription } from "@/lib/brand-discounts";
-import { brandGuideHref, offerHref } from "@/lib/canonical-pages";
+import { brandGuideHref } from "@/lib/canonical-pages";
 
 export async function generateStaticParams() {
   // Includes offers that redirect to their guide section: a prebuilt redirect is served
@@ -54,7 +54,6 @@ function resolveDeal(slug: string) {
       tool,
       discountData: getBrandDiscountData(tool),
       path: guide,
-      target: deal.dealType === "pricing" ? guide : offerHref(deal),
     };
   }
   return { kind: "active" as const, deal, path: `/deals/${deal.slug}` };
@@ -104,7 +103,7 @@ export default async function DealDetailPage({
 }) {
   const { slug } = await params;
   const target = resolveDeal(slug);
-  if (target.kind === "consolidated") permanentRedirect(target.target);
+  if (target.kind === "consolidated") permanentRedirect(target.path);
   if (target.kind === "retired" || slug !== target.deal.slug) permanentRedirect(target.path);
   const { deal } = target;
 

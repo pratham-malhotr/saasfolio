@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { offerHref } from "@/lib/canonical-pages";
+import { offerHref, offerPageHref } from "@/lib/canonical-pages";
 import Image from "next/image";
 import {
   ArrowRight, ArrowUpRight, BookOpen, Calculator, CalendarCheck, Code2, FileCheck2,
@@ -129,7 +129,7 @@ export default function HomePage() {
                 <ul>
                   {featured.slice(0, 3).map(offer => (
                     <li key={offer.slug}>
-                      <Link href={offerHref(offer)} prefetch={false} className="home-spotlight-row">
+                      <Link href={offerPageHref(offer)} prefetch={false} className="home-spotlight-row">
                         <BrandAvatar name={offer.toolName} slug={offer.toolSlug} category={offer.categorySlug} letters={letters.get(offer.toolSlug)} />
                         <span className="home-spotlight-name"><strong>{offer.toolName}</strong><small>{OFFER_TYPES[offer.dealType]}</small></span>
                         <span className="home-spotlight-value">{offerValue(offer)}</span>

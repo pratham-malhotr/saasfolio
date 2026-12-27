@@ -180,7 +180,6 @@ function loadDealPage(catalog, getToolBySlug, guide) {
     "@/lib/catalog-links": {},
     "@/lib/canonical-pages": {
       brandGuideHref: () => guide.exists && guide.indexable ? "/discounts/example" : undefined,
-      offerHref: deal => guide.exists && guide.indexable ? `/discounts/example#offer-${deal.slug}` : `/deals/${deal.slug}`,
     },
     "@/lib/brand-discounts": {
       hasBrandDiscountPage: () => guide.exists,
@@ -211,10 +210,10 @@ test("metadata supplies canonical destinations while only the page emits one ret
       }
     }
     // An active offer keeps its own page only when its brand has no published guide;
-    // otherwise it is consolidated into its section on the guide.
+    // otherwise it redirects to the top of the guide.
     const consolidated = guide.exists && guide.indexable;
     const canonical = consolidated ? "/discounts/example" : "/deals/example-free-plan";
-    const target = consolidated ? "/discounts/example#offer-example-free-plan" : "/deals/example-free-plan";
+    const target = consolidated ? "/discounts/example" : "/deals/example-free-plan";
     const before = page.redirects.length;
     assert.equal((await page.generateMetadata({ params: Promise.resolve({ slug: "deal-example-free-plan" }) })).path, canonical);
     assert.equal(page.redirects.length, before);
