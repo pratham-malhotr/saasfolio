@@ -5,18 +5,27 @@ import { loadCatalogModule } from "./lib/load-catalog.mjs";
 const published = loadCatalogModule("lib/published-catalog.ts");
 const canonical = loadCatalogModule("lib/canonical-pages.ts");
 const { getAllTools, getToolBySlug } = loadCatalogModule("lib/data/tools-data.ts");
+const { REMOVED_LISTINGS } = loadCatalogModule("lib/data/removed-listings.ts");
 const { BRAND_DISCOUNT_GUIDES } = loadCatalogModule("lib/data/brand-discount-guides.ts");
 const { COMPARISON_SLUGS } = loadCatalogModule("lib/data/comparisons-data.ts");
 const { COMPARISON_GUIDES } = loadCatalogModule("lib/data/comparison-guides.ts");
 const { DETAILED_ARTICLES } = loadCatalogModule("lib/data/articles-data.ts");
 
 test("generated catalog records and a pricing link do not publish a profile", () => {
-  for (const slug of ["cogniflow-ai", "metricpulse", "syntaxai", "frase-io", "phind"]) {
+  for (const slug of ["frase-io", "phind", "readme-io", "planetscale"]) {
     assert.ok(getToolBySlug(slug), `${slug} is retained in historical catalog data`);
     assert.equal(published.hasPublishedToolProfile(slug), false, slug);
     assert.equal(published.getPublishedTool(slug), undefined, slug);
   }
   assert.ok(published.getPublishedTools().length < getAllTools().length);
+});
+
+test("invented and closed listings are gone, and no other product points to them", () => {
+  for (const slug of REMOVED_LISTINGS) {
+    assert.equal(getToolBySlug(slug), undefined, slug);
+    assert.ok(!BRAND_DISCOUNT_GUIDES[slug], `${slug}: a published guide must not be removed here`);
+  }
+  assert.ok(getAllTools().every(tool => tool.alternatives.every(alternative => !REMOVED_LISTINGS.has(alternative.slug))));
 });
 
 test("existing original brand guides retain their published software profiles", () => {

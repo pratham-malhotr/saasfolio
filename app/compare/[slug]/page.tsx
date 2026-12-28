@@ -1,12 +1,10 @@
 import React from "react";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { getToolBySlug } from "@/lib/data/tools-data";
 import { getPublishedTools, getPublishedTool } from "@/lib/published-catalog";
 import { getArticleBySlug } from "@/lib/data/articles-data";
 import { COMPARISON_GUIDES } from "@/lib/data/comparison-guides";
 import { ComparisonBuyingGuide } from "@/components/seo/ComparisonBuyingGuide";
-import CompareHubClient from "@/components/compare/CompareHubClient";
-import { POPULAR_COMPARISONS } from "@/lib/data/comparisons-data";
 import { getDealsByTool } from "@/lib/data/deals-data";
 import { ComparisonView } from "@/components/compare/ComparisonView";
 import type { Metadata } from "next";
@@ -78,10 +76,8 @@ export default async function ComparePage({
   if (!toolA || !toolB) {
     notFound();
   }
-  if (!getPublishedTool(toolA.slug) || !getPublishedTool(toolB.slug)) {
-    const tools = getPublishedTools().map(({ id, slug, name, category }) => ({ id, slug, name, category }));
-    return <div data-comparison-indexing="interactive"><CompareHubClient tools={tools} comparisons={POPULAR_COMPARISONS} /></div>;
-  }
+  // Without two published profiles there is nothing to compare; this address only repeated the hub.
+  if (!getPublishedTool(toolA.slug) || !getPublishedTool(toolB.slug)) permanentRedirect("/compare");
 
   const dealsA = getDealsByTool(toolA.slug);
   const dealsB = getDealsByTool(toolB.slug);
