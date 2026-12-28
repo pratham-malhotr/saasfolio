@@ -6629,5 +6629,95 @@
       "before": "$94.99",
       "after": "$84.99"
     }
+  },
+  {
+    "slug": "eset-core15-code",
+    "toolSlug": "eset",
+    "title": "ESET PROTECT Core for business: 15% off code",
+    "dealType": "coupon",
+    "code": "CORE15",
+    "discountPercentage": 15,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.eset.com/us/",
+    "destinationUrl": "https://www.eset.com/us/",
+    "evidence": [
+      "ESET PROTECT Core"
+    ],
+    "linkEvidence": "promo=CORE15",
+    "linkHost": "buy.eset.com",
+    "terms": "For the business plan ESET PROTECT Core in the US store, not home antivirus. ESET's own buy link applies the code. We tested it in a guest cart with 5 devices for 1 year. Check the renewal price.",
+    "cartTest": {
+      "date": "2026-12-28",
+      "plan": "PROTECT Core, 5 devices, 1 year",
+      "before": "$274.50",
+      "after": "$233.32"
+    }
+  },
+  {
+    "slug": "firelight-pro20-code",
+    "toolSlug": "firelight",
+    "title": "Firelight: 20% off code",
+    "dealType": "coupon",
+    "code": "PRO20",
+    "discountPercentage": 20,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://firelightwp.com/pro-lightbox/pricing/",
+    "destinationUrl": "https://firelightwp.com/pro-lightbox/pricing/",
+    "evidence": [
+      "PRO20",
+      "20% off"
+    ],
+    "terms": "Published on Firelight's own pricing page. We tested it in a guest checkout on the annual Pro+ and Lite licences for one site, where it saved 20%. Checkout starts a 7-day free trial, so cancel in time if you do not want to be charged.",
+    "cartTest": {
+      "date": "2026-12-28",
+      "plan": "Pro+, 1 site, annual",
+      "before": "$59.00",
+      "after": "$47.20"
+    }
+  },
+  {
+    "slug": "chemicloud-wplaunch-code",
+    "toolSlug": "chemicloud",
+    "title": "ChemiCloud Managed WordPress: first month for $1",
+    "dealType": "coupon",
+    "code": "WPLAUNCH",
+    "discountPercentage": 0,
+    "sourceKind": "vendor",
+    "sourceUrl": "https://chemicloud.com/managed-wordpress-hosting",
+    "destinationUrl": "https://chemicloud.com/managed-wordpress-hosting",
+    "evidence": [
+      "$1 first month"
+    ],
+    "terms": "ChemiCloud's own monthly order buttons for Managed WordPress carry this code. It lowers the first month only. From the second month you pay the normal monthly price, so compare it with annual billing.",
+    "cartTest": {
+      "date": "2026-12-28",
+      "plan": "Managed WordPress Tiny, first month",
+      "before": "$15.00",
+      "after": "$1.00"
+    },
+    "linkEvidence": "promocode=WPLAUNCH"
+  },
+  {
+    "slug": "hostinger-stackable-partner-code",
+    "toolSlug": "hostinger",
+    "title": "Stackable's Hostinger partner code: 10% off",
+    "dealType": "coupon",
+    "code": "STACKABLE",
+    "discountPercentage": 10,
+    "sourceKind": "coupon-site",
+    "sourceUrl": "https://wpstackable.com/deals/",
+    "destinationUrl": "https://www.hostinger.com/pricing",
+    "evidence": [
+      "STACKABLE",
+      "10% discount"
+    ],
+    "terms": "A partner code on the deals page of the WordPress plugin Stackable. Hosting renews at a higher price after the first term. Only one code works per order, so compare it with the other Hostinger codes here.",
+    "cartTest": {
+      "date": "2026-12-28",
+      "plan": "Premium, 48 months",
+      "before": "$169.35",
+      "after": "$152.42",
+      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+    }
   }
 ]
