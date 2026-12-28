@@ -96,7 +96,7 @@ const entries: Omit<DiscountGuideEntry, "reviewedAt">[] = [
     profile: {"isNew":true,"categorySlug":"security","pricingModel":"Paid","description":"PureVPN is a VPN service for personal and team use, with plans that can add a password manager, dark web monitoring and data removal.","features":["VPN on 10 devices at once","Tracker blocking","Password manager","Dark web monitoring","Team plan with static IPs"]},
     savings: [
       {"type":"Education offer","saving":"Extra 10% with the PureVPN student discount","terms":"Request it with the Get Discount Code button on PureVPN's student page. Check the final total, because the page does not list plan prices.","sourceUrl":"https://www.purevpn.com/student-discount"},
-      {"type":"Annual billing","saving":"First year of Standard at $40.80, against $12.95 month by month","terms":"This is a first-term price. The order page lists the renewal of the Standard plan at $57.95 a year.","sourceUrl":"https://www.purevpn.com/order"},
+      {"type":"Annual billing","saving":"First year of Standard at $40.80, against $12.95 a month with no long term","terms":"This is a first-term price. The order page lists the renewal of the Standard plan at $57.95 a year.","sourceUrl":"https://www.purevpn.com/order"},
       {"type":"Team discount","saving":"Teams Starter from $7 per user a month on annual billing, against $8 monthly","terms":"The rate falls as seats are added: $6 from 11 seats, $5 from 101, $4 from 201 and $3 from 501.","sourceUrl":"https://teams.purevpn.com/pricing"},
     ],
     options: [
