@@ -1,4 +1,5 @@
 import { offerHref } from "@/lib/canonical-pages";
+import { DEALS_PER_PAGE, filterDeals, listDeal, summarizeDeals } from "@/lib/deal-filter";
 import { notFound } from "next/navigation";
 import { DealsExplorer } from "@/components/deals/DealsExplorer";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -33,13 +34,13 @@ export default async function CategoryDealsPage({ params }: { params: Promise<{ 
   const category = getCatalogCategories().find(item => item.slug === slug);
   if (!category) notFound();
   const deals = getPublishedSavingsOffers(getPublishedOffers());
-  const categoryDeals = deals.filter(deal => deal.categorySlug === slug);
+  const categoryDeals = filterDeals(deals, { query: "", category: slug, type: "all", minDiscount: 0, maxPrice: 500, sortBy: "trending" });
   const content = CATEGORY_SEARCH_CONTENT[slug];
   const discountBrands = getIndexableDiscountBrands().filter(tool => tool.categorySlug === slug);
   return <div className="market-page">
     <JsonLd data={collectionSchema(content?.heading || `${category.name} Software Offers`, content?.description || category.description, `/deals/category/${slug}`,
-      categoryDeals.filter(deal => (deal.dealPrice ?? 0) <= 500).map(deal => ({ name: deal.title, path: offerHref(deal) })))} />
-    <DealsExplorer key={slug} initialDeals={deals} initialCategory={slug} heading={content?.heading || `${category.name} Offers`} description={content?.answer || category.description}
+      categoryDeals.slice(0, DEALS_PER_PAGE).map(deal => ({ name: deal.title, path: offerHref(deal) })))} />
+    <DealsExplorer key={slug} initialDeals={categoryDeals.slice(0, DEALS_PER_PAGE).map(listDeal)} summary={summarizeDeals(deals, categoryDeals.length)} initialCategory={slug} heading={content?.heading || `${category.name} Offers`} description={content?.answer || category.description}
       discountGuides={<RelatedDiscountGuides brands={discountBrands} deals={deals} heading={`${category.name} discounts by brand`} />}
       afterResults={<CategoryBuyingGuide slug={slug} />} />
   </div>;
