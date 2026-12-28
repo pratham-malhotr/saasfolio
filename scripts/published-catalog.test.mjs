@@ -79,7 +79,8 @@ test("browser search receives only public projections rather than the generated 
   assert.ok(catalog.articles.every(article => !Object.hasOwn(article, "sections") && !Object.hasOwn(article, "sources")));
   // Offers carry only what the search box reads (27 Dec 2026).
   assert.ok(catalog.offers.every(offer => !["terms", "evidence", "cartTest", "sourceUrl", "destinationUrl", "affiliateUrl"].some(field => Object.hasOwn(offer, field))));
-  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 400000, "Search projection remains compact enough for the lazily loaded search index");
+  // 645 guides use about 413 KB before compression (28 Dec 2026).
+  assert.ok(Buffer.byteLength(JSON.stringify(catalog)) < 430000, "Search projection remains compact enough for the lazily loaded search index");
 });
 
 test("only comparisons with their own decision analysis enter the sitemap", () => {

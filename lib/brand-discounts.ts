@@ -133,6 +133,7 @@ function offerAudience(offer: SaaSDeal): string {
   if (/non-?profit|charit|community cloud/.test(text)) return "for Nonprofits";
   if (/student|education|academic/.test(text)) return "for Students";
   if (/startup|early[- ]stage/.test(text)) return "for Startups";
+  if (/\bfor business\b/.test(text)) return "for Business";
   const months = text.match(/\bfirst (?:(\d+) months|month)/);
   if (months) return months[1] ? `First ${months[1]} Months` : "First Month";
   if (/annual|yearly|prepaid/.test(text)) return "Annual Plans";

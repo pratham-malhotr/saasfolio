@@ -83,6 +83,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-12-03"
   },
+  "animaker": {
+    "src": "/brand-logos/animaker.webp",
+    "source": "https://www.animaker.com/Animaker-Home/animakericon.webp",
+    "sourceWidth": 108,
+    "fetchedAt": "2026-12-28"
+  },
   "anytrack": {
     "src": "/brand-logos/anytrack.webp",
     "source": "https://anytrack.io/favicon.svg",
@@ -154,6 +160,12 @@
     "source": "https://www.b12.io/icons/icon-512x512.png?v=100b1f9bca2118149793746540052dd5",
     "sourceWidth": 512,
     "fetchedAt": "2026-12-27"
+  },
+  "backblaze": {
+    "src": "/brand-logos/backblaze.webp",
+    "source": "https://cdn.prod.website-files.com/63d32de856f6323a43a277f2/64b1ab4daf31e414a481b056_Webclip.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
   },
   "baremetrics": {
     "src": "/brand-logos/baremetrics.webp",
@@ -371,6 +383,12 @@
     "sourceWidth": 12153,
     "fetchedAt": "2026-11-27"
   },
+  "chemicloud": {
+    "src": "/brand-logos/chemicloud.webp",
+    "source": "https://chemicloud.com/templates/lagom2/assets/img/favicons/favicon-192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "churchthemes": {
     "src": "/brand-logos/churchthemes.webp",
     "source": "https://churchthemes.com/wp-content/uploads/2018/10/cropped-logo-icon-192x192.png",
@@ -383,11 +401,23 @@
     "sourceWidth": 64,
     "fetchedAt": "2026-12-27"
   },
+  "cleanmymac": {
+    "src": "/brand-logos/cleanmymac.webp",
+    "source": "https://cdn3.macpaw.com/images/favicons/safari-pinned-tab.svg?id=1816947d3ae62ee64edea762148178fc",
+    "sourceWidth": 3889,
+    "fetchedAt": "2026-12-28"
+  },
   "clickup": {
     "src": "/brand-logos/clickup.webp",
     "source": "https://clickup.com/favicons/apple-touch-icon.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "close-crm": {
+    "src": "/brand-logos/close-crm.webp",
+    "source": "https://close.com/apple-touch-icon.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
   },
   "cloudflare": {
     "src": "/brand-logos/cloudflare.webp",
@@ -418,6 +448,12 @@
     "source": "https://www.atlassian.com/apple-touch-icon.png",
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
+  },
+  "connecteam": {
+    "src": "/brand-logos/connecteam.webp",
+    "source": "https://connecteam.com/wp-content/themes/connecteam/assets/images/favicon/favicon.svg?v=8dt619",
+    "sourceWidth": 1067,
+    "fetchedAt": "2026-12-28"
   },
   "consensus": {
     "src": "/brand-logos/consensus.webp",
@@ -557,6 +593,12 @@
     "sourceWidth": 180,
     "fetchedAt": "2026-11-27"
   },
+  "dubsado": {
+    "src": "/brand-logos/dubsado.webp",
+    "source": "https://www.dubsado.com/favicon.ico",
+    "sourceWidth": 100,
+    "fetchedAt": "2026-12-28"
+  },
   "duda": {
     "src": "/brand-logos/duda.webp",
     "source": "https://irp.cdn-website.com/a8ff2f1c/site_favicon_16_1753604947224.ico",
@@ -605,6 +647,12 @@
     "sourceWidth": 96,
     "fetchedAt": "2026-12-27"
   },
+  "elegant-themes": {
+    "src": "/brand-logos/elegant-themes.webp",
+    "source": "https://www.elegantthemes.com/images/favicon/favicon-et-192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "elevenreader": {
     "src": "/brand-logos/elevenreader.webp",
     "source": "https://elevenreader.io/android-chrome-512x512.png",
@@ -622,6 +670,18 @@
     "source": "https://emaillistverify.com/favicon.svg",
     "sourceWidth": 142,
     "fetchedAt": "2026-12-27"
+  },
+  "emailoctopus": {
+    "src": "/brand-logos/emailoctopus.webp",
+    "source": "https://emailoctopus.com/icon.svg",
+    "sourceWidth": 1946,
+    "fetchedAt": "2026-12-28"
+  },
+  "eset": {
+    "src": "/brand-logos/eset.webp",
+    "source": "https://web-assets.eset.com/typo3conf/ext/eset_base/Resources/Public/img/device/android-chrome-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
   },
   "essential-classy": {
     "src": "/brand-logos/essential-classy.webp",
@@ -719,6 +779,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
   },
+  "flodesk": {
+    "src": "/brand-logos/flodesk.webp",
+    "source": "https://flodesk.com/safari-pinned-tab.svg",
+    "sourceWidth": 12153,
+    "fetchedAt": "2026-12-28"
+  },
   "fluent-forms": {
     "src": "/brand-logos/fluent-forms.webp",
     "source": "https://fluentforms.com/wp-content/uploads/2025/06/cropped-favicon-192x192.png",
@@ -742,6 +808,12 @@
     "source": "https://flyingpress.com/wp-content/uploads/2024/06/cropped-Favicon-192x192.avif",
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
+  },
+  "format": {
+    "src": "/brand-logos/format.webp",
+    "source": "https://www.format.com/wp-content/uploads/favicon.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-28"
   },
   "formidable-forms": {
     "src": "/brand-logos/formidable-forms.webp",
@@ -851,6 +923,12 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
   },
+  "greengeeks": {
+    "src": "/brand-logos/greengeeks.webp",
+    "source": "https://www.greengeeks.com/favicon.ico",
+    "sourceWidth": 103,
+    "fetchedAt": "2026-12-28"
+  },
   "gsheetconnector": {
     "src": "/brand-logos/gsheetconnector.webp",
     "source": "https://www.gsheetconnector.com/wp-content/uploads/2025/10/android-chrome-192x192-1.png",
@@ -905,6 +983,12 @@
     "sourceWidth": 400,
     "fetchedAt": "2026-12-03"
   },
+  "helpcrunch": {
+    "src": "/brand-logos/helpcrunch.webp",
+    "source": "https://helpcrunch.com/img/_mobile-icons/icon_192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "heroku": {
     "src": "/brand-logos/heroku.webp",
     "source": "https://www.heroku.com/wp-content/uploads/2025/01/apple-touch-icon-180x180-1.png?w=180",
@@ -922,6 +1006,12 @@
     "source": "https://hiverhq.com/wp-content/uploads/2026/07/favicon-300x300.png",
     "sourceWidth": 300,
     "fetchedAt": "2026-11-27"
+  },
+  "honeybook": {
+    "src": "/brand-logos/honeybook.webp",
+    "source": "https://cdn.prod.website-files.com/6802890d11be431be270f24b/683ed340e91ae2703348d249_9ea41927662556070305fa55f3f5ceab_HB_webclip_256x256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
   },
   "hootsuite": {
     "src": "/brand-logos/hootsuite.webp",
@@ -947,6 +1037,12 @@
     "sourceWidth": 2133,
     "fetchedAt": "2026-11-27"
   },
+  "hunter-io": {
+    "src": "/brand-logos/hunter-io.webp",
+    "source": "https://assets.hunter.io/assets/touch-icon-iphone-BHR1wsDV.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
   "hyperping": {
     "src": "/brand-logos/hyperping.webp",
     "source": "https://hyperping.com/assets/hyperping/favicon.svg",
@@ -964,6 +1060,18 @@
     "source": "https://simpleicons.org/?q=Icons8",
     "sourceWidth": 128,
     "fetchedAt": "2026-12-27"
+  },
+  "ideogram": {
+    "src": "/brand-logos/ideogram.webp",
+    "source": "https://ideogram.ai/favicon.svg?v=new-brand-20261020",
+    "sourceWidth": 200,
+    "fetchedAt": "2026-12-28"
+  },
+  "idrive": {
+    "src": "/brand-logos/idrive.webp",
+    "source": "https://www.idrive.com/include/images/favicon.ico",
+    "sourceWidth": 64,
+    "fetchedAt": "2026-12-28"
   },
   "imageseo": {
     "src": "/brand-logos/imageseo.webp",
@@ -995,11 +1103,23 @@
     "sourceWidth": 375,
     "fetchedAt": "2026-12-27"
   },
+  "instantly-ai": {
+    "src": "/brand-logos/instantly-ai.webp",
+    "source": "https://cdn.prod.website-files.com/63860c8c65e7bef4a1eeebeb/63f62e4d1df86f1bf7f133d5_cleaned_rounded.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
   "intercom": {
     "src": "/brand-logos/intercom.webp",
     "source": "https://www.intercom.com/intercom-marketing-site/favicons/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-11-27"
+  },
+  "interserver": {
+    "src": "/brand-logos/interserver.webp",
+    "source": "https://www.interserver.net/common/images/apple/logo-ios-144px.png",
+    "sourceWidth": 144,
+    "fetchedAt": "2026-12-28"
   },
   "invideo": {
     "src": "/brand-logos/invideo.webp",
@@ -1012,6 +1132,12 @@
     "source": "https://invoiceninja.com/wp-content/uploads/2026/04/cropped-logo-small-1-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
+  },
+  "ionos": {
+    "src": "/brand-logos/ionos.webp",
+    "source": "https://www.ionos.com/favicon.svg",
+    "sourceWidth": 133,
+    "fetchedAt": "2026-12-28"
   },
   "iproyal": {
     "src": "/brand-logos/iproyal.webp",
@@ -1061,6 +1187,18 @@
     "sourceWidth": 57,
     "fetchedAt": "2026-12-03"
   },
+  "jungle-scout": {
+    "src": "/brand-logos/jungle-scout.webp",
+    "source": "https://www.junglescout.com/wp-content/uploads/2025/04/favicon-16.svg",
+    "sourceWidth": 67,
+    "fetchedAt": "2026-12-28"
+  },
+  "kajabi": {
+    "src": "/brand-logos/kajabi.webp",
+    "source": "https://cdn.prod.website-files.com/693317e747432cd054b3bdc6/693318d5adf6755726c17fae_Dark.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
   "keap": {
     "src": "/brand-logos/keap.webp",
     "source": "https://keap.com/android-chrome-512x512.png",
@@ -1085,6 +1223,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
   },
+  "klaviyo": {
+    "src": "/brand-logos/klaviyo.webp",
+    "source": "https://www.klaviyo.com/icons/icon-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
   "kling-ai": {
     "src": "/brand-logos/kling-ai.webp",
     "source": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-180x180.png",
@@ -1108,6 +1252,12 @@
     "source": "https://latenode.com/apple-icon.png",
     "sourceWidth": 180,
     "fetchedAt": "2026-12-27"
+  },
+  "later-app": {
+    "src": "/brand-logos/later-app.webp",
+    "source": "https://later.com/favicon.ico",
+    "sourceWidth": 48,
+    "fetchedAt": "2026-12-28"
   },
   "legalzoom": {
     "src": "/brand-logos/legalzoom.webp",
@@ -1145,6 +1295,18 @@
     "sourceWidth": 128,
     "fetchedAt": "2026-12-27"
   },
+  "liquid-web": {
+    "src": "/brand-logos/liquid-web.webp",
+    "source": "https://res.cloudinary.com/lwcom/images/v1776858458/prod/favicon/favicon.svg",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
+  "livechat-inc": {
+    "src": "/brand-logos/livechat-inc.webp",
+    "source": "https://www.livechat.com/icon-512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
   "loginpress": {
     "src": "/brand-logos/loginpress.webp",
     "source": "https://loginpress.pro/wp-content/uploads/2025/11/cropped-favicon-192x192.png",
@@ -1180,6 +1342,12 @@
     "source": "https://www.mailerlite.com/site/themes/new/img/favicons/safari-pinned-tab.svg",
     "sourceWidth": 9028,
     "fetchedAt": "2026-11-27"
+  },
+  "mailersend": {
+    "src": "/brand-logos/mailersend.webp",
+    "source": "https://www.mailersend.com/favicon/favicon.svg",
+    "sourceWidth": 333,
+    "fetchedAt": "2026-12-28"
   },
   "mailivery": {
     "src": "/brand-logos/mailivery.webp",
@@ -1222,6 +1390,12 @@
     "source": "https://cdn.prod.website-files.com/63af97f08f22087ab0e44f0a/63bcb98e8eab05a5e0004c20_MeetGeek%20Webclip.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
+  },
+  "metricool": {
+    "src": "/brand-logos/metricool.webp",
+    "source": "https://metricool.com/wp-content/uploads/cropped-web-app-manifest-512x512-1-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
   },
   "microsoft-365": {
     "src": "/brand-logos/microsoft-365.webp",
@@ -1282,6 +1456,12 @@
     "source": "https://moz.com/apple-touch-icon.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-03"
+  },
+  "mullvad": {
+    "src": "/brand-logos/mullvad.webp",
+    "source": "https://mullvad.net/favicon.svg",
+    "sourceWidth": 1058,
+    "fetchedAt": "2026-12-28"
   },
   "multilogin": {
     "src": "/brand-logos/multilogin.webp",
@@ -1403,6 +1583,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
   },
+  "opus-clip": {
+    "src": "/brand-logos/opus-clip.webp",
+    "source": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
   "otter-ai": {
     "src": "/brand-logos/otter-ai.webp",
     "source": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png",
@@ -1432,6 +1618,12 @@
     "source": "https://cdn.prod.website-files.com/636d46826480fa5819504cd6/6464b576a117c73ad364991d_webclip-03.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-12-27"
+  },
+  "paid-memberships-pro": {
+    "src": "/brand-logos/paid-memberships-pro.webp",
+    "source": "https://www.paidmembershipspro.com/wp-content/uploads/2020/09/cropped-Paid-Memberships-Pro_favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
   },
   "papermark": {
     "src": "/brand-logos/papermark.webp",
@@ -1475,6 +1667,12 @@
     "sourceWidth": 4167,
     "fetchedAt": "2026-11-27"
   },
+  "pictory": {
+    "src": "/brand-logos/pictory.webp",
+    "source": "https://pictory.ai/wp-content/uploads/2022/03/cropped-Just-Octopus-with-oct-1.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
   "picwish": {
     "src": "/brand-logos/picwish.webp",
     "source": "https://cfcdn.apowersoft.info/astro/picwish/_astro/favicon@48w.1f86f507.png",
@@ -1498,6 +1696,12 @@
     "source": "https://www.pixelyoursite.com/wp-content/uploads/2018/08/cropped-cropped-logo-square-big-1-192x192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
+  },
+  "pixieset": {
+    "src": "/brand-logos/pixieset.webp",
+    "source": "https://pixieset.com/apple-touch-icon.png",
+    "sourceWidth": 152,
+    "fetchedAt": "2026-12-28"
   },
   "pixpa": {
     "src": "/brand-logos/pixpa.webp",
@@ -1541,6 +1745,12 @@
     "sourceWidth": 746,
     "fetchedAt": "2026-12-27"
   },
+  "porkbun": {
+    "src": "/brand-logos/porkbun.webp",
+    "source": "https://porkbun.com/images/favicons/android-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "post-views-counter": {
     "src": "/brand-logos/post-views-counter.webp",
     "source": "https://postviewscounter.com/wp-content/uploads/2022/10/cropped-Logo_color_favicon-192x192.png",
@@ -1559,6 +1769,12 @@
     "sourceWidth": 48,
     "fetchedAt": "2026-12-27"
   },
+  "powtoon": {
+    "src": "/brand-logos/powtoon.webp",
+    "source": "https://cdn.prod.website-files.com/6808941b54478d5c7d4b1b65/68467f783d1d66ded81dbc11_powtoon-256.png",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
   "predis-ai": {
     "src": "/brand-logos/predis-ai.webp",
     "source": "https://predis.ai/assets/img/favicon.png",
@@ -1570,6 +1786,12 @@
     "source": "https://prettylinks.com/wp-content/uploads/2017/04/pretty-links-site-icon-300x300.png",
     "sourceWidth": 300,
     "fetchedAt": "2026-12-27"
+  },
+  "printify": {
+    "src": "/brand-logos/printify.webp",
+    "source": "https://printify.com/pfh/assets/png/favicon-300x300.png",
+    "sourceWidth": 301,
+    "fetchedAt": "2026-12-28"
   },
   "private-internet-access": {
     "src": "/brand-logos/private-internet-access.webp",
@@ -1595,6 +1817,12 @@
     "sourceWidth": 12153,
     "fetchedAt": "2026-12-27"
   },
+  "prowritingaid": {
+    "src": "/brand-logos/prowritingaid.webp",
+    "source": "https://prowritingaid.com/android-icon-192x192.png?v=2",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "publer": {
     "src": "/brand-logos/publer.webp",
     "source": "https://framerusercontent.com/images/kTLj7h1PjJehEj0kVOeD22xdqM.png",
@@ -1606,6 +1834,18 @@
     "source": "https://www.purevpn.com/wp-content/uploads/2021/09/logo-512.png",
     "sourceWidth": 512,
     "fetchedAt": "2026-12-27"
+  },
+  "quickbooks": {
+    "src": "/brand-logos/quickbooks.webp",
+    "source": "https://quickbooks.intuit.com/cas/dam/IMAGE/A7mjJ5rpg/apple-touch-icon-196x196.png",
+    "sourceWidth": 196,
+    "fetchedAt": "2026-12-28"
+  },
+  "quo": {
+    "src": "/brand-logos/quo.webp",
+    "source": "https://cdn.quo.com/favicon/android-chrome-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
   },
   "racknerd": {
     "src": "/brand-logos/racknerd.webp",
@@ -1667,6 +1907,12 @@
     "sourceWidth": 100,
     "fetchedAt": "2026-11-27"
   },
+  "renderforest": {
+    "src": "/brand-logos/renderforest.webp",
+    "source": "https://cdn.renderforest.com/website/favicon/android-icon-512x512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
   "replit": {
     "src": "/brand-logos/replit.webp",
     "source": "https://simpleicons.org/?q=Replit",
@@ -1678,6 +1924,12 @@
     "source": "https://cdn.prod.website-files.com/685be7dcd32275d3830651d3/685be7dcd32275d383065e48_RS_favicon.png",
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
+  },
+  "roboform": {
+    "src": "/brand-logos/roboform.webp",
+    "source": "https://www.roboform.com/favicon-light.svg",
+    "sourceWidth": 67,
+    "fetchedAt": "2026-12-28"
   },
   "rocket-lawyer": {
     "src": "/brand-logos/rocket-lawyer.webp",
@@ -1708,6 +1960,24 @@
     "source": "https://rss.com/favicon.ico",
     "sourceWidth": 48,
     "fetchedAt": "2026-12-27"
+  },
+  "saleshandy": {
+    "src": "/brand-logos/saleshandy.webp",
+    "source": "https://www.saleshandy.com/favicon.ico",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
+  },
+  "samcart": {
+    "src": "/brand-logos/samcart.webp",
+    "source": "https://framerusercontent.com/images/LNrcom7l4rBkvwjucathz4Gc.svg",
+    "sourceWidth": 271,
+    "fetchedAt": "2026-12-28"
+  },
+  "scalahosting": {
+    "src": "/brand-logos/scalahosting.webp",
+    "source": "https://www.scalahosting.com/asset/images/favicons/android-icon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
   },
   "scaleway": {
     "src": "/brand-logos/scaleway.webp",
@@ -1745,6 +2015,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-11-27"
   },
+  "sellfy": {
+    "src": "/brand-logos/sellfy.webp",
+    "source": "https://d369wu82uo9y4b.cloudfront.net/assets/images/favicon.svg",
+    "sourceWidth": 2133,
+    "fetchedAt": "2026-12-28"
+  },
   "sembly-ai": {
     "src": "/brand-logos/sembly-ai.webp",
     "source": "https://www.sembly.ai/assets/favicon.svg",
@@ -1756,6 +2032,12 @@
     "source": "https://www.semrush.com/__static__/favicon.37cab19e6995.svg",
     "sourceWidth": 200,
     "fetchedAt": "2026-11-27"
+  },
+  "sender": {
+    "src": "/brand-logos/sender.webp",
+    "source": "https://www.sender.net/assets/touchicon-180.png?v=1",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-28"
   },
   "sendible": {
     "src": "/brand-logos/sendible.webp",
@@ -1871,6 +2153,12 @@
     "sourceWidth": 192,
     "fetchedAt": "2026-12-27"
   },
+  "socialbee": {
+    "src": "/brand-logos/socialbee.webp",
+    "source": "https://socialbee.com/wp-content/uploads/2022/09/cropped-favicon-192x192.png",
+    "sourceWidth": 192,
+    "fetchedAt": "2026-12-28"
+  },
   "soliloquy": {
     "src": "/brand-logos/soliloquy.webp",
     "source": "https://soliloquywp.com/wp-content/uploads/2016/03/cropped-site_icon-192x192.png",
@@ -1895,11 +2183,29 @@
     "sourceWidth": 72,
     "fetchedAt": "2026-12-27"
   },
+  "speechify": {
+    "src": "/brand-logos/speechify.webp",
+    "source": "https://speechify.com/apple-icon.png?apple-icon.0ek7crgmoxfjk.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-28"
+  },
   "sprout-social": {
     "src": "/brand-logos/sprout-social.webp",
     "source": "https://media.sproutsocial.com/uploads/favicon_browser.svg",
     "sourceWidth": 67,
     "fetchedAt": "2026-12-03"
+  },
+  "stackable": {
+    "src": "/brand-logos/stackable.webp",
+    "source": "https://wpstackable.com/wp-content/uploads/2022/06/favicon-1.svg",
+    "sourceWidth": 2133,
+    "fetchedAt": "2026-12-28"
+  },
+  "streak": {
+    "src": "/brand-logos/streak.webp",
+    "source": "https://cdn.prod.website-files.com/6744e71b115ff83278f43fd3/6a8dd570d1c010bb0dadc3e7_streak-logo-favicon-512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
   },
   "streamyard": {
     "src": "/brand-logos/streamyard.webp",
@@ -1960,6 +2266,12 @@
     "source": "https://www.sweetprocess.com/wp-content/themes/sweetprocess/images/apple-touch-icon-57x57-precomposed.png",
     "sourceWidth": 57,
     "fetchedAt": "2026-12-27"
+  },
+  "sync-com": {
+    "src": "/brand-logos/sync-com.webp",
+    "source": "https://www.sync.com/hubfs/assets-meta/safari-pinned-tab.svg",
+    "sourceWidth": 8889,
+    "fetchedAt": "2026-12-28"
   },
   "systeme-io": {
     "src": "/brand-logos/systeme-io.webp",
@@ -2032,6 +2344,12 @@
     "source": "https://mlpxhq8ztvyc.i.optimole.com/cb:p0Z2.44bbf/w:260/h:260/q:mauto/g:sm/f:best/https://thrivethemes.com/wp-content/uploads/2022/05/Favicon_TT_new.png",
     "sourceWidth": 260,
     "fetchedAt": "2026-12-26"
+  },
+  "tidio": {
+    "src": "/brand-logos/tidio.webp",
+    "source": "https://www.tidio.com/images/favicon/icon.svg",
+    "sourceWidth": 4167,
+    "fetchedAt": "2026-12-28"
   },
   "tldv": {
     "src": "/brand-logos/tldv.webp",
@@ -2165,6 +2483,12 @@
     "sourceWidth": 230,
     "fetchedAt": "2026-12-27"
   },
+  "uptimerobot": {
+    "src": "/brand-logos/uptimerobot.webp",
+    "source": "https://uptimerobot.com/apple-touch-icon.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-28"
+  },
   "userfeedback": {
     "src": "/brand-logos/userfeedback.webp",
     "source": "https://userfeedback.com/wp-content/uploads/2025/01/cropped-512-512-192x192.png",
@@ -2201,6 +2525,12 @@
     "sourceWidth": 267,
     "fetchedAt": "2026-12-27"
   },
+  "vista-social": {
+    "src": "/brand-logos/vista-social.webp",
+    "source": "https://vistasocial.com/icons/icon-512x512.png?v=a3b52df8fe75cfafa5a9f7f2a3d34a0c",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-28"
+  },
   "vultr": {
     "src": "/brand-logos/vultr.webp",
     "source": "https://docs.vultr.com/favicon.ico?favicon.2w_f2zapo3cfk.ico?dpl=92146ef06512267c202206aa662be932d6ffde1f",
@@ -2236,6 +2566,12 @@
     "source": "https://cdn-eklii.nitrocdn.com/KVHXKXgwmvWMTOllOAZOHwtzwJHLmioi/assets/images/optimized/rev-3ee6ca7/webvizio.com/wp-content/uploads/2022/02/Property-11.png",
     "sourceWidth": 96,
     "fetchedAt": "2026-12-27"
+  },
+  "weglot": {
+    "src": "/brand-logos/weglot.webp",
+    "source": "https://cdn.prod.website-files.com/677bd20abddfbf90ef7a01bb/6799f2a7b7bb908785764ead_646b273f87313ad336d524db_Group%205139746.jpg",
+    "sourceWidth": 256,
+    "fetchedAt": "2026-12-28"
   },
   "wishlist-member": {
     "src": "/brand-logos/wishlist-member.webp",
@@ -2368,6 +2704,18 @@
     "source": "https://wpx.net/templates/wpx2019/dist/favicons/favicon_192.png",
     "sourceWidth": 192,
     "fetchedAt": "2026-12-26"
+  },
+  "writesonic": {
+    "src": "/brand-logos/writesonic.webp",
+    "source": "https://writesonic.com/icon.svg?icon.0hdydehcy1ouj.svg",
+    "sourceWidth": 267,
+    "fetchedAt": "2026-12-28"
+  },
+  "xmind": {
+    "src": "/brand-logos/xmind.webp",
+    "source": "https://xmind.com/hp/assets/9f74a.svg",
+    "sourceWidth": 104,
+    "fetchedAt": "2026-12-28"
   },
   "xtiles": {
     "src": "/brand-logos/xtiles.webp",

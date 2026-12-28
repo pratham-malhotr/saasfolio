@@ -1009,6 +1009,22 @@
       "lastModified": null,
       "error": null
     },
+    "reviewed:chemicloud-wplaunch-code": {
+      "toolSlug": "chemicloud",
+      "url": "https://chemicloud.com/managed-wordpress-hosting",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:58:15.230Z",
+      "definitionHash": "058ebf970de1cc2a85f9938cce345305facd6545e661a23f649aa70d86e85b66",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:58:15.230Z",
+      "contentHash": "a6349c20a10868853a680b38f315352a378a6a0df0a18d9979433895b903ee56",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "reviewed:churchthemes-save20-code": {
       "toolSlug": "churchthemes",
       "url": "https://churchthemes.com/coupons/",
@@ -1408,6 +1424,22 @@
       "lastModified": null,
       "error": null
     },
+    "reviewed:eset-core15-code": {
+      "toolSlug": "eset",
+      "url": "https://www.eset.com/us/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:58:15.230Z",
+      "definitionHash": "2bac25a99b6d9cdfdf248273d1a1a79e96b97beb424e5c62e2e7d231e010fb5e",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:46:25.186Z",
+      "contentHash": "8ca97f24c4ba85a888dcfe685d051deae39c8793e4a07be127fb4c69455ffb5b",
+      "etag": "W/\"6b25cddc-12b8d9\"",
+      "lastModified": "Sat, 19 Dec 2026 00:20:44 GMT",
+      "error": null
+    },
     "reviewed:essential-classy-just21-code": {
       "toolSlug": "essential-classy",
       "url": "https://ecaddons.com/pricing/",
@@ -1596,6 +1628,22 @@
       "httpStatus": 200,
       "changedAt": "2026-12-27T06:29:19.365Z",
       "contentHash": "169847e02bf26cf0fa36c6cd93a2801154267d00b5967123062c5bc33a3975b5",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
+    "reviewed:firelight-pro20-code": {
+      "toolSlug": "firelight",
+      "url": "https://firelightwp.com/pro-lightbox/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:46:25.290Z",
+      "definitionHash": "c86f60253c5cdeac7619db4dcbb6169f86f80738f1977920fe7e7ebcc9db1f0d",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:46:25.290Z",
+      "contentHash": "04cf4158027bd91acce8be464f3ec3363689f031e48fb11a7343e6794231383f",
       "etag": null,
       "lastModified": null,
       "error": null
@@ -1909,7 +1957,7 @@
       "url": "https://www.hostinger.com/coupons",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:29:07.360Z",
+      "checkedAt": "2026-12-28T15:46:24.713Z",
       "definitionHash": "7e67ead498731e58b38d92dcbddb2a1e6eb61ff3eeec41d6eadc76e966017c30",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -1925,7 +1973,7 @@
       "url": "https://gizmodo.com/best-web-hosting/hostinger/coupon",
       "kind": "coupon-site",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:29:20.675Z",
+      "checkedAt": "2026-12-28T15:46:25.086Z",
       "definitionHash": "dded797b7115807f7e71555654266088e20c86c84ab1ee0ec75ada2cfbc19892",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -1933,7 +1981,7 @@
       "changedAt": "2026-12-25T19:17:55.738Z",
       "contentHash": "e57b53e7b5f89c99758dd8a5329af7436d950e952d8b443399073f3e4b8dc9ca",
       "etag": null,
-      "lastModified": "Sun, 27 Dec 2026 06:07:33 GMT",
+      "lastModified": "Mon, 28 Dec 2026 14:54:37 GMT",
       "error": null
     },
     "reviewed:hostinger-official-coupon": {
@@ -1941,7 +1989,7 @@
       "url": "https://www.hostinger.com/coupons",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:29:06.936Z",
+      "checkedAt": "2026-12-28T15:46:22.746Z",
       "definitionHash": "205c5a055e185e30ccd4cc776821cf569be9c1a49e9df4401c45a2c8339691d3",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -1952,12 +2000,28 @@
       "lastModified": null,
       "error": null
     },
+    "reviewed:hostinger-stackable-partner-code": {
+      "toolSlug": "hostinger",
+      "url": "https://wpstackable.com/deals/",
+      "kind": "coupon-site",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:46:26.344Z",
+      "definitionHash": "f375a1a6a27e03c0837c5afa38e9efbdea75115b9cc669bdda99668c3d88eb96",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:46:26.344Z",
+      "contentHash": "19c6ba9c108a8bcd3f728b2764e2c24e721e436541b159463420a98aff411c53",
+      "etag": null,
+      "lastModified": "Mon, 28 Dec 2026 15:35:32 GMT",
+      "error": null
+    },
     "reviewed:hostinger-techradar-reported-code": {
       "toolSlug": "hostinger",
       "url": "https://www.techradar.com/pro/website-building/building-a-business-in-2026-launch-your-website-for-less-with-this-huge-hostinger-discount-exclusive-to-techradar",
       "kind": "coupon-site",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:29:06.965Z",
+      "checkedAt": "2026-12-28T15:46:22.746Z",
       "definitionHash": "5983a7299d92ab1cbff08e6da0d2879cfebbfadd4c9f6b7de14a4a5241087632",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -1973,7 +2037,7 @@
       "url": "https://www.hostinger.com/vps-hosting",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:29:18.861Z",
+      "checkedAt": "2026-12-28T15:46:25.085Z",
       "definitionHash": "3f8f061eceabd620635375a306926dfc926568ef7519461eb9f7ef22535e72f8",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -7550,6 +7614,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:chemicloud": {
+      "toolSlug": "chemicloud",
+      "url": "https://chemicloud.com/pricing",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:58:15.198Z",
+      "definitionHash": "ae1c28fd1f5c15147342f9a554d9ce62073c80eaf66b1a77085d6b388f9af3e6",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:46:22.746Z",
+      "contentHash": "e0bd9cd78c5c8d23ff1ff2e1c451cdb8c2b0fb88c85f349ddd10eb5697421732",
+      "etag": null,
+      "lastModified": null,
+      "error": null
+    },
     "vendor:chroma-db": {
       "toolSlug": "chroma-db",
       "url": "https://www.trychroma.com/",
@@ -9402,6 +9482,22 @@
       "lastModified": null,
       "error": null
     },
+    "vendor:eset": {
+      "toolSlug": "eset",
+      "url": "https://www.eset.com/us/home-store/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:58:15.230Z",
+      "definitionHash": "7455b9a20af3f77536c3aadcaf9ff44d540bf6b82abc65602ad12a87d248a732",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 304,
+      "changedAt": "2026-12-28T15:46:22.746Z",
+      "contentHash": "46273e694ef69091268b3ed54821da6400857630ca8979e7d3b18616c0d1d337",
+      "etag": "W/\"6b25ce95-1bcfb0\"",
+      "lastModified": "Sat, 19 Dec 2026 00:23:49 GMT",
+      "error": null
+    },
     "vendor:essential-classy": {
       "toolSlug": "essential-classy",
       "url": "https://ecaddons.com/pricing/",
@@ -9806,6 +9902,22 @@
       "contentHash": "93a675e65dc6ee5d6f08a3fb957c19d9aab30e306449fa4c4dc118c0f83974e7",
       "etag": null,
       "lastModified": "Sun, 27 Dec 2026 05:49:48 GMT",
+      "error": null
+    },
+    "vendor:firelight": {
+      "toolSlug": "firelight",
+      "url": "https://firelightwp.com/pro-lightbox/pricing/",
+      "kind": "vendor",
+      "status": "ok",
+      "checkedAt": "2026-12-28T15:46:22.746Z",
+      "definitionHash": "9706544e380c602d4a8dbed24aa04691f79e375d98dcfd161187da159e8242e3",
+      "failureCount": 0,
+      "nextAttemptAt": null,
+      "httpStatus": 200,
+      "changedAt": "2026-12-28T15:46:22.746Z",
+      "contentHash": "04cf4158027bd91acce8be464f3ec3363689f031e48fb11a7343e6794231383f",
+      "etag": null,
+      "lastModified": null,
       "error": null
     },
     "vendor:fireworks-ai": {
@@ -11320,7 +11432,7 @@
       "url": "https://www.hostinger.com/",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:26:17.565Z",
+      "checkedAt": "2026-12-28T15:46:22.740Z",
       "definitionHash": "e2042ce5642ad1632579428d1f40541ac7aad2c21ea01c28fc9df55ca87d666c",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -23987,6 +24099,28 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "chemicloud-wplaunch-code",
+      "toolSlug": "chemicloud",
+      "title": "ChemiCloud Managed WordPress: first month for $1",
+      "dealType": "coupon",
+      "code": "WPLAUNCH",
+      "discountPercentage": 0,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://chemicloud.com/managed-wordpress-hosting",
+      "destinationUrl": "https://chemicloud.com/managed-wordpress-hosting",
+      "terms": "ChemiCloud's own monthly order buttons for Managed WordPress carry this code. It lowers the first month only. From the second month you pay the normal monthly price, so compare it with annual billing.",
+      "cartTest": {
+        "date": "2026-12-28",
+        "plan": "Managed WordPress Tiny, first month",
+        "before": "$15.00",
+        "after": "$1.00"
+      },
+      "sourceKey": "reviewed:chemicloud-wplaunch-code",
+      "evidence": "$1 first month",
+      "checkedAt": "2026-12-28T15:58:15.230Z",
+      "updatedAt": "2026-12-28T15:58:15.230Z"
+    },
+    {
       "slug": "churchthemes-save20-code",
       "toolSlug": "churchthemes",
       "title": "ChurchThemes.com: 20% off code",
@@ -24875,6 +25009,28 @@
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
     },
     {
+      "slug": "eset-core15-code",
+      "toolSlug": "eset",
+      "title": "ESET PROTECT Core for business: 15% off code",
+      "dealType": "coupon",
+      "code": "CORE15",
+      "discountPercentage": 15,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://www.eset.com/us/",
+      "destinationUrl": "https://www.eset.com/us/",
+      "terms": "For the business plan ESET PROTECT Core in the US store, not home antivirus. ESET's own buy link applies the code. We tested it in a guest cart with 5 devices for 1 year. Check the renewal price.",
+      "cartTest": {
+        "date": "2026-12-28",
+        "plan": "PROTECT Core, 5 devices, 1 year",
+        "before": "$274.50",
+        "after": "$233.32"
+      },
+      "sourceKey": "reviewed:eset-core15-code",
+      "evidence": "ESET PROTECT Core",
+      "checkedAt": "2026-12-28T15:58:15.230Z",
+      "updatedAt": "2026-12-28T15:46:25.186Z"
+    },
+    {
       "slug": "essential-classy-just21-code",
       "toolSlug": "essential-classy",
       "title": "Essential Classy Addons Growth: $38 off code",
@@ -25261,6 +25417,28 @@
       "checkedAt": "2026-12-27T06:27:05.527Z",
       "updatedAt": "2026-12-17T20:36:37.735Z",
       "terms": "See the provider for eligible plans, usage limits, regional availability, billing requirements, and current terms. Source checked; signup and checkout have not been tested."
+    },
+    {
+      "slug": "firelight-pro20-code",
+      "toolSlug": "firelight",
+      "title": "Firelight: 20% off code",
+      "dealType": "coupon",
+      "code": "PRO20",
+      "discountPercentage": 20,
+      "sourceKind": "vendor",
+      "sourceUrl": "https://firelightwp.com/pro-lightbox/pricing/",
+      "destinationUrl": "https://firelightwp.com/pro-lightbox/pricing/",
+      "terms": "Published on Firelight's own pricing page. We tested it in a guest checkout on the annual Pro+ and Lite licences for one site, where it saved 20%. Checkout starts a 7-day free trial, so cancel in time if you do not want to be charged.",
+      "cartTest": {
+        "date": "2026-12-28",
+        "plan": "Pro+, 1 site, annual",
+        "before": "$59.00",
+        "after": "$47.20"
+      },
+      "sourceKey": "reviewed:firelight-pro20-code",
+      "evidence": "PRO20; 20% off",
+      "checkedAt": "2026-12-28T15:46:25.290Z",
+      "updatedAt": "2026-12-28T15:46:25.290Z"
     },
     {
       "slug": "firstpromoter-free-trial",
@@ -25866,7 +26044,7 @@
       },
       "sourceKey": "reviewed:hostinger-couponspage-code",
       "evidence": "COUPONSPAGE; coupon applied",
-      "checkedAt": "2026-12-27T06:29:07.360Z",
+      "checkedAt": "2026-12-28T15:46:24.713Z",
       "updatedAt": "2026-12-17T11:02:37.519Z"
     },
     {
@@ -25889,7 +26067,7 @@
       },
       "sourceKey": "reviewed:hostinger-gizmodo-reported-code",
       "evidence": "GIZMODO; 10% off any Hostinger plan",
-      "checkedAt": "2026-12-27T06:29:20.675Z",
+      "checkedAt": "2026-12-28T15:46:25.086Z",
       "updatedAt": "2026-12-25T19:17:55.738Z"
     },
     {
@@ -25904,8 +26082,31 @@
       "terms": "Discounts depend on the selected product, country, and subscription term. Review initial charges and renewal rates on Hostinger before paying.",
       "sourceKey": "reviewed:hostinger-official-coupon",
       "evidence": "coupon; hosting",
-      "checkedAt": "2026-12-27T06:29:06.936Z",
+      "checkedAt": "2026-12-28T15:46:22.746Z",
       "updatedAt": "2026-12-17T11:02:37.096Z"
+    },
+    {
+      "slug": "hostinger-stackable-partner-code",
+      "toolSlug": "hostinger",
+      "title": "Stackable's Hostinger partner code: 10% off",
+      "dealType": "coupon",
+      "code": "STACKABLE",
+      "discountPercentage": 10,
+      "sourceKind": "coupon-site",
+      "sourceUrl": "https://wpstackable.com/deals/",
+      "destinationUrl": "https://www.hostinger.com/pricing",
+      "terms": "A partner code on the deals page of the WordPress plugin Stackable. Hosting renews at a higher price after the first term. Only one code works per order, so compare it with the other Hostinger codes here.",
+      "cartTest": {
+        "date": "2026-12-28",
+        "plan": "Premium, 48 months",
+        "before": "$169.35",
+        "after": "$152.42",
+        "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      },
+      "sourceKey": "reviewed:hostinger-stackable-partner-code",
+      "evidence": "STACKABLE; 10% discount",
+      "checkedAt": "2026-12-28T15:46:26.344Z",
+      "updatedAt": "2026-12-28T15:46:26.344Z"
     },
     {
       "slug": "hostinger-techradar-reported-code",
@@ -25927,7 +26128,7 @@
       },
       "sourceKey": "reviewed:hostinger-techradar-reported-code",
       "evidence": "TECHRADAR; 10%",
-      "checkedAt": "2026-12-27T06:29:06.965Z",
+      "checkedAt": "2026-12-28T15:46:22.746Z",
       "updatedAt": "2026-12-26T20:13:08.834Z"
     },
     {
@@ -25943,7 +26144,7 @@
       "terms": "Introductory VPS promotion; discount varies by plan. The observed KVM 4 quote required 24 months prepaid and displayed a higher renewal. Currency, tax, location, eligibility and account conditions may change the quote. No public coupon is asserted. Check the full payment and current renewal at checkout; not checkout tested.",
       "sourceKey": "reviewed:hostinger-vps-introductory-offer",
       "evidence": "Up to 70% off; 24 months",
-      "checkedAt": "2026-12-27T06:29:18.861Z",
+      "checkedAt": "2026-12-28T15:46:25.085Z",
       "updatedAt": "2026-12-24T06:43:47.563Z"
     },
     {
@@ -31868,7 +32069,13 @@
       "sourceUrl": "https://bit-form.com/",
       "status": "evidence-changed",
       "observedAt": "2026-12-27T06:40:31.908Z"
+    },
+    {
+      "toolSlug": "chemicloud",
+      "sourceUrl": "https://chemicloud.com/deals-coupons",
+      "status": "evidence-changed",
+      "observedAt": "2026-12-28T15:46:25.823Z"
     }
   ],
-  "lastRun": "2026-12-27T10:50:19.762Z"
+  "lastRun": "2026-12-28T15:58:22.318Z"
 }
