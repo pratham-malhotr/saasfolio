@@ -59,7 +59,7 @@ Set these GitHub repository variables only after staging validation:
 
 Allow Actions to create pull requests. Refresh and editorial workflows maintain distinct `automation/*` branches without force pushes. Conflicts stop the workflow for review. These PRs never auto-merge. Review generated diffs, approve any GitHub-required workflow run, and complete Website checks before merging. Token-created PR/push behavior is governed by [GitHub's workflow trigger rules](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow). Connect merged main revisions to the hosting deployment. The staff screen shows approved and deployed release counters separately.
 
-After a successful CI run, protect main with required application, database-permissions and dependency-security checks, PR review, resolved conversations, blocked force pushes and blocked deletion. Enable secret scanning/push protection if available for this repository. These repository settings are not activated by merely committing a workflow file.
+After a successful CI run, protect main with required application and database-permissions checks (branch protection on a private repository needs GitHub Pro), PR review, resolved conversations, blocked force pushes and blocked deletion. Enable secret scanning/push protection if available for this repository. These repository settings are not activated by merely committing a workflow file.
 
 ## Monitoring and diagnosis
 

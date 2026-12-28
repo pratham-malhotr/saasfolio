@@ -1,7 +1,7 @@
 name: Refresh SaaS offers
 on:
   schedule:
-    - cron: "17 4,16 * * *"
+    - cron: "17 4 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,7 +32,6 @@ jobs:
           git config user.name "saasfolio-catalog[bot]"
           git config user.email "saasfolio-catalog[bot]@users.noreply.github.com"
           node scripts/catalog-release-pr.mjs --prepare
-      - run: npm run test:unit
       - run: npm run catalog:refresh -- --discovery
       # Scan about a week's share of brands' own pages for newly published codes.
       # A failed scan writes nothing, so it must not hold back the refresh above.
@@ -43,6 +42,6 @@ jobs:
       - run: npm run seo:verify-guides
       - run: npm run validate:catalog
       - run: npm run validate:publisher
-      - run: npm run build
+      # The release PR starts "Website checks", which runs the unit tests, build and browser checks.
       - name: Open or update the checked release PR
         run: node scripts/catalog-release-pr.mjs
