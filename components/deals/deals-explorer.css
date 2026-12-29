@@ -124,3 +124,6 @@
 .deals-type-tabs button[aria-pressed="true"] { background: var(--market-lime); color: var(--market-lime-ink); box-shadow: 0 6px 20px -10px #c6ff3d; }
 .deals-type-tabs button[aria-pressed="true"] small { background: #0b110226; color: var(--market-lime-ink); }
 @media (width < 49rem) { .deals-filters { position: static; max-height: none; } }
+
+.deals-more { display: grid; justify-items: center; gap: .8rem; margin-top: 1.75rem; color: var(--market-muted); font-size: .88rem; text-align: center; }
+.deals-more .market-button { min-height: 44px; }

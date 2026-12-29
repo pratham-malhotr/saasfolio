@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, RotateCcw, Search, SlidersHorizontal, Tag, X } from "lucide-react";
@@ -11,13 +11,16 @@ import { CouponRevealModal } from "@/components/modals/CouponRevealModal";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import { useMediaQuery } from "@/lib/use-media-query";
 import type { SaaSDeal } from "@/lib/types";
-import { isPartnerBrand } from "@/lib/data/affiliate-links";
+import { DEALS_PER_PAGE, filterDeals, summarizeDeals } from "@/lib/deal-filter";
+import type { DealSort, DealSummary } from "@/lib/deal-filter";
 import "./deals-explorer.css";
 
 const filterTypes = ["offer", "coupon", "lifetime", "free_trial", "free_plan"] as const;
 
 interface DealsExplorerProps {
+  /** The offers in the page itself. With a summary, the rest load after the page is ready. */
   initialDeals: SaaSDeal[];
+  summary?: DealSummary;
   initialCategory?: string;
   initialType?: string;
   initialQuery?: string;
@@ -29,6 +32,7 @@ interface DealsExplorerProps {
 
 export function DealsExplorer({
   initialDeals,
+  summary,
   initialCategory = "all",
   initialType = "all",
   initialQuery = "",
@@ -37,12 +41,16 @@ export function DealsExplorer({
   discountGuides,
   afterResults,
 }: DealsExplorerProps) {
+  const [deals, setDeals] = useState(initialDeals);
+  const [complete, setComplete] = useState(!summary);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(DEALS_PER_PAGE);
   const [searchQuery, setSearchQuery] = useState(initialQuery);
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [selectedType, setSelectedType] = useState(initialType);
   const [minDiscount, setMinDiscount] = useState(0);
   const [maxPrice, setMaxPrice] = useState(500);
-  const [sortBy, setSortBy] = useState<"trending" | "newest" | "discount" | "expiring">("trending");
+  const [sortBy, setSortBy] = useState<DealSort>("trending");
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [modalDeal, setModalDeal] = useState<SaaSDeal | null>(null);
   const [modalOpen, setModalOpen] = useState(false);
@@ -53,78 +61,34 @@ export function DealsExplorer({
   const filtersId = useId();
   const priceId = useId();
   const typeLabel = Object.hasOwn(OFFER_TYPES, selectedType) ? OFFER_TYPES[selectedType as SaaSDeal["dealType"]] : selectedType;
-  const categories = useMemo(() => {
-    const counts = new Map<string, number>();
-    for (const deal of initialDeals) counts.set(deal.categorySlug, (counts.get(deal.categorySlug) || 0) + 1);
-    return CATEGORIES.map(category => ({ ...category, count: counts.get(category.slug) || 0 }));
-  }, [initialDeals]);
-  const typeCounts = useMemo(() => {
-    const counts = new Map<string, number>();
-    for (const deal of initialDeals) counts.set(deal.dealType, (counts.get(deal.dealType) || 0) + 1);
-    return counts;
-  }, [initialDeals]);
+  const counts = useMemo(() => complete || !summary ? summarizeDeals(deals, deals.length) : summary, [complete, deals, summary]);
+  const categories = CATEGORIES.map(category => ({ ...category, count: counts.categories[category.slug] || 0 }));
   const categoryLabel = categories.find(category => category.slug === selectedCategory)?.name || selectedCategory;
 
   const filteredDeals = useMemo(() => {
-    return initialDeals
-      .filter((deal) => {
-        // Search filter
-        if (searchQuery) {
-          const q = searchQuery.toLowerCase().trim();
-          const tokens = q.split(/\s+/).filter(Boolean);
-          const intentWords = ["reveal", "coupon", "code", "voucher", "promo", "discount", "deal"];
-          const hasIntent = tokens.some((t) => intentWords.includes(t));
-          const coreTokens = tokens.filter((t) => !intentWords.includes(t));
+    return filterDeals(deals, { query: searchQuery, category: selectedCategory, type: selectedType, minDiscount, maxPrice, sortBy });
+  }, [deals, searchQuery, selectedCategory, selectedType, minDiscount, maxPrice, sortBy]);
 
-          const searchTarget = `${deal.toolName} ${deal.toolSlug} ${deal.title} ${deal.description} ${deal.code || ""} ${deal.category}`.toLowerCase();
-
-          if (coreTokens.length > 0) {
-            const matchesCore = coreTokens.every((t) => searchTarget.includes(t));
-            if (!matchesCore) return false;
-          } else if (hasIntent) {
-            if (deal.dealType !== "coupon" && !deal.code) return false;
-          }
-        }
-
-        // Category filter
-        if (selectedCategory !== "all") {
-          if (deal.categorySlug !== selectedCategory && deal.category.toLowerCase() !== selectedCategory.toLowerCase()) {
-            return false;
-          }
-        }
-
-        // Deal type filter
-        if (selectedType !== "all") {
-          if (deal.dealType !== selectedType) return false;
-        }
-
-        // Discount % filter
-        if (deal.discountPercentage < minDiscount) return false;
-
-        // Max price filter
-        if (deal.dealPrice !== undefined && deal.dealPrice > maxPrice) return false;
-
-        return true;
-      })
-      .sort((a, b) => {
-        if (searchQuery) {
-          const q = searchQuery.toLowerCase();
-          if (q.includes("coupon") || q.includes("reveal") || q.includes("code")) {
-            const aIsCoupon = a.dealType === "coupon" || Boolean(a.code);
-            const bIsCoupon = b.dealType === "coupon" || Boolean(b.code);
-            if (aIsCoupon && !bIsCoupon) return -1;
-            if (!aIsCoupon && bIsCoupon) return 1;
-          }
-        }
-        // "Recommended" features SaaSFolio partners first; each partner card is labelled.
-        if (sortBy === "trending") return Number(isPartnerBrand(b.toolSlug)) - Number(isPartnerBrand(a.toolSlug)) || (b.revealsCount || 0) - (a.revealsCount || 0);
-        if (sortBy === "discount") return b.discountPercentage - a.discountPercentage;
-        if (sortBy === "expiring") {
-          return (Date.parse(a.expiryDate) || Infinity) - (Date.parse(b.expiryDate) || Infinity) || 0;
-        }
-        return (Date.parse(b.checkedAt || "") || 0) - (Date.parse(a.checkedAt || "") || 0);
-      });
-  }, [initialDeals, searchQuery, selectedCategory, selectedType, minDiscount, maxPrice, sortBy]);
+  // Everything beyond the first offers loads the first time a visitor searches,
+  // filters, sorts or asks for more, so the page itself stays light.
+  const loadAll = useCallback(async () => {
+    try {
+      const response = await fetch("/deals-index.json");
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data: { deals: SaaSDeal[] } = await response.json();
+      setDeals(data.deals);
+      setComplete(true);
+      setLoadFailed(false);
+    } catch { setLoadFailed(true); }
+  }, []);
+  const filterKey = JSON.stringify([searchQuery, selectedCategory, selectedType, minDiscount, maxPrice, sortBy]);
+  const [shownKey, setShownKey] = useState(filterKey);
+  if (shownKey !== filterKey) { setShownKey(filterKey); setVisibleCount(DEALS_PER_PAGE); }
+  const untouched = searchQuery === initialQuery && selectedCategory === initialCategory && selectedType === initialType && minDiscount === 0 && maxPrice === 500;
+  const needsAll = !complete && !loadFailed && (!untouched || sortBy !== "trending" || visibleCount > DEALS_PER_PAGE);
+  useEffect(() => { if (needsAll) queueMicrotask(loadAll); }, [needsAll, loadAll]);
+  const matching = !complete && summary && untouched ? summary.matching : filteredDeals.length;
+  const remaining = matching - Math.min(visibleCount, filteredDeals.length);
 
   const previousResults = useRef(filteredDeals);
   useEffect(() => {
@@ -215,7 +179,7 @@ export function DealsExplorer({
               <legend>Category</legend>
               <div className="deals-category-filter">
                 <button type="button" aria-pressed={selectedCategory === "all"} onClick={() => setSelectedCategory("all")}>
-                  <span>All categories</span><small>{initialDeals.length}</small>
+                  <span>All categories</span><small>{counts.total}</small>
                 </button>
                 {categories.map(category => (
                   <button key={category.slug} type="button" aria-pressed={selectedCategory === category.slug} onClick={() => setSelectedCategory(category.slug)}>
@@ -241,14 +205,14 @@ export function DealsExplorer({
             </div>
             <button type="button" className="market-button market-button-primary deals-apply-mobile"
               onClick={() => { setMobileFilterOpen(false); filterToggle.current?.focus(); }}>
-              Show {filteredDeals.length} {filteredDeals.length === 1 ? "offer" : "offers"} <ArrowRight size={16} aria-hidden="true" />
+              Show {matching} {matching === 1 ? "offer" : "offers"} <ArrowRight size={16} aria-hidden="true" />
             </button>
           </aside>
 
           <section ref={resultsRef} aria-labelledby="deals-results-heading" className="deals-results">
             <div className="deals-type-tabs" role="group" aria-label="Offer type">
               {(["all", ...filterTypes] as const).map(value => {
-                const count = value === "all" ? initialDeals.length : typeCounts.get(value) || 0;
+                const count = value === "all" ? counts.total : counts.types[value] || 0;
                 if (!count && selectedType !== value) return null;
                 return (
                   <button key={value} type="button" aria-pressed={selectedType === value} onClick={() => setSelectedType(value)}>
@@ -259,7 +223,7 @@ export function DealsExplorer({
               })}
             </div>
             <div className="deals-results-head">
-              <h2 id="deals-results-heading" aria-live="polite"><span key={filteredDeals.length}>{filteredDeals.length} {filteredDeals.length === 1 ? "offer" : "offers"}</span></h2>
+              <h2 id="deals-results-heading" aria-live="polite"><span key={matching}>{matching} {matching === 1 ? "offer" : "offers"}</span></h2>
               <Link href="/submit/offer">Submit an offer <ArrowUpRight size={16} aria-hidden="true" /></Link>
             </div>
             {activeFilters.length > 0 && (
@@ -268,12 +232,21 @@ export function DealsExplorer({
               </ul>
             )}
             {filteredDeals.length ? (
-              <div className="market-offer-grid">
-                {filteredDeals.map(deal => <OfferCard key={deal.id} deal={deal} action={
+              <><div className="market-offer-grid">
+                {filteredDeals.slice(0, visibleCount).map(deal => <OfferCard key={deal.id} deal={deal} action={
                   <OfferAction deal={deal} onReveal={offer => { setModalDeal(offer); setModalOpen(true); }}
                     className="market-button market-button-primary" icon={deal.code ? <OfferIcon name="tag" size={15} /> : <OfferIcon name="arrow-up-right" />} />
                 } />)}
               </div>
+              {remaining > 0 && <div className="deals-more">
+                <p>Showing {matching - remaining} of {matching} offers</p>
+                <button type="button" className="market-button market-button-secondary" onClick={() => { setLoadFailed(false); setVisibleCount(count => count + DEALS_PER_PAGE); }}>
+                  Show more offers
+                </button>
+                {loadFailed && !complete && <p role="status">The other offers could not load. Check your connection and try again.</p>}
+              </div>}</>
+            ) : needsAll ? (
+              <p className="deals-more" role="status">Searching all offers…</p>
             ) : (
               <div className="deals-empty">
                 <Search size={25} aria-hidden="true" />
