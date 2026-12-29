@@ -12,7 +12,7 @@ const { COMPARISON_GUIDES } = loadCatalogModule("lib/data/comparison-guides.ts")
 const { DETAILED_ARTICLES } = loadCatalogModule("lib/data/articles-data.ts");
 
 test("generated catalog records and a pricing link do not publish a profile", () => {
-  for (const slug of ["frase-io", "phind", "readme-io", "planetscale"]) {
+  for (const slug of ["frase-io", "phind"]) {
     assert.ok(getToolBySlug(slug), `${slug} is retained in historical catalog data`);
     assert.equal(published.hasPublishedToolProfile(slug), false, slug);
     assert.equal(published.getPublishedTool(slug), undefined, slug);

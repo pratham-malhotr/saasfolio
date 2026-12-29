@@ -15323,17 +15323,17 @@
     },
     "vendor:photomator": {
       "toolSlug": "photomator",
-      "url": "https://www.pixelmator.com/photomator/",
+      "url": "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:19.672Z",
-      "definitionHash": "f3b06694eb3ee1bbb1a9c3392aec8edb2b2305be1f768d58608709b7137a0254",
+      "checkedAt": "2026-12-29T04:55:50.244Z",
+      "definitionHash": "35b95ae12821993be3da0d3031b58c19d81803de00a78372aa670ac0859020dd",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
-      "changedAt": "2026-10-23T09:23:42.653Z",
-      "contentHash": "8d11ee5253abcd86a6df5ff52d0608ff91b21eca7002f07711344ab04a1f1b13",
-      "etag": null,
+      "changedAt": "2026-12-29T04:55:50.244Z",
+      "contentHash": "a2278b7056ac373031d46130f66ab3d6bceacad609e117d123208c7ad0c40219",
+      "etag": "\"a8kjfWnVQd+xcVcx3PjQphFjJY+5tfkDLunaU8fEy6Q=\"",
       "lastModified": null,
       "error": null
     },
@@ -15547,11 +15547,11 @@
       "url": "https://pixelmator.com",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:11:13.204Z",
+      "lastAttemptAt": "2026-12-29T04:55:49.076Z",
       "error": "Source redirected outside its allowed hosts",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:11:13.655Z"
+      "nextAttemptAt": "2026-12-29T16:55:50.852Z"
     },
     "vendor:pixelyoursite": {
       "toolSlug": "pixelyoursite",
@@ -15622,7 +15622,7 @@
       "url": "https://planetscale.com",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:06.796Z",
+      "checkedAt": "2026-12-29T04:55:48.403Z",
       "definitionHash": "000d07203248a125a9c2b64615d4c04b9fb7f33a204d6b0b2cb544be84ef5197",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -15788,11 +15788,11 @@
       "url": "https://poe.com",
       "kind": "vendor",
       "status": "error",
-      "lastAttemptAt": "2026-12-26T20:10:57.472Z",
+      "lastAttemptAt": "2026-12-29T04:55:48.401Z",
       "error": "Disallowed by robots.txt",
-      "failureCount": 35,
+      "failureCount": 36,
       "httpStatus": null,
-      "nextAttemptAt": "2026-12-27T08:10:57.655Z"
+      "nextAttemptAt": "2026-12-29T16:55:49.076Z"
     },
     "vendor:polar-sh": {
       "toolSlug": "polar-sh",
@@ -16303,7 +16303,7 @@
       "url": "https://pusher.com",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:11.954Z",
+      "checkedAt": "2026-12-29T04:55:48.403Z",
       "definitionHash": "0cb3e646fd8e06f5ecb3e65cd14a3dd7140bfba0ac1015c2c6b78aad6d9ef328",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -16557,17 +16557,17 @@
     },
     "vendor:readme-io": {
       "toolSlug": "readme-io",
-      "url": "https://readme.com",
+      "url": "https://readme.com/index.md",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:13.263Z",
+      "checkedAt": "2026-12-29T04:55:48.403Z",
       "definitionHash": "ac20f5efead2f867f981f12614abb95b43162581ab3965c0e4cacf9c5eea21c6",
       "failureCount": 0,
       "nextAttemptAt": null,
-      "httpStatus": 304,
-      "changedAt": "2026-12-24T06:40:45.796Z",
-      "contentHash": "8798aef54ac3834cbd9bf3a43d09bd454be04ca796fb94290970c401cccf9e2a",
-      "etag": "W/\"2751affba530af6d48a4e7600b440e3d\"",
+      "httpStatus": 200,
+      "changedAt": "2026-12-29T04:55:48.403Z",
+      "contentHash": "583250a9954aabe5a7213991cfd4a165447ba4dfba55850a9bd40836a7a0d8a2",
+      "etag": null,
       "lastModified": null,
       "error": null
     },
@@ -16919,7 +16919,7 @@
       "url": "https://rive.app",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:18.752Z",
+      "checkedAt": "2026-12-29T04:55:48.403Z",
       "definitionHash": "5b087b5ccacfb48954edc793cc588e6750b5ffe1c531eb15647b677e9867100c",
       "failureCount": 0,
       "nextAttemptAt": null,
@@ -18528,14 +18528,14 @@
       "url": "https://spacelift.io",
       "kind": "vendor",
       "status": "ok",
-      "checkedAt": "2026-12-27T06:27:08.042Z",
+      "checkedAt": "2026-12-29T04:55:48.403Z",
       "definitionHash": "1b62eb34bd325b83bd22d3090035d8071cfebe2e3dbb2f4f74c9579405a65b22",
       "failureCount": 0,
       "nextAttemptAt": null,
       "httpStatus": 200,
       "changedAt": "2026-12-24T06:40:37.016Z",
       "contentHash": "45bc2927f3918d605e275d28a9af969756056a11055f9d6ffd300956abcdc1d8",
-      "etag": "W/\"axy0h2p0o23541\"",
+      "etag": "W/\"bd20iilo1p3541\"",
       "lastModified": null,
       "error": null
     },
@@ -32117,5 +32117,5 @@
       "observedAt": "2026-12-28T15:46:25.823Z"
     }
   ],
-  "lastRun": "2026-12-28T17:27:24.103Z"
+  "lastRun": "2026-12-29T04:55:52.288Z"
 }

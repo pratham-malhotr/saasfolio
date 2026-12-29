@@ -1691,6 +1691,12 @@
     "sourceWidth": 256,
     "fetchedAt": "2026-11-27"
   },
+  "pixelmator-pro": {
+    "src": "/brand-logos/pixelmator-pro.webp",
+    "source": "https://www.apple.com/apple-touch-icon.png",
+    "sourceWidth": 152,
+    "fetchedAt": "2026-12-29"
+  },
   "pixelyoursite": {
     "src": "/brand-logos/pixelyoursite.webp",
     "source": "https://www.pixelyoursite.com/wp-content/uploads/2018/08/cropped-cropped-logo-square-big-1-192x192.png",
@@ -1708,6 +1714,12 @@
     "source": "https://dvyvvujm9h0uq.cloudfront.net/pixpa-favicon-color.png",
     "sourceWidth": 48,
     "fetchedAt": "2026-12-26"
+  },
+  "planetscale": {
+    "src": "/brand-logos/planetscale.webp",
+    "source": "https://planetscale.com/icon-512.png",
+    "sourceWidth": 512,
+    "fetchedAt": "2026-12-29"
   },
   "plausible": {
     "src": "/brand-logos/plausible.webp",
@@ -1835,6 +1847,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-12-27"
   },
+  "pusher": {
+    "src": "/brand-logos/pusher.webp",
+    "source": "https://pusher.com/favicon-196x196.png",
+    "sourceWidth": 196,
+    "fetchedAt": "2026-12-29"
+  },
   "quickbooks": {
     "src": "/brand-logos/quickbooks.webp",
     "source": "https://quickbooks.intuit.com/cas/dam/IMAGE/A7mjJ5rpg/apple-touch-icon-196x196.png",
@@ -1877,6 +1895,12 @@
     "sourceWidth": 512,
     "fetchedAt": "2026-11-27"
   },
+  "readme-io": {
+    "src": "/brand-logos/readme-io.webp",
+    "source": "https://readme.com/favicons/favicon-213aff.ico",
+    "sourceWidth": 48,
+    "fetchedAt": "2026-12-29"
+  },
   "really-simple-ssl": {
     "src": "/brand-logos/really-simple-ssl.webp",
     "source": "https://really-simple-ssl.com/wp-content/uploads/2022/10/cropped-favicon-192x192.png",
@@ -1918,6 +1942,12 @@
     "source": "https://simpleicons.org/?q=Replit",
     "sourceWidth": 128,
     "fetchedAt": "2026-12-27"
+  },
+  "rive-app": {
+    "src": "/brand-logos/rive-app.webp",
+    "source": "https://framerusercontent.com/images/FSsYG2seqqLjyfBuDVWltK1xYs.png",
+    "sourceWidth": 180,
+    "fetchedAt": "2026-12-29"
   },
   "riverside-fm": {
     "src": "/brand-logos/riverside-fm.webp",
@@ -2170,6 +2200,12 @@
     "source": "https://www.sourcery.ai/favicon.svg",
     "sourceWidth": 4321,
     "fetchedAt": "2026-11-27"
+  },
+  "spacelift": {
+    "src": "/brand-logos/spacelift.webp",
+    "source": "https://spacelift.io/favicons/safari-pinned-tab.svg",
+    "sourceWidth": 12153,
+    "fetchedAt": "2026-12-29"
   },
   "spaceship": {
     "src": "/brand-logos/spaceship.webp",

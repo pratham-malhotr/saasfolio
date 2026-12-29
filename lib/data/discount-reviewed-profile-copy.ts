@@ -6356,6 +6356,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "AI filtering and writing"
     ]
   },
+  "photomator": {
+    "name": "Photomator",
+    "website": "https://apps.apple.com",
+    "pricingUrl": "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Photomator is an Apple photo editor with RAW support, AI selections and batch editing.",
+    "description": "Photomator is an Apple photo editor with RAW support, AI selections and batch editing.",
+    "longDescription": "Photomator is an Apple photo editor with RAW support, AI selections and batch editing.\n\nCompare raw photo editing, ai subject and sky masks, batch editing, object removal, mac, iphone and ipad apps against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "RAW photo editing",
+      "AI subject and sky masks",
+      "Batch editing",
+      "Object removal",
+      "Mac, iPhone and iPad apps"
+    ]
+  },
   "pictory": {
     "name": "Pictory",
     "website": "https://pictory.ai",
@@ -6441,6 +6458,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Reporting"
     ]
   },
+  "pixelmator-pro": {
+    "name": "Pixelmator Pro",
+    "website": "https://www.apple.com",
+    "pricingUrl": "https://www.apple.com/pixelmator-pro/",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "Pixelmator Pro is an Apple image editor for photos, layouts and vector graphics on Mac and iPad.",
+    "description": "Pixelmator Pro is an Apple image editor for photos, layouts and vector graphics on Mac and iPad.",
+    "longDescription": "Pixelmator Pro is an Apple image editor for photos, layouts and vector graphics on Mac and iPad.\n\nCompare layer-based editing, vector tools, background removal, raw photo layers, design templates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Layer-based editing",
+      "Vector tools",
+      "Background removal",
+      "RAW photo layers",
+      "Design templates"
+    ]
+  },
   "pixelyoursite": {
     "name": "PixelYourSite",
     "website": "https://www.pixelyoursite.com",
@@ -6509,6 +6543,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Full API access"
     ]
   },
+  "planetscale": {
+    "name": "PlanetScale",
+    "website": "https://planetscale.com",
+    "pricingUrl": "https://planetscale.com/pricing",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Paid",
+    "tagline": "PlanetScale is a managed database platform for Postgres and MySQL-compatible Vitess clusters.",
+    "description": "PlanetScale is a managed database platform for Postgres and MySQL-compatible Vitess clusters.",
+    "longDescription": "PlanetScale is a managed database platform for Postgres and MySQL-compatible Vitess clusters.\n\nCompare managed postgres, mysql-compatible vitess, database branching, query insights, local nvme storage on metal against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Managed Postgres",
+      "MySQL-compatible Vitess",
+      "Database branching",
+      "Query insights",
+      "Local NVMe storage on Metal"
+    ]
+  },
   "plausible": {
     "name": "Plausible Analytics",
     "website": "https://plausible.io",
@@ -6575,6 +6626,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Blog and transcripts on Pro",
       "Listener voicemail",
       "Email capture tools"
+    ]
+  },
+  "poe": {
+    "name": "Poe",
+    "website": "https://poe.com",
+    "pricingUrl": "https://poe.com/subscription_plans",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Poe is an app that gives access to many AI chat, image and video models with one points balance.",
+    "description": "Poe is an app that gives access to many AI chat, image and video models with one points balance.",
+    "longDescription": "Poe is an app that gives access to many AI chat, image and video models with one points balance.\n\nCompare many ai models in one app, shared points balance, image and video bots, custom bots, group chats against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Many AI models in one app",
+      "Shared points balance",
+      "Image and video bots",
+      "Custom bots",
+      "Group chats"
     ]
   },
   "pollo-ai": {
@@ -6883,6 +6951,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Team plan with static IPs"
     ]
   },
+  "pusher": {
+    "name": "Pusher",
+    "website": "https://pusher.com",
+    "pricingUrl": "https://pusher.com/channels/pricing/",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Pusher provides hosted live messaging channels and push notifications for apps.",
+    "description": "Pusher provides hosted live messaging channels and push notifications for apps.",
+    "longDescription": "Pusher provides hosted live messaging channels and push notifications for apps.\n\nCompare live messaging channels, presence channels, push notifications with beams, serverless functions, client libraries against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Live messaging channels",
+      "Presence channels",
+      "Push notifications with Beams",
+      "Serverless functions",
+      "Client libraries"
+    ]
+  },
   "quickbooks": {
     "name": "QuickBooks",
     "website": "https://quickbooks.intuit.com",
@@ -7036,6 +7121,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Website Audit"
     ]
   },
+  "readme-io": {
+    "name": "ReadMe",
+    "website": "https://readme.com",
+    "pricingUrl": "https://readme.com/pricing",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "ReadMe hosts API references, guides and changelogs with an interactive API explorer.",
+    "description": "ReadMe hosts API references, guides and changelogs with an interactive API explorer.",
+    "longDescription": "ReadMe hosts API references, guides and changelogs with an interactive API explorer.\n\nCompare interactive api reference, two-way git sync, custom domains, docs search with ai answers, branches and reviews on pro against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Interactive API reference",
+      "Two-way Git sync",
+      "Custom domains",
+      "Docs search with AI answers",
+      "Branches and reviews on Pro"
+    ]
+  },
   "really-simple-ssl": {
     "name": "Really Simple Security",
     "website": "https://really-simple-ssl.com",
@@ -7170,6 +7272,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Workflows and scheduled jobs",
       "Retool Database",
       "Cloud or self-hosted deployment"
+    ]
+  },
+  "rive-app": {
+    "name": "Rive",
+    "website": "https://rive.app",
+    "pricingUrl": "https://rive.app/pricing",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Rive is an editor and runtime for interactive animation in apps, games and websites.",
+    "description": "Rive is an editor and runtime for interactive animation in apps, games and websites.",
+    "longDescription": "Rive is an editor and runtime for interactive animation in apps, games and websites.\n\nCompare interactive state machines, runtimes for web and mobile, data binding, shared team files, command-line builds against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Interactive state machines",
+      "Runtimes for web and mobile",
+      "Data binding",
+      "Shared team files",
+      "Command-line builds"
     ]
   },
   "riverside-fm": {
@@ -8154,6 +8273,23 @@ export const DISCOUNT_REVIEWED_PROFILE_COPY = {
       "Review rules",
       "GitHub and GitLab integration",
       "Assigned developer seats"
+    ]
+  },
+  "spacelift": {
+    "name": "Spacelift",
+    "website": "https://spacelift.io",
+    "pricingUrl": "https://spacelift.io/pricing",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "pricingModel": "Freemium",
+    "tagline": "Spacelift is a platform for running and controlling infrastructure as code across a team.",
+    "description": "Spacelift is a platform for running and controlling infrastructure as code across a team.",
+    "longDescription": "Spacelift is a platform for running and controlling infrastructure as code across a team.\n\nCompare terraform and opentofu runs, policy as code, drift detection on business, private module registry, cloud cost estimates against the work you need to complete. Evaluate the relevant plan, people and usage before committing to a subscription.\n\nThe original discount guide explains provider-published savings, code availability, eligibility and redemption. Follow the official sources for the current invoice and renewal conditions.",
+    "keyFeatures": [
+      "Terraform and OpenTofu runs",
+      "Policy as code",
+      "Drift detection on Business",
+      "Private module registry",
+      "Cloud cost estimates"
     ]
   },
   "spaceship": {

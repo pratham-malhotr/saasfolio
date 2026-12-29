@@ -17,7 +17,7 @@
   "vanta": { "pricingUrl": "https://www.vanta.com/pricing" },
   "clockify": { "pricingUrl": "https://clockify.me/pricing" },
   "ortto": { "pricingUrl": "https://help.ortto.com/checking-and-managing-your-plan" },
-  "photomator": { "website": "https://www.pixelmator.com/photomator/", "pricingUrl": "https://www.pixelmator.com/photomator/" },
+  "photomator": { "website": "https://www.pixelmator.com/photomator/", "pricingUrl": "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541" },
   "mailspring-pro": { "website": "https://www.getmailspring.com", "pricingUrl": "https://www.getmailspring.com" },
   "tome-app": { "providerStatus": "unavailable", "providerNote": "The recorded provider page returned 404 during the 23 October 2026 audit. Outbound offers are disabled until a working official destination is confirmed." },
   "edgebase-cloud": { "providerStatus": "unavailable", "providerNote": "The recorded provider domain did not resolve during the 23 October 2026 audit. No current offer is published." },
