@@ -256,7 +256,7 @@ export function ComparisonView({
           </div>
 
           {/* Row: Key Advantages (Pros) */}
-          <div className="grid grid-cols-1 md:grid-cols-12 p-6 gap-4">
+          {(toolA.pros.length > 0 || toolB.pros.length > 0) && <div className="grid grid-cols-1 md:grid-cols-12 p-6 gap-4">
             <div className="md:col-span-4 font-mono text-xs uppercase text-zinc-400 font-bold">
               STANDOUT ADVANTAGES
             </div>
@@ -276,10 +276,10 @@ export function ComparisonView({
                 </div>
               ))}
             </div>
-          </div>
+          </div>}
 
           {/* Row: Known Limitations (Cons) */}
-          <div className="grid grid-cols-1 md:grid-cols-12 p-6 gap-4">
+          {(toolA.cons.length > 0 || toolB.cons.length > 0) && <div className="grid grid-cols-1 md:grid-cols-12 p-6 gap-4">
             <div className="md:col-span-4 font-mono text-xs uppercase text-zinc-400 font-bold">
               KNOWN SHORTCOMINGS
             </div>
@@ -299,7 +299,7 @@ export function ComparisonView({
                 </div>
               ))}
             </div>
-          </div>
+          </div>}
         </div>
       </div>
     </div>

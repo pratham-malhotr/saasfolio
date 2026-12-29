@@ -150,7 +150,7 @@ try {
   await page("Page.removeScriptToEvaluateOnNewDocument", { identifier });
   await visit("/discounts/notion");
   assert.equal(await evaluate("document.querySelector('main a[href=\"/submit/offer?brand=notion\"]')?.rel"), "nofollow", "Brand pages invite a code without spending crawl budget");
-  for (const [slug, indexed] of [["metricpulse", false], ["hetzner", true]]) {
+  for (const [slug, indexed] of [["phind", false], ["hetzner", true]]) {
     await visit(`/tools/${slug}`);
     assert.equal(await evaluate(`document.querySelector('main a[href="/submit/offer?brand=${slug}"]')?.rel`), "nofollow", `${slug}: brands without a guide invite a code too`);
     assert.equal(await evaluate("document.querySelector('meta[name=robots]').content.includes('noindex')"), !indexed, `${slug}: index state unchanged`);

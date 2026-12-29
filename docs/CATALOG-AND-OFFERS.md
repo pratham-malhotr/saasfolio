@@ -95,7 +95,7 @@ treated as evidence of a code's value.
 
 ## Scheduled operation and deployment
 
-`.github/workflows/refresh-offers.yml` runs twice daily and supports manual runs.
+`.github/workflows/refresh-offers.yml` runs once a day and supports manual runs.
 It refreshes sources, validates data, tests the collector, builds the site, and
 opens or updates a release pull request only after checks pass. It uses the repository's
 `GITHUB_TOKEN` with `contents: write` and `pull-requests: write`; it needs no external secrets. Publishing

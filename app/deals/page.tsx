@@ -6,6 +6,7 @@ import React from "react";
 import { DealsExplorer } from "@/components/deals/DealsExplorer";
 import { getPublishedOffers } from "@/lib/published-catalog";
 import Link from "next/link";
+import { DEALS_PER_PAGE, filterDeals, listDeal, summarizeDeals } from "@/lib/deal-filter";
 import { getPublishedSavingsOffers } from "@/lib/savings-collections";
 import { SavingsCollectionLinks } from "@/components/seo/SavingsCollectionLinks";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
@@ -29,17 +30,15 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 export default async function DealsPage({ searchParams }: { searchParams: Promise<DealSearch> }) {
   const { category, type, query } = getDealFilters(await searchParams);
   const allDeals = getPublishedSavingsOffers(getPublishedOffers());
+  const matches = filterDeals(allDeals, { query, category, type, minDiscount: 0, maxPrice: 500, sortBy: "trending" });
 
   return (
     <div className="market-page">
-      {!query && <JsonLd data={collectionSchema(title, description, "/deals", allDeals.filter((deal) =>
-        (deal.dealPrice ?? 0) <= 500 &&
-        (category === "all" || deal.categorySlug === category || deal.category.toLowerCase() === category) &&
-        (type === "all" || deal.dealType === type)
-      ).sort((a, b) => b.revealsCount - a.revealsCount).map((deal) => ({ name: deal.title, path: offerHref(deal) })))} />}
+      {!query && matches.length > 0 && <JsonLd data={collectionSchema(title, description, "/deals", matches.slice(0, DEALS_PER_PAGE).map(deal => ({ name: deal.title, path: offerHref(deal) })))} />}
       <DealsExplorer
         key={JSON.stringify([category, type, query])}
-        initialDeals={allDeals.map(deal => ({ ...deal, evidence: undefined, sourceKey: undefined, updatedAt: undefined, destinationUrl: undefined }))}
+        initialDeals={matches.slice(0, DEALS_PER_PAGE).map(listDeal)}
+        summary={summarizeDeals(allDeals, matches.length)}
         initialCategory={category}
         initialType={type}
         initialQuery={query}

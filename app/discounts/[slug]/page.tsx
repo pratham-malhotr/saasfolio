@@ -11,6 +11,7 @@ import { getAffiliateProgram, isPartnerBrand } from "@/lib/data/affiliate-links"
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
 import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, organizationId, editorId } from "@/lib/structured-data";
 import { offerLabel, cartTestNote } from "@/lib/offer-links";
+import { CartProof } from "@/components/deals/CartProof";
 import { offerAnchorId } from "@/lib/canonical-pages";
 import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
 import { getComparisonHref, getToolHref } from "@/lib/catalog-links";
@@ -254,6 +255,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               {offer.code && <div className="space-y-3 rounded-xl border border-white/10 bg-black/30 p-4">
                 <p className="text-xs font-mono text-zinc-400">Reported coupon code</p>
                 <CouponCode key={`${offer.slug}:${offer.code}`} code={offer.code} toolSlug={tool.slug} reports={codeReports(feedback, offer.code)} note={cartTestNote(offer)} />
+                <CartProof deal={offer} />
               </div>}
               <p className="text-sm text-zinc-300 leading-relaxed">{offer.terms}</p>
               <OfferEvidenceDetails deal={offer} />

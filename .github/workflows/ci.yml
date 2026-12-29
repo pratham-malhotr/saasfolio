@@ -1,8 +1,10 @@
 name: Website checks
+# The repository is private, so every minute counts against GitHub's monthly allowance.
+# A pull request is tested as merged into main, so main is not tested a second time
+# after the merge. Use "Run workflow" to test main by hand.
 on:
   pull_request:
-  push:
-    branches: [main]
+    paths-ignore: ["**/*.md", "docs/**", ".claude/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -69,6 +71,9 @@ jobs:
       - run: npm run validate:publisher
       - run: npm run build
       - run: npm run check:production-build
+      # Known security problems in the packages the site ships. Runs even when a check above failed.
+      - run: npm audit --omit=dev --audit-level=high
+        if: always()
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
@@ -87,14 +92,3 @@ jobs:
             docs/reports/article-seo-*.md
           if-no-files-found: ignore
           retention-days: 14
-  dependency-security:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 8
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-      - run: npm ci --ignore-scripts
-      - run: npm audit --omit=dev --audit-level=high

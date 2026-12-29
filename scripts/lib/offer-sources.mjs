@@ -69,7 +69,7 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
   if (!safePublicUrl(url)) throw new Error("Only public HTTPS source URLs are allowed");
   const hosts = allowedHosts || [new URL(url).hostname];
   let current = url;
-  const headers = { "User-Agent": "SaaSFolioBot/1.0 (+https://saasfolio.tech/about)", Accept: "text/html,application/xhtml+xml,text/plain" };
+  const headers = { "User-Agent": "SaaSFolioBot/1.0 (+https://saasfolio.tech/about)", Accept: "text/html,application/xhtml+xml,text/plain,text/markdown" };
   if (etag) headers["If-None-Match"] = etag;
   if (lastModified) headers["If-Modified-Since"] = lastModified;
   for (let hop = 0; hop < 5; hop++) {
@@ -87,7 +87,7 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
       error.retryAfterSeconds = retryAfterSeconds(res.headers.get("retry-after"));
       throw error;
     }
-    if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(res.headers.get("content-type") || "")) throw new Error("Unsupported content type");
+    if (!/text\/html|application\/xhtml\+xml|text\/(?:plain|markdown)/i.test(res.headers.get("content-type") || "")) throw new Error("Unsupported content type");
     let html = "";
     const reader = res.body.getReader(), decoder = new TextDecoder();
     let bytes = 0;

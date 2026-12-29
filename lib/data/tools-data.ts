@@ -1,3 +1,4 @@
+import { REMOVED_LISTINGS } from "@/lib/data/removed-listings";
 import { DetailedTool } from "@/lib/types";
 import expandedTools from "./expanded-tools.json";
 import sourceSnapshot from "./offer-snapshot.json";
@@ -49922,8 +49923,10 @@ const LEGACY_TOOLS_DATA: DetailedTool[] = [
 const categoryAliases: Record<string, string> = { ai: "ai-tools", dev: "dev-tools", crm: "crm-sales", pm: "project-management", devtools: "dev-tools", infrastructure: "hosting", sales: "crm-sales", support: "crm-sales" };
 const managedBrandsBySlug = new Map(MANAGED_BRANDS.map(tool => [tool.slug, tool]));
 const COMBINED_TOOLS_DATA: DetailedTool[] = [...MANAGED_BRANDS, ...HOSTING_BRAND_TOOLS, ...REVIEWED_BRAND_TOOLS, ...LEGACY_TOOLS_DATA, ...(expandedTools as DetailedTool[])]
+  .filter(tool => !REMOVED_LISTINGS.has(tool.slug))
   .filter((tool, index, all) => all.findIndex(other => other.slug === tool.slug) === index)
   .map(tool => ({ ...tool, categorySlug: categoryAliases[tool.categorySlug] || tool.categorySlug,
+    alternatives: tool.alternatives.filter(alternative => !REMOVED_LISTINGS.has(alternative.slug)),
     ...(/^Save \d+%/.test(tool.description) ? {
       tagline: `${tool.name}: ${tool.bestFor}`,
       description: `${tool.name}: ${tool.bestFor}.`,

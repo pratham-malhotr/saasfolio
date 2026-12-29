@@ -17,7 +17,7 @@ try {
   await page("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
   for (const width of [390, 1440]) {
     await page("Emulation.setDeviceMetricsOverride", { width, height: 900, mobile: width === 390, deviceScaleFactor: 1 });
-    for (const path of ["/", "/editorial-policy", "/tools", "/tools?page=2", "/tools/vaultwarden", "/compare/obsidian-vs-notion", "/articles/build-a-saas-budget-before-buying", "/tools/cogniflow-ai"]) {
+    for (const path of ["/", "/editorial-policy", "/tools", "/tools?page=2", "/tools/vaultwarden", "/compare/obsidian-vs-notion", "/articles/build-a-saas-budget-before-buying", "/tools/phind"]) {
       await navigate(path);
       const state = await evaluate(`(() => {const main=document.querySelector('main');return {title:document.title,heading:main.querySelector('h1').textContent,headingVisible:main.querySelector('h1').checkVisibility({checkVisibilityCSS:true}),width:document.documentElement.scrollWidth,headings:main.querySelectorAll('h1').length,text:main.innerText,canonical:document.querySelector('link[rel=canonical]')?.href,brokenFragments:[...main.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href')).filter(h=>h.length>1&&!document.getElementById(decodeURIComponent(h.slice(1))))};})()`);
       assert.equal(state.headings, 1, `${path}: one primary heading`);

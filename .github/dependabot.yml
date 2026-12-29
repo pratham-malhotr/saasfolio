@@ -2,12 +2,17 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
+    # Monthly and grouped, because every pull request starts a full check. "Website checks" also
+    # runs npm audit, so a serious problem in a shipped package fails the next pull request.
     schedule:
-      interval: weekly
-    open-pull-requests-limit: 5
+      interval: monthly
+    open-pull-requests-limit: 3
     groups:
       development:
         dependency-type: development
+      production:
+        dependency-type: production
+        update-types: [minor, patch]
     ignore:
       # TypeScript 7 (native compiler) has no JavaScript API yet; the unit-test
       # harnesses call ts.transpileModule, and typescript-eslint needs < 6.1.
@@ -22,4 +27,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
