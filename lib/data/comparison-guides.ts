@@ -17,7 +17,7 @@ export interface ComparisonGuide {
 // A pair enters the published comparison collection only with a complete guide.
 export const COMPARISON_GUIDES: Record<string, ComparisonGuide> = {
   ...Object.fromEntries(Object.entries(RESEARCH_COMPARISONS).map(([slug, guide]) => [
-    slug, { ...guide, reviewedAt: COMPARISON_RESEARCH_DATE },
+    slug, { reviewedAt: COMPARISON_RESEARCH_DATE, ...guide },
   ])),
   "coolify-vs-vercel": {
     reviewedAt: "2026-11-05",

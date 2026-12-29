@@ -316,7 +316,7 @@
   "answerthepublic": {
     "status": "changed",
     "method": "figures",
-    "checkedAt": "2026-12-27T10:53:41.819Z",
+    "checkedAt": "2026-12-29T04:44:09.749Z",
     "tokens": [
       "$1592",
       "$160",
@@ -327,17 +327,9 @@
       "7day"
     ],
     "missing": [
-      "$1592",
-      "$160",
-      "$199",
-      "$20",
-      "$792",
-      "$99",
-      "7day",
-      "Annual billing"
+      "7day"
     ],
     "errors": [
-      "https://answerthepublic.com/pricing.md: Unsupported content type",
       "https://help.answerthepublic.com/en/articles/3029739-how-do-i-cancel-my-plan-subscription: Source redirected outside its allowed hosts"
     ]
   },
@@ -7240,6 +7232,24 @@
       "https://phantombuster.com/pricing: Insufficient visible source content"
     ]
   },
+  "photomator": {
+    "verifiedAt": "2026-12-29T04:44:09.750Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:09.750Z",
+    "tokens": [
+      "$119.99",
+      "$29.99",
+      "$7.99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://apps.apple.com/us/app/photomator-photo-editor/id1444636541",
+      "https://www.pixelmator.com/photomator/",
+      "https://www.apple.com/pixelmator-pro/",
+      "https://support.apple.com/en-us/118428"
+    ]
+  },
   "photoroom": {
     "verifiedAt": "2026-12-27T06:29:57.591Z",
     "status": "verified",
@@ -7356,6 +7366,25 @@
       "https://www.pixelcut.ai/pricing"
     ]
   },
+  "pixelmator-pro": {
+    "verifiedAt": "2026-12-29T04:44:17.134Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:17.134Z",
+    "tokens": [
+      "$12.99",
+      "$129",
+      "$2.99",
+      "$29.99",
+      "$49.99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://www.apple.com/pixelmator-pro/",
+      "https://www.apple.com/apple-creator-studio/",
+      "https://apps.apple.com/us/app/pixelmator-pro/id1289583905"
+    ]
+  },
   "pixelyoursite": {
     "verifiedAt": "2026-12-27T06:43:21.392Z",
     "status": "verified",
@@ -7430,6 +7459,25 @@
       "https://plain.com/pricing"
     ]
   },
+  "planetscale": {
+    "verifiedAt": "2026-12-29T04:44:09.750Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:09.750Z",
+    "tokens": [
+      "$15",
+      "$39",
+      "$5",
+      "$50"
+    ],
+    "missing": [],
+    "sources": [
+      "https://planetscale.com/pricing",
+      "https://planetscale.com/docs/planetscale-plans.md",
+      "https://planetscale.com/pricing.md",
+      "https://planetscale.com/docs/billing.md"
+    ]
+  },
   "plausible": {
     "verifiedAt": "2026-12-27T06:31:13.129Z",
     "status": "verified",
@@ -7495,6 +7543,22 @@
     ],
     "missing": [
       "15%"
+    ]
+  },
+  "poe": {
+    "status": "error",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:15.606Z",
+    "tokens": [
+      "17%"
+    ],
+    "missing": [
+      "17%"
+    ],
+    "errors": [
+      "https://poe.com/subscription_plans: Disallowed by robots.txt",
+      "https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Purchases-FAQs: HTTP 403",
+      "https://poe.com/pages/tos: Disallowed by robots.txt"
     ]
   },
   "pollo-ai": {
@@ -7865,6 +7929,24 @@
       "95month"
     ]
   },
+  "pusher": {
+    "verifiedAt": "2026-12-29T04:44:09.750Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:09.750Z",
+    "tokens": [
+      "$299",
+      "$49",
+      "$499",
+      "$699",
+      "$99"
+    ],
+    "missing": [],
+    "sources": [
+      "https://pusher.com/channels/pricing/",
+      "https://pusher.com/beams/pricing/"
+    ]
+  },
   "quickbooks": {
     "status": "changed",
     "method": "figures",
@@ -8038,6 +8120,19 @@
       "https://www.ranktracker.com/pricing/"
     ]
   },
+  "readme-io": {
+    "status": "changed",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:09.750Z",
+    "tokens": [
+      "$0",
+      "$250",
+      "$300"
+    ],
+    "missing": [
+      "$300"
+    ]
+  },
   "really-simple-ssl": {
     "verifiedAt": "2026-12-27T09:14:17.092Z",
     "status": "verified",
@@ -8202,6 +8297,24 @@
       "10year",
       "1year",
       "25%"
+    ]
+  },
+  "rive-app": {
+    "verifiedAt": "2026-12-29T04:44:09.750Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:09.750Z",
+    "tokens": [
+      "$108",
+      "$17",
+      "$384",
+      "$49"
+    ],
+    "missing": [],
+    "sources": [
+      "https://rive.app/pricing",
+      "https://rive.app/docs/account-admin/pricing.md",
+      "https://rive.app/docs/account-admin/account-overview/cancel-my-account.md"
     ]
   },
   "riverside-fm": {
@@ -9224,6 +9337,20 @@
     "missing": [],
     "sources": [
       "https://www.sourcery.ai/pricing"
+    ]
+  },
+  "spacelift": {
+    "verifiedAt": "2026-12-29T04:44:19.101Z",
+    "status": "verified",
+    "method": "figures",
+    "checkedAt": "2026-12-29T04:44:19.101Z",
+    "tokens": [
+      "$0",
+      "$399"
+    ],
+    "missing": [],
+    "sources": [
+      "https://spacelift.io/pricing"
     ]
   },
   "spaceship": {

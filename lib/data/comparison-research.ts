@@ -1,6 +1,8 @@
 import type { ComparisonGuide } from "./comparison-guides";
+import { PRICE_COMPARISONS } from "./price-comparisons";
 
 interface ResearchComparison extends Omit<ComparisonGuide, "reviewedAt"> {
+  reviewedAt?: string;
   toolA: string;
   toolB: string;
   category: string;
@@ -212,4 +214,5 @@ export const RESEARCH_COMPARISONS = {
     ],
     relatedArticles: ["fluent-forms-review-wordpress-leads", "wordpress-hosting-email-vs-transactional-email"],
   },
+  ...PRICE_COMPARISONS,
 } satisfies Record<string, ResearchComparison>;
