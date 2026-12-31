@@ -44,7 +44,7 @@ function platform(options = {}) {
         in(key, value) { operation.filters.push([key, value]); return query; }, contains(key, value) { operation.filters.push([key, value]); return query; },
         async single() { return { data: options.writeFailure ? null : { id: "92aa27bf-1b80-4de7-a7dc-6fc50c3af820" }, error: options.writeFailure ? {} : null }; },
         async maybeSingle() { return { data: options.selectedRows?.[table] ?? options.row ?? null, error: null }; },
-        then(done, fail) { return Promise.resolve({ data: options.rows?.[table] || [], error: options.writeFailure ? {} : null }).then(done, fail); },
+        then(done, fail) { return Promise.resolve({ data: operation.action === "update" ? [{ id: operation.filters.find(([key]) => key === "id")?.[1] }] : options.rows?.[table] || [], error: options.writeFailure ? {} : null }).then(done, fail); },
       };
       return query;
     },
@@ -431,7 +431,7 @@ test("brand verification requires exact domain proof and qualifying website evid
   let records = [], blockedSource = false;
   const fetched = [];
   const options = {
-    selectedRows: { inquiries: { status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: brandSubmission } },
+    selectedRows: { inquiries: { status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: brandSubmission }, brand_listings: null },
     rpc: { approve_brand_listing: { data: approvedId, error: null } },
     overrides: {
       "node:dns/promises": { Resolver: class {
@@ -517,7 +517,7 @@ test("a failed email never turns a saved brand submission into an error", async 
   });
 });
 
-test("automated brand review approves only DNS-proven, content-checked brands and emails them", async () => {
+test("automated brand review approves a DNS-proven brand and schedules another check for an unconfirmed one", async () => {
   await withResend(async sent => {
     const verified = "92aa27bf-1b80-4de7-a7dc-6fc50c3af820", unproven = "0f4c7a51-2c3e-4f5b-9a8d-1b2c3d4e5f60";
     const other = { ...brandSubmission, toolName: "Other Tool", websiteUrl: "https://other.example.org", pricingUrl: "https://other.example.org/pricing" };
@@ -540,7 +540,10 @@ test("automated brand review approves only DNS-proven, content-checked brands an
     });
     dnsValue = app.load("lib/server/brand-verification.ts").brandDnsInstructions(verified, brandSubmission.founderEmail, brandSubmission).dnsValue;
     const summary = await app.load("lib/server/brand-listings.ts").reviewPendingBrandSubmissions();
-    assert.deepEqual(summary, { checked: 2, approved: 1, awaitingDns: 1, needsEditor: 0 });
+    assert.deepEqual(summary, { checked: 2, approved: 1, declined: 0, retry: 1, unavailable: 0 });
+    const [waiting] = app.writes.filter(write => write.action === "update");
+    assert.equal(waiting.value.status, "reviewing"); assert.equal(waiting.value.payload.review.attempts, 1);
+    assert.ok(waiting.filters.some(([key, value]) => key === "updated_at" && value === "2026-11-23T00:00:00Z"), "The decision is compare-and-set");
     const approvals = app.rpcCalls.filter(call => call.name === "approve_brand_listing");
     assert.equal(approvals.length, 1);
     assert.equal(approvals[0].args.receipt, verified);
@@ -559,7 +562,7 @@ test("automated brand review approves a genuine brand without DNS only when its 
     const app = platform({
       rows: { inquiries: [
         { id: genuine, email: brandSubmission.founderEmail, status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.com") } },
-        { id: risky, email: "team@example.org", status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.org"), differentiator: `${brandSubmission.differentiator} Customers can also pay in crypto.` } },
+        { id: risky, email: "team@example.org", status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.org"), tagline: "A crypto casino workspace for small teams planning and reviewing their next website." } },
         { id: mismatched, email: "team@example.net", status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, ...site("example.net"), tagline: "An inventory scanner that tracks warehouse pallets and barcode labels automatically." } },
       ] },
       selectedRows: { brand_listings: null },
@@ -573,17 +576,63 @@ test("automated brand review approves a genuine brand without DNS only when its 
       },
     });
     const summary = await app.load("lib/server/brand-listings.ts").reviewPendingBrandSubmissions();
-    assert.deepEqual(summary, { checked: 3, approved: 1, awaitingDns: 2, needsEditor: 0 });
+    assert.deepEqual(summary, { checked: 3, approved: 1, declined: 1, retry: 1, unavailable: 0 });
+    const decisions = app.writes.filter(write => write.action === "update").map(write => [write.filters.find(([key]) => key === "id")[1], write.value.status]);
+    assert.deepEqual(decisions, [[risky, "rejected"], [mismatched, "reviewing"]]);
     const approvals = app.rpcCalls.filter(call => call.name === "approve_brand_listing");
     assert.deepEqual(approvals.map(call => call.args.receipt), [genuine]);
     assert.equal(approvals[0].args.method, "automatic");
+    assert.deepEqual(sent.map(mail => [mail.body.to[0], mail.headers["Idempotency-Key"]]), [[brandSubmission.founderEmail, `brand-approved:${genuine}`], ["team@example.org", `brand-declined:${risky}`]]);
+    assert.match(sent[1].body.text, /Reason: SaaSFolio does not list gambling/);
+  });
+});
+
+test("an unconfirmed brand is declined only on its last check, and is left alone until that check is due", async () => {
+  await withResend(async sent => {
+    const id = "92aa27bf-1b80-4de7-a7dc-6fc50c3af820", fetched = [];
+    const review = (attempts, due) => ({ decision: "checking", attempts, reason: "Earlier reason", checkedAt: "2026-11-23T00:00:00Z", nextCheckAt: new Date(Date.now() + due).toISOString() });
+    const run = async stored => {
+      const app = platform({
+        rows: { inquiries: [{ id, email: brandSubmission.founderEmail, status: "reviewing", updated_at: "2026-11-23T00:00:00Z", payload: { ...brandSubmission, review: stored } }] },
+        selectedRows: { brand_listings: null },
+        overrides: {
+          "node:dns/promises": { Resolver: class { async resolveTxt() { return []; } } },
+          "@/lib/published-catalog": { getPublishedTools: () => [] },
+          "@/lib/server/source-fetch.mjs": { pinnedPublicPage: async url => { fetched.push(url); throw new Error("connection refused"); } },
+        },
+      });
+      return { summary: await app.load("lib/server/brand-listings.ts").reviewPendingBrandSubmissions(), writes: app.writes };
+    };
+    const early = await run(review(3, 60_000));
+    assert.equal(early.summary.checked, 0); assert.deepEqual(early.writes, []); assert.deepEqual(fetched, []);
+    const third = await run(review(2, -60_000));
+    assert.equal(third.summary.retry, 1); assert.equal(third.writes[0].value.status, "reviewing"); assert.equal(sent.length, 0);
+    const last = await run(review(3, -60_000));
+    assert.equal(last.summary.declined, 1); assert.equal(last.writes[0].value.status, "rejected");
+    assert.match(last.writes[0].value.payload.review.reason, /could not open/);
     assert.equal(sent.length, 1);
-    assert.deepEqual(sent[0].body.to, [brandSubmission.founderEmail]);
+  });
+});
+
+test("a brand whose website is already listed is declined as a duplicate", async () => {
+  await withResend(async () => {
+    const app = platform({
+      rows: { inquiries: [{ id: "92aa27bf-1b80-4de7-a7dc-6fc50c3af820", email: brandSubmission.founderEmail, status: "pending", updated_at: "2026-11-23T00:00:00Z", payload: brandSubmission }] },
+      selectedRows: { brand_listings: null },
+      overrides: {
+        "node:dns/promises": { Resolver: class { async resolveTxt() { return []; } } },
+        "@/lib/published-catalog": { getPublishedTools: () => [{ slug: "other", name: "Other name", website: "https://www.example.com/" }] },
+        "@/lib/server/source-fetch.mjs": { pinnedPublicPage: async () => { throw new Error("no page is needed"); } },
+      },
+    });
+    const summary = await app.load("lib/server/brand-listings.ts").reviewPendingBrandSubmissions();
+    assert.equal(summary.declined, 1);
+    assert.match(app.writes[0].value.payload.review.reason, /already has a listing/);
   });
 });
 
 test("tagline confirmation needs most distinctive words on the official site", () => {
-  const { siteConfirmsTagline } = platform({ overrides: { "@/lib/published-catalog": { getPublishedTools: () => [] } } }).load("lib/server/brand-listings.ts");
+  const { siteConfirmsTagline } = platform({ overrides: { "@/lib/published-catalog": { getPublishedTools: () => [] } } }).load("lib/server/brand-review-rules.mjs");
   const site = "Nizlo remote monitoring and management for MSPs. Unlimited endpoints, Windows patch review, alerts.";
   assert.equal(siteConfirmsTagline("Remote monitoring and management with unlimited endpoints for Windows.", site), true);
   assert.equal(siteConfirmsTagline("The best crypto trading bot with guaranteed returns every single week.", site), false);
