@@ -40,7 +40,7 @@ function platform(options = {}) {
         delete() { operation.action = "delete"; writes.push(operation); return query; },
         select() { return query; },
         eq(key, value) { operation.filters.push([key, value]); return query; },
-        order() { return query; }, limit() { return query; }, gt() { return query; }, range() { return query; },
+        order() { return query; }, or(value) { operation.filters.push(["or", value]); return query; }, limit() { return query; }, gt() { return query; }, range() { return query; },
         in(key, value) { operation.filters.push([key, value]); return query; }, contains(key, value) { operation.filters.push([key, value]); return query; },
         async single() { return { data: options.writeFailure ? null : { id: "92aa27bf-1b80-4de7-a7dc-6fc50c3af820" }, error: options.writeFailure ? {} : null }; },
         async maybeSingle() { return { data: options.selectedRows?.[table] ?? options.row ?? null, error: null }; },

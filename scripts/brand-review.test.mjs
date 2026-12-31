@@ -49,3 +49,11 @@ test("submission rules decline risky, prohibited and off-domain entries without 
   assert.equal(ownSourcePage("https://www.example.com/", "https://docs.example.com/"), true);
   assert.equal(ownSourcePage("https://example.com/", "https://notexample.com/docs"), false);
 });
+
+test("hostile markup is analysed quickly and ends as a failed check", async () => {
+  const started = Date.now();
+  for (const html of ["<h1>".repeat(250_000), "<meta ".repeat(200_000), "<title>x".repeat(150_000), "<div>".repeat(250_000), "<p>x".repeat(500_000)]) {
+    assert.equal((await checkBrandSite(brand, site(html))).outcome, "retry");
+  }
+  assert.ok(Date.now() - started < 20_000, `took ${Date.now() - started}ms`);
+});

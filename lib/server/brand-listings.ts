@@ -103,7 +103,7 @@ async function decide(claim: Claim, domainProven: boolean): Promise<BrandOutcome
   const catalog = getPublishedTools();
   const official = catalog.filter(tool => normalizePublicHttpsUrl(tool.website) && brandHost(tool.website) === host);
   const matched = official.find(tool => comparable(tool.name) === comparable(name));
-  const duplicate = { result: "declined" as const, reason: "This website already has a listing on SaaSFolio." };
+  const duplicate = { result: "declined" as const, reason: "This website already has a listing on SaaSFolio. If it is your brand and the details are wrong, use our contact page and we will correct them." };
   if (!matched && official.length || await listedElsewhere(claim.db, "host", host)) return duplicate;
   // A different product may already use the name, so fall back to one with the domain.
   const { slug } = brandDraftFromSubmission(payload), fallback = host.replace(/[^a-z0-9]+/g, "-");
@@ -174,11 +174,19 @@ export async function reviewPendingBrandSubmissions({ limit = 200 } = {}): Promi
   const secret = brandVerificationSecret();
   if (!brandReviewsEnabled() || !secret) return summary;
   const db = serviceClient(), started = Date.now();
-  const { data, error } = await db.from("inquiries").select("id,email,updated_at,status,payload")
-    .eq("kind", "submission").in("status", ["pending", "reviewing"]).contains("payload", { submissionType: "brand" })
-    .order("created_at", { ascending: true }).limit(limit);
-  if (error || !Array.isArray(data)) return { ...summary, unavailable: 1 };
-  for (const row of data) {
+  const open = () => db.from("inquiries").select("id,email,updated_at,status,payload")
+    .eq("kind", "submission").in("status", ["pending", "reviewing"]).contains("payload", { submissionType: "brand" });
+  // Due rows have their own query, so rows waiting for a retry cannot crowd them
+  // out. Waiting rows follow, because a new DNS record brings their check forward.
+  const [due, waiting] = await Promise.all([
+    open().or(`payload->review->>nextCheckAt.is.null,payload->review->>nextCheckAt.lte.${new Date(started).toISOString()}`).order("created_at", { ascending: true }).limit(limit),
+    open().order("updated_at", { ascending: false }).limit(limit),
+  ]);
+  if (due.error || waiting.error || !Array.isArray(due.data) || !Array.isArray(waiting.data)) return { ...summary, unavailable: 1 };
+  const rows = [...new Map([...waiting.data, ...due.data].map(row => [row.id, row])).values()];
+  const first = new Set(due.data.map(row => row.id));
+  rows.sort((left, right) => Number(first.has(right.id)) - Number(first.has(left.id)));
+  for (const row of rows) {
     if (Date.now() - started > RUN_BUDGET_MS) break;
     const claim = claimFor(db, secret, String(row.id).toLowerCase(), String(row.email), row);
     if (!claim) continue;
