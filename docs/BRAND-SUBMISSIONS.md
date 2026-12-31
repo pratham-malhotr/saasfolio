@@ -95,6 +95,12 @@ Decision emails are best effort. They need `RESEND_API_KEY` and
 `TRANSACTIONAL_FROM_EMAIL` (or `NEWSLETTER_FROM_EMAIL`) on a domain verified in
 Resend. Without them, decisions still happen and no email is sent.
 
+### Badge and recently added
+
+An approved brand can copy a "Listed on SaaSFolio" badge from its receipt or
+`/brands/promote#badge`. The badge is optional and its link is `nofollow`.
+The six newest approvals appear under **Recently added** on `/brands`.
+
 ### Sponsored placement
 
 **Promote your brand** on `/brands` offers $49 USD for one month and $349 USD

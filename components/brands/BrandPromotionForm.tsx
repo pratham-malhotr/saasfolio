@@ -67,7 +67,7 @@ export function BrandPromotionForm({ verificationAvailable }: { verificationAvai
         })}
       </fieldset>
       <p className="text-sm leading-relaxed text-zinc-300">Email us to arrange placement and payment for your chosen period. To extend it, contact us again.</p>
-      <a className={`inline-flex ${primaryClass}`} href={inquiryLink}>Email about ${selected.name.toLowerCase()} promotion</a>
+      <a className={`inline-flex ${primaryClass}`} href={inquiryLink}>Email about {selected.name.toLowerCase()} promotion</a>
       <p className="break-all text-sm text-zinc-400">{PROMOTION_EMAIL}</p>
     </section>
   </div>;

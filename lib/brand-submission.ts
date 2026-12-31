@@ -1,6 +1,6 @@
 import { CATEGORIES } from "@/lib/catalog-categories";
 
-export const BRAND_PRICING_MODELS = ["Paid", "Freemium", "Free Trial", "Open Source"] as const;
+export const BRAND_PRICING_MODELS = ["Paid", "Freemium", "Free", "Free Trial", "Open Source"] as const;
 export const BRAND_RELATIONSHIPS = ["Founder / owner", "Team member", "Agency / representative", "Community recommendation"] as const;
 
 export function brandDraftFromSubmission(payload: Record<string, unknown>) {
@@ -13,7 +13,8 @@ export function brandDraftFromSubmission(payload: Record<string, unknown>) {
       categorySlug: CATEGORIES.find(category => category.slug === payload.categorySlug || category.name === payload.category)?.slug || "ai-tools",
       description: String(payload.tagline || ""), longDescription: String(payload.differentiator || ""),
       keyFeatures: Array.isArray(payload.keyFeatures) ? payload.keyFeatures : [],
-      pricingModel: BRAND_PRICING_MODELS.includes(payload.pricingModel as typeof BRAND_PRICING_MODELS[number]) ? payload.pricingModel : "Paid",
+      // Catalog profiles have no separate "Free" value.
+      pricingModel: payload.pricingModel === "Free" ? "Freemium" : BRAND_PRICING_MODELS.includes(payload.pricingModel as typeof BRAND_PRICING_MODELS[number]) ? payload.pricingModel : "Paid",
       // Submission is not an editorial review. An editor supplies the date.
       reviewedAt: "",
     },

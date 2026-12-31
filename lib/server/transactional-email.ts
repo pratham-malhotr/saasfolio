@@ -75,12 +75,12 @@ export function brandApprovedEmail(input: { to: string; brand: string; receipt: 
     `Good news: ${brand} was verified and successfully added to the SaaSFolio brand directory.`,
     `See your listing: ${listingUrl}`,
     `Submission reference: ${input.receipt}`,
-    `Want more visibility? Sponsored placement and offer listings are explained at ${absoluteUrl("/brands/promote")}.`,
+    `Want more visibility? Get a "Listed on SaaSFolio" badge for your website, or see sponsored placement, at ${absoluteUrl("/brands/promote#badge")}.`,
   ].join("\n\n");
   const html = layout(`${brand} is now listed`, [
     `Good news: <strong>${escapeHtml(brand)}</strong> was verified and successfully added to the SaaSFolio brand directory.`,
     `Submission reference: <code>${escapeHtml(input.receipt)}</code>`,
-    `Want more visibility? You can <a href="${escapeHtml(absoluteUrl("/brands/promote"))}">promote your listing</a> or submit a current offer.`,
+    `Want more visibility? You can <a href="${escapeHtml(absoluteUrl("/brands/promote"))}">promote your listing</a> or <a href="${escapeHtml(absoluteUrl("/brands/promote#badge"))}">add a "Listed on SaaSFolio" badge</a> to your website.`,
   ], { label: "View your listing", href: listingUrl });
   return { to: input.to, subject, text, html, idempotencyKey: `brand-approved:${input.receipt}` };
 }

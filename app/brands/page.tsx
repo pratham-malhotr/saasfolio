@@ -3,7 +3,7 @@ import { ArrowUpRight, Layers } from "lucide-react";
 import { BrandDirectory } from "@/components/brands/BrandDirectory";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getBrandDirectory, initialDirectory } from "@/lib/brand-directory";
-import { includeApprovedBrands } from "@/lib/server/brand-listings";
+import { NEWEST_BRANDS, includeApprovedBrands } from "@/lib/server/brand-listings";
 import { pageMetadata } from "@/lib/seo";
 import { collectionSchema } from "@/lib/structured-data";
 import "./brands.css";
@@ -28,6 +28,8 @@ export default async function BrandsPage({ searchParams }: { searchParams: Promi
   const { query, category } = getBrandFilters(await searchParams);
   const catalog = getBrandDirectory();
   const brands = await includeApprovedBrands(catalog);
+  const newest = query || category !== "all" ? [] : brands.filter(brand => brand.addedAt)
+    .sort((left, right) => right.addedAt!.localeCompare(left.addedAt!)).slice(0, NEWEST_BRANDS);
   return <article className="market-page brand-page">
     <JsonLd data={collectionSchema(title, description, "/brands", catalog.filter(brand => !brand.listed).map(brand => ({ name: brand.name, path: brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}` })))} />
     <header className="market-intro">
@@ -41,6 +43,13 @@ export default async function BrandsPage({ searchParams }: { searchParams: Promi
       </div>
     </header>
     <div className="market-shell brand-results">
+      {newest.length >= 3 && <section aria-labelledby="new-brands" className="brand-newest">
+        <h2 id="new-brands">Recently added</h2>
+        <ul>{newest.map(brand => <li key={brand.slug}>
+          <a href={brand.website} rel="ugc nofollow">{brand.name} <ArrowUpRight size={14} aria-hidden="true" /></a>
+          <p>{brand.category} · {brand.pricingModel}</p>
+        </li>)}</ul>
+      </section>}
       <BrandDirectory key={`${query}:${category}`} brands={initialDirectory(brands, { query, category, letter: "all", kind: "all" })} total={brands.length} listingCount={brands.filter(brand => brand.listed).length} initialQuery={query} initialCategory={category} />
       <nav aria-label="More directory options" className="mt-8 flex flex-wrap gap-3">
         <Link href="/tools" className="market-button market-button-secondary">Browse product profiles <ArrowUpRight size={16} aria-hidden="true" /></Link>

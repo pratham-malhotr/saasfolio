@@ -34,7 +34,7 @@ function buildBrandDirectory() {
   });
   return [...profiles, ...listings].sort((a, b) => byBrandName.compare(a.name, b.name));
 }
-export type BrandDirectoryEntry = ReturnType<typeof getBrandDirectory>[number] & { sponsored?: boolean; submitted?: boolean };
+export type BrandDirectoryEntry = ReturnType<typeof getBrandDirectory>[number] & { sponsored?: boolean; submitted?: boolean; addedAt?: string };
 
 // The page HTML carries every brand with a SaaSFolio page and the first batch of
 // official-website listings matching the URL's filters; the client loads the
