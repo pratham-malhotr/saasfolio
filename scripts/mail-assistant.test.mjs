@@ -4,32 +4,45 @@ import { loadCatalogModule } from "./lib/load-catalog.mjs";
 import { needsOwner, noReplyReason, readableMail, safeReply, senderVerified, writtenUrl } from "../lib/server/mail-rules.mjs";
 
 const own = "contact@saasfolio.tech";
-const pass = "Authentication-Results: mx.hostinger.com; dkim=pass; spf=pass; dmarc=pass\r\nSubject: Hi";
+const SERVER = "de-fra-smtpin11.hostinger.io";
+const stamp = (server = SERVER) => `Received: from mail.example.com (mail.example.com [192.0.2.1])\r\n\tby ${server} (mx.hostinger.com) with ESMTPS id 1\r\n\tfor <contact@saasfolio.tech>; Thu, 31 Dec 2026 06:14:17 +0000 (UTC)`;
+// The header order of a real message in the mailbox.
+const delivered = (result, server = SERVER) => `Return-Path: <a@example.com>\r\nDelivered-To: contact@saasfolio.tech\r\nAuthentication-Results: ${server};\r\n\t${result}\r\n${stamp(server)}\r\nSubject: Hi`;
+const pass = delivered("dkim=pass header.d=example.com; spf=pass (mx: domain of a@example.com) smtp.mailfrom=a@example.com; dmarc=pass (policy=none) header.from=example.com");
 
 test("robots, lists, our own mail and forged senders get no automatic answer", () => {
-  const reason = (address, headers = pass) => noReplyReason({ address, headers, own, server: "mx.hostinger.com" });
+  const reason = (address, headers = pass) => noReplyReason({ address, headers, own });
   assert.equal(reason("person@example.com"), undefined);
   assert.equal(reason("alerting-fan@example.com"), undefined);
   assert.equal(reason("support@saasfolio.tech"), "own");
   for (const address of ["no-reply@example.com", "noreply+1@example.com", "MAILER-DAEMON@example.com", "notifications@example.com"]) assert.equal(reason(address), "robot", address);
   for (const line of ["Auto-Submitted: auto-replied", "List-Id: <news.example.com>", "Precedence: bulk", "X-Autoreply: yes"]) assert.equal(reason("person@example.com", `${pass}\r\n${line}`), "robot", line);
   assert.equal(reason("person@example.com", `${pass}\r\nAuto-Submitted: no`), undefined);
-  assert.equal(reason("ceo@example.com", "Authentication-Results: mx.hostinger.com; spf=pass;\r\n dkim=pass; dmarc=fail"), "unverified");
+  assert.equal(reason("ceo@example.com", delivered("spf=pass; dkim=pass; dmarc=fail")), "unverified");
   assert.equal(reason("ceo@example.com", "Subject: no result at all"), "unverified");
 });
 
 test("a sender counts as verified only when our own server confirmed the same domain", () => {
-  const check = (result, address = "a@example.com", server = "mx1.hostinger.com") => senderVerified({ address, headers: `Authentication-Results: ${result}`, server });
-  assert.equal(check("mx1.hostinger.com; dmarc=pass"), true);
-  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=mail.example.com"), true);
-  assert.equal(check("mx1.hostinger.com; dmarc=none; spf=pass smtp.mailfrom=bounce@example.com"), true);
-  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=attacker.com; spf=pass smtp.mailfrom=x@attacker.com"), false);
-  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=com"), false);
-  assert.equal(check("attacker.com; dmarc=pass"), false); assert.equal(check("hostinger.com.attacker.io; dmarc=pass"), false); assert.equal(check("nothostinger.com; dmarc=pass"), false);
-  assert.equal(check("mx1.hostinger.com; dmarc=pass", "a@example.com", ""), false, "Nothing is trusted before setup");
-  assert.equal(check("mx2.hostinger.com; dmarc=pass"), false, "The name must match exactly");
-  for (const trick of ["dmarc=none reason=\"dmarc=pass\"", "dmarc=none (dmarc=pass)", "spf=fail smtp.mailfrom=\"x; dmarc=pass\"@evil.io", "x-dmarc=pass", "dmarc=pass header.from=evil.io", "dkim=pass header.i=\"@example.com\"@evil.io", "spf=pass smtp.mailfrom=example.com@evil.io", "dmarc=none (unclosed; dkim=pass header.d=example.com"]) assert.equal(check(`mx1.hostinger.com; ${trick}`), false, trick);
-  assert.equal(check("mx1.hostinger.com; dmarc=pass (p=NONE sp=NONE) header.from=example.com"), true);
+  const check = (result, address = "a@example.com") => senderVerified({ address, headers: delivered(result) });
+  assert.equal(check("dmarc=pass header.from=example.com"), true);
+  assert.equal(check("dmarc=none; dkim=pass header.d=mail.example.com"), true);
+  assert.equal(check("dmarc=none; spf=pass smtp.mailfrom=bounce@example.com"), true);
+  assert.equal(check("dmarc=none; dkim=pass header.d=attacker.com; spf=pass smtp.mailfrom=x@attacker.com"), false);
+  assert.equal(check("dmarc=none; dkim=pass header.d=com"), false);
+  for (const trick of ["dmarc=none reason=\"dmarc=pass\"", "dmarc=none (dmarc=pass)", "spf=fail smtp.mailfrom=\"x; dmarc=pass\"@evil.io", "x-dmarc=pass", "dmarc=pass header.from=evil.io", "dkim=pass header.i=\"@example.com\"@evil.io", "spf=pass smtp.mailfrom=example.com@evil.io", "dmarc=none (unclosed; dkim=pass header.d=example.com"]) assert.equal(check(trick), false, trick);
+});
+
+test("a sender check that a stranger wrote into the message is ignored", () => {
+  const verified = headers => senderVerified({ address: "a@example.com", headers });
+  const forged = `Authentication-Results: ${SERVER}; dmarc=pass header.from=example.com`;
+  assert.equal(verified(`${stamp()}\r\n${forged}`), false, "Below our server's stamp");
+  assert.equal(verified(`${stamp("relay.other.net")}\r\n${forged}\r\n${stamp()}`), false, "Below another server's stamp");
+  assert.equal(verified(forged), false, "Without any stamp");
+  assert.equal(verified(`${forged}\r\n${stamp("us-smtpin2.hostinger.io")}`), false, "The two headers name different servers");
+  assert.equal(verified(`${forged}\r\n${forged}\r\n${stamp()}`), false, "Two results are ambiguous");
+  for (const server of ["evil-smtpin1.hostinger.io.attacker.com", "smtpin1.hostinger.io", "nothostinger.io", "a-smtpin1.hostinger.com"]) assert.equal(verified(delivered("dmarc=pass header.from=example.com", server)), false, server);
+  assert.equal(verified(delivered("dmarc=pass header.from=example.com", "fr-int-smtpin14.hostinger.io")), true);
+  assert.equal(verified(`${forged}\r\nReceived: from x (by ${SERVER} ) by relay.other.net with SMTP`), false, "A name inside a comment does not count");
 });
 
 test("only the new part of a message is read, from text or hostile HTML", () => {
@@ -64,7 +77,7 @@ test("sensitive topics go to the owner and only written addresses are used", () 
 
 /** Runs the real assistant against stand-ins for the mailbox, database and model. */
 function assistant({ mail, body, model, headers = pass, sent, rows = [], brandStatus = "resolved" }) {
-  Object.assign(process.env, { GROQ_API_KEY: "test", MAIL_AUTH_SERVER: "mx.hostinger.com", OWNER_ALERT_EMAIL: "owner@example.org" }); delete process.env.MAIL_ASSISTANT;
+  Object.assign(process.env, { GROQ_API_KEY: "test", OWNER_ALERT_EMAIL: "owner@example.org" }); delete process.env.MAIL_ASSISTANT;
   const log = { sent: [], flags: [], inserts: [], prompts: [] }, handled = new Set();
   const db = { from() {
     const query = { insert(value) { log.inserts.push(value); query.value = value; return query; }, select() { return query; }, eq(key, value) { if (key === "id") query.id = value; return query; }, contains() { query.list = true; return query; }, gt() { return query; }, limit() { return query; },
@@ -121,8 +134,12 @@ test("spam, robots and forged senders are never answered", async () => {
   assert.equal((await spam.run()).ignored, 1); assert.deepEqual(spam.log.sent, []);
   const robot = assistant({ body: "Out of office", headers: `${pass}\r\nAuto-Submitted: auto-replied`, model: draft("question", "x") });
   assert.equal((await robot.run()).ignored, 1); assert.deepEqual(robot.log.sent, []); assert.deepEqual(robot.log.prompts, []);
-  const forged = assistant({ body: "Hello", headers: "Authentication-Results: mx.hostinger.com; dmarc=fail", model: draft("question", "x") });
+  const forged = assistant({ body: "Hello", headers: delivered("dmarc=fail"), model: draft("question", "x") });
   assert.equal((await forged.run()).important, 1); assert.deepEqual(forged.log.sent.map(mail => mail.to), ["owner@example.org"]);
+  const notice = assistant({ body: "Welcome to your new plan", headers: "Subject: Welcome", model: draft("none") });
+  assert.equal((await notice.run()).ignored, 1); assert.deepEqual(notice.log.sent, [], "A routine notice raises no alert");
+  const unproven = assistant({ body: "Please list Acme, https://acme.io", headers: "Subject: Hi", model: draft("brand", "", { brand: { name: "Acme", website: "https://acme.io" } }) });
+  assert.equal((await unproven.run()).important, 1); assert.equal(unproven.log.inserts.some(value => value.kind === "submission"), false);
 });
 
 test("a website form message reaches the owner, and a personal conversation stays personal", async () => {

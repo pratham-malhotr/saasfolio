@@ -27,11 +27,14 @@ sent, so none is answered twice.
 2. Add `HOSTINGER_MAIL_API_TOKEN` and, for alerts, `OWNER_ALERT_EMAIL` to the
    website's environment variables, then redeploy. Never commit the token.
 
-3. Send the mailbox a test email from outside. Its row in `inquiries` holds the
-   checking server's name in `payload.authServer`. Confirm in the message source
-   that this header is the topmost one and was added by Hostinger, then set the
-   exact name as `MAIL_AUTH_SERVER`. Until then every message goes to the owner
-   and nobody gets an automatic answer.
+## How a sender is confirmed
+
+Hostinger's receiving server writes `Authentication-Results` above its own
+`Received` header. Anything a sender puts in a message lands below it. The code
+accepts a result only above the first `Received` header, only from a
+`*-smtpin<number>.hostinger.io` server, and only when both headers name the same
+server. Senders that fail are never answered. If Hostinger renames its servers,
+all mail goes to the owner until `INBOUND` in `mail-rules.mjs` is updated.
 
 Without the token nothing is read or sent. `MAIL_ASSISTANT=false` stops
 automatic answers; decision emails keep working. With the token, decision
