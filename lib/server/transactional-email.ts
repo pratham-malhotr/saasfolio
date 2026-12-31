@@ -1,10 +1,11 @@
 import "server-only";
+import { mailConfigured, sendMail } from "@/lib/server/hostinger-mail";
 
 // Same origin rule as lib/seo (kept local so this module stays dependency-free).
 const absoluteUrl = (path: string) => new URL(path, `${new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://saasfolio.tech").origin}/`).toString();
 
-// Transactional email through Resend (the provider the newsletter already
-// uses). Sending is best effort: when no provider is configured, or a send
+// Transactional email through the site's own mailbox when its API token is set
+// (see hostinger-mail.ts), otherwise through Resend. Sending is best effort: when no provider is configured, or a send
 // fails, the calling flow still succeeds and nothing is retried here.
 //
 //   RESEND_API_KEY              Resend API key (server only)
@@ -14,12 +15,21 @@ const absoluteUrl = (path: string) => new URL(path, `${new URL(process.env.NEXT_
 export function transactionalEmailConfigured() {
   const key = process.env.RESEND_API_KEY;
   const from = process.env.TRANSACTIONAL_FROM_EMAIL || process.env.NEWSLETTER_FROM_EMAIL;
-  return Boolean(key && !/your_api_key|replace/i.test(key) && from && /@/.test(from));
+  return mailConfigured() || Boolean(key && !/your_api_key|replace/i.test(key) && from && /@/.test(from));
 }
 
+const sentKeys = new Set<string>();
 export async function sendTransactionalEmail(message: { to: string; subject: string; text: string; html: string; idempotencyKey: string }) {
   if (!transactionalEmailConfigured()) return false;
   try {
+    if (mailConfigured()) {
+      // The mail API has no idempotency key, so remember recent sends here.
+      if (sentKeys.has(message.idempotencyKey)) return true;
+      await sendMail(message);
+      if (sentKeys.size >= 500) sentKeys.clear();
+      sentKeys.add(message.idempotencyKey);
+      return true;
+    }
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json", "Idempotency-Key": message.idempotencyKey },

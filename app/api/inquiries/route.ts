@@ -153,6 +153,9 @@ export async function POST(request: Request) {
         );
       }
       recordId = record.id;
+      if (kind === "contact") {
+        try { after(async () => (await import("@/lib/server/mail-assistant")).forwardContactForm(address, payload)); } catch { /* no request scope; the message is saved */ }
+      }
       if (codeSubmission?.review.decision === "checking") {
         // The response does not wait for the page checks. If this cannot run, the hourly review does.
         try { after(() => reviewNewCode(recordId)); } catch { /* no request scope */ }

@@ -6,6 +6,8 @@ export async function register() {
     startBrandReviewScheduler();
     const { startCodeReviewScheduler } = await import("@/lib/server/code-review-scheduler");
     startCodeReviewScheduler();
+    const { startMailScheduler } = await import("@/lib/server/mail-scheduler");
+    startMailScheduler();
   }
 }
 
