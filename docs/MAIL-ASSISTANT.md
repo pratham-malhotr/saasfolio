@@ -16,7 +16,7 @@ answers routine messages. `support@saasfolio.tech` is an alias of that mailbox.
 The model (Groq) only sorts mail and drafts text. `lib/server/mail-rules.mjs`
 decides what may be sent: no links to other sites, no price or percentage that
 is missing from the facts, no promises, and no answers to robots or senders
-that fail email authentication. Limits: 3 automatic replies per sender and 60
+that our mail server did not confirm (those go to the owner instead). Limits: 3 automatic replies per sender and 60
 in total per day. Every message is recorded in `inquiries` before a reply is
 sent, so none is answered twice.
 

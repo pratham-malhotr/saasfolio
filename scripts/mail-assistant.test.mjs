@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
-import { needsOwner, noReplyReason, readableMail, safeReply, writtenUrl } from "../lib/server/mail-rules.mjs";
+import { needsOwner, noReplyReason, readableMail, safeReply, senderVerified, writtenUrl } from "../lib/server/mail-rules.mjs";
 
 const own = "contact@saasfolio.tech";
 const pass = "Authentication-Results: mx.hostinger.com; dkim=pass; spf=pass; dmarc=pass\r\nSubject: Hi";
@@ -14,8 +14,19 @@ test("robots, lists, our own mail and forged senders get no automatic answer", (
   for (const address of ["no-reply@example.com", "noreply+1@example.com", "MAILER-DAEMON@example.com", "notifications@example.com"]) assert.equal(reason(address), "robot", address);
   for (const line of ["Auto-Submitted: auto-replied", "List-Id: <news.example.com>", "Precedence: bulk", "X-Autoreply: yes"]) assert.equal(reason("person@example.com", `${pass}\r\n${line}`), "robot", line);
   assert.equal(reason("person@example.com", `${pass}\r\nAuto-Submitted: no`), undefined);
-  assert.equal(reason("ceo@example.com", "Authentication-Results: mx; spf=pass;\r\n dkim=pass; dmarc=fail"), "unverified");
-  assert.equal(reason("ceo@example.com", "Authentication-Results: mx; spf=softfail; dkim=none"), "unverified");
+  assert.equal(reason("ceo@example.com", "Authentication-Results: mx.hostinger.com; spf=pass;\r\n dkim=pass; dmarc=fail"), "unverified");
+  assert.equal(reason("ceo@example.com", "Subject: no result at all"), "unverified");
+});
+
+test("a sender counts as verified only when our own server confirmed the same domain", () => {
+  const check = (result, address = "a@example.com", server) => senderVerified({ address, headers: `Authentication-Results: ${result}`, server });
+  assert.equal(check("mx1.hostinger.com; dmarc=pass"), true);
+  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=mail.example.com"), true);
+  assert.equal(check("mx1.hostinger.com; dmarc=none; spf=pass smtp.mailfrom=bounce@example.com"), true);
+  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=attacker.com; spf=pass smtp.mailfrom=x@attacker.com"), false);
+  assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=com"), false);
+  assert.equal(check("attacker.com; dmarc=pass"), false); assert.equal(check("hostinger.com.attacker.io; dmarc=pass"), false); assert.equal(check("nothostinger.com; dmarc=pass"), false);
+  assert.equal(check("mx.other.net; dmarc=pass", "a@example.com", "other.net"), true);
 });
 
 test("only the new part of a message is read, from text or hostile HTML", () => {
@@ -31,7 +42,7 @@ test("a drafted reply cannot carry foreign links, invented figures or promises",
   assert.equal(safeReply("Listing is free. Please use the form at saasfolio.tech/submit.", facts), true);
   assert.equal(safeReply("Sponsored placement costs $49 USD for one month.", facts), true);
   for (const bad of ["Please open evil.example.com to continue today.", "Sponsored placement costs $20 for one month.", "We guarantee your brand a listing on the site.", "You will get 90% off when you order today.",
-    "Write to boss@saasfolio.tech.evil.com for the answer please.", "We will pay you for this work, no problem at all.", "<b>Hello</b> this is a formatted answer for you."]) assert.equal(safeReply(bad, facts), false, bad);
+    "Write to boss@saasfolio.tech.evil.com for the answer please.", "We will pay you for this work, no problem at all.", "<b>Hello</b> this is a formatted answer for you.", "The details are on folio.tech for you to read.", "The details are on x.saasfolio.tech.evil for you to read."]) assert.equal(safeReply(bad, facts), false, bad);
 });
 
 test("sensitive topics go to the owner and only written addresses are used", () => {
@@ -42,6 +53,9 @@ test("sensitive topics go to the owner and only written addresses are used", () 
   assert.equal(writtenUrl("https://acme.io/invented", body), "https://acme.io/");
   assert.equal(writtenUrl("https://other.io", body), undefined);
   assert.equal(writtenUrl("https://me.io", body), undefined);
+  const started = Date.now();
+  for (const value of ["https://(a+)+$.io", "https://a*a*a*a*b.io", "https://acme.io.*"]) assert.equal(writtenUrl(value, "a".repeat(6000)), undefined);
+  assert.ok(Date.now() - started < 500);
 });
 
 /** Runs the real assistant against stand-ins for the mailbox, database and model. */
@@ -103,7 +117,7 @@ test("spam, robots and forged senders are never answered", async () => {
   assert.equal((await spam.run()).ignored, 1); assert.deepEqual(spam.log.sent, []);
   const robot = assistant({ body: "Out of office", headers: `${pass}\r\nAuto-Submitted: auto-replied`, model: draft("question", "x") });
   assert.equal((await robot.run()).ignored, 1); assert.deepEqual(robot.log.sent, []); assert.deepEqual(robot.log.prompts, []);
-  const forged = assistant({ body: "Hello", headers: "Authentication-Results: mx; dmarc=fail", model: draft("question", "x") });
+  const forged = assistant({ body: "Hello", headers: "Authentication-Results: mx.hostinger.com; dmarc=fail", model: draft("question", "x") });
   assert.equal((await forged.run()).important, 1); assert.deepEqual(forged.log.sent.map(mail => mail.to), ["owner@example.org"]);
 });
 
