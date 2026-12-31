@@ -47,22 +47,22 @@ function layout(title: string, paragraphs: string[], action?: { label: string; h
 export function brandReceivedEmail(input: { to: string; brand: string; receipt: string; dnsName: string; dnsValue: string }) {
   const brand = unlinked(input.brand);
   const verifyUrl = absoluteUrl("/brands/promote#verify");
-  const subject = `We received ${brand} — verify your domain to get listed`;
+  const subject = `We received ${brand} — we are checking it now`;
   const text = [
     `Thanks for submitting ${brand} to SaaSFolio.`,
     `Your submission reference: ${input.receipt}`,
-    "To get listed automatically, prove you control the brand's domain by adding this DNS TXT record:",
+    "The check is automatic. We read your homepage and your pricing or documentation page, and email you as soon as your brand is approved or declined. If we cannot confirm the website at first, we try again over about four days.",
+    "Optional: to confirm you manage the brand's domain, add this DNS TXT record:",
     `  Name:  ${input.dnsName}`,
     `  Value: ${input.dnsValue}`,
-    "We check pending submissions every hour. Once the record is found and your homepage and pricing or documentation page match the brand, your listing is approved and we email you. You can also check it yourself:",
+    "You can also check the record yourself:",
     verifyUrl,
-    "Submissions without domain verification stay in our editorial review queue.",
   ].join("\n\n");
   const html = layout(`We received ${brand}`, [
     `Thanks for submitting <strong>${escapeHtml(brand)}</strong>. Your submission reference is <code>${escapeHtml(input.receipt)}</code>.`,
-    "To get listed automatically, prove you control the brand's domain by adding this DNS TXT record:",
+    "The check is automatic. We read your homepage and your pricing or documentation page, and email you as soon as your brand is approved or declined. If we cannot confirm the website at first, we try again over about four days.",
+    "Optional: to confirm you manage the brand's domain, add this DNS TXT record:",
     `<code style="display:block;padding:10px;border-radius:6px;background:#f4f4f5;font-size:13px;word-break:break-all">Name: ${escapeHtml(input.dnsName)}<br>Value: ${escapeHtml(input.dnsValue)}</code>`,
-    "We check pending submissions every hour. When the record is found and your homepage and pricing or documentation page match the brand, your listing is approved and we email you.",
   ], { label: "Check verification now", href: verifyUrl });
   return { to: input.to, subject, text, html, idempotencyKey: `brand-received:${input.receipt}` };
 }
@@ -83,6 +83,20 @@ export function brandApprovedEmail(input: { to: string; brand: string; receipt: 
     `Want more visibility? You can <a href="${escapeHtml(absoluteUrl("/brands/promote"))}">promote your listing</a> or submit a current offer.`,
   ], { label: "View your listing", href: listingUrl });
   return { to: input.to, subject, text, html, idempotencyKey: `brand-approved:${input.receipt}` };
+}
+
+export function brandDeclinedEmail(input: { to: string; brand: string; receipt: string; reason: string }) {
+  const brand = unlinked(input.brand), submitUrl = absoluteUrl("/submit");
+  const next = "If you can fix this, you are welcome to submit the brand again.";
+  return {
+    to: input.to, subject: `${brand} was not added to SaaSFolio`,
+    text: [`Thanks for submitting ${brand}. We could not add it to the SaaSFolio brand directory.`, `Reason: ${input.reason}`, next, submitUrl, `Submission reference: ${input.receipt}`].join("\n\n"),
+    html: layout(`${brand} was not added`, [
+      `Thanks for submitting <strong>${escapeHtml(brand)}</strong>. We could not add it to the SaaSFolio brand directory.`,
+      `Reason: ${escapeHtml(input.reason)}`, next, `Submission reference: <code>${escapeHtml(input.receipt)}</code>`,
+    ], { label: "Submit again", href: submitUrl }),
+    idempotencyKey: `brand-declined:${input.receipt}`,
+  };
 }
 
 type CodeEmail = { to: string; brand: string; code: string; receipt: string };

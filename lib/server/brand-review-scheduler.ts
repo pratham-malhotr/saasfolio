@@ -7,7 +7,7 @@ const started = Symbol.for("saasfolio.brandReviewScheduler");
 /**
  * Runs the automated brand review shortly after the server starts and then
  * every hour. Disable with BRAND_AUTO_REVIEW=false. Duplicate runs (several
- * processes) are safe: approval is transactional and emails are idempotent.
+ * processes) are safe: decisions are compare-and-set and emails are idempotent.
  */
 export function startBrandReviewScheduler() {
   const scope = globalThis as typeof globalThis & { [started]?: boolean };
@@ -19,7 +19,7 @@ export function startBrandReviewScheduler() {
     running = true;
     try {
       const summary = await reviewPendingBrandSubmissions();
-      if (summary.checked) console.info(`[brand-review] checked=${summary.checked} approved=${summary.approved} awaitingDns=${summary.awaitingDns} needsEditor=${summary.needsEditor}`);
+      if (summary.checked || summary.unavailable) console.info(`[brand-review] ${Object.entries(summary).map(([name, value]) => `${name}=${value}`).join(" ")}`);
     } catch {
       console.warn("[brand-review] run failed");
     } finally { running = false; }

@@ -61,44 +61,39 @@ After saving a brand, owners can open **Verify your brand**, enter their
 receipt and submission email, and publish the generated DNS TXT record.
 **Check domain and approve** checks the record, the submitted homepage, and
 a distinct same-domain pricing or documentation page. The check looks for
-matching brand identity and readable product content. Ambiguous submissions,
-duplicates and sources that cannot be checked stay available for manual review.
+matching brand identity and readable product content.
 A new approved card links to the official site and labels the copy as
 brand-submitted information.
 
-### Fully automated listing (November 28, 2026)
+### Automatic decisions (December 31, 2026)
 
-1. **Submit.** The brand is saved to the Supabase `inquiries` table. The receipt
-   screen shows the brand's DNS TXT record right away, and a "We received your
-   brand" email repeats it with the submission reference.
-2. **Verify.** The owner adds the TXT record. They can click **Check my domain
-   now**, or wait: the server reviews pending brand submissions from the last
-   45 days every hour (`lib/server/brand-review-scheduler.ts`, started from
-   `instrumentation.ts`).
-3. **Genuineness checks.** A submission is approved only when all of these hold:
-   the submitter is the founder,
-   owner or a team member (not a community recommendation); the pricing or
-   docs URL is on the same domain; the homepage and that page are reachable,
-   allowed by robots.txt, not parked, not "coming soon" and not a bot
-   challenge; the homepage title contains the brand name; both pages contain
-   real product and pricing/docs text; the domain and slug are not already
-   listed. In addition, either the TXT proof is on the brand's own domain, or
-   (since December 5, 2026, no DNS needed) all of these hold: at least half
-   of the tagline's distinctive words (5+ letters) appear on the official
-   homepage or pricing/docs page; the tagline contains no links or email
-   addresses; and neither the submission nor the official pages mention a
-   high-risk market (gambling, adult, crypto/blockchain/DeFi, forex, binary
-   options, perpetual futures, payday lending). High-risk products always wait
-   for an editor, even when the site checks pass.
-4. **Listed and notified.** `approve_brand_listing` publishes the directory
-   card and resolves the inquiry in one transaction, then a "your brand is now
-   listed" email is sent.
+Every brand submission ends as approved or declined without an editor.
+The rules are in `lib/server/brand-review-rules.mjs`.
 
-Anything that fails a check stays pending for an editor. The automation never
-rejects or deletes. Emails are best effort and idempotent per submission; they
-need `RESEND_API_KEY` and `TRANSACTIONAL_FROM_EMAIL` (or `NEWSLETTER_FROM_EMAIL`)
-on a domain verified in Resend. Without them, the flow works and simply
-sends no email. Set `BRAND_AUTO_REVIEW=false` to stop the hourly job.
+1. **Submit.** The brand is saved to the `inquiries` table and the first check
+   starts right after the response. The receipt screen shows the decision.
+2. **Check.** The homepage and a separate pricing or documentation page on the
+   same domain must be readable, show the brand name, describe a software
+   product and support the submitted description. A DNS TXT record is optional
+   and replaces only the description match.
+3. **Approve.** `approve_brand_listing` publishes the card and resolves the
+   inquiry in one transaction.
+4. **Decline at once.** Gambling, adult, cryptocurrency, forex and payday
+   products; services that sell accounts, followers, reviews or links; links in
+   the description; an off-domain pricing link; a website already listed.
+5. **Try again, then decline.** An unreachable, blocked, placeholder or
+   unconfirmed website is read again after 6, 24 and 72 hours. The fourth
+   failed check declines it. The hourly job does this
+   (`lib/server/brand-review-scheduler.ts`).
+
+A decline sets the status to `rejected` and stores the reason in
+`payload.review.reason`. To overrule one, set the status back to `pending`,
+then run the manual approval SQL above. Set `BRAND_AUTO_REVIEW=false` to stop
+automatic decisions.
+
+Decision emails are best effort. They need `RESEND_API_KEY` and
+`TRANSACTIONAL_FROM_EMAIL` (or `NEWSLETTER_FROM_EMAIL`) on a domain verified in
+Resend. Without them, decisions still happen and no email is sent.
 
 ### Sponsored placement
 

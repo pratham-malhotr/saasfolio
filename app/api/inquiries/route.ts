@@ -132,7 +132,11 @@ export async function POST(request: Request) {
         const { data: savedId, error } = await service.rpc("save_brand_submission", { request_key: submissionKey, request_email: address, request_payload: payload, request_fingerprint: fingerprint });
         if (error?.code === "23505") throw new HttpError(409, "This submission reference was already used for different details. Reload the form before submitting a different product.");
         if (error || typeof savedId !== "string" || !/^[a-f0-9-]{36}$/i.test(savedId)) throw new HttpError(503, "Your submission could not be confirmed. Retry with the same details or download a copy and contact us.");
-        if (payload.submissionType === "brand") await notifyBrandReceived(savedId, address, payload);
+        if (payload.submissionType === "brand") {
+          await notifyBrandReceived(savedId, address, payload);
+          // Loaded on demand: the review needs the full catalog, which intake does not.
+          try { after(async () => (await import("@/lib/server/brand-listings")).reviewNewBrand(savedId, address)); } catch { /* no request scope; the hourly review covers it */ }
+        }
         return json({ id: savedId, message: "Your submission has been saved for review." }, 201);
       }
       if (codeSubmission) await assertCodeCapacity(service, address, codeSubmission.brand.slug);

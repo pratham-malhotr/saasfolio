@@ -4,7 +4,7 @@ import { useState } from "react";
 import { apiRequest } from "@/lib/api-client";
 import { PROMOTION_EMAIL, PROMOTION_PLANS, type PromotionPlan } from "@/lib/brand-promotion";
 
-type Verification = { dnsName: string; dnsValue: string; approved: boolean; status?: "checked" | "record_not_found" };
+type Verification = { dnsName: string; dnsValue: string; approved: boolean; status?: "checked" | "record_not_found" | "declined"; reason?: string };
 const inputClass = "mt-2 block w-full rounded-xl border border-white/15 bg-[#08090b] px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-[#C6FF3D]";
 const primaryClass = "rounded-xl bg-[#C6FF3D] px-5 py-3 text-sm font-semibold text-black disabled:opacity-50";
 
@@ -39,7 +39,8 @@ export function BrandPromotionForm({ verificationAvailable }: { verificationAvai
           </fieldset>
         </form>
         : <p className="text-sm text-zinc-400">Online verification is unavailable. You can still submit a brand for review.</p>}
-      {verification && <div className="space-y-3 rounded-xl border border-white/15 bg-black/25 p-4 text-sm text-zinc-300">
+      {verification?.status === "declined" && <p role="status" className="rounded-xl border border-rose-400/35 p-4 text-sm text-zinc-200">This brand was not added. {verification.reason}</p>}
+      {verification && verification.status !== "declined" && <div className="space-y-3 rounded-xl border border-white/15 bg-black/25 p-4 text-sm text-zinc-300">
         {verification.approved && <p role="status" className="font-semibold text-[#C6FF3D]">Your brand has been approved for the directory.</p>}
         <p>Add this TXT record in your domain’s DNS settings so we can confirm you manage the website.</p>
         <dl className="grid gap-2">
@@ -48,7 +49,7 @@ export function BrandPromotionForm({ verificationAvailable }: { verificationAvai
         </dl>
         {!verification.approved && <button disabled={busy} className={primaryClass} type="button" onClick={() => void verify("verify")}>Check domain and approve</button>}
         {!verification.approved && verification.status === "record_not_found" && <p role="status">The TXT record hasn’t been found. Check the value or try again after DNS updates.</p>}
-        {!verification.approved && verification.status === "checked" && <p role="status">Domain verified. Your submission is pending manual review.</p>}
+        {!verification.approved && verification.status === "checked" && <p role="status">Domain verified, but the website could not be confirmed yet. {verification.reason} We will try again automatically.</p>}
       </div>}
       {busy && <p role="status" className="text-sm text-zinc-400">Checking your request…</p>}
       {error && <p role="alert" className="rounded-xl border border-rose-400/35 p-3 text-sm text-rose-300">{error}</p>}

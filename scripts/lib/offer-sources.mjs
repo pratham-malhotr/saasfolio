@@ -45,6 +45,22 @@ export function extractCouponCandidates(html, sourceUrl, toolSlug) {
   return candidates;
 }
 
+// "*" matches any text and a final "$" means the end of the path. Matching each
+// piece in order avoids a regular expression, which a crafted file could stall.
+function robotsRuleMatches(rule, path) {
+  const anchored = rule.endsWith("$");
+  const pieces = (anchored ? rule.slice(0, -1) : rule).split("*");
+  if (!path.startsWith(pieces[0])) return false;
+  if (pieces.length === 1) return !anchored || path === pieces[0];
+  let at = pieces[0].length;
+  const last = pieces.pop();
+  for (const piece of pieces.slice(1)) {
+    const found = path.indexOf(piece, at);
+    if (found < 0) return false;
+    at = found + piece.length;
+  }
+  return anchored ? path.length - last.length >= at && path.endsWith(last) : path.indexOf(last, at) >= 0;
+}
 export function robotsAllows(body, path, agent = "SaaSFolioBot") {
   const groups = [];
   let group;
@@ -58,10 +74,7 @@ export function robotsAllows(body, path, agent = "SaaSFolioBot") {
   }
   const specific = groups.filter(g => g.agents.some(a => a !== "*" && agent.toLowerCase().includes(a)));
   const relevant = specific.length ? specific : groups.filter(g => g.agents.includes("*"));
-  const matching = relevant.flatMap(g => g.rules).filter(rule => {
-    const pattern = rule.path.replace(/[.+?^{}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*");
-    return new RegExp(`^${pattern}`).test(path);
-  }).sort((a, b) => b.path.length - a.path.length || Number(b.allow) - Number(a.allow));
+  const matching = relevant.flatMap(g => g.rules).filter(rule => robotsRuleMatches(rule.path, path)).sort((a, b) => b.path.length - a.path.length || Number(b.allow) - Number(a.allow));
   return matching[0]?.allow ?? true;
 }
 
