@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
-import { needsOwner, noReplyReason, readableMail, safeReply, senderVerified, writtenUrl } from "../lib/server/mail-rules.mjs";
+import { namesWebsite, needsOwner, noReplyReason, readableMail, safeReply, senderVerified, writtenUrl } from "../lib/server/mail-rules.mjs";
 
 const own = "contact@saasfolio.tech";
 const SERVER = "de-fra-smtpin11.hostinger.io";
@@ -84,7 +84,7 @@ test("sensitive topics go to the owner and only written addresses are used", () 
 });
 
 /** Runs the real assistant against stand-ins for the mailbox, database and model. */
-function assistant({ mail, body, model, headers = pass, sent, rows = [], brandStatus = "resolved" }) {
+function assistant({ mail, body, model, headers = pass, sent, rows = [], brandStatus = "resolved", catalog = { brands: [] } }) {
   Object.assign(process.env, { GROQ_API_KEY: "test", OWNER_ALERT_EMAIL: "owner@example.org" }); delete process.env.MAIL_ASSISTANT;
   const log = { sent: [], flags: [], inserts: [], prompts: [] }, handled = new Set();
   const db = { from() {
@@ -97,7 +97,7 @@ function assistant({ mail, body, model, headers = pass, sent, rows = [], brandSt
   const message = { uid: 7, date: new Date().toISOString(), unseen: true, size: 100, subject: "Hello", from: { name: "Ana Lee", address: "ana@example.com" }, messageId: "<m1@example.com>", inReplyTo: null, ...mail };
   const loaded = loadCatalogModule("lib/server/mail-assistant.ts", {
     "server-only": {},
-    "@/lib/chat/assistant": { lookUp: () => ({ brands: [] }), factsFor: () => "", staysOnFacts: () => true, withoutPersonalDetails: value => value },
+    "@/lib/chat/assistant": { lookUp: () => catalog, factsFor: () => "Code: PERFMATTERS. Tested: $24.95 to $22.45", staysOnFacts: () => true, withoutPersonalDetails: value => value },
     "@/lib/server/brand-listings": { brandReviewsEnabled: () => true, reviewNewBrand: async (...args) => { log.reviewed = args; } },
     "@/lib/server/source-fetch.mjs": { pinnedPublicPage: async url => ({ status: url.endsWith("/pricing") ? 200 : 404 }) },
     "@/lib/server/supabase": { serviceClient: () => db },
@@ -179,4 +179,24 @@ test("a model outage leaves the message for the next run, and one sender cannot 
   assert.equal((await down.run()).unavailable, 1); assert.deepEqual(down.log.inserts, []); assert.deepEqual(down.log.flags, []);
   const many = assistant({ body: "How do I list?", rows: Array(5).fill({ email: "ana@example.com" }), model: draft("question", "Listing is free. Please use the form at saasfolio.tech/submit.") });
   assert.equal((await many.run()).important, 1); assert.deepEqual(many.log.sent.map(mail => mail.to), ["owner@example.org"]);
+});
+
+test("a discount question is answered from the catalog, even when the model fumbles it", async () => {
+  const catalog = { brands: [{ href: "/discounts/perfmatters" }], reply: "Perfmatters has one sourced code, PERFMATTERS. Check the total before you pay." };
+  const body = "Do you have a working discount code for Perfmatters? What would I pay for one site?";
+  const good = assistant({ body, catalog, model: draft("discount", "Yes. The code PERFMATTERS took one site from $24.95 to $22.45 in our cart test.") });
+  assert.equal((await good.run()).answered, 1);
+  assert.match(good.log.sent[0].text, /\$22\.45[^]*Full details: saasfolio\.tech\/discounts\/perfmatters/);
+  for (const model of [draft("brand"), draft("discount", "It is $5 with code FAKE99, guaranteed."), draft("discount", "I think so, but I am not sure at all.", { confident: false })]) {
+    const saved = assistant({ body, catalog, model });
+    assert.equal((await saved.run()).answered, 1, model.intent); assert.equal(saved.log.sent.length, 1);
+    assert.match(saved.log.sent[0].text, /one sourced code, PERFMATTERS/); assert.doesNotMatch(saved.log.sent[0].text, /FAKE99|suggesting your product/);
+  }
+  const unknown = assistant({ body: "Any code for Zorbleware?", model: draft("discount", "Sure, use code FAKE99 for $5 off today.") });
+  assert.equal((await unknown.run()).important, 1);
+});
+
+test("only a named website makes a product suggestion", () => {
+  for (const text of ["See https://acme.io/", "we are acme.co.uk", "www.acme.dev is live"]) assert.equal(namesWebsite(text), true, text);
+  for (const text of ["I have an app. How do I list it?", "Is saasfolio.tech free, e.g. for me?", "It costs 4.99 a month"]) assert.equal(namesWebsite(text), false, text);
 });

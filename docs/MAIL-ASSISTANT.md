@@ -5,6 +5,7 @@ answers routine messages. `support@saasfolio.tech` is an alias of that mailbox.
 
 | Message | What happens |
 |---|---|
+| Discount or price question | Answered from the catalog, with a link to the guide |
 | Question the site facts answer | Automatic reply in the same thread |
 | Product suggestion | Saved and reviewed like a form submission; the decision is emailed |
 | Advertising or partnership | Published prices are sent, and the owner is alerted |
