@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { checkBrandSite, checkSubmission, ownSourcePage } from "../lib/server/brand-review-rules.mjs";
+import { robotsAllows } from "./lib/offer-sources.mjs";
+import { MAX_HTML, checkBrandSite, checkSubmission, ownSourcePage } from "../lib/server/brand-review-rules.mjs";
 
 const brand = { name: "Example Studio", tagline: "A collaborative publishing workspace for small teams reviewing their website.", website: "https://example.com/", source: "https://example.com/pricing", domainProven: false };
 const intro = "Example Studio is a collaborative publishing workspace for small teams reviewing their website. ";
@@ -52,8 +53,26 @@ test("submission rules decline risky, prohibited and off-domain entries without 
 
 test("hostile markup is analysed quickly and ends as a failed check", async () => {
   const started = Date.now();
-  for (const html of ["<h1>".repeat(250_000), "<meta ".repeat(200_000), "<title>x".repeat(150_000), "<div>".repeat(250_000), "<p>x".repeat(500_000)]) {
+  for (const html of ["<h1>".repeat(250_000), "<meta ".repeat(200_000), "<title>x".repeat(150_000), "<div>".repeat(250_000), "<p>x".repeat(300_000),
+    `<p>${Array.from({ length: 60_000 }, (_, id) => `<b id=${id}>`).join("")}${"<p>x".repeat(100_000)}`,
+    `<p ${Array.from({ length: 150_000 }, (_, id) => `a${id}`).join(" ")}>`]) {
+    assert.ok(html.length <= MAX_HTML, "The page must reach the reader, not the size limit");
     assert.equal((await checkBrandSite(brand, site(html))).outcome, "retry");
   }
   assert.ok(Date.now() - started < 20_000, `took ${Date.now() - started}ms`);
+});
+
+test("only visible text counts, including after elements without an end tag", async () => {
+  const unseen = `<title>Example Studio</title><script>if (a < b) "<p>"</script><div hidden><div>${intro.repeat(8)}</div></div>`;
+  assert.equal((await checkBrandSite(brand, site(unseen))).outcome, "retry");
+  assert.equal((await checkBrandSite(brand, site(`${unseen}<svg><title>Icon</title><path/></svg><ul><li hidden>Menu<li>${intro.repeat(8)}</ul>`))).outcome, "pass");
+});
+
+test("robots wildcards match as documented and cannot stall the check", () => {
+  const allows = (rule, path) => robotsAllows(`User-agent: *\nDisallow: ${rule}`, path);
+  for (const [rule, path] of [["/", "/x"], ["/a", "/abc"], ["/*.pdf$", "/files/a.pdf"], ["/a*c", "/abbbcd"], ["*/private", "/x/private/y"], ["/exact$", "/exact"], ["/a.b", "/a.b"]]) assert.equal(allows(rule, path), false, `${rule} ${path}`);
+  for (const [rule, path] of [["/a", "/b"], ["/*.pdf$", "/a.pdf?x"], ["/exact$", "/exact/more"], ["/a.b", "/axb"], ["/ab*b$", "/ab"]]) assert.equal(allows(rule, path), true, `${rule} ${path}`);
+  const started = Date.now();
+  allows(`/${"*a".repeat(200)}*b`, `/${"a".repeat(2000)}`);
+  assert.ok(Date.now() - started < 1000);
 });
