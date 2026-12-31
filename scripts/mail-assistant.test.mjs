@@ -52,6 +52,9 @@ test("a sender check that a stranger wrote into the message is ignored", () => {
 test("only the new part of a message is read, from text or hostile HTML", () => {
   assert.equal(readableMail({ text: "Thanks!\n\nOn Thu, Dec 31, 2026 at 10:00 AM SaaSFolio wrote:\n> old", html: "" }), "Thanks!");
   assert.equal(readableMail({ text: "See https://www.google.com/url?q=https://acme.io/pricing&source=gmail&ust=1 now", html: "" }), "See https://acme.io/pricing now");
+  const wrapped = value => `https://www.google.com/url?q=${value}&sa=E`;
+  for (const value of ["%00", "https://a.io/%00x", "https://a.io/%0Ahidden", "javascript:alert(1)", "%E0%A4%A"]) assert.equal(readableMail({ text: wrapped(value), html: "" }), wrapped(value), value);
+  assert.equal(readableMail({ text: "a\u0000b\u0007c\ud800d\ttab", html: "" }), "abc\ufffdd\ttab");
   assert.equal(readableMail({ text: "", html: "<p>Hello &amp; welcome</p><p>Second</p>" }).replace(/\s+/g, " "), "Hello & welcome Second");
   const started = Date.now();
   readableMail({ text: "", html: "<".repeat(200_000) }); readableMail({ text: "", html: "<p ".repeat(70_000) });

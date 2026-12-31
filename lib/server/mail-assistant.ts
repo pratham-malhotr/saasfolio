@@ -5,7 +5,7 @@ import { CATEGORIES } from "@/lib/catalog-categories";
 import { PROMOTION_PLANS } from "@/lib/brand-promotion";
 import { BRAND_PRICING_MODELS } from "@/lib/brand-submission";
 import { flagMail, mailConfigured, mailHeaders, mailText, mailboxAddress, sendMail, sentMessage, unreadMail, type MailMessage } from "@/lib/server/hostinger-mail";
-import { AUTO_MARK, HANDOFF, INTENTS, needsOwner, noReplyReason, ownResult, readableMail, safeReply, writtenUrl } from "@/lib/server/mail-rules.mjs";
+import { AUTO_MARK, HANDOFF, INTENTS, needsOwner, noReplyReason, ownResult, printable, readableMail, safeReply, writtenUrl } from "@/lib/server/mail-rules.mjs";
 import { brandReviewsEnabled, reviewNewBrand } from "@/lib/server/brand-listings";
 import { ownSourcePage } from "@/lib/server/brand-review-rules.mjs";
 import { pinnedPublicPage } from "@/lib/server/source-fetch.mjs";
@@ -113,7 +113,7 @@ type Outcome = "answered" | "brand" | "important" | "ignored" | "skipped";
 export type MailSummary = { checked: number; unavailable: number } & Record<Outcome, number>;
 
 async function handle(message: MailMessage): Promise<Outcome> {
-  const address = message.from?.address?.toLowerCase() || "", subject = (message.subject || "").slice(0, 200);
+  const address = message.from?.address?.toLowerCase() || "", subject = printable((message.subject || "").replace(/\s+/g, " ").slice(0, 200)), sender = printable((message.from?.name || "").replace(/\s+/g, " ").slice(0, 100));
   if (!message.messageId || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address) || address.length > 254 || Date.now() - Date.parse(message.date) > MAX_AGE) return "skipped";
   if (/^re:\s*needs you:/i.test(subject)) return "skipped";
   const db = serviceClient(), id = recordId(message.messageId);
@@ -161,10 +161,14 @@ async function handle(message: MailMessage): Promise<Outcome> {
 
   // Recording comes first: a crash can lose an answer, never repeat one. The mail then stays unread.
   const claim = await db.from("inquiries").insert({ id, kind: "contact", email: address, status: outcome === "important" ? "pending" : "resolved", payload: {
-    name: (message.from?.name || address).slice(0, 100), department: "email", subject, message: body, receivedVia: "email", intent: draft?.intent || blocked || "unknown", replied: Boolean(reply) || outcome === "brand", reply, authServer: ownResult(headers)?.server || "",
+    name: sender || address, department: "email", subject, message: body, receivedVia: "email", intent: draft?.intent || blocked || "unknown", replied: Boolean(reply) || outcome === "brand", reply, authServer: ownResult(headers)?.server || "",
   } });
   if (claim.error?.code === "23505") return "skipped";
-  if (claim.error) throw new Error("The message could not be recorded.");
+  if (claim.error) {
+    // Asking the model again every two minutes would not help. Mark it read, so it is not picked up again, and star it.
+    if (/^22/.test(claim.error.code || "")) { await flagMail(message.uid, ["\\Seen", "\\Flagged"]); return "important"; }
+    throw new Error("The message could not be recorded.");
+  }
 
   if (outcome === "brand") {
     let result: Awaited<ReturnType<typeof submitBrand>> | "failed" = "failed";
@@ -173,7 +177,7 @@ async function handle(message: MailMessage): Promise<Outcome> {
     if (result === "checking") reply = "Thank you for suggesting your product. It is saved, but we could not confirm the website automatically yet. We will check it again over about four days and email you the decision.";
     if (result === "incomplete") reply = "Thank you for suggesting your product. Listing is free, but we need a little more information. Please add it at saasfolio.tech/submit with the official website and a separate pricing or documentation page. The decision is automatic.";
   }
-  if (reply) await sendMail({ to: address, subject: subjectFor(subject), text: compose(firstName(message.from?.name), reply), replyTo: message.uid });
+  if (reply) await sendMail({ to: address, subject: subjectFor(subject), text: compose(firstName(sender), reply), replyTo: message.uid });
   if (outcome === "important") await alertOwner(message, address, reason, body);
   else await flagMail(message.uid, ["\\Seen"]);
   return outcome;
