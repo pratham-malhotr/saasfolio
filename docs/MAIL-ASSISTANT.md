@@ -16,7 +16,7 @@ answers routine messages. `support@saasfolio.tech` is an alias of that mailbox.
 The model (Groq) only sorts mail and drafts text. `lib/server/mail-rules.mjs`
 decides what may be sent: no links to other sites, no price or percentage that
 is missing from the facts, no promises, and no answers to robots or senders
-that our mail server did not confirm (those go to the owner instead). Limits: 3 automatic replies per sender and 60
+that our mail server did not confirm (those go to the owner instead). Limits: 5 automatic replies per sender and 60
 in total per day. Every message is recorded in `inquiries` before a reply is
 sent, so none is answered twice.
 
@@ -29,11 +29,11 @@ sent, so none is answered twice.
 
 ## How a sender is confirmed
 
-Hostinger's receiving server writes `Authentication-Results` above its own
-`Received` header. Anything a sender puts in a message lands below it. The code
-accepts a result only above the first `Received` header, only from a
+Hostinger's receiving server writes `Authentication-Results` directly above or
+directly below its own `Received` header, depending on the server. The code
+accepts a result only in those two places, only from a
 `*-smtpin<number>.hostinger.io` server, and only when both headers name the same
-server. Senders that fail are never answered. If Hostinger renames its servers,
+server. This relies on Hostinger checking every incoming message. Senders that fail are never answered. If Hostinger renames its servers,
 all mail goes to the owner until `INBOUND` in `mail-rules.mjs` is updated.
 
 Without the token nothing is read or sent. `MAIL_ASSISTANT=false` stops
