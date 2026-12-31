@@ -48,10 +48,20 @@ const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character => ({ 
 // same to readers but stops mail apps from turning the name into a link.
 const unlinked = (name: string) => name.replace(/[\r\n\t]+/g, " ").replace(/[.\u3002\uff0e\uff61/\\@:]/g, "$&\u2060");
 
+// Mail apps cannot show SVG, so this is the PNG logo. The name stays as text for apps that block images.
+const BRAND = `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 18px"><tr><td style="padding-right:10px"><img src="${absoluteUrl("/brand/icon-96.png")}" width="36" height="36" alt="" style="display:block;border:0"></td><td style="font-family:Arial,sans-serif;font-weight:700;font-size:18px;color:#09090b">SaaS<span style="color:#5f8a00">Folio</span></td></tr></table>`;
+
+/** HTML version of a plain-text reply: the logo, then the same words. Only our own pages become links. */
+export function replyHtml(text: string) {
+  const [body, notice = ""] = text.split("\n\n--\n");
+  const paragraph = (value: string, style: string) => `<p style="${style}">${escapeHtml(value).replace(/\n/g, "<br>").replace(/(?<![\w.@/-])saasfolio\.tech(\/[a-z0-9/-]*[a-z0-9])?(?![\w-]|\.[a-z])/g, (_match, path = "") => `<a href="${absoluteUrl(path || "/")}" style="color:#4d7000">saasfolio.tech${path}</a>`)}</p>`;
+  return `<!doctype html><html><body style="margin:0;padding:20px;background:#ffffff;font-family:Arial,sans-serif"><div style="max-width:560px">${BRAND}${body.split("\n\n").map(part => paragraph(part, "margin:0 0 14px;font-size:15px;line-height:1.6;color:#27272a")).join("")}${notice ? paragraph(notice, "margin:20px 0 0;font-size:12px;color:#71717a") : ""}</div></body></html>`;
+}
+
 function layout(title: string, paragraphs: string[], action?: { label: string; href: string }, purpose = "submit a brand") {
   const body = paragraphs.map(paragraph => `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#27272a">${paragraph}</p>`).join("");
   const button = action ? `<p style="margin:22px 0"><a href="${escapeHtml(action.href)}" style="display:inline-block;padding:12px 20px;border-radius:8px;background:#c6ff3d;color:#0b1102;font-weight:700;text-decoration:none">${escapeHtml(action.label)}</a></p>` : "";
-  return `<!doctype html><html><body style="margin:0;padding:24px;background:#f4f4f5;font-family:Arial,sans-serif"><div style="max-width:560px;margin:0 auto;padding:28px;border-radius:12px;background:#ffffff"><p style="margin:0 0 18px;font-weight:700;font-size:18px">SaaS<span style="color:#5f8a00">Folio</span></p><h1 style="margin:0 0 16px;font-size:21px;color:#09090b">${escapeHtml(title)}</h1>${body}${button}<p style="margin:24px 0 0;font-size:12px;color:#71717a">You received this because this address was used to ${escapeHtml(purpose)} to SaaSFolio. Reply to this email if you did not submit it.</p></div></body></html>`;
+  return `<!doctype html><html><body style="margin:0;padding:24px;background:#f4f4f5;font-family:Arial,sans-serif"><div style="max-width:560px;margin:0 auto;padding:28px;border-radius:12px;background:#ffffff">${BRAND}<h1 style="margin:0 0 16px;font-size:21px;color:#09090b">${escapeHtml(title)}</h1>${body}${button}<p style="margin:24px 0 0;font-size:12px;color:#71717a">You received this because this address was used to ${escapeHtml(purpose)} to SaaSFolio. Reply to this email if you did not submit it.</p></div></body></html>`;
 }
 
 export function brandReceivedEmail(input: { to: string; brand: string; receipt: string; dnsName: string; dnsValue: string }) {

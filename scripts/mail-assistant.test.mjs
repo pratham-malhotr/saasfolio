@@ -119,6 +119,7 @@ test("a routine question is answered once, in its thread, and says it is automat
   assert.equal((await run()).skipped, 1, "The same message is never answered twice");
   assert.equal(log.sent.length, 1);
   assert.deepEqual([log.sent[0].to, log.sent[0].subject, log.sent[0].replyTo], ["ana@example.com", "Re: Hello", 7]);
+  assert.match(log.sent[0].html, /<img src="https:\/\/saasfolio\.tech\/brand\/icon-96\.png"/); assert.match(log.sent[0].html, /<a href="https:\/\/saasfolio\.tech\/submit"[^>]*>saasfolio\.tech\/submit<\/a>\./);
   assert.match(log.sent[0].text, /^Hi Ana,/); assert.match(log.sent[0].text, /automatic reply from SaaSFolio/);
   assert.deepEqual(log.flags, ["\\Seen"]);
 });
@@ -199,4 +200,11 @@ test("a discount question is answered from the catalog, even when the model fumb
 test("only a named website makes a product suggestion", () => {
   for (const text of ["See https://acme.io/", "we are acme.co.uk", "www.acme.dev is live"]) assert.equal(namesWebsite(text), true, text);
   for (const text of ["I have an app. How do I list it?", "Is saasfolio.tech free, e.g. for me?", "It costs 4.99 a month"]) assert.equal(namesWebsite(text), false, text);
+});
+
+test("the HTML reply escapes text and links only our own pages", () => {
+  const { replyHtml } = loadCatalogModule("lib/server/transactional-email.ts", { "server-only": {} });
+  const html = replyHtml("Hi <b>Ana</b>,\n\nSee saasfolio.tech/discounts/perfmatters. Not saasfolio.tech.evil.io, evil-saasfolio.tech or contact@saasfolio.tech.\n\n--\nThis is an automatic reply.");
+  assert.match(html, /Hi &lt;b&gt;Ana/); assert.deepEqual([...html.matchAll(/href="([^"]+)"/g)].map(match => match[1]), ["https://saasfolio.tech/discounts/perfmatters"]);
+  assert.match(html, /font-size:12px[^>]*>This is an automatic reply/);
 });
