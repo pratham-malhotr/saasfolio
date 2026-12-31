@@ -10,6 +10,7 @@ import { brandReviewsEnabled, reviewNewBrand } from "@/lib/server/brand-listings
 import { ownSourcePage } from "@/lib/server/brand-review-rules.mjs";
 import { pinnedPublicPage } from "@/lib/server/source-fetch.mjs";
 import { serviceClient } from "@/lib/server/supabase";
+import { replyHtml } from "@/lib/server/transactional-email";
 
 const DAY = 86_400_000;
 const PER_SENDER = 5, PER_DAY = 60;
@@ -185,7 +186,10 @@ async function handle(message: MailMessage): Promise<Outcome> {
     if (result === "checking") reply = "Thank you for suggesting your product. It is saved, but we could not confirm the website automatically yet. We will check it again over about four days and email you the decision.";
     if (result === "incomplete") reply = "Thank you for suggesting your product. Listing is free, but we need a little more information. Please add it at saasfolio.tech/submit with the official website and a separate pricing or documentation page. The decision is automatic.";
   }
-  if (reply) await sendMail({ to: address, subject: subjectFor(subject), text: compose(firstName(sender), reply), replyTo: message.uid });
+  if (reply) {
+    const text = compose(firstName(sender), reply);
+    await sendMail({ to: address, subject: subjectFor(subject), text, html: replyHtml(text), replyTo: message.uid });
+  }
   if (outcome === "important") await alertOwner(message, address, reason, body);
   else await flagMail(message.uid, ["\\Seen"]);
   return outcome;
