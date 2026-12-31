@@ -108,6 +108,9 @@ export default function PrivacyPolicyPage() {
                 <strong className="text-zinc-200">Chat Assistant:</strong> When you ask the site assistant about software, your message and up to six recent chat messages are sent to our server. For some questions we pass them to Groq, an AI provider, to word the answer. We remove email addresses and long numbers first, do not save chats on our servers, and do not use them for advertising. The conversation stays in your browser tab and is gone when you close it. Please do not share personal or payment details in the chat.
               </li>
               <li>
+                <strong className="text-zinc-200">Email:</strong> Mail sent to our address is stored in our mailbox and database. Routine messages are sorted and answered automatically with the help of Groq, an AI provider. We remove email addresses and long numbers before passing the text on. Automatic replies say so, and you can ask for a personal answer by replying with the word &quot;human&quot;.
+              </li>
+              <li>
                 <strong className="text-zinc-200">Affiliate Referral Parameters:</strong> When clicking outward affiliate links (via our <code className="text-zinc-300">/go/[id]</code> redirect gateway), destination partner platforms may set an affiliate tracking cookie to attribute software purchases and commission splits.
               </li>
             </ul>
