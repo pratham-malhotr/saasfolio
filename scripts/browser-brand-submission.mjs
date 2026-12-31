@@ -33,11 +33,11 @@ try {
       if (path === "/brands?q=notion") assert.ok(await evaluate("!!document.querySelector('[data-brand=notion]')"));
       if (path === "/brands/promote") {
         const monthly = await evaluate("decodeURIComponent(document.querySelector('main a[href^=mailto]').getAttribute('href'))");
-        assert.match(monthly, /^mailto:prathammalhotracsai@gmail\.com\?subject=.*Monthly \(\$49 USD\)/);
+        assert.match(monthly, /^mailto:contact@saasfolio\.tech\?subject=.*Monthly \(\$49 USD\)/);
         await until(() => evaluate("Object.keys(document.querySelectorAll('input[name=plan]')[1]).some(key=>key.startsWith('__reactProps'))"), "promotion plan hydration");
         await evaluate("document.querySelectorAll('input[name=plan]')[1].click()");
         const annual = await evaluate("decodeURIComponent(document.querySelector('main a[href^=mailto]').getAttribute('href'))");
-        assert.match(annual, /^mailto:prathammalhotracsai@gmail\.com\?subject=.*Yearly \(\$349 USD\)/);
+        assert.match(annual, /^mailto:contact@saasfolio\.tech\?subject=.*Yearly \(\$349 USD\)/);
       }
       visits.push({ path, width, ...state });
       if (["/", "/submit"].includes(path)) {
