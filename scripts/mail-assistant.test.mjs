@@ -35,7 +35,11 @@ test("a sender counts as verified only when our own server confirmed the same do
 test("a sender check that a stranger wrote into the message is ignored", () => {
   const verified = headers => senderVerified({ address: "a@example.com", headers });
   const forged = `Authentication-Results: ${SERVER}; dmarc=pass header.from=example.com`;
-  assert.equal(verified(`${stamp()}\r\n${forged}`), false, "Below our server's stamp");
+  const real = result => `Authentication-Results: ${SERVER}; ${result}`;
+  assert.equal(verified(`${stamp()}\r\n${real("dmarc=pass header.from=example.com")}\r\nARC-Seal: i=1`), true, "Some of our servers write the result directly below their stamp");
+  assert.equal(verified(`${stamp()}\r\n${real("dmarc=fail")}\r\n${forged}`), false, "Our result comes first");
+  assert.equal(verified(`${real("dmarc=fail")}\r\n${stamp()}\r\n${forged}`), false, "A result above the stamp wins");
+  assert.equal(verified(`${stamp()}\r\nSubject: Hi\r\n${forged}`), false, "Lower in the message");
   assert.equal(verified(`${stamp("relay.other.net")}\r\n${forged}\r\n${stamp()}`), false, "Below another server's stamp");
   assert.equal(verified(forged), false, "Without any stamp");
   assert.equal(verified(`${forged}\r\n${stamp("us-smtpin2.hostinger.io")}`), false, "The two headers name different servers");
@@ -47,6 +51,7 @@ test("a sender check that a stranger wrote into the message is ignored", () => {
 
 test("only the new part of a message is read, from text or hostile HTML", () => {
   assert.equal(readableMail({ text: "Thanks!\n\nOn Thu, Dec 31, 2026 at 10:00 AM SaaSFolio wrote:\n> old", html: "" }), "Thanks!");
+  assert.equal(readableMail({ text: "See https://www.google.com/url?q=https://acme.io/pricing&source=gmail&ust=1 now", html: "" }), "See https://acme.io/pricing now");
   assert.equal(readableMail({ text: "", html: "<p>Hello &amp; welcome</p><p>Second</p>" }).replace(/\s+/g, " "), "Hello & welcome Second");
   const started = Date.now();
   readableMail({ text: "", html: "<".repeat(200_000) }); readableMail({ text: "", html: "<p ".repeat(70_000) });
@@ -158,6 +163,8 @@ test("an emailed brand is saved and reviewed; the review sends the decision", as
   assert.deepEqual([saved.payload.toolName, saved.payload.websiteUrl, saved.payload.pricingUrl, saved.email], ["Acme", "https://acme.io/", "https://acme.io/pricing", "ana@example.com"]);
   assert.deepEqual(listed.log.reviewed, ["11111111-1111-4111-8111-111111111111", "ana@example.com"]);
   assert.deepEqual(listed.log.sent, [], "The approval email is sent by the review itself");
+  const vague = assistant({ body: "I have an app. How do I get listed?", model: draft("brand") });
+  assert.equal((await vague.run()).brand, 1); assert.match(vague.log.sent[0].text, /Listing is free/); assert.deepEqual(vague.log.sent.map(mail => mail.to), ["ana@example.com"], "No alert for an ordinary question");
   const waiting = assistant({ body, model: draft("brand", "", { brand }), brandStatus: "reviewing" });
   await waiting.run(); assert.match(waiting.log.sent[0].text, /check it again over about four days/);
   const invented = assistant({ body, model: draft("brand", "", { brand: { ...brand, website: "https://attacker.io" } }) });
@@ -167,6 +174,6 @@ test("an emailed brand is saved and reviewed; the review sends the decision", as
 test("a model outage leaves the message for the next run, and one sender cannot trigger endless replies", async () => {
   const down = assistant({ body: "Hello there", model: "down" });
   assert.equal((await down.run()).unavailable, 1); assert.deepEqual(down.log.inserts, []); assert.deepEqual(down.log.flags, []);
-  const many = assistant({ body: "How do I list?", rows: Array(3).fill({ email: "ana@example.com" }), model: draft("question", "Listing is free. Please use the form at saasfolio.tech/submit.") });
+  const many = assistant({ body: "How do I list?", rows: Array(5).fill({ email: "ana@example.com" }), model: draft("question", "Listing is free. Please use the form at saasfolio.tech/submit.") });
   assert.equal((await many.run()).important, 1); assert.deepEqual(many.log.sent.map(mail => mail.to), ["owner@example.org"]);
 });
