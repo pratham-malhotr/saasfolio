@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { CheckCircle2, Copy, Globe2, MailCheck, RefreshCw } from "lucide-react";
+import { BrandBadge } from "@/components/brands/BrandBadge";
 import { apiRequest } from "@/lib/api-client";
 
 type Verification = { dnsName: string; dnsValue: string; approved: boolean; status?: "checked" | "record_not_found" | "declined"; reason?: string };
@@ -17,7 +18,7 @@ function CopyValue({ label, value }: { label: string; value: string }) {
 }
 
 /** The automatic listing path shown right after a brand is submitted. */
-export function BrandVerifySteps({ receipt, email }: { receipt: string; email: string }) {
+export function BrandVerifySteps({ receipt, email, brand }: { receipt: string; email: string; brand: string }) {
   const [verification, setVerification] = useState<Verification>();
   const [unavailable, setUnavailable] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -49,7 +50,7 @@ export function BrandVerifySteps({ receipt, email }: { receipt: string; email: s
   if (unavailable) return null;
   if (!verification) return <p className="mt-6 text-sm text-zinc-400" role="status">Preparing your verification record…</p>;
   if (verification.approved) return <div className="mt-6 rounded-xl border border-[#C6FF3D]/40 bg-[#C6FF3D]/10 p-4 text-sm text-white" role="status">
-    <CheckCircle2 className="mb-2 h-5 w-5 text-[#C6FF3D]" aria-hidden="true" />Approved and added to the brand directory.</div>;
+    <CheckCircle2 className="mb-2 h-5 w-5 text-[#C6FF3D]" aria-hidden="true" />Approved and added to the brand directory.<BrandBadge brand={brand} /></div>;
   if (verification.status === "declined") return <div className="mt-6 rounded-xl border border-rose-400/35 bg-rose-500/10 p-4 text-sm text-zinc-200" role="status">
     <p className="font-semibold text-white">This brand was not added.</p><p className="mt-1">{verification.reason}</p></div>;
 

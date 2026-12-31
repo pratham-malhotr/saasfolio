@@ -62,6 +62,7 @@ export async function getClaimListing(claim: Claim) {
 // approved-brand list for a few minutes instead of querying Supabase on every
 // visit. A failed refresh keeps serving the last good list.
 const APPROVED_BRANDS_TTL = 5 * 60_000;
+export const NEWEST_BRANDS = 6;
 // Untyped RPC rows, validated field by field below.
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 let approvedBrands: { at: number; rows: any[] } | undefined;
@@ -202,11 +203,17 @@ export async function reviewPendingBrandSubmissions({ limit = 200 } = {}): Promi
 
 async function approvedBrandRows() {
   if (approvedBrands && Date.now() - approvedBrands.at < APPROVED_BRANDS_TTL) return approvedBrands.rows;
-  const { data, error } = await serviceClient().rpc("list_brand_directory")
-    .abortSignal(AbortSignal.timeout(2500));
+  const db = serviceClient();
+  const [{ data, error }, added] = await Promise.all([
+    db.rpc("list_brand_directory").abortSignal(AbortSignal.timeout(2500)),
+    db.from("brand_listings").select("slug,approved_at").order("approved_at", { ascending: false }).limit(NEWEST_BRANDS * 2).abortSignal(AbortSignal.timeout(2500)),
+  ]);
   if (error || !Array.isArray(data)) return approvedBrands?.rows ?? null;
-  approvedBrands = { at: Date.now(), rows: data };
-  return data;
+  // The dates only feed "Recently added", so the directory works without them.
+  const dates = new Map((added.data || []).map(row => [row.slug, String(row.approved_at)]));
+  const rows = data.map(row => ({ ...row, added_at: dates.get(row.slug) }));
+  approvedBrands = { at: Date.now(), rows };
+  return rows;
 }
 
 export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
@@ -229,7 +236,7 @@ export async function includeApprovedBrands(catalog: BrandDirectoryEntry[]) {
     const initial = entry.name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").charAt(0).toUpperCase();
     brands.set(entry.slug, { slug: entry.slug, name: entry.name, website, category: category.name, categorySlug: category.slug,
       description: entry.description, pricingModel, letter: /^[A-Z]$/.test(initial) ? initial : "#", codeCount: 0,
-      hasFreeOption: false, hasOffer: false, hasGuide: false, listed: false, submitted: true, sponsored: entry.sponsored === true });
+      hasFreeOption: false, hasOffer: false, hasGuide: false, listed: false, submitted: true, sponsored: entry.sponsored === true, addedAt: entry.added_at });
   }
   return [...brands.values()].sort((left, right) => byBrandName.compare(left.name, right.name));
 }

@@ -757,7 +757,7 @@
     "terms": "Applies to a brand-new WPForms license. Compare the same plan with introductory pricing already displayed; stacking is not assumed. Website limits and paid features depend on the license. Pricing states renewals are at full price. Confirm the accepted invoice and current terms before purchasing.",
     "code": "SAVE50",
     "cartTest": {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
       "plan": "Plus, annual",
       "before": "$199.00",
       "after": "$99.50",
@@ -819,7 +819,7 @@
     "terms": "The coupon body describes a fixed US$50 reduction, not 50% off. Confirm the selected package, introductory invoice and normal renewal. Sending-provider charges and setup scope remain separate; stacking is not assumed. Confirm the accepted invoice and current terms before purchasing.",
     "code": "SAVE50",
     "cartTest": {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
       "plan": "Annual license",
       "before": "$149.00",
       "after": "$99.00",
@@ -1027,7 +1027,7 @@
     "terms": "Check the selected license and current accepted offer. Renewal and stacking require their own terms. Confirm the accepted invoice and current terms before purchasing.",
     "code": "PERFMATTERS",
     "cartTest": {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
       "plan": "1 site, annual",
       "before": "$24.95",
       "after": "$22.45"
@@ -1298,7 +1298,7 @@
     ],
     "terms": "The official coupon page gives 50% off any plan. Confirm the site allowance and the full renewal price before paying.",
     "cartTest": {
-      "date": "2026-12-25",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "₹24,000",
       "after": "₹12,000",
@@ -1360,7 +1360,7 @@
     ],
     "terms": "A fixed $50 reduction on any WPCode plan, not 50%. Check the renewal price at checkout before paying.",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$249.00",
       "after": "$199.00"
@@ -1406,7 +1406,7 @@
     "terms": "Used in WP Simple Pay's own button for the Personal license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=SAVE50PERSONAL",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "$99.00",
       "after": "$49.50",
@@ -1430,7 +1430,7 @@
     "terms": "Used in WP Simple Pay's own button for the Plus license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=SAVE50PLUS",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Plus, annual",
       "before": "$199.00",
       "after": "$99.50",
@@ -1454,7 +1454,7 @@
     "terms": "Used in WP Simple Pay's own button for the Professional license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=SAVE50PRO",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Professional, annual",
       "before": "$399.00",
       "after": "$199.50",
@@ -1478,7 +1478,7 @@
     "terms": "Used in WP Simple Pay's own button for the Elite license, and only for that license. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=SAVE50ELITE",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Elite, annual",
       "before": "$599.00",
       "after": "$299.50",
@@ -1501,7 +1501,7 @@
     ],
     "terms": "Shown on Novashare's own site for an extra 10% off. Enter it at checkout. Renewals have a separate automatic 15% discount.",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "$19.95",
       "after": "$17.95"
@@ -1569,7 +1569,7 @@
     "terms": "Used in Charitable's own button for the Basic plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=CMINTROBASIC2023",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Basic, annual",
       "before": "$149.00",
       "after": "$69.00",
@@ -1593,7 +1593,7 @@
     "terms": "Used in Charitable's own button for the Plus plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=CMINTROGROWTH2023",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Plus, annual",
       "before": "$199.00",
       "after": "$99.00",
@@ -1617,7 +1617,7 @@
     "terms": "Used in Charitable's own button for the Pro plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=CMINTROPRO2023",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$399.00",
       "after": "$199.00",
@@ -1641,7 +1641,7 @@
     "terms": "Used in Charitable's own button for the Elite plan, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=CMINTROELITE2023",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Elite, annual",
       "before": "$599.00",
       "after": "$299.00",
@@ -1665,7 +1665,7 @@
     "terms": "Used in SearchWP's own button for Standard, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROSTANDARD",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Standard, annual",
       "before": "$199.00",
       "after": "$99.00",
@@ -1689,7 +1689,7 @@
     "terms": "Used in SearchWP's own button for Pro, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROPRO",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$399.00",
       "after": "$199.00",
@@ -1713,7 +1713,7 @@
     "terms": "Used in SearchWP's own button for All Access, and only for that plan. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=ALLACCESSINTRO",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "All Access, annual",
       "before": "$699.00",
       "after": "$399.00",
@@ -1737,7 +1737,7 @@
     "terms": "Used in Soliloquy's own button for the Personal license, and only for that license. Licenses renew automatically, so check the renewal price.",
     "linkEvidence": "discount=PERSONAL50SAVE",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "$39.00",
       "after": "$19.50",
@@ -1761,7 +1761,7 @@
     "terms": "Used in Soliloquy's own button for the Multi license, and only for that license. Licenses renew automatically, so check the renewal price.",
     "linkEvidence": "discount=MULTI50SAVE",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Multi, annual",
       "before": "$99.00",
       "after": "$49.50",
@@ -1785,7 +1785,7 @@
     "terms": "Used in Soliloquy's own button for the Developer license, and only for that license. Licenses renew automatically, so check the renewal price.",
     "linkEvidence": "discount=DEVELOPER50SAVE",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Developer, annual",
       "before": "$199.00",
       "after": "$99.50",
@@ -1809,7 +1809,7 @@
     "terms": "Used in Soliloquy's own button for the Ultra license, and only for that license. Licenses renew automatically, so check the renewal price.",
     "linkEvidence": "discount=ULTRA50SAVE",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Ultra, annual",
       "before": "$399.00",
       "after": "$199.50",
@@ -1833,7 +1833,7 @@
     "terms": "Used in TrustPulse's own button for Basic. Annual purchases only. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "coupon=INTROBASIC",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Basic, annual",
       "before": "$108.00",
       "after": "$60.00",
@@ -1857,7 +1857,7 @@
     "terms": "Used in TrustPulse's own button for Pro. Annual purchases only. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "coupon=INTROPRO",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$408.00",
       "after": "$228.00",
@@ -1881,7 +1881,7 @@
     "terms": "Used in the vendor's own pricing button. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTRO50",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "All Access Pass, annual",
       "before": "$999.00",
       "after": "$499.50",
@@ -1905,7 +1905,7 @@
     "terms": "Used in Smash Balloon's own pricing buttons. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=50OFF",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "All Access Bundle, annual",
       "before": "$598.00",
       "after": "$299.00",
@@ -1929,7 +1929,7 @@
     "terms": "Used in Thrive's own button for the yearly suite. It takes a fixed $300 off the first year. Annual renewals are at full price.",
     "linkEvidence": "discount=SUITE-YEARLY-50OFF",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Thrive Suite, yearly",
       "before": "$599.00",
       "after": "$299.00",
@@ -1953,7 +1953,7 @@
     "terms": "Used in the vendor's own bundle buttons. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "coupon=FIRSTYEAR50",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Infinity Bundle, annual",
       "before": "$1,598",
       "after": "$799",
@@ -1977,7 +1977,7 @@
     "terms": "Used in the vendor's own button for the Import Pro Package. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=welcome-199",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Import Pro Package, annual",
       "before": "$399",
       "after": "$199",
@@ -2001,7 +2001,7 @@
     "terms": "Used in the vendor's own button for the Import and Export Pro Package. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=welcome-299",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Import and Export Pro Package, annual",
       "before": "$599",
       "after": "$299",
@@ -2025,7 +2025,7 @@
     "terms": "Used in the vendor's own button for the WooCommerce Import Package. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=welcome-169",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "WooCommerce Import Package, annual",
       "before": "$339",
       "after": "$169",
@@ -2049,7 +2049,7 @@
     "terms": "Used in OptinMonster's own button for Basic, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROBASIC",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Basic, annual",
       "before": "$210.00",
       "after": "$108.00",
@@ -2073,7 +2073,7 @@
     "terms": "Used in OptinMonster's own button for Plus, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROPLUS",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Plus, annual",
       "before": "$570.00",
       "after": "$323.99",
@@ -2097,7 +2097,7 @@
     "terms": "Used in OptinMonster's own button for Pro, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROPRO",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$870.00",
       "after": "$443.96",
@@ -2121,7 +2121,7 @@
     "terms": "Used in OptinMonster's own button for Growth, and only for that plan. Billed for a full year. The saving covers the first year only and the license renews at the normal price.",
     "linkEvidence": "discount=INTROGROWTH",
     "cartTest": {
-      "date": "2026-12-26",
+      "date": "2026-12-31",
       "plan": "Growth, annual",
       "before": "$1,470.00",
       "after": "$803.94",
@@ -2618,7 +2618,7 @@
     "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $69.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=INTRO50",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, annual",
       "before": "$139.00",
       "after": "$69.50",
@@ -2641,7 +2641,7 @@
     "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Plus, annual, where it saved $99.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=PLUS50OFF",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Plus, annual",
       "before": "$199.00",
       "after": "$99.50",
@@ -2665,7 +2665,7 @@
     "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Pro, annual, where it saved $139.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=PRO50OFF",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$279.00",
       "after": "$139.50",
@@ -2689,7 +2689,7 @@
     "terms": "Used in NextGEN Gallery's own purchase link. We tested it in a guest cart on Ultra, annual, where it saved $199.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=ULTRA50OFF",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Ultra, annual",
       "before": "$399.00",
       "after": "$199.50",
@@ -2734,7 +2734,7 @@
     ],
     "terms": "Published on PDF Embedder's official coupon page. We tested it in a guest cart on Elite, annual, where it saved $129.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Elite, annual",
       "before": "$259.00",
       "after": "$129.50"
@@ -2965,7 +2965,7 @@
     "linkEvidence": "discount=WOODYSAVE40",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "$79.00",
       "after": "$39.00",
@@ -2989,7 +2989,7 @@
     "linkEvidence": "discount=WOODYSAVE60",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Business, annual",
       "before": "$119.00",
       "after": "$59.00",
@@ -3013,7 +3013,7 @@
     "linkEvidence": "discount=WOODYSAVE100",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Agency, annual",
       "before": "$199.00",
       "after": "$99.00",
@@ -3059,7 +3059,7 @@
     "terms": "Used in Simply Schedule Appointments's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=pro1fy",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Professional, annual",
       "before": "$249.00",
       "after": "$199.00",
@@ -3082,7 +3082,7 @@
     "terms": "Used in Simply Schedule Appointments's own purchase link. We tested it in a guest cart on Business, annual, where it saved $100. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=business1fy",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Business, annual",
       "before": "$499.00",
       "after": "$399.00",
@@ -3130,7 +3130,7 @@
     "linkEvidence": "discount=MLOSAVE30USD",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Single Site, annual",
       "before": "$79.00",
       "after": "$49.00",
@@ -3154,7 +3154,7 @@
     "linkEvidence": "discount=MLOSAVE30EUR",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Single Site, annual",
       "before": "€79.00",
       "after": "€49.00",
@@ -3178,7 +3178,7 @@
     "linkEvidence": "coupon=save25",
     "linkHost": "subscription.bitapps.pro",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, lifetime",
       "before": "$132.00",
       "after": "$99.00",
@@ -3248,7 +3248,7 @@
     "terms": "Used in AutomatorWP's own purchase link. We tested it in a guest cart on Personal pass, annual, where it saved $59.60. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=SAVE40",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Personal pass, annual",
       "before": "$149.00",
       "after": "$89.40",
@@ -3319,7 +3319,7 @@
     "linkEvidence": "discount=WPFPWELCOME50",
     "linkHost": "themeisle.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Basic, annual",
       "before": "€159.00",
       "after": "€79.50",
@@ -3365,7 +3365,7 @@
     "terms": "Used in FireBox's own purchase link. We tested it in a guest cart on Basic, annual, where it saved €8.85. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=NVSTR",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Basic, annual",
       "before": "€59.00",
       "after": "€50.15",
@@ -3411,7 +3411,7 @@
     "terms": "Used in UpsellWP's own purchase link. We tested it in a guest cart on Single site, 3 years, where it saved $90. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "coupon_code=save40",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Single site, 3 years",
       "before": "$225.00",
       "after": "$135.00",
@@ -3434,7 +3434,7 @@
     "terms": "Used in UpsellWP's own purchase link. We tested it in a guest cart on Single site, 5 years, where it saved $187.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "coupon_code=save50",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Single site, 5 years",
       "before": "$375.00",
       "after": "$187.50",
@@ -3480,7 +3480,7 @@
     "terms": "Used in WPLoyalty's own purchase link. We tested it in a guest cart on Starter, 3 years, where it saved $126. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "coupon_code=SAVE40",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Starter, 3 years",
       "before": "$315.00",
       "after": "$189.00",
@@ -3503,7 +3503,7 @@
     "terms": "Used in WPLoyalty's own purchase link. We tested it in a guest cart on Starter, 5 years, where it saved $262.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "coupon_code=SAVE50",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Starter, 5 years",
       "before": "$525.00",
       "after": "$262.50",
@@ -3549,7 +3549,7 @@
     "terms": "Used in Booking Activities's own purchase link. We tested it in a guest cart on Essentials Pass, annual, where it saved €30. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=INITIAL30",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Essentials Pass, annual",
       "before": "€129.00",
       "after": "€99.00",
@@ -3572,7 +3572,7 @@
     "terms": "Used in Booking Activities's own purchase link. We tested it in a guest cart on Advanced Pass, annual, where it saved €60. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=INITIAL60",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Advanced Pass, annual",
       "before": "€259.00",
       "after": "€199.00",
@@ -3618,7 +3618,7 @@
     "terms": "Used in GEO my WP's own purchase link. We tested it in a guest cart on All Access, one site, annual, where it saved $30. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=ACSAVE30",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "All Access, one site, annual",
       "before": "$99.00",
       "after": "$69.00",
@@ -3641,7 +3641,7 @@
     "terms": "Used in GEO my WP's own purchase link. We tested it in a guest cart on All Access, larger license, annual, where it saved $50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=ACSAVE50",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "All Access, larger license, annual",
       "before": "$149.00",
       "after": "$99.00",
@@ -3690,7 +3690,7 @@
     "linkEvidence": "discount=26MEGA40",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Five sites, annual",
       "before": "$79.00",
       "after": "$47.40",
@@ -3714,7 +3714,7 @@
     "linkEvidence": "discount=26MEGA50",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Unlimited sites, annual",
       "before": "$139.00",
       "after": "$69.50",
@@ -3738,7 +3738,7 @@
     "linkEvidence": "discount=26MEGA50LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Single site, lifetime",
       "before": "$119.00",
       "after": "$59.50",
@@ -3762,7 +3762,7 @@
     "linkEvidence": "discount=26MEGA60LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Five sites, lifetime",
       "before": "$199.00",
       "after": "$79.60",
@@ -3785,7 +3785,7 @@
     "terms": "Used in Booktics's own purchase link. We tested it in a guest cart on Starter, annual, where it saved $23.70. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=wpdeal30",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, annual",
       "before": "$79.00",
       "after": "$55.30",
@@ -3808,7 +3808,7 @@
     "terms": "Used in Booktics's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $109.50. Check the renewal price before you pay, because the saving covers this license term only.",
     "linkEvidence": "discount=wpdeal50",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Professional, annual",
       "before": "$219.00",
       "after": "$109.50",
@@ -3856,7 +3856,7 @@
     "linkEvidence": "coupon_code=five-fiesta",
     "linkHost": "portal.themefic.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Business, annual",
       "before": "$99.00",
       "after": "$69.00",
@@ -3880,7 +3880,7 @@
     "linkEvidence": "coupon_code=ultimate-unlimited",
     "linkHost": "portal.themefic.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Ultimate, annual",
       "before": "$149.00",
       "after": "$99.00",
@@ -3951,7 +3951,7 @@
     "linkEvidence": "coupon=bis10",
     "linkHost": "subscription.bitapps.pro",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, annual",
       "before": "$39.00",
       "after": "$35.00",
@@ -3975,7 +3975,7 @@
     "linkEvidence": "coupon=bisltd",
     "linkHost": "subscription.bitapps.pro",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, lifetime",
       "before": "$132.00",
       "after": "$99.00",
@@ -3999,7 +3999,7 @@
     "linkEvidence": "coupon=bialtd",
     "linkHost": "subscription.bitapps.pro",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Agency, lifetime",
       "before": "$665.00",
       "after": "$299.00",
@@ -4117,7 +4117,7 @@
     "terms": "Used in Bit Assist's own purchase link. We tested it in a guest cart on Agency, annual, where it saved $73. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "coupon=baa55",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Agency, annual",
       "before": "$132.00",
       "after": "$59.00",
@@ -4140,7 +4140,7 @@
     "terms": "Used in Bit Assist's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $190. A one-time license does not renew, so check what support and updates include.",
     "linkEvidence": "coupon=baal25",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Agency, lifetime",
       "before": "$399.00",
       "after": "$209.00",
@@ -4336,7 +4336,7 @@
     "terms": "Used in Bit Connect's own purchase link. We tested it in a guest cart on Starter, lifetime, where it saved $60. A one-time license does not renew, so check what support and updates include.",
     "linkEvidence": "coupon=BCSL40",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, lifetime",
       "before": "$149.00",
       "after": "$89.00",
@@ -4359,7 +4359,7 @@
     "terms": "Used in Bit Connect's own purchase link. We tested it in a guest cart on Agency, lifetime, where it saved $100. A one-time license does not renew, so check what support and updates include.",
     "linkEvidence": "coupon=BCAL40",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Agency, lifetime",
       "before": "$249.00",
       "after": "$149.00",
@@ -4407,7 +4407,7 @@
     "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 5 Websites, where it saved $60. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=48113139C8",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "5 Websites",
       "before": "$259.00",
       "after": "$199.00",
@@ -4431,7 +4431,7 @@
     "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 25 Websites, where it saved $100. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=45CF7429F8",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "25 Websites",
       "before": "$599.00",
       "after": "$499.00",
@@ -4455,7 +4455,7 @@
     "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on 1 Website, where it saved $60. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=2253F1E4D3",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "1 Website",
       "before": "$129.00",
       "after": "$69.00",
@@ -4479,7 +4479,7 @@
     "terms": "Used in OneTap's own purchase link. We tested it in a guest cart on Unlimited PRO, where it saved 25%. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=4F20925206",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Unlimited PRO",
       "before": "$799.00",
       "after": "$599.00",
@@ -4525,7 +4525,7 @@
     "terms": "Used in Really Simple Security's own purchase link. We tested it in a guest cart on Professional, annual, where it saved $20. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=DA3EA2CA4D",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Professional, annual",
       "before": "$119",
       "after": "$99.01",
@@ -4548,7 +4548,7 @@
     "terms": "Used in Really Simple Security's own purchase link. We tested it in a guest cart on Personal, annual, where it saved 29%. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=81C0680FB2",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "$69",
       "after": "$48.99",
@@ -4596,7 +4596,7 @@
     "linkEvidence": "discount=26MEGA30",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Single Site, annual",
       "before": "$39.00",
       "after": "$27.30",
@@ -4620,7 +4620,7 @@
     "linkEvidence": "discount=26MEGA40",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Five Sites, annual",
       "before": "$79.00",
       "after": "$47.40",
@@ -4644,7 +4644,7 @@
     "linkEvidence": "discount=26MEGA50LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Single Site, lifetime",
       "before": "$119.00",
       "after": "$59.50",
@@ -4668,7 +4668,7 @@
     "linkEvidence": "discount=26MEGA60LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Five Sites, lifetime",
       "before": "$199.00",
       "after": "$79.60",
@@ -4692,7 +4692,7 @@
     "linkEvidence": "discount=26MEGA70LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Unlimited Sites, lifetime",
       "before": "$399.00",
       "after": "$119.70",
@@ -4740,7 +4740,7 @@
     "linkEvidence": "discount=26MEGA30",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Single Site, annual",
       "before": "$49.00",
       "after": "$34.30",
@@ -4764,7 +4764,7 @@
     "linkEvidence": "discount=26MEGA50",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Unlimited Sites, annual",
       "before": "$179.00",
       "after": "$89.50",
@@ -4788,7 +4788,7 @@
     "linkEvidence": "discount=26MEGA60LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Five Sites, lifetime",
       "before": "$249.00",
       "after": "$99.60",
@@ -4812,7 +4812,7 @@
     "linkEvidence": "discount=26MEGA50LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Single Site, lifetime",
       "before": "$149.00",
       "after": "$74.50",
@@ -4836,7 +4836,7 @@
     "linkEvidence": "discount=26MEGA70LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Unlimited Sites, lifetime",
       "before": "$499.00",
       "after": "$149.70",
@@ -4884,7 +4884,7 @@
     "linkEvidence": "discount=26MEGA50LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Single Site, lifetime",
       "before": "$149.00",
       "after": "$74.50",
@@ -4908,7 +4908,7 @@
     "linkEvidence": "discount=26MEGA50",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Unlimited Sites, annual",
       "before": "$179.00",
       "after": "$89.50",
@@ -4932,7 +4932,7 @@
     "linkEvidence": "discount=26MEGA40",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Five Sites, annual",
       "before": "$99.00",
       "after": "$59.40",
@@ -4956,7 +4956,7 @@
     "linkEvidence": "discount=26MEGA60LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Five Sites, lifetime",
       "before": "$249.00",
       "after": "$99.60",
@@ -4980,7 +4980,7 @@
     "linkEvidence": "discount=26MEGA70LT",
     "linkHost": "themeatelier.net",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Unlimited Sites, lifetime",
       "before": "$499.00",
       "after": "$149.70",
@@ -5168,7 +5168,7 @@
     "linkEvidence": "discount=50RBEBD",
     "linkHost": "www.radiustheme.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "1 Site, annual",
       "before": "$79.00",
       "after": "$39.50",
@@ -5192,7 +5192,7 @@
     "linkEvidence": "discount=60RBEBD",
     "linkHost": "www.radiustheme.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "5 Sites, annual",
       "before": "$249.00",
       "after": "$99.60",
@@ -5216,7 +5216,7 @@
     "linkEvidence": "discount=70RBEBD",
     "linkHost": "www.radiustheme.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "10 Sites, lifetime",
       "before": "$499.00",
       "after": "$149.70",
@@ -5264,7 +5264,7 @@
     "linkEvidence": "discount=just9",
     "linkHost": "store.kapasias.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Starter, annual",
       "before": "$29.00",
       "after": "$9.00",
@@ -5288,7 +5288,7 @@
     "linkEvidence": "discount=just39",
     "linkHost": "store.kapasias.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Agency / Unlimited, annual",
       "before": "$129.00",
       "after": "$39.00",
@@ -5313,7 +5313,7 @@
     "linkEvidence": "discount=darklup4940",
     "linkHost": "account.wpcommerz.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Starter, annual",
       "before": "$32.50",
       "after": "$19.50",
@@ -5359,7 +5359,7 @@
     "terms": "Used in SupportCandy's own purchase link. We tested it in a guest cart on Personal, annual, where it saved 20%. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "discount=PROMO",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Personal, annual",
       "before": "₹7,333.75",
       "after": "₹5,867.00",
@@ -5382,7 +5382,7 @@
     "terms": "Used in WishList Member's own purchase link. We tested it in a guest cart on Pro, annual, where it saved 50%. Check the renewal price before you pay, because the saving may cover the first term only.",
     "linkEvidence": "coupon=WELCOME50",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Pro, annual",
       "before": "$699.00",
       "after": "$349.50",
@@ -5578,7 +5578,7 @@
     "linkEvidence": "discount=GIVE3LI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Spectra Pro, lifetime",
       "before": "$349.00",
       "after": "$319.00",
@@ -5603,7 +5603,7 @@
     "linkEvidence": "discount=GIVEAIET3",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Essential Toolkit + AI, annual",
       "before": "$299.00",
       "after": "$199.00",
@@ -5628,7 +5628,7 @@
     "linkEvidence": "discount=GIVEAIETLI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Essential Toolkit + AI, lifetime",
       "before": "$899.00",
       "after": "$549.00",
@@ -5653,7 +5653,7 @@
     "linkEvidence": "discount=GIVEAIBT",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Business Toolkit + AI, annual",
       "before": "$429.00",
       "after": "$279.00",
@@ -5678,7 +5678,7 @@
     "linkEvidence": "discount=GIVEAIBTLI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Business Toolkit + AI, lifetime",
       "before": "$1,299.00",
       "after": "$799.00",
@@ -5702,7 +5702,7 @@
     "linkEvidence": "discount=GIVE3LI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Ultimate Addons Pro, lifetime",
       "before": "$349.00",
       "after": "$319.00",
@@ -5726,7 +5726,7 @@
     "linkEvidence": "discount=GIVEAIET3",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Essential Toolkit + AI, annual",
       "before": "$299.00",
       "after": "$199.00",
@@ -5750,7 +5750,7 @@
     "linkEvidence": "discount=GIVEAIETLI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Essential Toolkit + AI, lifetime",
       "before": "$899.00",
       "after": "$549.00",
@@ -5774,7 +5774,7 @@
     "linkEvidence": "discount=GIVEAIBT",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Business Toolkit + AI, annual",
       "before": "$429.00",
       "after": "$279.00",
@@ -5798,7 +5798,7 @@
     "linkEvidence": "discount=GIVEAIBTLI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Business Toolkit + AI, lifetime",
       "before": "$1,299.00",
       "after": "$799.00",
@@ -5822,7 +5822,7 @@
     "linkEvidence": "discount=GIVEAIP3LI",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Ultimate Addons Pro (addon only), lifetime",
       "before": "$349.00",
       "after": "$249.00",
@@ -5846,7 +5846,7 @@
     "linkEvidence": "discount=GIVE1LCP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Lifetime",
       "before": "$399.00",
       "after": "$349.00",
@@ -5870,7 +5870,7 @@
     "linkEvidence": "discount=GIVE1ACP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Annual",
       "before": "$99.00",
       "after": "$89.00",
@@ -5894,7 +5894,7 @@
     "linkEvidence": "discount=GIVE1ASP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Annual",
       "before": "$79.00",
       "after": "$69.00",
@@ -5918,7 +5918,7 @@
     "linkEvidence": "discount=GIVE1LSP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Lifetime",
       "before": "$249.00",
       "after": "$229.00",
@@ -5942,7 +5942,7 @@
     "linkEvidence": "discount=GIVE1AWP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-28",
+      "date": "2026-12-31",
       "plan": "Annual",
       "before": "$49.00",
       "after": "$39.00",
@@ -5966,7 +5966,7 @@
     "linkEvidence": "discount=GIVE1LWP",
     "linkHost": "store.brainstormforce.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Lifetime",
       "before": "$249.00",
       "after": "$229.00",
@@ -6163,38 +6163,6 @@
     ],
     "terms": "Used in Easy WP SMTP's own purchase link. The cart already showed the reduced price when we opened it, so expect no extra saving from typing the code. Check the renewal price too.",
     "linkEvidence": "discount=SAVE50"
-  },
-  {
-    "slug": "topaz-labs-topazweb2026-code",
-    "toolSlug": "topaz-labs",
-    "title": "Topaz Labs: web image plan code",
-    "dealType": "coupon",
-    "code": "topazweb2026",
-    "discountPercentage": 0,
-    "sourceKind": "vendor",
-    "sourceUrl": "https://www.topazlabs.com/",
-    "destinationUrl": "https://www.topazlabs.com/",
-    "evidence": [
-      "Topaz Labs"
-    ],
-    "terms": "Used in Topaz Labs's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
-    "linkEvidence": "coupon_code=topazweb2026"
-  },
-  {
-    "slug": "topaz-labs-topazwebpro2026-code",
-    "toolSlug": "topaz-labs",
-    "title": "Topaz Labs: web Pro plan code",
-    "dealType": "coupon",
-    "code": "topazwebpro2026",
-    "discountPercentage": 0,
-    "sourceKind": "vendor",
-    "sourceUrl": "https://www.topazlabs.com/",
-    "destinationUrl": "https://www.topazlabs.com/",
-    "evidence": [
-      "Topaz Labs"
-    ],
-    "terms": "Used in Topaz Labs's own purchase link. We have not confirmed it in a cart, so check that the total falls before you pay. Check the renewal price too.",
-    "linkEvidence": "coupon_code=topazwebpro2026"
   },
   {
     "slug": "topaz-labs-adobe50offmonth-code",
@@ -6462,7 +6430,7 @@
     "linkEvidence": "coupon=WKHOME",
     "linkHost": "mkeymarketing.thrivecart.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "WebinarKit, annual",
       "before": "$297.00",
       "after": "$207.90",
@@ -6487,7 +6455,7 @@
     "linkEvidence": "coupon=WKLIVE",
     "linkHost": "checkout.webinarkit.com",
     "cartTest": {
-      "date": "2026-12-27",
+      "date": "2026-12-31",
       "plan": "Live Starter, monthly",
       "before": "$67.00",
       "after": "$46.90",

@@ -82,7 +82,7 @@ export function AddBrandForm({ available: configured, existingBrands }: { availa
     <p className="mt-4 leading-relaxed text-zinc-400">Your submission is saved. It is approved or declined automatically. Keep this reference if you contact us about it.</p>
     <div className="mt-6 rounded-xl border border-white/15 bg-black/30 p-4"><p className="text-xs text-zinc-400">Submission reference</p><p className="mt-2 break-all font-mono text-sm text-white">{receipt.id}</p><button type="button" onClick={async () => { try { await navigator.clipboard.writeText(receipt.id); setCopied(true); } catch { setError("Copy the reference above manually."); } }} className="mt-3 inline-flex items-center gap-2 text-sm text-[#C6FF3D]"><Copy className="h-4 w-4" />{copied ? "Copied" : "Copy reference"}</button></div>
     {error && <p role="alert" className="mt-4 text-sm text-rose-300">{error}</p>}
-    {typeof receipt.details.founderEmail === "string" && <BrandVerifySteps receipt={receipt.id} email={receipt.details.founderEmail} />}
+    {typeof receipt.details.founderEmail === "string" && <BrandVerifySteps receipt={receipt.id} email={receipt.details.founderEmail} brand={receipt.name} />}
     <div className="mt-7 flex flex-wrap gap-5 text-sm text-[#C6FF3D]"><button type="button" onClick={() => { try { downloadJson("saasfolio-brand-submission-receipt.json", { id: receipt.id, status: "pending-review", details: receipt.details }); } catch { setError("Your browser could not download the receipt. Keep the reference above."); } }}>Download submission and receipt</button><Link href="/brands/promote#verify">Verify your brand →</Link><Link href="/brands">Explore the directory →</Link><Link href="/contact">Contact the editorial team</Link></div>
   </section>;
 

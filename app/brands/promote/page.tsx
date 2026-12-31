@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { connection } from "next/server";
+import { BrandBadge } from "@/components/brands/BrandBadge";
 import { BrandPromotionForm } from "@/components/brands/BrandPromotionForm";
 import { pageMetadata } from "@/lib/seo";
 import { brandVerificationEnabled } from "@/lib/server/brand-listings";
@@ -22,5 +23,9 @@ export default async function PromoteBrandPage() {
       <Link href="/submit" className="inline-block text-sm font-semibold text-[#C6FF3D] underline">Add your brand</Link>
     </header>
     <BrandPromotionForm verificationAvailable={brandVerificationEnabled()} />
+    <section id="badge" aria-labelledby="badge-title" className="scroll-mt-28 max-w-2xl">
+      <h2 id="badge-title" className="font-display text-2xl font-bold text-white">Badge for listed brands</h2>
+      <BrandBadge />
+    </section>
   </article>;
 }

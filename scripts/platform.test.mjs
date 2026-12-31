@@ -614,6 +614,21 @@ test("an unconfirmed brand is declined only on its last check, and is left alone
   });
 });
 
+test("the brand directory carries approval dates, and still works without them", async () => {
+  const row = { slug: "example-studio", host: "example.com", name: "Example Studio", website: "https://example.com/", category_slug: "productivity", description: "A workspace", pricing_model: "Free", sponsored: false };
+  for (const added of [{ data: [{ slug: row.slug, approved_at: "2026-12-31T04:58:14Z" }], error: null }, { data: null, error: { message: "down" } }]) {
+    const query = { select: () => query, order: () => query, limit: () => query, abortSignal: () => Promise.resolve(added) };
+    const db = { rpc: () => ({ abortSignal: () => Promise.resolve({ data: [row], error: null }) }), from: () => query };
+    const app = platform({ overrides: {
+      "@/lib/published-catalog": { getPublishedTools: () => [] },
+      "@/lib/server/supabase": { isSupabaseConfigured: () => true, serviceClient: () => db },
+    } });
+    const [brand] = await app.load("lib/server/brand-listings.ts").includeApprovedBrands([]);
+    assert.equal(brand.pricingModel, "Free");
+    assert.equal(brand.addedAt, added.data?.[0].approved_at);
+  }
+});
+
 test("a brand whose website is already listed is declined as a duplicate", async () => {
   await withResend(async () => {
     const app = platform({
@@ -697,6 +712,7 @@ test("preparing a brand draft excludes personal data and leaves the editorial re
   const draft = brandDraftFromSubmission(brandSubmission);
   assert.equal(draft.slug, "example-studio");
   assert.equal(draft.payload.description, brandSubmission.tagline);
+  assert.equal(brandDraftFromSubmission({ ...brandSubmission, pricingModel: "Free" }).payload.pricingModel, "Freemium", "Catalog profiles have no Free value");
   assert.equal(draft.payload.longDescription, brandSubmission.differentiator);
   assert.equal(draft.payload.reviewedAt, "");
   assert.equal(draft.payload.founderEmail, undefined);
