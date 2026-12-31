@@ -27,6 +27,12 @@ sent, so none is answered twice.
 2. Add `HOSTINGER_MAIL_API_TOKEN` and, for alerts, `OWNER_ALERT_EMAIL` to the
    website's environment variables, then redeploy. Never commit the token.
 
+3. Send the mailbox a test email from outside. Its row in `inquiries` holds the
+   checking server's name in `payload.authServer`. Confirm in the message source
+   that this header is the topmost one and was added by Hostinger, then set the
+   exact name as `MAIL_AUTH_SERVER`. Until then every message goes to the owner
+   and nobody gets an automatic answer.
+
 Without the token nothing is read or sent. `MAIL_ASSISTANT=false` stops
 automatic answers; decision emails keep working. With the token, decision
 emails are sent from the mailbox and Resend is not needed for them.

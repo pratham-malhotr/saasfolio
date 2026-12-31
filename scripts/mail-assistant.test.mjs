@@ -7,7 +7,7 @@ const own = "contact@saasfolio.tech";
 const pass = "Authentication-Results: mx.hostinger.com; dkim=pass; spf=pass; dmarc=pass\r\nSubject: Hi";
 
 test("robots, lists, our own mail and forged senders get no automatic answer", () => {
-  const reason = (address, headers = pass) => noReplyReason({ address, headers, own });
+  const reason = (address, headers = pass) => noReplyReason({ address, headers, own, server: "mx.hostinger.com" });
   assert.equal(reason("person@example.com"), undefined);
   assert.equal(reason("alerting-fan@example.com"), undefined);
   assert.equal(reason("support@saasfolio.tech"), "own");
@@ -19,14 +19,17 @@ test("robots, lists, our own mail and forged senders get no automatic answer", (
 });
 
 test("a sender counts as verified only when our own server confirmed the same domain", () => {
-  const check = (result, address = "a@example.com", server) => senderVerified({ address, headers: `Authentication-Results: ${result}`, server });
+  const check = (result, address = "a@example.com", server = "mx1.hostinger.com") => senderVerified({ address, headers: `Authentication-Results: ${result}`, server });
   assert.equal(check("mx1.hostinger.com; dmarc=pass"), true);
   assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=mail.example.com"), true);
   assert.equal(check("mx1.hostinger.com; dmarc=none; spf=pass smtp.mailfrom=bounce@example.com"), true);
   assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=attacker.com; spf=pass smtp.mailfrom=x@attacker.com"), false);
   assert.equal(check("mx1.hostinger.com; dmarc=none; dkim=pass header.d=com"), false);
   assert.equal(check("attacker.com; dmarc=pass"), false); assert.equal(check("hostinger.com.attacker.io; dmarc=pass"), false); assert.equal(check("nothostinger.com; dmarc=pass"), false);
-  assert.equal(check("mx.other.net; dmarc=pass", "a@example.com", "other.net"), true);
+  assert.equal(check("mx1.hostinger.com; dmarc=pass", "a@example.com", ""), false, "Nothing is trusted before setup");
+  assert.equal(check("mx2.hostinger.com; dmarc=pass"), false, "The name must match exactly");
+  for (const trick of ["dmarc=none reason=\"dmarc=pass\"", "dmarc=none (dmarc=pass)", "spf=fail smtp.mailfrom=\"x; dmarc=pass\"@evil.io", "x-dmarc=pass", "dmarc=pass header.from=evil.io", "dkim=pass header.i=\"@example.com\"@evil.io", "spf=pass smtp.mailfrom=example.com@evil.io", "dmarc=none (unclosed; dkim=pass header.d=example.com"]) assert.equal(check(`mx1.hostinger.com; ${trick}`), false, trick);
+  assert.equal(check("mx1.hostinger.com; dmarc=pass (p=NONE sp=NONE) header.from=example.com"), true);
 });
 
 test("only the new part of a message is read, from text or hostile HTML", () => {
@@ -41,8 +44,9 @@ test("a drafted reply cannot carry foreign links, invented figures or promises",
   const facts = "Sponsored placement costs $49 USD for one month or $349 USD for one year. Submit at saasfolio.tech/submit.";
   assert.equal(safeReply("Listing is free. Please use the form at saasfolio.tech/submit.", facts), true);
   assert.equal(safeReply("Sponsored placement costs $49 USD for one month.", facts), true);
+  assert.equal(safeReply("The plan is $4.49 now, e.g. for new users.", "The plan is $4.49"), true);
   for (const bad of ["Please open evil.example.com to continue today.", "Sponsored placement costs $20 for one month.", "We guarantee your brand a listing on the site.", "You will get 90% off when you order today.",
-    "Write to boss@saasfolio.tech.evil.com for the answer please.", "We will pay you for this work, no problem at all.", "<b>Hello</b> this is a formatted answer for you.", "The details are on folio.tech for you to read.", "The details are on x.saasfolio.tech.evil for you to read."]) assert.equal(safeReply(bad, facts), false, bad);
+    "Write to boss@saasfolio.tech.evil.com for the answer please.", "We will pay you for this work, no problem at all.", "<b>Hello</b> this is a formatted answer for you.", "The details are on folio.tech for you to read.", "The details are on x.saasfolio.tech.evil for you to read.", "The details are on evil.xn--p1ai for you to read.", "The details are on пример.рф for you to read."]) assert.equal(safeReply(bad, facts), false, bad);
 });
 
 test("sensitive topics go to the owner and only written addresses are used", () => {
@@ -60,7 +64,7 @@ test("sensitive topics go to the owner and only written addresses are used", () 
 
 /** Runs the real assistant against stand-ins for the mailbox, database and model. */
 function assistant({ mail, body, model, headers = pass, sent, rows = [], brandStatus = "resolved" }) {
-  Object.assign(process.env, { GROQ_API_KEY: "test", OWNER_ALERT_EMAIL: "owner@example.org" }); delete process.env.MAIL_ASSISTANT;
+  Object.assign(process.env, { GROQ_API_KEY: "test", MAIL_AUTH_SERVER: "mx.hostinger.com", OWNER_ALERT_EMAIL: "owner@example.org" }); delete process.env.MAIL_ASSISTANT;
   const log = { sent: [], flags: [], inserts: [], prompts: [] }, handled = new Set();
   const db = { from() {
     const query = { insert(value) { log.inserts.push(value); query.value = value; return query; }, select() { return query; }, eq(key, value) { if (key === "id") query.id = value; return query; }, contains() { query.list = true; return query; }, gt() { return query; }, limit() { return query; },
