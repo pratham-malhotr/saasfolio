@@ -76,3 +76,11 @@ test("robots wildcards match as documented and cannot stall the check", () => {
   allows(`/${"*a".repeat(200)}*b`, `/${"a".repeat(2000)}`);
   assert.ok(Date.now() - started < 1000);
 });
+
+test("hidden or oddly nested text still counts against a banned product", async () => {
+  const risky = "Play casino games. ".repeat(6), proven = { ...brand, domainProven: true };
+  for (const extra of [`<p hidden><div>${risky}</div>`, `<ul><li hidden></ul><p>${risky}</p>`, `<svg><p>${risky}</p>`, `<div hidden><script>"</div>"</script>${risky}</div>`]) {
+    assert.equal((await checkBrandSite(proven, site(home() + extra))).outcome, "decline", extra.slice(0, 30));
+  }
+  assert.equal((await checkBrandSite(proven, site(`${home()}<script>${"casino ".repeat(9)}</script><style>${"casino ".repeat(9)}</style>`))).outcome, "pass");
+});
