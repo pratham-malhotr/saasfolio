@@ -5,4 +5,4 @@ export const PROMOTION_PLANS = {
 
 export type PromotionPlan = keyof typeof PROMOTION_PLANS;
 
-export const PROMOTION_EMAIL = "prathammalhotracsai@gmail.com";
+export { SUPPORT_EMAIL as PROMOTION_EMAIL } from "@/lib/site-contact";

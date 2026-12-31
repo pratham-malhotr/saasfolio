@@ -104,7 +104,7 @@ The six newest approvals appear under **Recently added** on `/brands`.
 ### Sponsored placement
 
 **Promote your brand** on `/brands` offers $49 USD for one month and $349 USD
-for one year. It opens an email draft to `prathammalhotracsai@gmail.com` with
+for one year. It opens an email draft to `contact@saasfolio.tech` with
 the selected period. Arrange payment and dates directly by email.
 
 After confirmation, find the approved row in `saasfolio.brand_listings`.
