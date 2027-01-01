@@ -1,6 +1,9 @@
-import { brandHeadlineSaving, getBrandDiscountData, getIndexableDiscountBrands, getSavingsComparison } from "@/lib/brand-discounts";
+import { brandHeadlineSaving, getBrandDiscountData, getIndexableDiscountBrands, getSavingsComparison, getTopOffer } from "@/lib/brand-discounts";
+import { getAffiliateProgram } from "@/lib/data/affiliate-links";
+import { getComparisonHref } from "@/lib/catalog-links";
+import { currentCartTest } from "@/lib/offer-links";
 import { getPublishedOffers } from "@/lib/published-catalog";
-import type { ChatAnswer, ChatBrand, ChatLink } from "@/lib/chat/types";
+import type { ChatAnswer, ChatBrand, ChatCompare, ChatLink } from "@/lib/chat/types";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 
 // Finds what a visitor is asking about and answers from the catalog. The language
@@ -119,16 +122,20 @@ export function brandCard(tool: DetailedTool): ChatBrand {
 function buildCard(tool: DetailedTool): ChatBrand {
   const { offers } = catalog();
   const { coupons, savingsOptions, evidenceAt } = getBrandDiscountData(tool, offers);
-  const codes = [...coupons].sort((a, b) => Number(Boolean(b.cartTest)) - Number(Boolean(a.cartTest)) || b.discountPercentage - a.discountPercentage);
+  // The same first code as the top box on the brand's page.
+  const top = getTopOffer(tool, offers), program = getAffiliateProgram(tool.slug);
+  const codes = [...coupons].sort((a, b) => Number(b.slug === top.offer?.slug) - Number(a.slug === top.offer?.slug) || Number(Boolean(currentCartTest(b))) - Number(Boolean(currentCartTest(a))) || b.discountPercentage - a.discountPercentage);
+  const own = program?.code && !codes.some(offer => offer.code === program.code) ? [{ code: program.code, saving: `${program.codeSaving || "Partner code"}, our partner code, not tested` }] : [];
   return {
     slug: tool.slug, name: tool.name, category: tool.category, href: `/discounts/${tool.slug}`,
     headline: brandHeadlineSaving(tool, offers),
-    codes: codes.slice(0, MAX_CODES).map(offer => ({
+    buy: `/go/${top.offer?.slug || tool.slug}`, ...(program ? { partner: true } : {}),
+    codes: [...own, ...codes.slice(0, MAX_CODES - own.length).map(offer => ({
       code: offer.code!,
-      saving: offer.discountPercentage ? `${offer.discountKind === "up-to" ? "Up to " : ""}${offer.discountPercentage}% off` : offer.title.replace(`${tool.name}: `, ""),
-      ...(offer.cartTest ? { tested: `${offer.cartTest.plan}: ${offer.cartTest.before} to ${offer.cartTest.after} in our cart test on ${offer.cartTest.date}` } : {}),
-    })),
-    moreCodes: Math.max(0, codes.length - MAX_CODES),
+      saving: offer.code === top.code ? top.headline : offer.discountPercentage ? `${offer.discountKind === "up-to" ? "Up to " : ""}${offer.discountPercentage}% off` : offer.title.replace(`${tool.name}: `, ""),
+      ...(offer.cartTest && currentCartTest(offer) ? { tested: `${offer.cartTest.plan}: ${offer.cartTest.before} to ${offer.cartTest.after} in our cart test on ${offer.cartTest.date}` } : {}),
+    }))],
+    moreCodes: Math.max(0, codes.length + own.length - MAX_CODES),
     savings: savingsOptions.slice(0, 3).map(option => `${option.type}: ${option.saving}`), checked: day(evidenceAt),
   };
 }
@@ -162,7 +169,79 @@ function smallTalk(message: string): ChatAnswer | undefined {
   return undefined;
 }
 
-export type Lookup = ChatAnswer & { /** False for greetings and fixed answers, which need no language model. */ rephrase: boolean };
+export type Lookup = ChatAnswer & {
+  /** False for greetings and fixed answers, which need no language model. */
+  rephrase: boolean;
+  /** True when the words matched nothing, so the model may try to work out what is needed. */
+  unclear?: boolean;
+};
+
+const percentIn = (value = "") => Number((value.match(/(\d+(?:\.\d+)?)\s?%/) || [])[1] || 0);
+const yearlySaving = (tool: DetailedTool) => {
+  const option = getBrandDiscountData(tool, catalog().offers).savingsOptions.find(item => item.type === "Annual billing");
+  const months = Number((option?.saving.match(/(\d+) months? free/i) || [])[1] || (/two months free/i.test(option?.saving || "") ? 2 : 0));
+  const percent = option ? percentIn(option.saving) || months / 12 * 100 : 0;
+  return option && percent > 0 && percent < 90 ? { percent, upTo: /up to/i.test(option.saving), text: option.saving } : undefined;
+};
+
+/** "Is yearly worth it?": yearly billing costs the same as this many months paid monthly. */
+function yearlyAnswer(tool: DetailedTool, text: string): string | undefined {
+  const saving = yearlySaving(tool);
+  if (!saving) return undefined;
+  const even = Math.round(12 * (1 - saving.percent / 100) * 10) / 10;
+  const length = text.match(/\b(\d{1,2}) (month|year)s?\b/), stay = length ? Number(length[1]) * (length[2] === "year" ? 12 : 1) : 0;
+  const start = `${tool.name} lists this yearly saving: ${saving.text}. At ${saving.upTo ? "the full " : ""}${Math.round(saving.percent * 10) / 10}% off, a year paid upfront costs the same as about ${even} months paid monthly.`;
+  if (!stay) return `${start} Pay yearly if you are sure you will stay longer than that. If not, pay monthly.`;
+  return `${start} ${stay > even ? `You plan to stay ${stay} months, so yearly is cheaper.` : `You plan to stay ${stay} months, so paying monthly costs less.`}`;
+}
+
+/** Facts side by side. A gap is shown as a gap, never filled in. */
+function compareBrands(tools: DetailedTool[]): ChatCompare {
+  const cards = tools.map(brandCard), { offers } = catalog();
+  const program = (tool: DetailedTool, types: string[]) => getBrandDiscountData(tool, offers).savingsOptions.find(option => types.includes(option.type))?.saving || "None found";
+  const free = (tool: DetailedTool) => {
+    const types = getBrandDiscountData(tool, offers).offers.map(offer => offer.dealType);
+    return types.includes("free_plan") ? "Free plan" : types.includes("free_trial") ? "Free trial" : "None found";
+  };
+  const rows = [
+    { label: "Best code", values: cards.map(card => card.codes[0] ? `${card.codes[0].code}: ${card.codes[0].saving}` : "No code now") },
+    { label: "Tested price", values: tools.map(tool => { const top = getTopOffer(tool, offers); return top.before && top.after ? `${top.before} to ${top.after}` : "Not tested"; }) },
+    { label: "Yearly billing", values: tools.map(tool => program(tool, ["Annual billing"])) },
+    { label: "Free option", values: tools.map(free) },
+    { label: "Students", values: tools.map(tool => program(tool, ["Education offer"])) },
+    { label: "Nonprofits", values: tools.map(tool => program(tool, ["Nonprofit discount"])) },
+  ].filter(row => row.values.some(value => !/^(None found|No code now|Not tested)$/.test(value)));
+  const href = tools.length === 2 ? getComparisonHref(tools[0].slug, tools[1].slug) : undefined;
+  return { brands: cards.map(({ name, slug, href: page }) => ({ name, slug, href: page })), rows,
+    ...(href && href !== "/compare" ? { link: { label: "Read the full comparison", href } } : {}) };
+}
+
+/** Brands for one kind of tool: what the product is for comes before whether it has a code. */
+function topicBrands(topic: (typeof TOPICS)[number], limit: number, minPercent = 0): ChatBrand[] {
+  return entries().map(entry => ({ tool: entry.tool, score: topic.words.reduce((sum, word) => sum + (entry.text.includes(` ${word} `) ? 1 : 0), 0) }))
+    .filter(item => item.score && (!topic.own || topic.own.test(`${item.tool.name} ${item.tool.description}`)))
+    .map(item => ({ ...item, card: brandCard(item.tool), main: topic.words.reduce((sum, word, index) => sum + (` ${flat(`${item.tool.name} ${item.tool.tagline} ${item.tool.description.split(/[.;]/)[0]}`)} `.includes(` ${word} `) ? index ? 1 : 3 : 0), 0) }))
+    .filter(item => !minPercent || percentIn(item.card.headline) >= minPercent)
+    .sort((a, b) => b.main - a.main || Number(b.card.codes.some(code => code.tested)) - Number(a.card.codes.some(code => code.tested)) || b.card.codes.length - a.card.codes.length || b.score - a.score || Number(Boolean(b.card.headline)) - Number(Boolean(a.card.headline)))
+    .slice(0, limit).map(item => item.card);
+}
+
+/** One shortlist for several needs, such as "newsletters, bookings and a form". */
+function needsAnswer(topics: (typeof TOPICS)[number][]): Lookup | undefined {
+  const taken = new Set<string>();
+  const brands = topics.slice(0, 3).flatMap(topic => topicBrands(topic, 6).filter(brand => !taken.has(brand.slug)).slice(0, 2).map(brand => { taken.add(brand.slug); return { ...brand, why: topic.label }; }));
+  if (!brands.length) return undefined;
+  return { reply: `Here is a shortlist for ${list(topics.slice(0, 3).map(topic => topic.label))}. Check the features you need first, then the renewal price.`, brands,
+    links: [{ label: "Browse all discounts", href: "/discounts" }], suggestions: brands.length > 1 ? [`Compare ${brands[0].name} and ${brands[1].name}`, `Is ${brands[0].name} yearly worth it?`, "Startup credits"] : START, rephrase: false };
+}
+
+export const TOPIC_LABELS = TOPICS.map(topic => topic.label);
+/** Turns the model's reading of a question into a catalog answer. Unknown names and topics are ignored. */
+export function answerNeeds(understood: { topics: string[]; brands: string[] }): Lookup | undefined {
+  const tools = understood.brands.slice(0, 3).flatMap(name => { const found = findBrands(name); return found.guessed ? [] : found.tools.slice(0, 1); });
+  if (tools.length) return lookUp(tools.map(tool => tool.name).join(" vs "));
+  return needsAnswer(TOPICS.filter(topic => understood.topics.includes(topic.label)));
+}
 
 export function lookUp(message: string, previousBrands: string[] = []): Lookup {
   const text = flat(message);
@@ -174,7 +253,9 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
   let tools = found.tools;
   const audience = AUDIENCES.find(item => item.test.test(text));
   // "Does it renew at that price?" is about the brand from the previous answer.
-  const followUp = !tools.length && previousBrands.length > 0 && (subject(message).length === 0 || /\b(it|its|they|them|that|this|these|those)\b/.test(text)) && !TOPICS.some(topic => topic.test.test(text));
+  // "Best tested codes" asks about the whole site, even after a question about one brand.
+  const sitewide = /\b(best|top|biggest|latest|all|popular)\b.*\b(codes|coupons|deals|discounts|offers)\b/.test(text) || audience && /^(student|nonprofit|startup)s? (discounts|credits|deals|offers)$/.test(text);
+  const followUp = !tools.length && !sitewide && previousBrands.length > 0 && (subject(message).filter(word => !/^(alternatives?|similar|instead|worth|code)$/.test(word)).length === 0 || /\b(it|its|they|them|that|this|these|those)\b/.test(text)) && !TOPICS.some(topic => topic.test.test(text));
   if (followUp) tools = previousBrands.flatMap(slug => entries().find(entry => entry.tool.slug === slug)?.tool || []).slice(0, 2);
   const alternative = /\balternatives?\b|\bsimilar\b|\binstead of\b/.test(text);
   if (alternative && tools.length) {
@@ -182,13 +263,29 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
     const related = getBrandDiscountData(tools[0], catalog().offers).guide?.relatedSlugs || [];
     const rows = getSavingsComparison(tools[0], [...related, ...(tools[0].alternatives || []).map(item => item.slug)], { catalogDeals: catalog().offers, limit: MAX_BRANDS }).map(row => row.slug);
     const brands = [...new Set([...related, ...rows])].filter(slug => slug !== tools[0].slug).flatMap(slug => entries().find(entry => entry.tool.slug === slug)?.tool || []).slice(0, MAX_BRANDS).map(brandCard);
-    if (brands.length) return { reply: `If you are comparing ${tools[0].name}, these are close to it and have savings we have checked: ${list(brands.map(brand => brand.name))}. Compare the features you need first, then the renewal price.`, brands, links: [{ label: `${tools[0].name} guide`, href: `/discounts/${tools[0].slug}` }], suggestions: brands.slice(0, 3).map(brand => `${brand.name} codes`), rephrase: false };
+    if (brands.length) return { reply: `If you are comparing ${tools[0].name}, these are close to it: ${list(brands.map(brand => brand.name))}. Compare the features you need first, then the renewal price.`, brands, links: [{ label: `${tools[0].name} guide`, href: `/discounts/${tools[0].slug}` }], suggestions: brands.slice(0, 3).map(brand => `${brand.name} codes`), rephrase: false };
+  }
+  if (tools.length && !found.guessed && /\b(yearly|annual(ly)?|monthly)\b/.test(text) && (/\bworth\b|\bor\b|\bbetter\b|\bcheaper\b|\bshould i\b|\bbreak ?even\b/.test(text) || /\b\d{1,2} (month|year)s?\b/.test(text))) {
+    const reply = yearlyAnswer(tools[0], text);
+    if (reply) return { reply, brands: [brandCard(tools[0])], links: [{ label: "Yearly savings calculator", href: "/savings-calculator" }], suggestions: [`${tools[0].name} code`, `Alternatives to ${tools[0].name}`, "Best tested coupon codes"], rephrase: false };
+  }
+  if (tools.length >= 2 && /\b(vs|versus|compare|comparison|better|cheaper|difference|or|between)\b/.test(text)) {
+    const compare = compareBrands(tools);
+    const coded = tools.map(brandCard).filter(card => card.codes.length);
+    return { reply: `Here are ${list(tools.map(tool => tool.name))} side by side. ${coded.length ? `${list(coded.map(card => `${card.name} has ${card.codes[0].code}`))} right now.` : `${tools.length > 2 ? "None of them" : "Neither"} has a public code right now, so compare the yearly and free options.`} This compares savings, not features.`,
+      brands: [], compare, links: compare.link ? [compare.link] : [], suggestions: [`${tools[0].name} code`, `${tools[1].name} code`, `Is ${tools[0].name} yearly worth it?`], rephrase: false };
+  }
+  if (tools.length === 1 && audience && !found.guessed) {
+    const option = getBrandDiscountData(tools[0], catalog().offers).savingsOptions.find(item => item.type === audience.type);
+    const card = brandCard(tools[0]);
+    return { reply: option ? `Yes. ${tools[0].name} lists this for ${audience.label}: ${option.saving}. ${option.terms}` : `We have not found an offer for ${audience.label} on ${tools[0].name}'s own pages. ${brandSentence(card)}`,
+      brands: [card], links: [audience.link], suggestions: [`${tools[0].name} code`, `Alternatives to ${tools[0].name}`], rephrase: true };
   }
   if (tools.length) {
     const brands = tools.map(brandCard);
     const start = found.guessed ? `Did you mean ${brands[0].name}? ` : "";
     return { reply: start + brands.map(brandSentence).join(" ") + " Check the final total and the renewal price before you pay.", brands, links: [],
-      suggestions: [`${brands[0].name} renewal price`, `Alternatives to ${brands[0].name}`, "Best tested coupon codes"], rephrase: !found.guessed };
+      suggestions: [`${brands[0].name} renewal price`, ...(yearlySaving(tools[0]) ? [`Is ${brands[0].name} yearly worth it?`] : []), `Alternatives to ${brands[0].name}`], rephrase: !found.guessed };
   }
   if (audience) {
     const brands = entries().map(entry => ({ tool: entry.tool, option: getBrandDiscountData(entry.tool, catalog().offers).savingsOptions.find(option => option.type === audience.type) }))
@@ -196,15 +293,22 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
       .slice(0, MAX_BRANDS).map(item => ({ ...brandCard(item.tool), savings: [`${item.option!.type}: ${item.option!.saving}`], codes: [], moreCodes: 0 }));
     return { reply: `Here are some offers for ${audience.label} from the providers' own pages. You will usually need to show proof that you qualify.`, brands, links: [audience.link], suggestions: START, rephrase: false };
   }
-  const topic = TOPICS.find(item => item.test.test(text));
+  const matched = TOPICS.filter(item => item.test.test(text));
+  // Several needs in one sentence get a shortlist for each of them.
+  if (matched.length > 1 && /\band\b|\bplus\b|,|\+|&/.test(message.toLowerCase())) {
+    const answer = needsAnswer(matched);
+    if (answer) return answer;
+  }
+  const least = Number((message.match(/(?:over|above|more than|at least|minimum|min)\s+(\d{2})\s?%/i) || message.match(/(\d{2})\s?%\s*(?:or more|\+|off or more)/i) || [])[1] || 0);
+  const topic = matched[0];
   if (topic) {
-    const brands = entries().map(entry => ({ tool: entry.tool, score: topic.words.reduce((sum, word) => sum + (entry.text.includes(` ${word} `) ? 1 : 0), 0) }))
-      .filter(item => item.score && (!topic.own || topic.own.test(`${item.tool.name} ${item.tool.description}`)))
-      // What the product is for comes before whether it has a code.
-      .map(item => ({ ...item, card: brandCard(item.tool), main: topic.words.reduce((sum, word, index) => sum + (` ${flat(`${item.tool.name} ${item.tool.tagline} ${item.tool.description.split(/[.;]/)[0]}`)} `.includes(` ${word} `) ? index ? 1 : 3 : 0), 0) }))
-      .sort((a, b) => b.main - a.main || Number(b.card.codes.some(code => code.tested)) - Number(a.card.codes.some(code => code.tested)) || b.card.codes.length - a.card.codes.length || b.score - a.score || Number(Boolean(b.card.headline)) - Number(Boolean(a.card.headline)))
-      .slice(0, MAX_BRANDS).map(item => item.card);
-    if (brands.length) return { reply: `Here are some ${topic.label} brands with savings we have checked. Brands with a tested code come first.`, brands, links: [{ label: "Browse all discounts", href: "/discounts" }], suggestions: [`${brands[0].name} codes`, "Student discounts", "Startup credits"], rephrase: false };
+    const brands = topicBrands(topic, MAX_BRANDS, least);
+    if (brands.length) return { reply: `Here are some ${topic.label} brands with savings we have checked${least ? ` of ${least}% or more` : ""}. The closest matches come first.`, brands, links: [{ label: "Browse all discounts", href: "/discounts" }], suggestions: [...(brands[1] ? [`Compare ${brands[0].name} and ${brands[1].name}`] : []), `${brands[0].name} code`, "Student discounts"], rephrase: false };
+  }
+  if (least) {
+    const brands = entries().map(entry => brandCard(entry.tool)).filter(card => percentIn(card.headline) >= least)
+      .sort((a, b) => Number(b.codes.some(code => code.tested)) - Number(a.codes.some(code => code.tested)) || percentIn(a.headline) - percentIn(b.headline)).slice(0, MAX_BRANDS);
+    if (brands.length) return { reply: `These brands have a saving of ${least}% or more. Tested codes come first. The biggest savings often need a yearly plan or a new account.`, brands, links: [{ label: "All coupon codes", href: "/coupon-codes" }], suggestions: START, rephrase: false };
   }
   if (!alternative && /\b(best|top|biggest|highest|tested|working|all|latest|popular|any)\b.*\b(codes?|coupons?|deals?|discounts?|offers?)\b|^(codes?|coupons?|coupon codes?|deals?|discounts?|promo codes?)$/.test(text) && !subject(message).length) {
     const tested = catalog().offers.filter(offer => offer.code && offer.cartTest && offer.discountPercentage).sort((a, b) => b.discountPercentage - a.discountPercentage || a.toolName.localeCompare(b.toolName));
@@ -214,9 +318,9 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
   }
   const words = subject(message);
   if (!/\b(codes?|coupons?|discounts?|promo|deals?|offers?|price|pricing|cheap(er|est)?)\b/.test(text) && /^(what|who|when|where|why|how|write|make|create|explain|translate|solve|calculate|tell|can you|could you|do you)\b/.test(text) && words.length)
-    return { ...plain("That one is outside what I know. I'm only good at one thing: helping you pay less for software. Give me a brand name or the kind of tool you need, and I'll look up its codes."), rephrase: false };
-  if (words.length && words.length <= 4) return { ...plain(`I couldn't find "${words.join(" ")}" in our checked discounts yet. Please check the spelling, or suggest the brand and we'll look into it. I'd rather say so than give you a code that may not work.`, START, [{ label: "Suggest a brand", href: "/submit" }, { label: "Browse all discounts", href: "/discounts" }]), rephrase: false };
-  return { ...plain("I can help with software discounts and coupon codes. Tell me a brand name, such as Notion or Hostinger, or the kind of tool you need."), rephrase: true };
+    return { ...plain("That one is outside what I know. I'm only good at one thing: helping you pay less for software. Give me a brand name or the kind of tool you need, and I'll look up its codes."), rephrase: false, unclear: words.length > 3 };
+  if (words.length && words.length <= 4) return { ...plain(`I couldn't find "${words.join(" ")}" in our checked discounts yet. Please check the spelling, or suggest the brand and we'll look into it. I'd rather say so than give you a code that may not work.`, START, [{ label: "Suggest a brand", href: "/submit" }, { label: "Browse all discounts", href: "/discounts" }]), rephrase: false, unclear: words.length > 2 };
+  return { ...plain("I can help with software discounts and coupon codes. Tell me a brand name, such as Notion or Hostinger, or the kind of tool you need."), rephrase: true, unclear: true };
 }
 
 /** The only facts the language model may use. */
