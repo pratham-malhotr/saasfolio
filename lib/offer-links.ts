@@ -19,7 +19,7 @@ export function offerActionLabel(deal: Pick<SaaSDeal, "dealType" | "code">): str
   if (deal.dealType === "pricing") return "View pricing";
   if (deal.dealType === "free_plan") return "View free plan";
   if (deal.dealType === "free_trial") return "View free trial";
-  return deal.code ? "Use code at provider" : "View offer";
+  return deal.code ? "Get this deal" : "View offer";
 }
 
 export function offerLabel(deal: Pick<SaaSDeal, "discountPercentage" | "discountKind" | "dealType" | "code">): string {

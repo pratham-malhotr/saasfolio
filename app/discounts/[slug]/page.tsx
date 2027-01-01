@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import "../discounts.css";
 import type { Metadata } from "next";
@@ -10,10 +10,11 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { getAffiliateProgram, isPartnerBrand } from "@/lib/data/affiliate-links";
 import { pageMetadata, absoluteUrl } from "@/lib/seo";
 import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, organizationId, editorId } from "@/lib/structured-data";
-import { offerLabel, cartTestNote } from "@/lib/offer-links";
+import { offerLabel, cartTestNote, offerActionLabel } from "@/lib/offer-links";
+import { TopOfferBox } from "@/components/deals/TopOfferBox";
 import { CartProof } from "@/components/deals/CartProof";
 import { offerAnchorId } from "@/lib/canonical-pages";
-import { EDITOR, EDITOR_PATH } from "@/lib/data/authors";
+import { EDITOR, EDITOR_PATH, OWNERS_BRIEF_URL } from "@/lib/data/authors";
 import { getComparisonHref, getToolHref } from "@/lib/catalog-links";
 import { BrandBuyingGuides } from "@/components/articles/BrandBuyingGuides";
 import { BrandSourcePanel } from "@/components/seo/BrandSourcePanel";
@@ -28,7 +29,7 @@ import { getBrandCollectionLinks } from "@/lib/savings-collections";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import {
   brandDiscountTitle, brandSearchTitle, brandDiscountDescription, brandDiscountAnswer, brandBestDiscountAnswer, discountYear, brandSavingsSummary, getBrandDiscountData,
-  getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage, brandHeadlineSaving, getSavingsComparison,
+  getBrandDiscountFaqs, getIndexableDiscountBrands, hasBrandDiscountPage, brandHeadlineSaving, getSavingsComparison, getTopOffer,
 } from "@/lib/brand-discounts";
 
 export const revalidate = 3600;
@@ -46,10 +47,10 @@ async function resolveBrand(params: Promise<{ slug: string }>) {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { tool } = await resolveBrand(params);
-  const { offers, indexable } = getBrandDiscountData(tool);
+  const { offers, indexable, openToGoogle } = getBrandDiscountData(tool);
   return pageMetadata({
     title: brandSearchTitle(tool), description: brandDiscountDescription(tool, offers),
-    path: `/discounts/${tool.slug}`, image: `/discounts/${tool.slug}/opengraph-image`, noIndex: !indexable,
+    path: `/discounts/${tool.slug}`, image: `/discounts/${tool.slug}/opengraph-image`, noIndex: !indexable, hideFromGoogle: !openToGoogle,
   });
 }
 
@@ -85,7 +86,17 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
   const partnerCode = getAffiliateProgram(tool.slug)?.code;
   const pricingHref = partner ? `/go/${tool.slug}` : pricingUrl;
   const pricingRel = partner ? "sponsored nofollow noopener noreferrer" : "nofollow noopener noreferrer";
-  const latestCheck = offers.flatMap(offer => offer.checkedAt || []).sort().at(-1);
+  const top = getTopOffer(tool, offers);
+  const topHref = top.offer ? `/go/${top.offer.slug}` : pricingHref;
+  const topRel = top.offer || partner ? "sponsored nofollow noopener noreferrer" : pricingRel;
+  const codeCount = couponOffers.length + (partnerCode && !couponOffers.some(offer => offer.code === partnerCode) ? 1 : 0);
+  // One list, so a box can never say "no code" while another part of the page shows one.
+  const available = [
+    codeCount > 0 && { label: "Codes", value: `${codeCount} ${codeCount === 1 ? "code" : "codes"}`, href: couponOffers.length ? "#coupon-codes" : "#discount-summary-heading" },
+    visitorCodes.length > 0 && { label: "Shared by visitors", value: `${visitorCodes.length} ${visitorCodes.length === 1 ? "code" : "codes"}`, href: "#visitor-codes" },
+    savingsOptions.length > 0 && { label: "Savings without a code", value: `${savingsOptions.length} ${savingsOptions.length === 1 ? "option" : "options"}`, href: "#provider-savings" },
+    freeOptions.length > 0 && { label: "Free plans and trials", value: `${freeOptions.length} ${freeOptions.length === 1 ? "option" : "options"}`, href: "#other-offers" },
+  ].filter(item => item !== false);
   // The guide is the brand's only page, so it carries the alternatives the old profile listed.
   const alternativeSlugs = (getPublishedTool(tool.slug)?.alternatives || []).flatMap(alternative => getToolBySlug(alternative.slug)?.slug || []);
   // Alternatives without a guide of their own keep a plain link to their profile.
@@ -169,33 +180,13 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
                 {guide && <> · Reviewed <time dateTime={guide.reviewedAt}>{readableDate(guide.reviewedAt)}</time></>}
                 {sourceVerifiedAt && <> · Official sources re-checked <time dateTime={sourceVerifiedAt}>{readableDate(sourceVerifiedAt)}</time></>}
               </p>
-              {partner ? <>
-                {partnerCode && <div className="discount-partner-code" data-partner-code="">
-                  <p>SaaSFolio partner code for {tool.name}</p>
-                  <CouponCode code={partnerCode} toolSlug={tool.slug} reports={codeReports(feedback, partnerCode)} note={`Partner code supplied through ${tool.name}'s affiliate program. Enter it at ${tool.name} checkout; the provider confirms the discount before you pay.`} />
-                </div>}
-                <div className="discount-guide-actions">
-                  <a href={pricingHref} target="_blank" rel={pricingRel} className="market-button market-button-primary" data-partner-link="">Get {tool.name} via our partner link <ArrowUpRight size={16} aria-hidden="true" /></a>
-                  <a href="#current-offers" className="market-button market-button-secondary">Compare offers <ArrowRight size={16} aria-hidden="true" /></a>
-                </div>
-                <p className="discount-partner-note"><span className="market-badge market-badge-verified">Partner</span> SaaSFolio earns a commission if you subscribe through this link, at no extra cost to you. <Link href="/affiliate-disclosure" className="underline underline-offset-4">How partners are featured</Link></p>
-              </> : <div className="discount-guide-actions">
-                <a href="#current-offers" className="market-button market-button-primary">Compare offers <ArrowRight size={16} aria-hidden="true" /></a>
-                <a href={pricingHref} target="_blank" rel={pricingRel} className="market-button market-button-secondary">Official pricing <ArrowUpRight size={16} aria-hidden="true" /></a>
-              </div>}
+              <p id="discount-answer">{brandDiscountAnswer(tool, offers, visitorCodes.length)}</p>
+              {partner && <p className="discount-partner-note"><span className="market-badge market-badge-verified">Partner</span> SaaSFolio earns a commission if you subscribe through our {tool.name} links, at no extra cost to you. <Link href="/affiliate-disclosure" className="underline underline-offset-4">How partners are featured</Link></p>}
+              {tool.slug === "beehiiv" && <p className="discount-guide-byline">I publish my own newsletter, <a href={OWNERS_BRIEF_URL} target="_blank" rel="noopener" className="underline underline-offset-4">The Owner&apos;s Brief</a>, on beehiiv.</p>}
             </div>
 
-            <section aria-labelledby="discount-summary-heading" className="discount-guide-summary">
-              <h2 id="discount-summary-heading">Savings at a glance</h2>
-              <p id="discount-answer">{brandDiscountAnswer(tool, offers, visitorCodes.length)}</p>
-              <dl>
-                <div><dt>Recorded codes</dt><dd>{couponOffers.length}</dd></div>
-                {visitorCodes.length > 0 && <div><dt>Codes shared by visitors</dt><dd>{visitorCodes.length}</dd></div>}
-                <div><dt>Free plans and trials</dt><dd>{freeOptions.length}</dd></div>
-                {latestCheck && <div><dt>Latest source check</dt><dd><time dateTime={latestCheck}>{latestCheck.slice(0, 10)}</time></dd></div>}
-              </dl>
-              {alternatives.length > 0 && <a href="#alternatives" className="market-button market-button-secondary">Compare alternatives <ArrowRight size={16} aria-hidden="true" /></a>}
-            </section>
+            <TopOfferBox top={top} brand={tool.name} slug={tool.slug} href={topHref} rel={topRel} partner={partner}
+              reports={top.code ? codeReports(feedback, top.code) : undefined} moreCodes={Math.max(0, codeCount - (top.code ? 1 : 0))} />
           </header>
         </div>
       </div>
@@ -210,20 +201,14 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
 
       <section id="current-offers" className="space-y-5 scroll-mt-28">
         <h2 className="font-display text-2xl font-bold text-white">Current {tool.name} discount codes & offers</h2>
-        <dl id="discount-availability" aria-label={`${tool.name} discount availability`} className="grid gap-3 sm:grid-cols-3">
-          <div className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 space-y-2">
-            <dt className="text-xs font-mono uppercase tracking-wide text-zinc-500">Coupon & promo codes</dt>
-            <dd className="space-y-2"><p className="font-semibold text-white">{couponOffers.length ? `${couponOffers.length} sourced ${couponOffers.length === 1 ? "code" : "codes"}` : visitorCodes.length ? `${visitorCodes.length} shared by visitors` : "No current code recorded"}</p><a href={couponOffers.length ? "#coupon-codes" : visitorCodes.length ? "#visitor-codes" : "#offer-sources"} className="inline-block text-sm text-[#C6FF3D] underline">{couponOffers.length || visitorCodes.length ? "Read code terms" : "Where to check for codes"}</a></dd>
-          </div>
-          <div className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 space-y-2">
-            <dt className="text-xs font-mono uppercase tracking-wide text-zinc-500">Provider savings</dt>
-            <dd className="space-y-2"><p className="font-semibold text-white">{savingsOptions.length ? `${savingsOptions.length} reviewed ${savingsOptions.length === 1 ? "option" : "options"}` : "Check official pricing"}</p><a href={savingsOptions.length ? "#provider-savings" : pricingHref} {...(savingsOptions.length ? {} : { target: "_blank", rel: pricingRel })} className="inline-block text-sm text-[#C6FF3D] underline">{savingsOptions.length ? "Compare savings & eligibility" : "View provider plans ↗"}</a></dd>
-          </div>
-          <div className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 space-y-2">
-            <dt className="text-xs font-mono uppercase tracking-wide text-zinc-500">Free plans & trials</dt>
-            <dd className="space-y-2"><p className="font-semibold text-white">{freeOptions.length ? `${freeOptions.length} sourced ${freeOptions.length === 1 ? "option" : "options"}` : "No current listing"}</p><a href={freeOptions.length ? "#other-offers" : "#saving-guide"} className="inline-block text-sm text-[#C6FF3D] underline">{freeOptions.length ? "Review free access terms" : "Read the savings guide"}</a></dd>
-          </div>
-        </dl>
+        <div id="discount-availability" className="space-y-3">
+          {available.length > 0 && <dl aria-label={`${tool.name} discount availability`} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{available.map(item => (
+          <div key={item.label} className="space-y-1 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-4">
+            <dt className="text-xs text-zinc-500">{item.label}</dt>
+            <dd><a href={item.href} className="font-semibold text-white underline decoration-[#C6FF3D] underline-offset-4">{item.value}</a></dd>
+          </div>))}</dl>}
+          <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">A promo code lowers the price at checkout. A yearly plan, a program or a free trial needs no code. Many sellers accept only one offer per order, so compare the final totals for the {tool.name} plan you need.</p>
+        </div>
         {guide && !sourceNotesCurrent && <p className="max-w-3xl rounded-xl border border-amber-300/20 bg-amber-300/5 p-4 text-sm leading-relaxed text-zinc-300">The provider savings review dated <time dateTime={guide.reviewedAt}>{guide.reviewedAt}</time> needs an update, so previous savings amounts are hidden. <a href={pricingHref} target="_blank" rel={pricingRel} className="text-[#C6FF3D] underline">Check current {tool.name} pricing ↗</a>. Any current sourced offers below have their own check dates.</p>}
         <div id="best-discount" className="max-w-3xl space-y-2">
           <h3 className="font-display text-xl font-semibold text-white">{bestYear ? `What is the best ${tool.name} discount in ${bestYear}?` : `How to choose the best ${tool.name} discount`}</h3>
@@ -260,7 +245,7 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
               <p className="text-sm text-zinc-300 leading-relaxed">{offer.terms}</p>
               <OfferEvidenceDetails deal={offer} />
               <div className="flex flex-wrap gap-4 text-sm">
-                <a href={`/go/${offer.slug}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className="text-white underline">{offer.code ? "Use code at provider" : offer.dealType === "free_trial" ? "View provider trial" : offer.dealType === "free_plan" ? "View free plan" : "View provider offer"} ↗</a>
+                <a href={`/go/${offer.slug}`} target="_blank" rel="sponsored nofollow noopener noreferrer" className={`market-button ${offer.code ? "market-button-primary" : "market-button-secondary"}`}>{offerActionLabel(offer)} <ArrowUpRight size={16} aria-hidden="true" /></a>
               </div>
               <OfferReportLink offerSlug={offer.slug} />
             </div>
@@ -286,13 +271,13 @@ export default async function BrandDiscountPage({ params }: { params: Promise<{ 
       {guide && <section id="plan-fit" className="space-y-5 scroll-mt-28">
         <h2 className="font-display text-2xl font-bold text-white">{tool.name} pricing & plans: which option fits?</h2>
         <p className="max-w-3xl text-zinc-300 leading-relaxed">{guide.summary}</p>
-        <div className="overflow-x-auto rounded-2xl border border-white/10" tabIndex={0} role="region" aria-label={`${tool.name} buying considerations`}>
+        {guide.decisionRows.length > 0 && <div className="overflow-x-auto rounded-2xl border border-white/10" tabIndex={0} role="region" aria-label={`${tool.name} buying considerations`}>
           <table className="w-full min-w-[600px] text-left text-sm">
             <caption className="sr-only">Buying considerations for {tool.name}; consult official pricing for current plan inclusions.</caption>
             <thead className="bg-white/[0.04] text-white"><tr><th scope="col" className="p-4">Option to evaluate</th><th scope="col" className="p-4">Who should compare it</th><th scope="col" className="p-4">Before you pay</th></tr></thead>
             <tbody className="text-zinc-400">{guide.decisionRows.map(row => <tr key={row.option} className="border-t border-white/10"><th scope="row" className="p-4 font-semibold text-zinc-200">{row.option}</th><td className="p-4">{row.bestFor}</td><td className="p-4">{row.check}</td></tr>)}</tbody>
           </table>
-        </div>
+        </div>}
       </section>}
 
       <section id="saving-guide" className="space-y-6 scroll-mt-28">

@@ -82,7 +82,9 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
   if (!safePublicUrl(url)) throw new Error("Only public HTTPS source URLs are allowed");
   const hosts = allowedHosts || [new URL(url).hostname];
   let current = url;
-  const headers = { "User-Agent": "SaaSFolioBot/1.0 (+https://saasfolio.tech/about)", Accept: "text/html,application/xhtml+xml,text/plain,text/markdown" };
+  // Ask for the page people see. Some sites answer any mention of Markdown with a short
+  // summary that has no buy links, which made valid codes look withdrawn.
+  const headers = { "User-Agent": "SaaSFolioBot/1.0 (+https://saasfolio.tech/about)", Accept: "text/html,application/xhtml+xml,text/plain;q=0.5" };
   if (etag) headers["If-None-Match"] = etag;
   if (lastModified) headers["If-Modified-Since"] = lastModified;
   for (let hop = 0; hop < 5; hop++) {
@@ -108,7 +110,7 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
       const { done, value } = await reader.read();
       if (done) break;
       bytes += value.byteLength;
-      if (bytes > 3_000_000) { await reader.cancel(); throw new Error("Source exceeds 3 MB limit"); }
+      if (bytes > 6_000_000) { await reader.cancel(); throw new Error("Source exceeds 6 MB limit"); }
       html += decoder.decode(value, { stream: true });
     }
     html += decoder.decode();
@@ -118,6 +120,9 @@ export async function fetchPublicPage(url, { fetchImpl = fetch, etag, lastModifi
   }
   throw new Error("Too many redirects");
 }
+
+/** False for the plain-text or Markdown summary some sites send to automated readers. */
+export const hasLinks = html => /<a\s[^>]*href/i.test(html);
 
 /**
  * True when one of the page's own links carries exactly this parameter, such as

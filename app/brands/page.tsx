@@ -51,6 +51,10 @@ export default async function BrandsPage({ searchParams }: { searchParams: Promi
         </li>)}</ul>
       </section>}
       <BrandDirectory key={`${query}:${category}`} brands={initialDirectory(brands, { query, category, letter: "all", kind: "all" })} total={brands.length} listingCount={brands.filter(brand => brand.listed).length} initialQuery={query} initialCategory={category} />
+      <details className="mt-8 rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-4">
+        <summary className="cursor-pointer font-semibold text-white">Every brand with a SaaSFolio page, A–Z</summary>
+        <ul className="columns-2 gap-6 pt-4 text-sm md:columns-4">{catalog.filter(brand => !brand.listed).map(brand => <li key={brand.slug}><a href={brand.hasGuide ? `/discounts/${brand.slug}` : `/tools/${brand.slug}`}>{brand.name}</a></li>)}</ul>
+      </details>
       <nav aria-label="More directory options" className="mt-8 flex flex-wrap gap-3">
         <Link href="/tools" className="market-button market-button-secondary">Browse product profiles <ArrowUpRight size={16} aria-hidden="true" /></Link>
         <Link href="/submit" className="market-button market-button-secondary">Add your brand <ArrowUpRight size={16} aria-hidden="true" /></Link>

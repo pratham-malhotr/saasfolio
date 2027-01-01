@@ -66,3 +66,31 @@
 .discount-partner-card strong { font-size: .88rem; font-weight: 650; }
 .discount-partner-card small { color: var(--market-lime); font-size: .76rem; font-weight: 600; }
 .discount-partner-card > svg { flex: none; color: var(--market-faint); }
+
+/* The one offer at the top of a brand page */
+.top-offer { border-color: var(--market-lime-line); background: radial-gradient(120% 120% at 0% 0%, #c6ff3d14, transparent 60%), var(--market-surface); }
+.top-offer-label { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.discount-guide-summary .top-offer-label { color: var(--market-lime); font-size: .78rem; font-weight: 650; }
+.top-offer-label span { display: inline-flex; align-items: center; gap: .3rem; }
+.top-offer h2 { overflow-wrap: anywhere; font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+.discount-guide-summary .top-offer-price { color: var(--market-muted); font-size: 1.05rem; }
+.top-offer-price strong { color: var(--market-ink); font-size: 1.5rem; }
+.discount-guide-summary .top-offer-checked { color: var(--market-faint); font-size: .78rem; }
+.top-offer-checked a { text-decoration: underline; }
+.discount-guide-summary > a.market-button { width: 100%; justify-content: center; }
+.top-offer code { padding: .7rem 1rem; font-size: 1.25rem; }
+.code-alert { display: grid; gap: .5rem; padding-top: .9rem; border-top: 1px solid var(--market-line); }
+.code-alert label { display: flex; align-items: center; gap: .4rem; color: var(--market-ink); font-size: .88rem; font-weight: 600; }
+.code-alert > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.code-alert input[type="email"] { min-width: 0; min-height: 44px; flex: 1 1 11rem; padding: 0 .8rem; border: 1px solid var(--market-line-strong); border-radius: .6rem; background: var(--market-bg-deep); color: var(--market-ink); font-size: 16px; }
+.code-alert small { color: var(--market-faint); font-size: .76rem; }
+.code-alert [role="alert"] { color: #fda4af; }
+.discount-more { display: inline-block; margin-top: .8rem; color: var(--market-lime); font-size: .88rem; text-decoration: underline; text-underline-offset: 4px; }
+/* Phones: title, then the offer, then the introduction. */
+@media (width < 49rem) {
+  .discount-guide-title { display: contents; }
+  .discount-guide-title > :first-child { order: -3; }
+  .discount-guide-title > h1 { order: -2; }
+  .discount-guide-header > .top-offer { order: -1; }
+}
+.discount-guide-title > #discount-answer { margin-top: .9rem; color: var(--market-ink-soft); font-size: .92rem; line-height: 1.6; }

@@ -28,6 +28,8 @@ interface PageMetadataOptions {
   description: string;
   path: string;
   noIndex?: boolean;
+  /** Keep the page out of Google only. Bing and AI search may still index it. */
+  hideFromGoogle?: boolean;
   article?: {
     publishedTime: string;
     modifiedTime?: string;
@@ -40,7 +42,7 @@ interface PageMetadataOptions {
 
 export const MAX_TITLE_LENGTH = 65;
 
-export function pageMetadata({ title, description, path, noIndex = false, article, image = "/opengraph-image" }: PageMetadataOptions): Metadata {
+export function pageMetadata({ title, description, path, noIndex = false, hideFromGoogle = false, article, image = "/opengraph-image" }: PageMetadataOptions): Metadata {
   const url = absoluteUrl(path);
   // Search results cut titles off around 60 characters. Add the brand suffix only
   // when it still fits; the site name is already shown from the WebSite schema.
@@ -65,7 +67,7 @@ export function pageMetadata({ title, description, path, noIndex = false, articl
     robots: noIndex ? { index: false, follow: true } : {
       index: true,
       follow: true,
-      googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+      googleBot: hideFromGoogle ? { index: false, follow: true } : { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     },
   };
 }

@@ -91,7 +91,7 @@ test("offer labels preserve maximum savings and distinguish pricing, trials and 
   assert.equal(offerLabel({ discountPercentage: 40, discountKind: "up-to", dealType: "coupon", code: "SAVE" }), "UP TO 40% OFF");
   assert.equal(offerLabel({ discountPercentage: 0, dealType: "pricing" }), "VIEW PRICING");
   assert.equal(offerActionLabel({ dealType: "free_trial" }), "View free trial");
-  assert.equal(offerActionLabel({ dealType: "coupon", code: "SAVE" }), "Use code at provider");
+  assert.equal(offerActionLabel({ dealType: "coupon", code: "SAVE" }), "Get this deal");
   assert.equal(getOfferHref({ slug: "example-code" }), "/go/example-code");
 });
 test("ambiguous evidence, unavailable providers and 404 sources cannot publish offers", () => {
@@ -118,6 +118,7 @@ test("server redirects retain campaign queries, expire safely and reject unavail
   const affiliates = loadTs("lib/data/affiliate-links.ts");
   affiliates.AFFILIATE_PROGRAMS.example = { url: "https://example.com/?ref=saasfolio", mode: "params" };
   const { GET } = loadTs("app/go/[id]/route.ts", {
+    "@/lib/server/visit-counts": { countVisit: () => undefined },
     "@/lib/data/deals-data": { getDealBySlug: id => [coupon.slug, coupon.id, "old-code"].includes(id) ? coupon : undefined, getHistoricOfferToolSlug: id => ["expired-code", "old-code"].includes(id) ? "example" : undefined },
     "@/lib/data/tools-data": { getToolBySlug: slug => slug === "example" ? available : slug === "gone" ? unavailable : undefined },
     "@/lib/server/hosting-affiliates": { getHostingAffiliateUrl: () => undefined },
@@ -188,6 +189,7 @@ test("reviewed brand savings age out of summaries and FAQs without losing the gu
     "@/lib/data/tools-data": { getAllTools: () => [tool] },
     "@/lib/data/deals-data": { getAllDeals: () => [] },
     "@/lib/data/offer-snapshot.json": { offers: [] },
+    "@/lib/data/reviewed-offers.json": [], "@/lib/data/search-proven-brands.json": { slugs: "" }, "@/lib/withdrawn-codes.mjs": { withoutWithdrawnCodes: guide => guide },
     "@/lib/data/brand-discount-guides": { BRAND_DISCOUNT_GUIDES: guides },
     "@/lib/brand-purchase-guidance": loadTs("lib/brand-purchase-guidance.ts"),
     "@/lib/data/brand-purchase-checks": loadTs("lib/data/brand-purchase-checks.ts", { "@/lib/data/expansion-discount-guides": expansion, "@/lib/data/discount-brand-expansion": { NEW_DISCOUNT_PURCHASE_CHECKS: {} } }),

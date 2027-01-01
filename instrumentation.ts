@@ -8,6 +8,8 @@ export async function register() {
     startCodeReviewScheduler();
     const { startMailScheduler } = await import("@/lib/server/mail-scheduler");
     startMailScheduler();
+    const { startCodeAlertScheduler } = await import("@/lib/server/code-alerts");
+    startCodeAlertScheduler();
   }
 }
 

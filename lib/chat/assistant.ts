@@ -18,7 +18,7 @@ const EVERYDAY = new Set("make render buffer kit cap close linear ghost box zoom
 
 const TOPICS: { test: RegExp; words: string[]; label: string; own?: RegExp }[] = [
   { test: /\b(web ?)?hosting|\bvps\b|\bserver/, words: ["hosting", "vps", "server"], label: "hosting", own: /^(?!.*(?:plugin|ssl|dashboard|control panel)).*(?:\bhosting\b|\bhosts? websites|\bvps\b)/i },
-  { test: /\bemail|newsletter/, words: ["email", "newsletter"], label: "email marketing" },
+  { test: /\bemail|newsletter/, words: ["email", "newsletter"], label: "email marketing", own: /^(?!.*(?:\bforms?\b|pop-?ups?|signature|smtp|deliverability|verif|email finder|transactional|inbox|mailbox|linkedin)).*(?:email marketing|newsletter|email campaigns?|email automation|autoresponder|marketing emails?)/i },
   { test: /\bform(s)?\b|survey/, words: ["form", "forms", "survey"], label: "forms and surveys" },
   { test: /\bseo\b|keyword|backlink/, words: ["seo", "keyword", "search engine"], label: "SEO" },
   { test: /\bcrm\b|\bsales\b|cold outreach/, words: ["crm", "sales", "outreach"], label: "CRM and sales" },
@@ -199,8 +199,10 @@ export function lookUp(message: string, previousBrands: string[] = []): Lookup {
   const topic = TOPICS.find(item => item.test.test(text));
   if (topic) {
     const brands = entries().map(entry => ({ tool: entry.tool, score: topic.words.reduce((sum, word) => sum + (entry.text.includes(` ${word} `) ? 1 : 0), 0) }))
-      .filter(item => item.score && (!topic.own || topic.own.test(`${item.tool.name} ${item.tool.description}`))).map(item => ({ ...item, card: brandCard(item.tool) }))
-      .sort((a, b) => Number(b.card.codes.some(code => code.tested)) - Number(a.card.codes.some(code => code.tested)) || b.card.codes.length - a.card.codes.length || b.score - a.score || Number(Boolean(b.card.headline)) - Number(Boolean(a.card.headline)))
+      .filter(item => item.score && (!topic.own || topic.own.test(`${item.tool.name} ${item.tool.description}`)))
+      // What the product is for comes before whether it has a code.
+      .map(item => ({ ...item, card: brandCard(item.tool), main: topic.words.reduce((sum, word, index) => sum + (` ${flat(`${item.tool.name} ${item.tool.tagline} ${item.tool.description.split(/[.;]/)[0]}`)} `.includes(` ${word} `) ? index ? 1 : 3 : 0), 0) }))
+      .sort((a, b) => b.main - a.main || Number(b.card.codes.some(code => code.tested)) - Number(a.card.codes.some(code => code.tested)) || b.card.codes.length - a.card.codes.length || b.score - a.score || Number(Boolean(b.card.headline)) - Number(Boolean(a.card.headline)))
       .slice(0, MAX_BRANDS).map(item => item.card);
     if (brands.length) return { reply: `Here are some ${topic.label} brands with savings we have checked. Brands with a tested code come first.`, brands, links: [{ label: "Browse all discounts", href: "/discounts" }], suggestions: [`${brands[0].name} codes`, "Student discounts", "Startup credits"], rephrase: false };
   }

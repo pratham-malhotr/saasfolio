@@ -75,10 +75,13 @@ export function BrandDirectory({ brands: initialBrands, total, listingCount, ini
   }, [initialBrands, listings]);
   const visible = useMemo(() => brands.filter(brand => matchesBrand(brand, { query, category, letter, kind })), [brands, query, category, letter, kind]);
   const { shown, hiddenListings } = useMemo(() => {
-    let listed = 0;
-    const shown = visible.filter(brand => !brand.listed || brand.sponsored || listed++ < listingLimit);
+    // One limit for every kind of brand keeps the page light; filters and "Show more" reach the rest.
+    // A chosen filter shows all of its SaaSFolio profiles at once.
+    const filtered = query.trim() !== "" || category !== "all" || letter !== "all" || kind !== "all";
+    let cards = 0;
+    const shown = visible.filter(brand => brand.sponsored || filtered && !brand.listed || cards++ < listingLimit);
     return { shown, hiddenListings: visible.length - shown.length };
-  }, [visible, listingLimit]);
+  }, [visible, listingLimit, query, category, letter, kind]);
   const sponsored = shown.filter(brand => brand.sponsored);
 
   return (

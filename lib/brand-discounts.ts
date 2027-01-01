@@ -13,6 +13,9 @@ import guideSourceChecks from "@/lib/data/guide-source-checks.json";
 import { getAffiliateProgram } from "@/lib/data/affiliate-links";
 import { codeTestingSummary, currentCartTest } from "@/lib/offer-links";
 import { GUIDE_FRESHNESS_DAYS, guideEvidenceDate } from "@/lib/guide-claims.mjs";
+import reviewedOffers from "@/lib/data/reviewed-offers.json";
+import provenBrands from "@/lib/data/search-proven-brands.json";
+import { withoutWithdrawnCodes } from "@/lib/withdrawn-codes.mjs";
 
 type GuideSourceCheck = { status: string; verifiedAt?: string; method?: string };
 const sourceChecks = guideSourceChecks as Record<string, GuideSourceCheck>;
@@ -40,13 +43,43 @@ export function hasBrandDiscountPage(slug: string): boolean {
   return Boolean(BRAND_DISCOUNT_GUIDES[slug]) || establishedBrands.has(slug);
 }
 
+const reviewedCodes = new Map<string, string[]>();
+for (const offer of reviewedOffers as { toolSlug: string; code?: string }[]) {
+  if (offer.code) reviewedCodes.set(offer.toolSlug, [...(reviewedCodes.get(offer.toolSlug) || []), offer.code]);
+}
+
+/** Codes a guide may still name although the daily check no longer finds them on the seller's page. */
+function withdrawnCodes(slug: string, catalogDeals?: SaaSDeal[]): string[] {
+  const recorded = reviewedCodes.get(slug);
+  if (!recorded) return [];
+  const live = new Set((catalogDeals || getAllDeals()).filter(deal => deal.toolSlug === slug && deal.code).map(deal => deal.code));
+  return recorded.filter(code => !live.has(code));
+}
+
+/** The brand's guide without any statement about a code that is not listed right now. */
+export function currentGuide(slug: string, catalogDeals?: SaaSDeal[]) {
+  const guide = BRAND_DISCOUNT_GUIDES[slug];
+  const withdrawn = guide ? withdrawnCodes(slug, catalogDeals) : [];
+  if (!guide || !withdrawn.length) return guide;
+  const current = withoutWithdrawnCodes(guide, withdrawn);
+  // "Discount Codes, Tested" must not stay in the title once the last code is gone.
+  const anyLive = withdrawn.length < reviewedCodes.get(slug)!.length || Boolean(getAffiliateProgram(slug)?.code);
+  return anyLive ? current : { ...current, searchTitle: undefined };
+}
+
+const provenSlugs = new Set(provenBrands.slugs.split(" "));
+
 export function getBrandDiscountData(tool: DetailedTool, catalogDeals = getAllDeals()) {
   const offers = catalogDeals.filter(deal => deal.toolSlug === tool.slug && deal.dealType !== "pricing");
   const coupons = offers.filter(offer => offer.code);
   const savings = offers.filter(offer => offer.discountPercentage > 0);
-  const guide = BRAND_DISCOUNT_GUIDES[tool.slug];
+  const guide = currentGuide(tool.slug, catalogDeals);
   // A fetched code does not create a new editorial landing page by itself.
-  const indexable = Boolean(guide && editorialGuideIssues(guide).length === 0);
+  const indexable = Boolean(guide && editorialGuideIssues(BRAND_DISCOUNT_GUIDES[tool.slug]).length === 0);
+  // Google indexes only the pages that hold something other sites do not: a cart-tested code,
+  // our own partner offer, or a page people already found in Google. Other search engines
+  // may index every guide. A page opens by itself once its brand has a current cart test.
+  const openToGoogle = indexable && (provenSlugs.has(tool.slug) || Boolean(getAffiliateProgram(tool.slug)) || coupons.some(offer => currentCartTest(offer)));
   const evidenceAt = guide ? guideEvidenceAt(tool.slug) : undefined;
   const dates = [evidenceAt, ...offers.map(offer => offer.updatedAt || offer.checkedAt)].filter((date): date is string =>
     Boolean(date && Number.isFinite(Date.parse(date)) && Date.parse(date) <= Date.now()));
@@ -54,9 +87,16 @@ export function getBrandDiscountData(tool: DetailedTool, catalogDeals = getAllDe
   const reviewAge = evidenceAt ? Date.now() - Date.parse(evidenceAt) : NaN;
   const sourceNotesCurrent = reviewAge >= 0 && reviewAge <= GUIDE_FRESHNESS_DAYS * 86400000;
   const savingsOptions = sourceNotesCurrent ? guide?.savingsOptions || [] : [];
-  const purchaseChecks = sourceNotesCurrent && BRAND_PURCHASE_CHECKS[tool.slug]
-    ? BRAND_PURCHASE_CHECKS[tool.slug] : guide ? evergreenPurchaseChecks(tool, guide) : undefined;
-  return { offers, coupons, savings, savingsOptions, purchaseChecks, guide, indexable, modifiedAt, sourceNotesCurrent, evidenceAt, sourceVerifiedAt: guideSourceVerifiedAt(tool.slug) };
+  const ownChecks = sourceNotesCurrent ? BRAND_PURCHASE_CHECKS[tool.slug] : undefined;
+  const evergreen = guide ? evergreenPurchaseChecks(tool, guide) : undefined;
+  const gone = ownChecks ? withdrawnCodes(tool.slug, catalogDeals) : [];
+  // Checks that name a withdrawn code are replaced by general ones.
+  const without = <T,>(own: T[], general: T[] = []) => {
+    const kept = own.filter(item => !gone.some(code => JSON.stringify(item).includes(code)));
+    return kept.length === own.length ? own : [...kept, ...general].slice(0, Math.max(own.length, 3));
+  };
+  const purchaseChecks = ownChecks ? { ...ownChecks, eligibility: without(ownChecks.eligibility, evergreen?.eligibility), troubleshooting: without(ownChecks.troubleshooting, evergreen?.troubleshooting) } : evergreen;
+  return { openToGoogle, offers, coupons, savings, savingsOptions, purchaseChecks, guide, indexable, modifiedAt, sourceNotesCurrent, evidenceAt, sourceVerifiedAt: guideSourceVerifiedAt(tool.slug) };
 }
 
 export function getIndexableDiscountBrands() {
@@ -117,7 +157,7 @@ export function brandSavingsSummary(tool: DetailedTool, catalogDeals = getAllDea
 }
 
 export function brandDiscountTitle(tool: DetailedTool): string {
-  return BRAND_DISCOUNT_GUIDES[tool.slug]?.searchTitle || `${tool.name} Discounts & Coupon Codes`;
+  return currentGuide(tool.slug)?.searchTitle || `${tool.name} Discounts & Coupon Codes`;
 }
 
 const SAVING_AUDIENCE: Record<string, string> = {
@@ -272,12 +312,53 @@ export function brandSearchTitle(tool: DetailedTool, catalogDeals = getAllDeals(
   return candidates.find(title => title.length <= 62) || candidates.at(-1)!;
 }
 
-/** The year a reader is buying for, taken from the last real check. Evidence confirmed in the
- *  final two weeks of December answers next year's question; older evidence claims no year. */
+/** The year of the last real check, so headings and the month in the title always agree. Older evidence claims no year. */
 export function discountYear(modifiedAt?: string, now = Date.now()): number | undefined {
   const checked = modifiedAt ? Date.parse(modifiedAt) : NaN;
   if (!Number.isFinite(checked) || checked > now + 86400000 || now - checked > 30 * 86400000) return undefined;
-  return new Date(checked + 14 * 86400000).getUTCFullYear();
+  return new Date(checked).getUTCFullYear();
+}
+
+export type TopOffer = {
+  kind: "partner" | "code" | "saving" | "free" | "none";
+  headline: string; detail: string; code?: string; offer?: SaaSDeal;
+  before?: string; after?: string; checkedAt?: string;
+};
+
+/** The one offer shown at the top of a brand page. Cart-tested codes come first. */
+export function getTopOffer(tool: DetailedTool, catalogDeals = getAllDeals()): TopOffer {
+  const { offers, coupons, savingsOptions, evidenceAt } = getBrandDiscountData(tool, catalogDeals);
+  // What our own cart showed beats the advertised percentage.
+  const cartSaving = (offer: SaaSDeal) => {
+    const test = currentCartTest(offer), amount = (text = "") => Number(text.replace(/[^\d.]/g, ""));
+    const before = amount(test?.before), after = amount(test?.after);
+    return before > 0 && after < before ? Math.round((1 - after / before) * 100) : 0;
+  };
+  const value = (offer: SaaSDeal) => cartSaving(offer) ? `${cartSaving(offer)}% off ${currentCartTest(offer)!.plan}`
+    : offer.discountPercentage > 0 ? `${offer.discountKind === "up-to" ? "Up to " : ""}${offer.discountPercentage}% off` : offer.title;
+  // The code our guide leads with is the one most buyers need.
+  const lead = BRAND_DISCOUNT_GUIDES[tool.slug]?.searchTitle || "";
+  const score = (offer: SaaSDeal) => (currentCartTest(offer) ? 1000 : 0) + (offer.code && lead.split(/[^\w-]+/).includes(offer.code) ? 500 : 0) + (cartSaving(offer) || offer.discountPercentage) + (offer.sourceKind === "vendor" ? 0.5 : 0);
+  const best = [...coupons].sort((a, b) => score(b) - score(a))[0];
+  const program = getAffiliateProgram(tool.slug);
+  if (program?.code && !(best && currentCartTest(best))) return {
+    kind: "partner", headline: program.codeSaving || "Partner code", code: program.code,
+    detail: `From ${tool.name}'s partner program. We have not tested it at checkout, so check the total before you pay.`,
+  };
+  if (best) {
+    const test = currentCartTest(best);
+    return {
+      kind: "code", headline: value(best), code: best.code, offer: best, before: test?.before, after: test?.after, checkedAt: test?.date || best.checkedAt,
+      detail: test ? `${cartSaving(best) ? "" : `${test.plan}. `}${test.note ? `${test.note} ` : ""}Tested in a guest cart; we did not pay.`
+        : `${best.sourceKind === "vendor" ? `Published by ${tool.name}` : "Reported by another website"}. Not tested at checkout yet.`,
+    };
+  }
+  const sale = offers.filter(offer => offer.discountPercentage > 0).sort((a, b) => b.discountPercentage - a.discountPercentage)[0];
+  if (sale) return { kind: "saving", headline: sale.title, detail: "No code needed.", offer: sale, checkedAt: sale.checkedAt };
+  if (savingsOptions[0]) return { kind: "saving", headline: savingsOptions[0].saving, detail: `${savingsOptions[0].type}. No code needed.`, checkedAt: evidenceAt };
+  const free = offers.find(offer => offer.dealType === "free_plan") || offers.find(offer => offer.dealType === "free_trial");
+  if (free) return { kind: "free", headline: free.title, detail: free.terms, offer: free, checkedAt: free.checkedAt };
+  return { kind: "none", headline: `No ${tool.name} discount right now`, detail: "Check the official price, or ask us to email you when a code appears." };
 }
 
 /** "SAVE50 (50% off, cart-tested), INTROPRO (up to 40% off)": codes by name, so an answer can be read or quoted alone. */

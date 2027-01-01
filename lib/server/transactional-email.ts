@@ -87,9 +87,9 @@ export function brandReceivedEmail(input: { to: string; brand: string; receipt: 
   return { to: input.to, subject, text, html, idempotencyKey: `brand-received:${input.receipt}` };
 }
 
-export function brandApprovedEmail(input: { to: string; brand: string; receipt: string }) {
+export function brandApprovedEmail(input: { to: string; brand: string; receipt: string; path?: string }) {
   const brand = unlinked(input.brand);
-  const listingUrl = absoluteUrl(`/brands?q=${encodeURIComponent(input.brand)}`);
+  const listingUrl = absoluteUrl(input.path || `/brands?q=${encodeURIComponent(input.brand)}`);
   const subject = `${brand} is now listed on SaaSFolio`;
   const text = [
     `Good news: ${brand} was verified and successfully added to the SaaSFolio brand directory.`,
@@ -116,6 +116,28 @@ export function brandDeclinedEmail(input: { to: string; brand: string; receipt: 
       `Reason: ${escapeHtml(input.reason)}`, next, `Submission reference: <code>${escapeHtml(input.receipt)}</code>`,
     ], { label: "Submit again", href: submitUrl }),
     idempotencyKey: `brand-declined:${input.receipt}`,
+  };
+}
+
+const ALERT_PURPOSE = "ask for a code alert";
+const alertLink = (id: string, token: string, action: string) => absoluteUrl(`/code-alert?id=${id}&token=${token}&action=${action}`);
+
+export function codeAlertConfirmEmail(input: { to: string; brand: string; id: string; token: string }) {
+  const confirm = alertLink(input.id, input.token, "confirm"), stop = alertLink(input.id, input.token, "stop");
+  const lines = [`You asked SaaSFolio to tell you when ${input.brand} has a discount code.`, "Press the button to switch the alert on. We send one email when a code appears, then delete your address."];
+  return {
+    to: input.to, subject: `Confirm your ${input.brand} code alert`, text: [...lines, `Switch it on: ${confirm}`, `Not you, or changed your mind? Delete it here: ${stop}`].join("\n\n"),
+    html: layout(`Tell you about ${input.brand} codes?`, [...lines.map(escapeHtml), `Not you? Ignore this email and we delete your address after 7 days, or <a href="${escapeHtml(stop)}">delete it now</a>.`], { label: "Switch on my alert", href: confirm }, ALERT_PURPOSE),
+    idempotencyKey: `code-alert-confirm:${input.id}`,
+  };
+}
+
+export function codeAlertEmail(input: { to: string; brand: string; slug: string; code: string; id: string }) {
+  const href = absoluteUrl(`/discounts/${input.slug}`);
+  const lines = [`${input.brand} now has a code on SaaSFolio: ${input.code}`, "The page shows where the code comes from, when we checked it and whether we tested it in a cart. Check the final price before you pay.", "This was the one email you asked for. We have now deleted your address from this alert."];
+  return {
+    to: input.to, subject: `${input.brand} has a discount code`, text: [...lines, href].join("\n\n"),
+    html: layout(`${input.brand} has a code`, lines.map(escapeHtml), { label: `See the ${input.brand} code`, href }, ALERT_PURPOSE), idempotencyKey: `code-alert:${input.id}`,
   };
 }
 
