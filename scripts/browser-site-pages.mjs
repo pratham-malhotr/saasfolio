@@ -202,7 +202,7 @@ try {
     await evaluate("document.querySelector('#contact-form').requestSubmit()");
     assert.equal(mockedWrites.length, beforeValidation, "Blank contact form cannot submit");
     await enter("#form-name", "UI Audit"); await enter("#form-email", "ui-audit@example.test");
-    await enter("#form-message", "This is an intercepted browser fixture for the contact form.");
+    await enter("#form-subject", "Browser fixture"); await enter("#form-message", "This is an intercepted browser fixture for the contact form.");
     inquiryMode = "error";
     await evaluate("document.querySelector('#contact-form').requestSubmit()");
     await until(() => evaluate("document.querySelector('#contact-form [role=alert]')?.textContent.includes('temporary failure')"), "Contact error is visible");
@@ -210,12 +210,12 @@ try {
     inquiryMode = "success";
     await evaluate("document.querySelector('#contact-form').requestSubmit()");
     await until(() => evaluate("document.querySelector('main').textContent.includes('UI-AUDIT-ONLY')"), "Contact retry has a reference number");
-    const faq = 'button[aria-controls="contact-faq-0"]';
+    const faq = "main details > summary";
     await evaluate(`document.querySelector(${JSON.stringify(faq)}).focus()`);
     await press("Enter", "Enter", 13);
-    await until(() => evaluate(`document.querySelector(${JSON.stringify(faq)}).getAttribute('aria-expanded')==='true'`), "FAQ opens with keyboard");
+    await until(() => evaluate(`document.querySelector(${JSON.stringify(faq)}).parentElement.open===true`), "FAQ opens with keyboard");
     await press(" ", "Space", 32);
-    await until(() => evaluate(`document.querySelector(${JSON.stringify(faq)}).getAttribute('aria-expanded')==='false'`), "FAQ closes with keyboard");
+    await until(() => evaluate(`document.querySelector(${JSON.stringify(faq)}).parentElement.open===false`), "FAQ closes with keyboard");
 
     const beforeDisclosure = mockedWrites.length;
     await navigate("/advertise", "/affiliate-disclosure");

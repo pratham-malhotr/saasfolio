@@ -22,12 +22,14 @@ const examples = {
   "/articles/[slug]": sample(DETAILED_ARTICLES.map(item => item.slug)), "/compare/[slug]": sample(COMPARISON_SLUGS), "/discounts/[slug]": sample(getIndexableDiscountBrands().map(item => item.slug)),
   "/deals/[slug]": sample(getPublishedOffers().map(item => item.slug)), "/deals/category/[slug]": CATEGORIES.map(item => item.slug), "/tools/[slug]": sample(TOOLS_DATA.map(item => item.slug)),
   "/go/[id]": Object.keys(AFFILIATE_PROGRAMS), "/community/[slug]": ["not-a-discussion"], "/u/[username]": ["not-a-member"], "/api/auth/[action]": ["session"],
+  // Brands with a guide are sent to it; only brands approved in the database have their own short page.
+  "/brands/[slug]": ["beehiiv"],
 };
 // Answers other than success that are right for a visitor who is not signed in.
 const expected = { // With accounts switched off these send visitors on; otherwise the browser fills them in.
   "/community/[slug]": [200, 307, 404], "/u/[username]": [200, 307, 404],
   // Answers "accepted: false" rather than an error, so a page is never disturbed by it.
-  "/api/telemetry": [202], "/api/ready": [200, 503], "/api/health": [200] };
+  "/api/telemetry": [202], "/api/count": [204], "/api/ready": [200, 503], "/api/health": [200] };
 // These draw their form, heading included, in the browser.
 const DRAWN_IN_BROWSER = ["/login", "/signup", "/reset-password"];
 const CLOSED = [401, 403, 404, 503];

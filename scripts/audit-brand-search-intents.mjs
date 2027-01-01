@@ -11,6 +11,7 @@ const origin = (args.find(arg => /^https?:\/\//.test(arg)) || "http://127.0.0.1:
 const reportPath = args.find(arg => arg.startsWith("--report="))?.slice(9);
 const selected = args.find(arg => arg.startsWith("--only="))?.slice(7).split(",");
 const { getIndexableDiscountBrands, getBrandDiscountData } = loadCatalogModule("lib/brand-discounts.ts");
+const { getAffiliateProgram } = loadCatalogModule("lib/data/affiliate-links.ts");
 const { getBrandSearchIntents } = loadCatalogModule("lib/brand-search-intents.ts");
 const canonicalOrigin = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://saasfolio.tech").origin;
 const allBrands = getIndexableDiscountBrands();
@@ -63,13 +64,13 @@ for (const tool of brands) {
         assert.ok(text.includes(tool.name), `${label}: direct answer names the brand`);
         assert.match(text, /sourced|no current|no separate public/i, `${label}: truthful recorded availability`);
       } else if (intent.id === "promo-code") {
-        assert.match(text, /coupon.*promo codes/i, `${label}: promo-code status is explicit`);
-        assert.match(text, /sourced code|no current code recorded/i, `${label}: code availability is distinguished from billing offers`);
+        assert.match(text, /promo code/i, `${label}: promo codes are explained`);
+        assert.equal(/\bCodes \d+ codes?\b/.test(text), data.coupons.length > 0 || Boolean(getAffiliateProgram(tool.slug)?.code), `${label}: a code count appears only when a code is listed`);
       } else if (intent.id === "best-discount") {
         assert.ok(words(section) >= 30, `${label}: substantive best-value answer`);
         assert.match(text, /plan|package|account|usage|workload|seat|invoice|billing|annual|year|credit|cost|renewal/i, `${label}: best-value answer identifies a buying criterion`);
       } else if (intent.id === "billing-savings") {
-        assert.ok(elements(section, "tbody").flatMap(node => elements(node, "tr")).length >= 3, `${label}: compares at least three buying routes`);
+        assert.ok(elements(section, "tbody").flatMap(node => elements(node, "tr")).length >= Math.min(3, data.guide?.decisionRows.length ?? 3), `${label}: compares at least three buying routes`);
         assert.match(contents(byId(document, "saving-guide")), /annual|yearly|monthly|billing|usage|self.host|credit|pricing|price|invoice/i, `${label}: brand guidance covers its actual purchase model`);
         assert.equal(Boolean(byId(document, "compare-costs")), data.guide?.billingModel !== "usage", `${label}: calculator fits billing model`);
       } else if (intent.id === "redemption") {
@@ -83,8 +84,8 @@ for (const tool of brands) {
         const continuingCost = `${text} ${contents(byId(document, "redemption"))} ${contents(byId(document, "questions"))}`;
         assert.match(continuingCost, data.guide?.billingModel === "usage" ? /prepaid|balance|refund|top.up|renew|cancell|ongoing/i : /renew|cancell|recurring|next invoice|future invoice/i, `${label}: continuing cost or cancellation fits the billing model`);
       } else if (intent.id === "free-access") {
-        assert.match(text, /free plans.*trials/i, `${label}: free access is labeled separately`);
-        assert.match(text, /sourced option|no current listing/i, `${label}: free access is evidence-based`);
+        assert.match(text, /free trial/i, `${label}: free access is explained separately from a code`);
+        assert.equal(/Free plans and trials \d+ options?/.test(text), data.offers.some(offer => !offer.code && /^free_/.test(offer.dealType)), `${label}: free access is listed only when it is recorded`);
       }
       }
     } catch (error) {

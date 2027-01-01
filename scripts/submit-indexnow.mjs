@@ -26,6 +26,13 @@ const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(match => ({
   loc: match[1].match(/<loc>([^<]+)<\/loc>/)?.[1].replaceAll("&amp;", "&"),
   lastmod: match[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1],
 })).filter(entry => entry.loc && new URL(entry.loc).host === site.host);
+// The sitemap lists only the guides open to Google. IndexNow engines may index all of them.
+if (!since) {
+  const guides = await fetch(new URL("/guides.txt", site), { signal: AbortSignal.timeout(30000) });
+  if (!guides.ok) throw new Error(`/guides.txt returned HTTP ${guides.status}`);
+  const known = new Set(entries.map(entry => entry.loc));
+  for (const loc of (await guides.text()).split("\n").map(line => line.trim())) if (loc && URL.canParse(loc) && new URL(loc).host === site.host && !known.has(loc)) entries.push({ loc });
+}
 const urls = entries.filter(entry => !since || (entry.lastmod && Date.parse(entry.lastmod) >= Date.parse(since))).map(entry => entry.loc);
 console.log(`${urls.length} of ${entries.length} sitemap URLs selected${since ? ` (lastmod since ${since})` : ""}.`);
 if (process.argv.includes("--dry-run") || !urls.length) { for (const url of urls.slice(0, 20)) console.log(`  ${url}`); process.exit(0); }

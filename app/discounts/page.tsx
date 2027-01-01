@@ -15,16 +15,20 @@ const title = "Software Discounts by Brand: SaaS Savings Guides";
 const description = "Find SaaS discounts by brand. Compare sourced coupon availability, annual savings and education or nonprofit offers, with eligibility and renewal checks.";
 export const metadata = pageMetadata({ title, description, path: "/discounts" });
 export const revalidate = 3600;
+const CARDS_PER_CATEGORY = 9;
 
 export default function BrandDiscountsPage() {
   const brands = getIndexableDiscountBrands();
   const deals = getAllDeals();
   const partners = brands.filter(tool => isPartnerBrand(tool.slug));
+  // Cards for the brands with a partner offer, a code or a saving; the A–Z list above links to every guide.
+  const rank = new Map(brands.map(tool => [tool.slug, (isPartnerBrand(tool.slug) ? 4 : 0) + (deals.some(deal => deal.toolSlug === tool.slug && deal.cartTest) ? 2 : 0) + (brandHeadlineSaving(tool, deals) ? 1 : 0)]));
+  const strongestFirst = (list: typeof brands) => [...list].sort((a, b) => rank.get(b.slug)! - rank.get(a.slug)! || a.name.localeCompare(b.name));
   const categories = [...new Set(brands.map(tool => tool.categorySlug))].map(slug => ({
     slug,
     name: brands.find(tool => tool.categorySlug === slug)!.category,
     brands: brands.filter(tool => tool.categorySlug === slug),
-  }));
+  })).map(category => ({ ...category, featured: strongestFirst(category.brands).slice(0, CARDS_PER_CATEGORY) }));
   return <div className="market-page discount-directory">
     <JsonLd data={collectionSchema(title, description, "/discounts", brands.map(tool => ({ name: `${tool.name} discounts`, path: `/discounts/${tool.slug}` })))} />
     <header className="market-intro">
@@ -62,7 +66,8 @@ export default function BrandDiscountsPage() {
       </nav>
       {categories.map(category => <section key={category.slug} id={category.slug} className="discount-group">
         <h2>{category.name} discounts</h2>
-        <div className="discount-grid">{category.brands.map(tool => <BrandDiscountCard key={tool.slug} tool={tool} deals={deals} />)}</div>
+        <div className="discount-grid">{category.featured.map(tool => <BrandDiscountCard key={tool.slug} tool={tool} deals={deals} />)}</div>
+        {category.brands.length > category.featured.length && <Link prefetch={false} href={`/deals/category/${category.slug}`} className="discount-more">All {category.brands.length} {category.name} brands</Link>}
       </section>)}
       <SavingsCollectionLinks heading="Coupon codes and eligibility programs" />
     <section className="space-y-5 border-t border-white/10 pt-8 max-w-3xl">

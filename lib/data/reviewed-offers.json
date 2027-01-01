@@ -110,9 +110,13 @@
     "cartTest": {
       "date": "2026-12-25",
       "plan": "Premium, 48 months",
-      "before": "$169.35",
-      "after": "$152.42",
-      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      "before": "$143.52",
+      "after": "$129.17",
+      "note": "Prices before tax. Our cart was in India and added 18% tax; your country may differ. The saving covers the first 48-month term only.",
+      "cartTotals": [
+        "$169.35",
+        "$152.42"
+      ]
     }
   },
   {
@@ -133,9 +137,13 @@
     "cartTest": {
       "date": "2026-12-25",
       "plan": "Premium, 48 months",
-      "before": "$169.35",
-      "after": "$160.88",
-      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      "before": "$143.52",
+      "after": "$136.34",
+      "note": "Prices before tax. Our cart was in India and added 18% tax; your country may differ. The saving covers the first 48-month term only.",
+      "cartTotals": [
+        "$169.35",
+        "$160.88"
+      ]
     }
   },
   {
@@ -1081,6 +1089,21 @@
     "terms": "Taplio advertises this code on its Aware-transition campaign page. Confirm that your account qualifies and check the eligible plan, billing period, discount duration and renewal total with Taplio before paying. No expiry is stated on that page. This is a campaign-specific source observation, not a sitewide guarantee; checkout acceptance has not been tested."
   },
   {
+    "slug": "hostinger-web-hosting-sale",
+    "toolSlug": "hostinger",
+    "title": "Hostinger web hosting: up to 85% off the first term",
+    "dealType": "offer",
+    "discountPercentage": 85,
+    "discountKind": "up-to",
+    "sourceKind": "vendor",
+    "sourceUrl": "https://www.hostinger.com/web-hosting",
+    "destinationUrl": "https://www.hostinger.com/web-hosting",
+    "evidence": [
+      "up to 85% off"
+    ],
+    "terms": "Hostinger shows this sale on its web hosting page. The biggest cut needs the longest term, paid in advance, and the renewal price is higher. Check both totals at checkout."
+  },
+  {
     "slug": "hostinger-vps-introductory-offer",
     "toolSlug": "hostinger",
     "title": "Hostinger VPS: up to 70% off the introductory term",
@@ -1277,9 +1300,13 @@
     "cartTest": {
       "date": "2026-12-25",
       "plan": "Premium, 48 months",
-      "before": "$169.35",
-      "after": "$143.95",
-      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      "before": "$143.52",
+      "after": "$121.99",
+      "note": "Prices before tax. Our cart was in India and added 18% tax; your country may differ. The saving covers the first 48-month term only.",
+      "cartTotals": [
+        "$169.35",
+        "$143.95"
+      ]
     }
   },
   {
@@ -5493,7 +5520,7 @@
     "code": "GIVEAI3",
     "discountPercentage": 0,
     "sourceKind": "vendor",
-    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "sourceUrl": "https://wpastra.com/pricing/",
     "destinationUrl": "https://wpastra.com/pricing/",
     "evidence": [
       "Astra",
@@ -5518,7 +5545,7 @@
     "code": "GIVEAIET3",
     "discountPercentage": 0,
     "sourceKind": "vendor",
-    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "sourceUrl": "https://wpastra.com/pricing/",
     "destinationUrl": "https://wpastra.com/pricing/",
     "evidence": [
       "Astra",
@@ -5543,7 +5570,7 @@
     "code": "GIVEAIBT",
     "discountPercentage": 35,
     "sourceKind": "vendor",
-    "sourceUrl": "https://wpastra.com/compare-pricing-plans/",
+    "sourceUrl": "https://wpastra.com/pricing/",
     "destinationUrl": "https://wpastra.com/pricing/",
     "evidence": [
       "Astra",
@@ -6683,9 +6710,13 @@
     "cartTest": {
       "date": "2026-12-28",
       "plan": "Premium, 48 months",
-      "before": "$169.35",
-      "after": "$152.42",
-      "note": "Totals include 18% tax for a buyer in India. The saving covers the first 48-month term only."
+      "before": "$143.52",
+      "after": "$129.17",
+      "note": "Prices before tax. Our cart was in India and added 18% tax; your country may differ. The saving covers the first 48-month term only.",
+      "cartTotals": [
+        "$169.35",
+        "$152.42"
+      ]
     }
   }
 ]

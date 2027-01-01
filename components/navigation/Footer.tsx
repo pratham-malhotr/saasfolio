@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, CalendarCheck, FileCheck2, ShieldCheck } from
 import { Logo } from "@/components/brand/Logo";
 import { CATEGORIES } from "@/lib/catalog-categories";
 import { SAVINGS_COLLECTION_LINKS } from "@/lib/data/savings-collections";
+import { OWNERS_BRIEF_URL } from "@/lib/data/authors";
 import { PrivacyPreferences } from "@/components/privacy/PrivacyPreferences";
 
 const groups = [
@@ -11,7 +12,6 @@ const groups = [
     links: [
       { href: "/deals", label: "Software deals" },
       { href: "/discounts", label: "Discounts by brand" },
-      { href: "/deals?type=lifetime", label: "Lifetime deals" },
       { href: "/deals?type=free_trial", label: "Free trials" },
       ...SAVINGS_COLLECTION_LINKS,
     ],
@@ -75,6 +75,7 @@ export function Footer() {
               <h2 className="footer-heading">{group.title}</h2>
               <ul className="footer-links">
                 {group.links.map(link => <li key={link.href}><Link prefetch={false} href={link.href}>{link.label}</Link></li>)}
+                {group.title === "Company" && <li><a href={OWNERS_BRIEF_URL} target="_blank" rel="noopener">The Owner’s Brief newsletter</a></li>}
               </ul>
             </div>
           ))}
@@ -92,7 +93,7 @@ export function Footer() {
           SaaSFolio may earn a commission on purchases through affiliate links. Sponsored placements are labelled. Check each provider’s source, terms, and eligibility before paying.
         </p>
         <div className="footer-bottom flex flex-wrap items-center justify-between gap-4 pt-5 text-xs">
-          <span>© 2026 SaaSFolio. All rights reserved.</span>
+          <span>© {new Date().getUTCFullYear()} SaaSFolio. All rights reserved.</span>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <Link prefetch={false} href="/privacy">Privacy</Link>
             <Link prefetch={false} href="/terms">Terms</Link>

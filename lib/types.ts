@@ -61,7 +61,7 @@ export interface SaaSDeal {
   destinationUrl?: string;
   checkoutTested?: boolean;
   /** A real guest-cart test by SaaSFolio: code applied, total read, nothing bought. */
-  cartTest?: { date: string; plan: string; before: string; after: string; note?: string };
+  cartTest?: { date: string; plan: string; before: string; after: string; note?: string; /** What the cart photo shows, when it includes local tax. */ cartTotals?: string[] };
 }
 
 export interface DetailedTool {

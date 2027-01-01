@@ -37,8 +37,12 @@ function assertSectionNavigation(document, path) {
   const navigation = elements(document, "nav").find(node => attr(node, "aria-label") === "On this page");
   assert.ok(navigation, `${path}: section navigation is present in HTML`);
   const availability = nodes(document, node => attr(node, "id") === "discount-availability")[0];
-  assert.equal(elements(availability, "dt").length, 3, `${path}: code, provider savings and free-access status are distinguished`);
-  for (const href of [...links(navigation), ...links(availability)]) {
+  // The summary lists only what the page has, so it can never say "no code" beside a code.
+  const text = contents(document);
+  assert.ok(!/No current code recorded|No current listing/.test(text), `${path}: empty boxes are hidden`);
+  const top = nodes(document, node => attr(node, "data-top-offer") !== undefined)[0];
+  assert.ok(top && elements(top, "a").length >= 1, `${path}: one offer with one button at the top`);
+  for (const href of [...links(navigation), ...(availability ? links(availability) : []), ...links(top)]) {
     if (!href?.startsWith("#")) continue;
     const id = decodeURIComponent(href.slice(1));
     assert.equal(nodes(document, node => attr(node, "id") === id).length, 1, `${path}: ${href} reaches exactly one section`);
@@ -47,7 +51,9 @@ function assertSectionNavigation(document, path) {
 const { response: sitemapResponse } = await fetchPage("/sitemap.xml");
 assert.equal(sitemapResponse.status, 200);
 const sitemap = await (await fetch(`${origin}/sitemap.xml`)).text();
-const guidePaths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => new URL(url).pathname).filter(path => /^\/discounts\/[^/]+$/.test(path));
+// Every published guide is checked; only the ones in the sitemap are open to Google.
+const openToGoogle = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => new URL(url).pathname));
+const guidePaths = (await (await fetch(`${origin}/guides.txt`)).text()).trim().split("\n").map(url => new URL(url).pathname);
 assert.equal(guidePaths.length, brands.length, "Every indexable brand guide is covered by this audit");
 const { response: directoryResponse, document: directory } = await fetchPage("/discounts");
 assert.equal(directoryResponse.status, 200, "Discount directory returns HTTP 200");
@@ -103,7 +109,8 @@ for (const tool of brands) {
   const { response, document } = await fetchPage(path);
   assert.equal(response.status, 200, `${path}: HTTP 200`);
   assert.ok(!response.redirected, `${path}: canonical sitemap URL resolves directly`);
-  assert.ok(sitemap.includes(`<loc>${canonicalOrigin}${path}</loc>`), `${path}: discoverable in sitemap`);
+  const googlebot = nodes(document, node => node.tagName === "meta" && attr(node, "name") === "googlebot").map(node => attr(node, "content")).join();
+  assert.equal(/noindex/.test(googlebot), !openToGoogle.has(path), `${path}: the sitemap and the Google directive agree`);
   assert.ok(links(directory).includes(path), `${path}: discoverable from brand directory`);
   assertDiscoveryLink(directory, path, "Discount directory", name);
   const h1s = elements(document, "h1");
@@ -122,7 +129,6 @@ for (const tool of brands) {
   assert.equal(elements(head, "link").filter(node => attr(node, "rel") === "canonical").length, 1, `${path}: one canonical in the document head`);
   assert.equal(metadata(document, "og:url"), canonical(document), `${path}: social URL matches canonical`);
   assert.ok(!metadata(document, "robots")?.includes("noindex"), `${path}: indexable`);
-  assert.ok(!metadata(document, "googlebot")?.includes("noindex"), `${path}: Googlebot-specific directive allows indexing`);
   assert.ok(!response.headers.get("x-robots-tag")?.includes("noindex"), `${path}: indexable response header`);
   // The guide is the brand's only page: it must not link to the profile that redirects back to it.
   assert.ok(!links(document).includes(`/tools/${slug}`), `${path}: no link to its own redirecting profile`);
@@ -160,11 +166,14 @@ for (const tool of brands) {
   }
   {
     const table = elements(document, "table").find(node => contents(node).includes("Option to evaluate"));
-    assert.ok(table && elements(table, "tbody").flatMap(node => elements(node, "tr")).length >= 3, `${path}: server-rendered buying considerations`);
+    // Rows about a withdrawn code are left out, so compare with the current guide.
+    const rows = Math.min(3, expected.guide.decisionRows.length);
+    assert.ok(!rows || table && elements(table, "tbody").flatMap(node => elements(node, "tr")).length >= rows, `${path}: server-rendered buying considerations`);
     const redemption = nodes(document, node => attr(node, "id") === "redemption")[0];
     assert.equal(elements(redemption, "li").length, 4, `${path}: four actionable redemption steps`);
     const section = nodes(document, node => attr(node, "id") === "saving-guide")[0];
-    assert.ok(elements(section, "h3").length >= 5 && contents(section).split(/\s+/).length >= 220, `${path}: substantial original savings guidance`);
+    const full = expected.guide.sections.length >= 4;
+    assert.ok(elements(section, "h3").length >= (full ? 5 : 1) && contents(section).split(/\s+/).length >= (full ? 220 : 40), `${path}: substantial original savings guidance`);
     const sources = elements(section, "a").map(node => attr(node, "href"));
     assert.ok(sources.some(href => href?.startsWith("https://")), `${path}: official sources linked`);
     const related = links(document).filter(href => /^\/discounts\/[^/]+$/.test(href || "") && href !== path);

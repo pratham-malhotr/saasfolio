@@ -25,7 +25,7 @@ export function ChatLauncher() {
     <button ref={button} type="button" className="chat-launcher" aria-expanded={open} aria-controls="chat-window"
       onClick={() => { setStarted(true); setOpen(value => !value); }}>
       {open ? <X size={22} aria-hidden="true" /> : <MessageCircle size={22} aria-hidden="true" />}
-      <span>{open ? "Close" : "Ask for a code"}</span>
+      <span className="chat-launcher-text">{open ? "Close" : "Ask for a code"}</span>
     </button>
   </div>;
 }

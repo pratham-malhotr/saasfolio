@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { randomUUID } from "node:crypto";
-import { discoverVendorOffer, extractCouponCandidates, fetchPublicPage, plainText, robotsAllows, hash, linkCarriesCode } from "./lib/offer-sources.mjs";
+import { discoverVendorOffer, extractCouponCandidates, fetchPublicPage, plainText, robotsAllows, hash, hasLinks, linkCarriesCode } from "./lib/offer-sources.mjs";
 import { parseSimplyCodes, compareDiscoveryCandidates } from "./lib/simplycodes.mjs";
 import { sourceBackoff, shouldAttemptSource } from "./lib/source-backoff.mjs";
 import { loadCatalogModule } from "./lib/load-catalog.mjs";
@@ -116,10 +116,14 @@ async function run(job) {
       }
       if (!await allowed(job.url)) throw new Error("Disallowed by robots.txt");
       sourceRequests++;
+      // A discovered code is always judged on a full page: its rules depend on today's date.
+      // So is a reviewed offer that is not listed now: "unchanged" would keep it hidden for good.
+      const conditional = !job.definition && previous?.definitionHash === definitionHash &&
+        (!job.key.startsWith("reviewed:") || state.offers.some(offer => offer.sourceKey === job.key)) &&
+        (!job.linkEvidence || previous.status === "ok");
       page = await fetchPublicPage(job.url, {
-        // A discovered code is always judged on a full page: its rules depend on today's date.
-        etag: !job.definition && previous?.definitionHash === definitionHash ? previous.etag : undefined,
-        lastModified: !job.definition && previous?.definitionHash === definitionHash ? previous.lastModified : undefined,
+        etag: conditional ? previous.etag : undefined,
+        lastModified: conditional ? previous.lastModified : undefined,
       });
       await new Promise(resolve => setTimeout(resolve, 1000));
     } finally { release(); }
@@ -130,6 +134,9 @@ async function run(job) {
         .map(o => o.sourceKey === job.key ? { ...o, checkedAt: now } : o);
       return;
     }
+    // A summary without links cannot show that a buy-link code was withdrawn. The offer keeps
+    // its last real check date and still leaves the site 14 days after it.
+    if (job.linkEvidence && !hasLinks(page.html)) throw new Error("Source sent a text summary without its buy links");
     const text = plainText(page.html);
     if (text.length < 100) throw new Error("Insufficient visible source content");
     const contentHash = hash(text);

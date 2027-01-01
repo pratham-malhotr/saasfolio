@@ -131,7 +131,7 @@ try {
     })()`);
     assert.match(details.heading, /discount/i, `${slug}: heading targets discounts`);
     assert.ok(details.visible, `${slug}: availability summary is visible`);
-    assert.equal(details.states.length, 3, `${slug}: codes, provider savings and free access are separate`);
+    assert.ok(details.states.length >= 1 && new Set(details.states).size === details.states.length, `${slug}: codes, savings and free access are separate, and empty ones are hidden`);
     assert.deepEqual(details.brokenFragments, [], `${slug}: in-page links resolve to rendered sections`);
     assert.ok(details.width <= viewportWidth, `${slug}: page fits ${viewportWidth}px viewport (document width ${details.width}px)`);
   }
@@ -166,14 +166,14 @@ try {
       await clickLink('#discount-availability a[href="#provider-savings"]', "/discounts/beehiiv#provider-savings");
       assert.ok(await evaluate("document.querySelector('#provider-savings').getBoundingClientRect().top >= 0 && document.querySelector('#provider-savings').getBoundingClientRect().top < innerHeight"), "Provider savings shortcut reaches visible terms");
     } else {
-      assert.ok(await evaluate("document.querySelector('#discount-availability').textContent.includes('Check official pricing') && !document.querySelector('#discount-availability a[href=\"#provider-savings\"]')"), "Expired provider savings use official pricing instead of a missing section");
+      assert.ok(await evaluate("!document.querySelector('#discount-availability a[href=\"#provider-savings\"]') && !!document.querySelector('[data-top-offer] a')"), "Expired provider savings use official pricing instead of a missing section");
     }
     await navigate("/discounts/hostinger");
     if (await evaluate("!!document.querySelector('#coupon-codes')")) {
       await clickLink('#discount-availability a[href="#coupon-codes"]', "/discounts/hostinger#coupon-codes");
       assert.ok(await evaluate("!!document.querySelector('#coupon-codes code')"), "Coupon shortcut reaches the actual recorded code");
     } else {
-      assert.ok(await evaluate("document.querySelector('#discount-availability').textContent.includes('No current code recorded') && !!document.querySelector('#discount-availability a[href=\"#offer-sources\"]')"), "Expired coupon records use the code-research fallback");
+      assert.ok(await evaluate("!document.querySelector('#discount-availability a[href=\"#coupon-codes\"]') && !!document.querySelector('[data-top-offer] a')"), "Expired coupon records use the code-research fallback");
     }
     await navigate("/deals/category/marketing");
     await assertViewport("/deals/category/marketing");

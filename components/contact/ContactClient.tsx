@@ -1,333 +1,93 @@
 "use client";
-import { useServiceAvailability } from "@/lib/use-service-availability";
-import { SUPPORT_EMAIL, SUPPORT_EMAIL_HREF } from "@/lib/site-contact";
 
-import React, { useState } from "react";
+import { useState, type FormEvent } from "react";
 import Link from "next/link";
-import { 
-  Mail, 
-  MessageSquare, 
-  CheckCircle2, 
-  Send, 
-  ShieldCheck, 
-  Clock, 
-  Sparkles
-} from "lucide-react";
+import { CheckCircle2, Mail, Send } from "lucide-react";
 import { apiRequest } from "@/lib/api-client";
-
-const CHANNELS = [
-  {
-    icon: Mail,
-    title: "Reader & Account Support",
-    email: SUPPORT_EMAIL,
-    description: "Questions about saved items, site access, published guides and general inquiries.",
-  },
-  {
-    icon: Sparkles,
-    title: "Vendor Deals & Sponsorships",
-    email: SUPPORT_EMAIL,
-    description: "Suggest a sourced offer or ask about a potential commercial relationship.",
-  },
-  {
-    icon: MessageSquare,
-    title: "Editorial & Buying Guides",
-    email: SUPPORT_EMAIL,
-    description: "Suggest a sourced buying guide, correction or comparison of software costs.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Security Reports",
-    email: SUPPORT_EMAIL,
-    description: "Report a reproducible security issue without including private credentials or other users’ data.",
-  },
-];
+import { SUPPORT_EMAIL, SUPPORT_EMAIL_HREF } from "@/lib/site-contact";
+import { useServiceAvailability } from "@/lib/use-service-availability";
 
 const FAQS = [
-  {
-    q: "How quickly do you verify coupon submissions?",
-    a: "We check submitted sources and terms before considering publication. Source checks are separate from checkout testing; publication and response times are not guaranteed.",
-  },
-  {
-    q: "Does SaaSFolio charge founders for basic directory listings?",
-    a: "There is no charge to suggest a product. A submission does not guarantee publication: the published collection requires original guidance and identifiable sources. Commercial inquiries are considered separately.",
-  },
-  {
-    q: "What should I do if a coupon code didn't work for me?",
-    a: "Email us the offer URL, the code, and the provider’s current terms so the listing can be reviewed. Do not include payment details or passwords.",
-  },
-  {
-    q: "Can I suggest a software buying guide?",
-    a: `Send an outline, sources and a clear account of what you tested to ${SUPPORT_EMAIL}. We review submissions before considering publication.`,
-  },
+  { q: "How quickly do you check a submitted code?", a: "The check is automatic and starts right away. If we can't find the code on a published page, we look again over the next few days and email you the result." },
+  { q: "Is it free to list my software?", a: "Yes. Add your brand on the Submit page. We check your website automatically and email you when it is approved or declined." },
+  { q: "A code didn't work. What should I do?", a: "Send us the page address and the code. Tell us which plan you chose and what the checkout said. Never send card details or passwords." },
+  { q: "Can I suggest a buying guide?", a: "Yes. Send the topic, your sources and what you tested yourself. We read every suggestion before we publish anything." },
 ];
+const field = "w-full min-h-11 rounded-xl border border-[var(--market-line-strong)] bg-[var(--market-bg-deep)] px-4 py-2.5 text-base text-white placeholder:text-zinc-500 focus:border-[#C6FF3D] focus:outline-none";
+const label = "mb-1.5 block text-sm font-semibold text-zinc-200";
 
 export default function ContactPage({ initialReport }: { initialReport?: { subject: string; message: string; offerSlug?: string; brandSlug?: string; department?: string } }) {
   const { available: serviceAvailable } = useServiceAvailability("formsConfigured");
-  const contactEmailHref = `${SUPPORT_EMAIL_HREF}?subject=${encodeURIComponent(initialReport?.subject || "SaaSFolio support")}&body=${encodeURIComponent(initialReport?.message || "")}`;
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    department: initialReport?.department || "support",
-    subject: initialReport?.subject || "",
-    message: initialReport?.message || "",
-  });
-
-  const [submitted, setSubmitted] = useState(false);
-  const [ticketId, setTicketId] = useState("");
-  const [activeFaq, setActiveFaq] = useState<number | null>(null);
-
+  const contactEmailHref = `${SUPPORT_EMAIL_HREF}?subject=${encodeURIComponent(initialReport?.subject || "Question for SaaSFolio")}&body=${encodeURIComponent(initialReport?.message || "")}`;
+  const [formData, setFormData] = useState({ name: "", email: "", department: initialReport?.department || "support", subject: initialReport?.subject || "", message: initialReport?.message || "" });
+  const [receipt, setReceipt] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const set = (key: keyof typeof formData) => (event: { target: { value: string } }) => setFormData(current => ({ ...current, [key]: event.target.value }));
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
     if (busy) return;
-    const honeypot = new FormData(e.currentTarget).get("companyWebsite");
+    const honeypot = new FormData(event.currentTarget).get("companyWebsite");
     setBusy(true); setError("");
     try {
       const result = await apiRequest<{ id: string }>("/api/inquiries", { kind: "contact", ...formData, reportOffer: initialReport?.offerSlug, reportBrand: initialReport?.brandSlug, companyWebsite: honeypot });
-      setTicketId(result.id); setSubmitted(true);
-    } catch (error) { setError(error instanceof Error ? error.message : "Your message could not be sent."); }
+      setReceipt(result.id);
+    } catch (reason) { setError(reason instanceof Error ? reason.message : "Your message could not be sent."); }
     finally { setBusy(false); }
-  };
+  }
 
-  return (
-    <div className="min-h-screen bg-[#050505] text-white pt-28 pb-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Breadcrumb */}
-        <div className="flex items-center gap-2 font-mono text-xs text-zinc-500 uppercase tracking-widest mb-6">
-          <Link href="/" className="hover:text-[#C6FF3D] transition-colors">Home</Link>
-          <span>/</span>
-          <span className="text-zinc-300">Contact & Support Desk</span>
-        </div>
+  return <div className="market-page">
+    <header className="market-intro"><div className="market-shell market-intro-inner"><div>
+      <p className="market-eyebrow"><Mail size={15} aria-hidden="true" /> Contact</p>
+      <h1>Ask us anything</h1>
+      <p>Questions about a code, a correction, your brand&apos;s listing or a partnership all reach the same inbox: <a href={SUPPORT_EMAIL_HREF} className="break-all text-[#C6FF3D] underline">{SUPPORT_EMAIL}</a>.</p>
+    </div></div></header>
 
-        {/* Header */}
-        <div className="max-w-4xl mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 mb-6 font-mono text-xs text-[#C6FF3D]">
-            <Clock className="w-3.5 h-3.5" />
-            <span>CONTACT THE SAASFOLIO TEAM</span>
+    <div className="market-shell grid items-start gap-10 pb-20 pt-6 lg:grid-cols-[1.4fr_1fr]">
+      <section aria-labelledby="contact-form-title" className="rounded-2xl border border-[var(--market-line)] bg-[var(--market-surface)] p-5 sm:p-8">
+        <h2 id="contact-form-title" className="mb-5 font-display text-2xl font-bold text-white">Send a message</h2>
+        {receipt ? <div role="status" className="space-y-4 text-zinc-300">
+          <p className="flex items-center gap-2 font-semibold text-white"><CheckCircle2 className="h-5 w-5 text-[#C6FF3D]" aria-hidden="true" /> We got your message</p>
+          <p>We will reply to {formData.email}. Your reference is <code className="break-all text-zinc-100">{receipt}</code>.</p>
+          <button type="button" onClick={() => setReceipt("")} className="market-button market-button-secondary">Send another message</button>
+        </div> : serviceAvailable ? <form id="contact-form" onSubmit={handleSubmit} className="scroll-mt-28 space-y-5" aria-busy={busy}><fieldset className="space-y-5">
+          <legend className="sr-only">Your message</legend>
+          {initialReport && <p className="rounded-xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/5 p-4 text-sm text-zinc-300">The listing details are filled in below. Add what happened and your contact details. Do not include passwords or card numbers.</p>}
+          {error && <p role="alert" className="text-sm text-rose-300">{error}</p>}
+          <input name="companyWebsite" aria-label="Leave this field empty" tabIndex={-1} autoComplete="off" className="hidden" />
+          <div className="grid gap-5 sm:grid-cols-2">
+            <div><label htmlFor="form-name" className={label}>Your name</label><input id="form-name" type="text" required minLength={2} maxLength={100} autoComplete="name" value={formData.name} onChange={set("name")} className={field} /></div>
+            <div><label htmlFor="form-email" className={label}>Your email</label><input id="form-email" type="email" required maxLength={254} autoComplete="email" value={formData.email} onChange={set("email")} className={field} /></div>
+            <div><label htmlFor="form-department" className={label}>What is it about?</label><select id="form-department" value={formData.department} onChange={set("department")} className={field}>
+              <option value="support">A code, a page or a question</option>
+              <option value="partners">My brand, an offer or a partnership</option>
+              <option value="editorial">A correction or a guide idea</option>
+              <option value="security">A security problem</option>
+            </select></div>
+            <div><label htmlFor="form-subject" className={label}>Subject</label><input id="form-subject" type="text" required minLength={3} maxLength={200} value={formData.subject} onChange={set("subject")} className={field} /></div>
           </div>
+          <div><label htmlFor="form-message" className={label}>Your message</label><textarea id="form-message" rows={6} required minLength={10} maxLength={8000} value={formData.message} onChange={set("message")} className={field} /></div>
+          <button type="submit" disabled={busy} className="market-button market-button-primary"><Send size={16} aria-hidden="true" /> {busy ? "Sending…" : "Send message"}</button>
+        </fieldset></form> : <div id="contact-form" data-contact-email-fallback="" className="scroll-mt-28 space-y-5">
+          <p className="text-sm leading-relaxed text-zinc-300">Email us at <a href={contactEmailHref} className="break-all text-[#C6FF3D] underline">{SUPPORT_EMAIL}</a>. If it is about an offer, include the page address and what the seller&apos;s site says now.</p>
+          {initialReport && <div className="space-y-3 rounded-xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/5 p-4 text-sm text-zinc-300">
+            <p>The email draft includes the affected listing. Add what happened before sending.</p>
+            <p className="font-semibold text-white">{initialReport.subject}</p>
+            <pre className="whitespace-pre-wrap break-words font-sans text-xs leading-relaxed">{initialReport.message}</pre>
+          </div>}
+          <a href={contactEmailHref} data-contact-email-draft="" className="market-button market-button-primary"><Mail size={16} aria-hidden="true" /> Open email draft</a>
+        </div>}
+      </section>
 
-          <h1 className="font-display font-black text-4xl sm:text-6xl lg:text-7xl tracking-tighter uppercase leading-[0.95] mb-6">
-            WE&apos;RE HERE TO HELP <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-200 to-[#C6FF3D]">
-              SCALE YOUR SOFTWARE STACK.
-            </span>
-          </h1>
-
-          <p className="text-base sm:text-xl text-zinc-400 font-sans leading-relaxed">
-            Have a question about a discount code, want to submit your software, or need help with your account? Send us a message or contact our team directly.
-          </p>
-        </div>
-
-        {/* 4 Direct Contact Channels */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
-          {CHANNELS.map((ch, idx) => {
-            const Icon = ch.icon;
-            return (
-              <div
-                key={idx}
-                className="p-6 rounded-2xl bg-[#09090C] border border-white/10 hover:border-[#C6FF3D]/40 transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <div className="w-10 h-10 rounded-xl bg-black border border-white/10 flex items-center justify-center text-[#C6FF3D] mb-4">
-                    <Icon className="w-5 h-5" />
-                  </div>
-                  <h3 className="font-display font-bold text-lg text-white mb-2">
-                    {ch.title}
-                  </h3>
-                  <a
-                    href={`mailto:${ch.email}`}
-                    className="font-mono text-xs text-[#C6FF3D] hover:underline block mb-3 break-all"
-                  >
-                    {ch.email}
-                  </a>
-                  <p className="text-xs text-zinc-400 font-sans leading-relaxed">
-                    {ch.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* Grid: Interactive Form & FAQs */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-24">
-          
-          {/* Dispatch Form (7 cols) */}
-          <div className="lg:col-span-7 p-8 sm:p-10 rounded-3xl bg-[#0A0A0E] border border-white/10">
-            <span className="font-mono text-xs text-[#C6FF3D] uppercase tracking-widest font-bold">
-              DIRECT DISPATCH
-            </span>
-            <h2 className="font-display font-black text-2xl sm:text-3xl uppercase tracking-tight text-white mt-1 mb-6">
-              SEND A MESSAGE TO OUR TEAM
-            </h2>
-
-            {submitted ? (
-              <div className="p-8 rounded-2xl bg-[#09090C] border border-[#C6FF3D]/40 text-center">
-                <div className="w-16 h-16 rounded-2xl bg-black border border-[#C6FF3D] flex items-center justify-center text-[#C6FF3D] mx-auto mb-4 shadow-[0_0_20px_rgba(198,255,61,0.2)]">
-                  <CheckCircle2 className="w-8 h-8" />
-                </div>
-                <h3 className="font-display font-black text-2xl uppercase tracking-tight text-white mb-2">
-                  TICKET LOGGED // #{ticketId}
-                </h3>
-                <p className="text-sm text-zinc-400 max-w-md mx-auto mb-6 font-sans">
-                  Your message has been saved for review. Keep this reference number. Our team can reply to <span className="text-white">{formData.email}</span>.
-                </p>
-                <button
-                  type="button"
-                  onClick={() => setSubmitted(false)}
-                  className="px-6 py-2.5 rounded-xl bg-white/5 border border-white/10 font-mono text-xs text-white uppercase hover:bg-white/10 transition-colors"
-                >
-                  Send Another Message
-                </button>
-              </div>
-            ) : serviceAvailable ? (
-              <form id="contact-form" onSubmit={handleSubmit} className="space-y-5 scroll-mt-28" aria-busy={busy}>
-                <fieldset className="contents">
-                  <legend className="sr-only">Form details</legend>
-                  {initialReport && <p className="rounded-xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/5 p-4 text-sm text-zinc-300">The listing details are included below. Describe what happened and add your contact details. Do not include passwords, card numbers or payment screenshots.</p>}
-                  {error && <p role="alert" className="text-sm text-rose-400">{error}</p>}
-                  <input name="companyWebsite" aria-label="Leave this field empty" tabIndex={-1} autoComplete="off" className="hidden" />
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div>
-                      <label htmlFor="form-name" className="block font-mono text-xs uppercase text-zinc-400 mb-2">
-                        Your Full Name *
-                      </label>
-                      <input id="form-name"
-                        type="text"
-                        required
-                        placeholder="e.g. Sarah Jenkins"
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-[#060608] border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-[#C6FF3D] transition-colors font-sans text-sm"
-                      />
-                    </div>
-                    <div>
-                      <label htmlFor="form-email" className="block font-mono text-xs uppercase text-zinc-400 mb-2">
-                        Your Email Address *
-                      </label>
-                      <input id="form-email"
-                        type="email"
-                        required
-                        placeholder="sarah@company.com"
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-[#060608] border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-[#C6FF3D] transition-colors font-sans text-sm"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                    <div>
-                      <label htmlFor="form-department" className="block font-mono text-xs uppercase text-zinc-400 mb-2">
-                        Department Desk
-                      </label>
-                      <select id="form-department"
-                        value={formData.department}
-                        onChange={(e) => setFormData({ ...formData, department: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-[#060608] border border-white/10 text-white focus:outline-none focus:border-[#C6FF3D] transition-colors font-sans text-sm"
-                      >
-                        <option value="support">Reader & Account Support</option>
-                        <option value="partners">Vendor Partnerships & Deals</option>
-                        <option value="editorial">Editorial & Buying Guides</option>
-                        <option value="security">Security Reports</option>
-                      </select>
-                    </div>
-                    <div>
-                      <label htmlFor="form-subject" className="block font-mono text-xs uppercase text-zinc-400 mb-2">
-                        Subject
-                      </label>
-                      <input id="form-subject"
-                        type="text"
-                        placeholder="Brief topic summary..."
-                        value={formData.subject}
-                        onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-[#060608] border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-[#C6FF3D] transition-colors font-sans text-sm"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label htmlFor="form-message" className="block font-mono text-xs uppercase text-zinc-400 mb-2">
-                      Your Message *
-                    </label>
-                    <textarea id="form-message"
-                      rows={5}
-                      required
-                      placeholder="Describe how we can assist you in detail..."
-                      value={formData.message}
-                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-[#060608] border border-white/10 text-white placeholder-zinc-600 focus:outline-none focus:border-[#C6FF3D] transition-colors font-sans text-sm"
-                    />
-                  </div>
-
-                  <button
-                    type="submit" disabled={busy}
-                    className="px-8 py-3.5 rounded-xl bg-[#C6FF3D] text-black font-bold font-mono text-xs uppercase tracking-wider hover:bg-[#D6FF66] transition-all flex items-center gap-2 shadow-[0_0_20px_rgba(198,255,61,0.25)]"
-                  >
-                    <Send className="w-4 h-4" />
-                    <span>Dispatch Message</span>
-                  </button>
-                </fieldset>
-              </form>
-            ) : (
-              <div id="contact-form" data-contact-email-fallback="" className="space-y-5 scroll-mt-28">
-                <p className="text-sm text-zinc-300 leading-relaxed">
-                  Email questions, corrections and software suggestions to{" "}
-                  <a href={contactEmailHref} className="break-all text-[#C6FF3D] underline">{SUPPORT_EMAIL}</a>.
-                  Include the page URL and the provider’s current terms when reporting an offer.
-                </p>
-                {initialReport && <div className="rounded-xl border border-[#C6FF3D]/20 bg-[#C6FF3D]/5 p-4 space-y-3 text-sm text-zinc-300">
-                  <p>The email draft includes the affected listing. Add what happened before sending.</p>
-                  <p className="font-semibold text-white">{initialReport.subject}</p>
-                  <pre className="whitespace-pre-wrap break-words font-sans text-xs leading-relaxed">{initialReport.message}</pre>
-                </div>}
-                <a href={contactEmailHref} data-contact-email-draft="" className="inline-flex items-center gap-2 rounded-xl bg-[#C6FF3D] px-6 py-3.5 font-mono text-xs font-bold uppercase tracking-wider text-black hover:bg-[#D6FF66]">
-                  <Mail className="h-4 w-4" />
-                  Open email draft
-                </a>
-                <p className="text-xs leading-relaxed text-zinc-400">
-                  Review and send the draft in your email app. You can also copy the address above into your preferred email service.
-                </p>
-              </div>
-            )}
-          </div>
-
-          {/* Quick FAQs (5 cols) */}
-          <div className="lg:col-span-5 space-y-4">
-            <div className="mb-6">
-              <span className="font-mono text-xs text-[#C6FF3D] uppercase tracking-widest font-bold">
-                KNOWLEDGE BASE
-              </span>
-              <h2 className="font-display font-black text-2xl uppercase tracking-tight text-white mt-1">
-                FREQUENTLY ASKED
-              </h2>
-            </div>
-
-            <div className="space-y-3">
-              {FAQS.map((faq, idx) => (
-                <div
-                  key={idx}
-                  className="rounded-2xl bg-[#09090C] border border-white/10 p-5 hover:border-white/20 transition-all"
-                >
-                  <button type="button" aria-expanded={activeFaq === idx} aria-controls={`contact-faq-${idx}`} onClick={() => setActiveFaq(activeFaq === idx ? null : idx)} className="flex w-full items-center justify-between text-left font-display font-bold text-sm text-white">
-                    <span>{faq.q}</span>
-                    <span aria-hidden="true" className="font-mono text-xs text-[#C6FF3D] ml-2">
-                      {activeFaq === idx ? "−" : "+"}
-                    </span>
-                  </button>
-                  <p id={`contact-faq-${idx}`} hidden={activeFaq !== idx} className="mt-3 text-xs text-zinc-400 font-sans leading-relaxed pt-3 border-t border-white/5">
-                    {faq.a}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-        </div>
-
-      </div>
+      <section aria-labelledby="contact-questions" className="space-y-3">
+        <h2 id="contact-questions" className="font-display text-2xl font-bold text-white">Quick answers</h2>
+        {FAQS.map(faq => <details key={faq.q} className="rounded-xl border border-[var(--market-line)] bg-[var(--market-surface)] p-4">
+          <summary className="cursor-pointer font-semibold text-white">{faq.q}</summary>
+          <p className="pt-3 text-sm leading-relaxed text-zinc-400">{faq.a}</p>
+        </details>)}
+        <p className="flex flex-wrap gap-x-5 gap-y-2 pt-2 text-sm text-[#C6FF3D]"><Link href="/submit" className="underline">Add your brand</Link><Link href="/submit/offer" className="underline">Share a code</Link><Link href="/editorial-policy" className="underline">How we check offers</Link></p>
+      </section>
     </div>
-  );
+  </div>;
 }

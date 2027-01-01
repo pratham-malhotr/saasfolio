@@ -140,7 +140,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const combined = [
     ...coreRoutes,
     ...SAVINGS_COLLECTIONS.map(collection => ({ url: absoluteUrl(`/${collection.slug}`), lastModified: isoDate(collection.updatedAt), changeFrequency: "weekly" as const, priority: 0.8 })),
-    ...discountBrands.map(tool => ({
+    // Google reads this file, so it lists only the guides that are open to Google.
+    // /guides.txt lists every guide for the search engines that accept them all.
+    ...discountBrands.filter(tool => getBrandDiscountData(tool, catalogDeals).openToGoogle).map(tool => ({
       url: absoluteUrl(`/discounts/${tool.slug}`),
       lastModified: getBrandDiscountData(tool, catalogDeals).modifiedAt,
       changeFrequency: "daily" as const,
