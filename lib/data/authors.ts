@@ -10,7 +10,7 @@ export const EDITOR = {
   bio: "Pratham Malhotra founded SaaSFolio and edits its discount guides, pricing comparisons and buying guides. Each guide is built from the provider's official plan and program pages and cites them; worked cost examples state their assumptions. They are not hands-on benchmarks, customer results or checkout tests.",
   github: "pratham-malhotr",
   // Add further profiles (e.g. LinkedIn, X) as full URLs once confirmed by the owner.
-  sameAs: ["https://github.com/pratham-malhotr"],
+  sameAs: ["https://github.com/pratham-malhotr", "https://dev.to/prathammalhotra"],
 } as const;
 
 export const EDITOR_PATH = `/authors/${EDITOR.slug}`;

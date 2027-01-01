@@ -61,7 +61,7 @@ export default function SaasDiscountStatisticsPage() {
         {
           "@type": "Dataset", "@id": absoluteUrl(`${PATH}#dataset`), name: "SaaSFolio SaaS discount dataset",
           description: `Savings published on the official pages of ${total} SaaS brands: annual-billing discounts, startup, nonprofit, education, team and bundle offers, each with its official source URL and review date.`,
-          url: absoluteUrl(PATH), creator: { "@id": organizationId }, publisher: { "@id": organizationId }, isAccessibleForFree: true,
+          url: absoluteUrl(PATH), sameAs: "https://github.com/pratham-malhotr/saas-discount-data", creator: { "@id": organizationId }, publisher: { "@id": organizationId }, isAccessibleForFree: true,
           ...(stats.reviewWindow ? { temporalCoverage: `${stats.reviewWindow.from}/${stats.reviewWindow.to}`, dateModified: isoDate(stats.reviewWindow.to) } : {}),
           variableMeasured: ["Saving type", "Annual-billing discount percent", "Startup credit amount (USD)"],
           keywords: ["SaaS discounts", "annual billing discount", "student software discounts", "nonprofit software discounts", "startup credits"],
