@@ -5,7 +5,7 @@ import { useReportWebVitals } from "next/web-vitals";
 import Script from "next/script";
 import Link from "next/link";
 import { analyticsConsent, CONSENT_KEY, publicAnalyticsPath } from "@/lib/analytics-policy.mjs";
-import { analyticsEvent } from "@/lib/client-analytics";
+import { analyticsEvent, countOwn } from "@/lib/client-analytics";
 
 const measurementId = process.env.NEXT_PUBLIC_GA_ID || "G-7G7TJJENC0";
 const validId = /^G-[A-Z0-9]+$/.test(measurementId);
@@ -25,6 +25,13 @@ export function ConsentAnalytics() {
   const dialog = useRef<HTMLDialogElement>(null);
   const lastPage = useRef("");
   useReportWebVitals(reportVitals);
+  const counted = useRef("");
+  useEffect(() => {
+    const visible = publicAnalyticsPath(path);
+    if (!visible || counted.current === visible) return;
+    counted.current = visible;
+    countOwn("page_view", visible);
+  }, [path]);
   useEffect(() => {
     function sync() {
       let stored = null;

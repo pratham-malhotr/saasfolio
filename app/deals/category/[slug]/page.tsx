@@ -7,7 +7,7 @@ import { getCatalogCategories } from "@/lib/categories";
 import { getPublishedOffers } from "@/lib/published-catalog";
 import { pageMetadata } from "@/lib/seo";
 import { collectionSchema } from "@/lib/structured-data";
-import { getIndexableDiscountBrands } from "@/lib/brand-discounts";
+import { brandHeadlineSaving, getBrandDiscountData, getIndexableDiscountBrands } from "@/lib/brand-discounts";
 import { RelatedDiscountGuides } from "@/components/seo/RelatedDiscountGuides";
 import { CATEGORY_SEARCH_CONTENT } from "@/lib/data/category-search-content";
 import { CategoryBuyingGuide } from "@/components/seo/CategoryBuyingGuide";
@@ -37,11 +37,12 @@ export default async function CategoryDealsPage({ params }: { params: Promise<{ 
   const categoryDeals = filterDeals(deals, { query: "", category: slug, type: "all", minDiscount: 0, maxPrice: 500, sortBy: "trending" });
   const content = CATEGORY_SEARCH_CONTENT[slug];
   const discountBrands = getIndexableDiscountBrands().filter(tool => tool.categorySlug === slug);
+  const withSaving = discountBrands.filter(tool => brandHeadlineSaving(tool) || getBrandDiscountData(tool).savingsOptions.length).length;
   return <div className="market-page">
     <JsonLd data={collectionSchema(content?.heading || `${category.name} Software Offers`, content?.description || category.description, `/deals/category/${slug}`,
       categoryDeals.slice(0, DEALS_PER_PAGE).map(deal => ({ name: deal.title, path: offerHref(deal) })))} />
-    <DealsExplorer key={slug} initialDeals={categoryDeals.slice(0, DEALS_PER_PAGE).map(listDeal)} summary={summarizeDeals(deals, categoryDeals.length)} initialCategory={slug} heading={content?.heading || `${category.name} Offers`} description={content?.answer || category.description}
-      discountGuides={<RelatedDiscountGuides brands={discountBrands} deals={deals} heading={`${category.name} discounts by brand`} />}
+    <DealsExplorer key={slug} initialDeals={categoryDeals.slice(0, DEALS_PER_PAGE).map(listDeal)} summary={summarizeDeals(deals, categoryDeals.length)} initialCategory={slug} heading={content?.heading || `${category.name} Offers`} description={`${withSaving} brands here publish a saving, such as yearly billing, a program or a code. ${content?.answer || category.description}`}
+      discountGuides={<RelatedDiscountGuides brands={discountBrands} deals={deals} heading={`${category.name}: ${withSaving} brands with a published saving`} />}
       afterResults={<CategoryBuyingGuide slug={slug} />} />
   </div>;
 }

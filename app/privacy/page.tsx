@@ -71,7 +71,7 @@ export default function PrivacyPolicyPage() {
                 <strong className="text-zinc-200">Discount Code Submissions:</strong> When you submit a discount code we store the code, its details and your email address, and check published web pages for the code automatically. If the check approves it, we publish the code, confirmed terms and the website where it was found. We do not publish your email address, your name or the link you gave us. We use the address to send you the decision and to look up your submission. If you tell us whether a code worked, we add your answer to a daily count for that code; the count does not contain your name, email address, IP address or any other identifier, and your browser remembers your answer in local storage.
               </li>
               <li>
-                <strong className="text-zinc-200">Newsletter Subscription:</strong> If you opt-in to the Tuesday SaaS Brief, we securely store your email address for newsletter dispatch.
+                <strong className="text-zinc-200">Code Alerts:</strong> If you ask us to tell you when a brand has a code, we store your email address and the brand. We email you once to confirm and once when a code appears, then delete your address. Requests you do not confirm are deleted after 7 days. SaaSFolio has no newsletter of its own; The Owner&apos;s Brief is a separate newsletter on beehiiv with its own signup.
               </li>
               <li>
                 <strong className="text-zinc-200">Technical Device Logs:</strong> Our hosting and authentication providers may process request logs for operation and abuse prevention. Server form limits use a keyed hash derived from the client address supplied by the hosting proxy. We do not claim that provider logs are automatically anonymized after a fixed period.
@@ -80,7 +80,8 @@ export default function PrivacyPolicyPage() {
           </section>
 
           <section id="analytics" className="scroll-mt-28 space-y-4">
-            <h2 className="font-display font-bold text-xl text-white">Optional analytics</h2>
+            <h2 className="font-display font-bold text-xl text-white">Visit totals and optional analytics</h2>
+            <p>Our own server adds up how often each public page is opened, how often a brand&apos;s code is copied and how often its offer link is clicked, as totals per day. This uses no cookie or browser storage, and we do not store your IP address, browser details or any identifier with a total. Pages and code copies are not counted when Do Not Track or Global Privacy Control is on.</p>
             <p>Google Analytics loads only after you allow optional analytics. It measures public page visits, search result counts, coupon-copy outcomes, offer and correction-link clicks, and loading performance. Account, staff, authentication and submission pages are excluded from our analytics events; our events omit search text, coupon values, form contents and URL query strings. Google may process technical device and network information under its own policy. Advertising storage and personalization remain disabled.</p>
             <p>Change or withdraw your choice using Privacy preferences in the footer. Your choice is stored in this browser for up to 180 days. Browser Do Not Track and Global Privacy Control signals keep optional analytics disabled. Essential authentication and security storage work independently of this choice.</p>
           </section>

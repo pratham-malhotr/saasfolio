@@ -69,7 +69,7 @@ let approvedBrands: { at: number; rows: any[] } | undefined;
 
 /** Stored in the inquiry payload. An owner can read or overrule it in Supabase. */
 type BrandReview = { decision: "checking" | "declined"; attempts: number; reason: string; checkedAt: string; nextCheckAt?: string; domainProven?: boolean };
-export type BrandOutcome = { result: "approved" } | { result: "declined" | "retry"; reason: string } | { result: "conflict" };
+export type BrandOutcome = { result: "approved"; path?: string } | { result: "declined" | "retry"; reason: string } | { result: "conflict" };
 
 const storedReview = (inquiry: Inquiry) => inquiry.payload?.review as BrandReview | undefined;
 export const declineReason = (claim: Claim) => claim.inquiry.status !== "rejected" ? undefined
@@ -118,7 +118,9 @@ async function decide(claim: Claim, domainProven: boolean): Promise<BrandOutcome
     reviewed_catalog_slug: matched?.slug || null, method: "automatic",
   });
   if (error) throw new HttpError(503, "Approval could not be confirmed. Please try again.");
-  return { result: typeof data === "string" ? "approved" : "conflict" };
+  if (typeof data !== "string") return { result: "conflict" };
+  // A matched catalog brand already has a page; /brands/<slug> redirects to it.
+  return { result: "approved", path: `/brands/${matched?.slug || (taken ? fallback : slug)}` };
 }
 
 /**
@@ -133,7 +135,7 @@ export async function reviewClaim(claim: Claim, { domainProven = false, schedule
   if (outcome.result === "approved") {
     // The next /brands render in this process should include the brand right away.
     approvedBrands = undefined;
-    await sendTransactionalEmail(brandApprovedEmail(mail));
+    await sendTransactionalEmail(brandApprovedEmail({ ...mail, path: outcome.path }));
     return outcome;
   }
   if (outcome.result === "conflict" || outcome.result === "retry" && !scheduled) return outcome;

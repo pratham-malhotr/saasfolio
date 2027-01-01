@@ -73,6 +73,7 @@ test("the actual refresh script preserves URL identity after successful offer re
       export const robotsAllows = () => true;
       export const hash = () => 'mock-content-hash';
       export const linkCarriesCode = () => true;
+      export const hasLinks = () => true;
       export async function fetchPublicPage(url) {
         if (url.endsWith('/robots.txt')) return { html: '' };
         if (url.includes('missing.example')) { const error = new Error('HTTP 404'); error.status = 404; throw error; }
@@ -245,6 +246,7 @@ test("outbound redirects for deleted known codes use current provider pricing an
     "@/lib/data/deals-data": catalog,
     "@/lib/data/tools-data": { getToolBySlug },
     "@/lib/server/hosting-affiliates": { getHostingAffiliateUrl: () => undefined },
+    "@/lib/server/visit-counts": { countVisit: () => undefined },
     "@/lib/data/affiliate-links": { affiliateUrlFor: () => undefined },
     "@/lib/offer-links": { publicHttpsUrl: url => url?.startsWith("https://") ? url : undefined },
   });

@@ -3,8 +3,9 @@ import { getToolBySlug } from "@/lib/data/tools-data";
 import { affiliateUrlFor } from "@/lib/data/affiliate-links";
 import { publicHttpsUrl } from "@/lib/offer-links";
 import { getHostingAffiliateUrl } from "@/lib/server/hosting-affiliates";
+import { countVisit } from "@/lib/server/visit-counts";
 
-export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
+export async function GET(request: Request, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const deal = getDealBySlug(id);
   const tool = getToolBySlug(id);
@@ -21,6 +22,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
   // otherwise use the partner link, so every click is attributed.
   const destination = publicHttpsUrl(affiliateUrlFor(resolvedTool?.slug, direct)) || direct;
   if (!destination) return new Response("Offer not found", { status: 404, headers });
+  countVisit("offer_click", resolvedTool?.slug, request.headers.get("user-agent"));
   // An HTTP redirect works without JavaScript, popup permission or a countdown.
   return new Response(null, { status: 302, headers: { ...headers, Location: destination } });
 }

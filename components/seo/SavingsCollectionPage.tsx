@@ -14,6 +14,9 @@ import { getConfirmedCommunityCodes } from "@/lib/server/community-codes";
 import { communityCodeHref } from "@/lib/community-codes";
 import { getToolBySlug } from "@/lib/data/tools-data";
 import { hasBrandDiscountPage } from "@/lib/brand-discounts";
+import { currentCartTest } from "@/lib/offer-links";
+
+const CARDS = 30;
 
 export function savingsCollectionMetadata(slug: SavingsCollectionSlug) {
   const collection = getSavingsCollection(slug)!;
@@ -23,6 +26,8 @@ export function savingsCollectionMetadata(slug: SavingsCollectionSlug) {
 export async function SavingsCollectionPage({ slug }: { slug: SavingsCollectionSlug }) {
   const collection = getSavingsCollection(slug)!;
   const offers = getCollectionOffers(slug);
+  // Full cards for the offers we tested ourselves, then one line for each of the others.
+  const ranked = [...offers].sort((a, b) => Number(Boolean(currentCartTest(b))) - Number(Boolean(currentCartTest(a))) || b.discountPercentage - a.discountPercentage);
   const programs = getCollectionPrograms(slug);
   const visitorCodes = slug === "coupon-codes" ? await getConfirmedCommunityCodes() : [];
   const articles = collection.articleSlugs.flatMap(articleSlug => { const article = getArticleBySlug(articleSlug); return article ? [article] : []; });
@@ -51,7 +56,16 @@ export async function SavingsCollectionPage({ slug }: { slug: SavingsCollectionS
     <section id="current-offers" className="scroll-mt-28 space-y-5">
       <h2 className="font-display text-2xl font-bold text-white">{slug === "coupon-codes" ? "Currently recorded software coupon codes" : "Current source-backed program records"}</h2>
       <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{slug === "coupon-codes" ? `${offers.length} recorded codes across ${new Set(offers.map(deal => deal.toolSlug)).size} brands. A source check records what the source reports; codes with a dated cart test were accepted in a guest cart, and the rest are not checkout tested.` : `${offers.length} current catalog records match the program routes in this collection. Application approval, signup and checkout have not been tested. A program directory entry is not itself a current offer record.`}</p>
-      {offers.length ? <div className="grid gap-5 md:grid-cols-2">{offers.map(deal => <SavingsOfferCard key={deal.slug} deal={deal} />)}</div> : <div className="rounded-2xl border border-white/10 bg-[#09090C] p-6 space-y-3">
+      {offers.length ? <>
+        <div className="grid gap-5 md:grid-cols-2">{ranked.slice(0, CARDS).map(deal => <SavingsOfferCard key={deal.slug} deal={deal} />)}</div>
+        {ranked.length > CARDS && <>
+          <h3 className="font-display text-xl font-bold text-white">{ranked.length - CARDS} more, A–Z by brand</h3>
+          <ul className="grid gap-x-8 md:grid-cols-2" data-compact-offers="">{[...ranked.slice(CARDS)].sort((a, b) => a.toolName.localeCompare(b.toolName)).map(deal => <li key={deal.slug} id={`code-${deal.slug}`} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-white/10 py-3 text-sm">
+            <Link prefetch={false} href={offerHref(deal)} className="font-semibold text-[#C6FF3D] underline underline-offset-4">{deal.title}</Link>
+            <span className="text-zinc-400">{deal.code && <code className="select-all break-all text-zinc-100">{deal.code}</code>}{currentCartTest(deal) ? ` · cart-tested ${deal.cartTest!.date}` : ` · checked ${deal.checkedAt?.slice(0, 10)}`}</span>
+          </li>)}</ul>
+        </>}
+      </> : <div className="rounded-2xl border border-white/10 bg-[#09090C] p-6 space-y-3">
         <p className="font-semibold text-white">No qualifying current records are available in this collection.</p>
         <p className="text-sm text-zinc-400">The provider may still have a program or a pricing option. Check its official terms through the routes below or <Link href="/discounts" className="text-[#C6FF3D] underline">find your brand discount guide</Link>. An empty list does not establish that a guessed code works.</p>
       </div>}

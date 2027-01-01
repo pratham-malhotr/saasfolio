@@ -18,6 +18,12 @@ const managedOffers = (MANAGED_OFFERS as SourceOffer[]).flatMap(offer => {
   }
   return [offer];
 });
+/** One plain sentence on a free plan or trial found on the provider's page. The raw page text is never shown. */
+function freeAccessTerms(name: string, offer: SourceOffer): string {
+  if (offer.dealType === "free_plan") return `${name} lists a free plan. Check its limits on the pricing page before you move your work there.`;
+  const days = offer.evidence.match(/\b(\d{1,3})[- ]days?\s+(?:free\s+)?trial\b|\bfree\s+for\s+(\d{1,3})\s+days\b/i);
+  return `${name} offers a free trial${days ? ` of ${days[1] || days[2]} days` : ""}. Check what it includes, and whether it asks for a card, before you start.`;
+}
 const checkedOffers: SaaSDeal[] = ([...snapshot.offers.filter(offer => !managedSlugs.has(offer.slug)), ...managedOffers] as SourceOffer[])
   .filter(offer => !RETIRED_MANAGED_OFFERS.has(offer.slug))
   .filter(offer => getToolBySlug(offer.toolSlug) && getToolBySlug(offer.toolSlug)?.providerStatus !== "unavailable" &&
@@ -31,7 +37,7 @@ const checkedOffers: SaaSDeal[] = ([...snapshot.offers.filter(offer => !managedS
     return {
       ...offer, id: `deal-${offer.slug}`, slug: offer.slug, toolSlug: tool.slug, toolName: tool.name,
       title: offer.title, description: `${offer.title}. ${tool.tagline}`,
-      terms: offer.sourceKey.startsWith("vendor:") ? `Provider wording: “${offer.evidence}” ${offer.terms}` : offer.terms,
+      terms: offer.sourceKey.startsWith("vendor:") ? freeAccessTerms(tool.name, offer) : offer.terms,
       dealType: offer.dealType as SaaSDeal["dealType"], category: tool.category, categorySlug: tool.categorySlug,
       discountKind: "discountKind" in offer && offer.discountKind === "up-to" ? "up-to" as const : undefined,
       affiliateUrl: offer.destinationUrl, expiryDate: "expiryDate" in offer ? String(offer.expiryDate || "") : "",

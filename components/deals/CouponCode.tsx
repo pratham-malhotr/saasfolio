@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Check } from "lucide-react";
 import { OfferIcon } from "@/components/deals/OfferIcon";
 import { CodeFeedback, type CodeReports } from "@/components/deals/CodeFeedback";
-import { trackProductEvent } from "@/lib/client-analytics";
+import { countOwn, trackProductEvent } from "@/lib/client-analytics";
 
 export function CouponCode({ code, toolSlug, reports, feedback = true, note = "This code is source-reported; acceptance has not been tested at checkout." }: { code: string; toolSlug: string; reports?: CodeReports; /** Long lists leave "Did this code work?" to the brand page. */ feedback?: boolean; note?: string }) {
   const [status, setStatus] = useState<"idle" | "copied" | "manual">("idle");
@@ -12,6 +12,7 @@ export function CouponCode({ code, toolSlug, reports, feedback = true, note = "T
     try {
       await navigator.clipboard.writeText(code);
       setStatus("copied");
+      countOwn("code_copy", toolSlug);
       trackProductEvent("coupon_copy", { result: "copied" });
     } catch { setStatus("manual"); trackProductEvent("coupon_copy", { result: "manual" }); }
   }

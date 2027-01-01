@@ -2,8 +2,7 @@ import Link from "next/link";
 import { OfferIcon } from "@/components/deals/OfferIcon";
 import { BrandAvatar } from "@/components/brand/BrandAvatar";
 import { summarize } from "@/lib/seo";
-import { brandSavingsSummary } from "@/lib/brand-discounts";
-import { BRAND_DISCOUNT_GUIDES } from "@/lib/data/brand-discount-guides";
+import { brandSavingsSummary, currentGuide } from "@/lib/brand-discounts";
 import type { DetailedTool, SaaSDeal } from "@/lib/types";
 
 export function BrandDiscountCard({ tool, deals }: { tool: DetailedTool; deals: SaaSDeal[] }) {
@@ -16,7 +15,7 @@ export function BrandDiscountCard({ tool, deals }: { tool: DetailedTool; deals: 
       </div>
       <h3>{tool.name} discounts</h3>
       <p>{brandSavingsSummary(tool, deals)}</p>
-      <p>{summarize(BRAND_DISCOUNT_GUIDES[tool.slug]?.intro || `Compare sourced ${tool.name} offers, eligible plans, code requirements and renewal terms.`, 150)}</p>
+      <p>{summarize(currentGuide(tool.slug)?.intro || `Compare sourced ${tool.name} offers, eligible plans, code requirements and renewal terms.`, 150)}</p>
     </Link>
   );
 }

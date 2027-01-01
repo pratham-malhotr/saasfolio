@@ -103,11 +103,14 @@ test("only comparisons with their own decision analysis enter the sitemap", () =
   }
   assert.ok(!COMPARISON_SLUGS.includes("cogniflow-ai-vs-syntaxai"));
   const urls = loadCatalogModule("app/sitemap.ts").default().map(item => item.url);
+  const { getBrandDiscountData } = loadCatalogModule("lib/brand-discounts.ts");
+  const allGuides = urls.filter(url => url.includes("/discounts/")).length;
+  assert.ok(allGuides >= 120 && allGuides <= 320, `Google is offered a focused set of guides, not ${allGuides}`);
   // A published profile is listed only when its brand has no guide; otherwise it redirects to the guide.
   for (const tool of getAllTools()) {
     const standalone = published.hasPublishedToolProfile(tool.slug) && !canonical.brandGuideHref(tool.slug);
     assert.equal(urls.includes(`https://saasfolio.tech/tools/${tool.slug}`), standalone, tool.slug);
-    if (canonical.brandGuideHref(tool.slug)) assert.ok(urls.includes(`https://saasfolio.tech/discounts/${tool.slug}`), `${tool.slug} guide listed`);
+    if (canonical.brandGuideHref(tool.slug)) assert.equal(urls.includes(`https://saasfolio.tech/discounts/${tool.slug}`), getBrandDiscountData(tool).openToGoogle, `${tool.slug} guide in the sitemap`);
   }
 });
 

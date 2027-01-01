@@ -11,13 +11,8 @@ import {
   Calendar,
   Copy,
   Check,
-  MessageSquare,
   ArrowRight,
-  Play,
-  Pause,
-  Volume2,
   Type,
-  ChevronUp,
 } from "lucide-react";
 import type { DetailedArticle, ArticlePreview } from "@/lib/data/articles-data";
 import type { SaaSDeal } from "@/lib/types";
@@ -27,6 +22,7 @@ import { DealCallout } from "./DealCallout";
 import { ProsConsBox } from "./ProsConsBox";
 import { FeatureComparisonTable } from "./FeatureComparisonTable";
 import { FaqAccordion } from "./FaqAccordion";
+import { NewsletterNote } from "./NewsletterNote";
 
 interface ArticleDetailClientProps {
   article: DetailedArticle;
@@ -37,104 +33,12 @@ interface ArticleDetailClientProps {
   accountsAvailable?: boolean;
 }
 
-interface ArticleComment {
-  id: string;
-  name: string;
-  role: string;
-  avatarLetter: string;
-  time: string;
-  text: string;
-  upvotes: number;
-}
-
 export function ArticleDetailClient({ article, relatedArticles, savingsLinks, hostingActions, sectionDeals = {}, accountsAvailable = false }: ArticleDetailClientProps) {
   const [copiedLink, setCopiedLink] = useState(false);
-  const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [copiedSnippetId, setCopiedSnippetId] = useState<string | null>(null);
   const [isReadingMode, setIsReadingMode] = useState(false);
-  const [commentAuthor, setCommentAuthor] = useState("");
-  const [commentText, setCommentText] = useState("");
-  const [commentUpvotes, setCommentUpvotes] = useState<Record<string, boolean>>({});
-  const [comments, setComments] = useState<ArticleComment[]>([]);
   const quickAnswer = article.toolSlug && article.sections[0]?.id === "quick-answer" ? article.sections[0] : undefined;
   const bodySections = quickAnswer ? article.sections.slice(1) : article.sections;
-
-  // Load bookmark, persisted comments, and comment upvotes on mount
-  React.useEffect(() => {
-    const timer = requestAnimationFrame(() => {
-    try {
-
-      const savedComments = localStorage.getItem(`saasfolio_article_comments_${article.slug}`);
-      if (savedComments) {
-        const parsed: ArticleComment[] = JSON.parse(savedComments);
-        setComments((prev) => {
-          const ids = new Set(prev.map((c) => c.id));
-          const additions = parsed.filter((c) => !ids.has(c.id));
-          return [...additions, ...prev];
-        });
-      }
-
-      const savedUpvotes = localStorage.getItem(`saasfolio_art_comment_upvotes_${article.slug}`);
-      if (savedUpvotes) {
-        setCommentUpvotes(JSON.parse(savedUpvotes));
-      }
-    } catch {}    });
-    return () => cancelAnimationFrame(timer);
-  }, [article.slug]);
-
-  // Cleanup speech synthesis on unmount
-  React.useEffect(() => {
-    return () => {
-      if (typeof window !== "undefined" && "speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-      }
-    };
-  }, []);
-
-  const handleToggleAudio = () => {
-    if (typeof window === "undefined") return;
-
-    if (isPlayingAudio) {
-      if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-      }
-      setIsPlayingAudio(false);
-    } else {
-      if ("speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
-        const textToSpeak = `${article.title}. A software buying guide by ${article.author.name}. ${article.summary}. Key sections include: ${article.sections
-          .slice(0, 3)
-          .map((s) => s.heading + ". " + s.content.slice(0, 140))
-          .join(" ")}`;
-        const utterance = new SpeechSynthesisUtterance(textToSpeak);
-        utterance.rate = 1.05;
-        utterance.onend = () => setIsPlayingAudio(false);
-        utterance.onerror = () => setIsPlayingAudio(false);
-        window.speechSynthesis.speak(utterance);
-        setIsPlayingAudio(true);
-      } else {
-        setIsPlayingAudio(false);
-      }
-    }
-  };
-
-
-  const toggleCommentUpvote = (commentId: string) => {
-    const isUpvoted = !!commentUpvotes[commentId];
-    const newMap = { ...commentUpvotes, [commentId]: !isUpvoted };
-    setCommentUpvotes(newMap);
-    try {
-      localStorage.setItem(`saasfolio_art_comment_upvotes_${article.slug}`, JSON.stringify(newMap));
-    } catch {}
-
-    setComments((prev) =>
-      prev.map((c) =>
-        c.id === commentId
-          ? { ...c, upvotes: isUpvoted ? c.upvotes - 1 : c.upvotes + 1 }
-          : c
-      )
-    );
-  };
 
   const handleCopyCode = (code: string, id: string) => {
     navigator.clipboard.writeText(code);
@@ -148,33 +52,6 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
       setCopiedLink(true);
       setTimeout(() => setCopiedLink(false), 2000);
     }
-  };
-
-  const handlePostComment = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!commentText.trim()) return;
-
-    const authorName = commentAuthor.trim() || "Reader";
-    const newComment: ArticleComment = {
-      id: `ac-${Date.now()}`,
-      name: authorName,
-      role: "Local reader note",
-      avatarLetter: authorName.charAt(0).toUpperCase(),
-      time: "Just now",
-      text: commentText.trim(),
-      upvotes: 0,
-    };
-
-    const updated = [newComment, ...comments];
-    setComments(updated);
-    setCommentText("");
-    setCommentAuthor("");
-
-    try {
-      const stored = localStorage.getItem(`saasfolio_article_comments_${article.slug}`);
-      const list = stored ? JSON.parse(stored) : [];
-      localStorage.setItem(`saasfolio_article_comments_${article.slug}`, JSON.stringify([newComment, ...list]));
-    } catch {}
   };
 
   const comparison = article.comparisonTable && <FeatureComparisonTable headers={article.comparisonTable.headers} rows={article.comparisonTable.rows} />;
@@ -326,56 +203,6 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
           </figure>
         )}
 
-        {/* Audio Overview Player */}
-        <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-[#09090C] border border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-3.5">
-            <button
-              onClick={handleToggleAudio}
-              className={`w-11 h-11 rounded-full flex items-center justify-center transition-all ${
-                isPlayingAudio
-                  ? "bg-white text-black shadow-[0_0_15px_rgba(255,255,255,0.4)]"
-                  : "bg-[#C6FF3D] text-black hover:bg-[#D6FF66] shadow-[0_0_15px_rgba(198,255,61,0.25)]"
-              }`}
-              title={isPlayingAudio ? "Pause Audio" : "Play Audio Narration"}
-            >
-              {isPlayingAudio ? (
-                <Pause className="w-4 h-4 fill-current" />
-              ) : (
-                <Play className="w-4 h-4 fill-current ml-0.5" />
-              )}
-            </button>
-            <div>
-              <div className="font-display font-bold text-xs sm:text-sm text-white flex items-center gap-2">
-                <span>Listen to this buying guide</span>
-                <span className="font-mono text-[10px] text-[#C6FF3D] px-2 py-0.5 rounded bg-[#C6FF3D]/10 border border-[#C6FF3D]/20 uppercase font-bold">
-                  BROWSER NARRATION
-                </span>
-              </div>
-              <div className="font-mono text-[11px] text-zinc-400">
-                {isPlayingAudio
-                  ? "Playing synthesized speech narration (Web Speech API)..."
-                  : "Uses your browser’s speech synthesis. Reads a short overview."}
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3 w-full sm:w-auto justify-end">
-            {isPlayingAudio ? (
-              <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#C6FF3D]/10 border border-[#C6FF3D]/30">
-                <span className="font-mono text-[10px] text-[#C6FF3D] font-bold mr-2">PLAYING</span>
-                <span className="w-1 h-3.5 bg-[#C6FF3D] animate-pulse rounded-full" />
-                <span className="w-1 h-5 bg-[#C6FF3D] animate-pulse delay-75 rounded-full" />
-                <span className="w-1 h-2.5 bg-[#C6FF3D] animate-pulse delay-150 rounded-full" />
-                <span className="w-1 h-4 bg-[#C6FF3D] animate-pulse delay-100 rounded-full" />
-              </div>
-            ) : (
-              <div className="flex items-center gap-1.5 font-mono text-[11px] text-zinc-500">
-                <Volume2 className="w-3.5 h-3.5 text-zinc-400" />
-                <span>Browser speech synthesis</span>
-              </div>
-            )}
-          </div>
-        </div>
       </div>
 
       {/* Main Content Layout with 2 Columns */}
@@ -561,107 +388,7 @@ export function ArticleDetailClient({ article, relatedArticles, savingsLinks, ho
               </div>
             </div>
 
-            {/* Comments & Discussion */}
-            <div className="pt-8 border-t border-white/10">
-              <div className="flex items-center gap-2 mb-6">
-                <MessageSquare className="w-4 h-4 text-[#C6FF3D]" />
-                <h3 className="font-display font-bold text-xl text-white">
-                  Your private notes ({comments.length})
-                </h3>
-              </div>
-
-              {/* Comment submission form */}
-              <form onSubmit={handlePostComment} className="mb-10 p-5 rounded-2xl bg-[#09090C] border border-white/10">
-                <div className="mb-3">
-                  <label className="block text-xs font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
-                    Your Name or Handle (Optional)
-                  </label>
-                  <input
-                    type="text"
-                    value={commentAuthor}
-                    onChange={(e) => setCommentAuthor(e.target.value)}
-                    placeholder="e.g. Alex Chen, Backend Engineer"
-                    className="w-full px-4 py-2 rounded-xl bg-black/60 border border-white/10 text-white placeholder-zinc-500 focus:outline-none focus:border-[#C6FF3D] font-mono text-xs"
-                  />
-                </div>
-                <div className="mb-3">
-                  <label className="block text-xs font-mono text-zinc-400 mb-1.5 uppercase tracking-wider">
-                    Your reading note *
-                  </label>
-                  <textarea
-                    value={commentText}
-                    onChange={(e) => setCommentText(e.target.value)}
-                    placeholder="Add a comment saved in this browser…"
-                    rows={3}
-                    className="w-full p-4 rounded-xl bg-black/60 border border-white/10 text-white placeholder-zinc-500 focus:outline-none focus:border-[#C6FF3D] font-sans text-sm resize-none"
-                  />
-                </div>
-                <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] text-zinc-500">
-                    Stored in this browser; not sent to SaaSFolio
-                  </span>
-                  <button
-                    type="submit"
-                    className="px-5 py-2 rounded-xl bg-[#C6FF3D] text-black font-display font-bold text-xs uppercase tracking-wider hover:bg-[#D6FF66] transition-colors"
-                  >
-                    Save private note
-                  </button>
-                </div>
-              </form>
-
-              {/* Comments List */}
-              <div className="space-y-4">
-                {comments.map((comment) => (
-                  <div
-                    key={comment.id}
-                    className="p-6 rounded-2xl bg-[#09090C] border border-white/5 space-y-3"
-                  >
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center font-display font-bold text-white text-xs">
-                          {comment.avatarLetter}
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-2">
-                            <span className="font-display font-bold text-xs text-white">
-                              {comment.name}
-                            </span>
-                            <span className="px-1.5 py-0.5 rounded bg-[#C6FF3D]/10 text-[#C6FF3D] text-[9px] font-mono font-bold">
-                              Private note
-                            </span>
-                          </div>
-                          <span className="font-mono text-[10px] text-zinc-500">
-                            Stored only in this browser
-                          </span>
-                        </div>
-                      </div>
-
-                      <span className="font-mono text-[11px] text-zinc-500">
-                        {comment.time}
-                      </span>
-                    </div>
-
-                    <p className="text-zinc-300 text-xs sm:text-sm leading-relaxed">
-                      {comment.text}
-                    </p>
-
-                    <div className="flex items-center gap-4 pt-2 border-t border-white/5 font-mono text-xs">
-                      <button
-                        onClick={() => toggleCommentUpvote(comment.id)}
-                        className={`flex items-center gap-1 transition-colors px-2.5 py-1 rounded-md ${
-                          commentUpvotes[comment.id]
-                            ? "bg-[#C6FF3D]/10 text-[#C6FF3D] font-bold border border-[#C6FF3D]/30"
-                            : "text-zinc-400 hover:text-white bg-white/5 hover:bg-white/10"
-                        }`}
-                      >
-                        <ChevronUp className="w-3.5 h-3.5" />
-                        <span>▲ {comment.upvotes}</span>
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <NewsletterNote />
           </div>
 
           {/* Right Sidebar Column (4 cols) */}

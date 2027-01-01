@@ -4,6 +4,11 @@ body:has([data-analytics-banner]) .chat { right: auto; left: max(1rem, env(safe-
 /* Lets the last footer links scroll clear of the button. The privacy banner reserves more. */
 body:has(.chat):not(:has([data-analytics-banner])) .site-footer { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)); }
 .chat-launcher { display: flex; min-height: 52px; align-items: center; gap: .55rem; margin-left: auto; padding: 0 1.1rem; border-radius: 999px; background: var(--market-lime); color: var(--market-lime-ink); box-shadow: 0 14px 34px -12px #000, 0 0 0 1px #0004; font-size: .92rem; font-weight: 700; cursor: pointer; transition: background-color 160ms, transform 160ms; }
+/* While the privacy question is open on a small screen, only the icon stays. */
+@media (width < 48rem) {
+  body:has([data-analytics-banner]) .chat-launcher { min-height: 44px; padding: 0 .7rem; }
+  body:has([data-analytics-banner]) .chat-launcher-text { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); }
+}
 .chat-launcher:hover { background: var(--market-lime-hover); transform: translateY(-1px); }
 .chat-launcher:focus-visible, .chat-window :is(button, a, input):focus-visible { outline: 2px solid var(--market-lime); outline-offset: 2px; }
 .chat-launcher:focus-visible { outline-color: #fff; }

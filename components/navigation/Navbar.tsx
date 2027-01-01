@@ -4,7 +4,7 @@ import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Search, Menu, X, ArrowUpRight, ArrowRight, Tag, Layers, FileText, User, LogOut, ShieldCheck, Scale, Server, ChevronDown, Rocket, GraduationCap, HeartHandshake, Ticket, Clock, Infinity as InfinityIcon } from "lucide-react";
+import { Search, Menu, X, ArrowUpRight, ArrowRight, Tag, Layers, FileText, User, LogOut, ShieldCheck, Scale, Server, ChevronDown, Rocket, GraduationCap, HeartHandshake, Ticket, Clock } from "lucide-react";
 import { Logo } from "@/components/brand/Logo";
 import { SearchPalette } from "@/components/modals/SearchPalette";
 import { useMediaQuery } from "@/lib/use-media-query";
@@ -21,7 +21,6 @@ export type NavCategory = { slug: string; name: string; dealCount: number };
 const savingsLinks = [
   { href: "/coupon-codes", label: "Coupon codes", description: "Reported codes with checkout terms", icon: Ticket },
   { href: "/deals?type=free_trial", label: "Free trials", description: "Try before you commit", icon: Clock },
-  { href: "/deals?type=lifetime", label: "Lifetime deals", description: "One payment, no renewals", icon: InfinityIcon },
   { href: "/startup-deals", label: "Startup programs", description: "Credits for eligible teams", icon: Rocket },
   { href: "/student-discounts", label: "Student discounts", description: "Education pricing and proof", icon: GraduationCap },
   { href: "/nonprofit-discounts", label: "Nonprofit discounts", description: "Plans for qualifying orgs", icon: HeartHandshake },
